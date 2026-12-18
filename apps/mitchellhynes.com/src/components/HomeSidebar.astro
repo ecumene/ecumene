@@ -1,6 +1,6 @@
 ---
 import type { CollectionEntry } from "astro:content";
-import { BriefcaseBusiness, Feather, Folder, Home, UserRound } from "lucide-react";
+import { BriefcaseBusiness, Feather, Folder, Gamepad2, Home, UserRound } from "lucide-react";
 import { career } from "../data/experience";
 import { getPostThumbnail } from "../utils/post-media";
 
@@ -16,6 +16,7 @@ const isHome = currentPath === "/";
 const isAbout = currentPath === "/about";
 const isExperience = currentPath === "/experience";
 const isProjects = currentPath === "/projects" || currentPath.startsWith("/projects/");
+const isGames = currentPath === "/games" || currentPath.startsWith("/games/");
 const isBlog = currentPath === "/blog" || currentPath.startsWith("/blog/");
 const selectedPost = posts.find((post) => currentPath === `/blog/${post.id}`);
 const recentPosts = posts.slice(0, 5);
@@ -25,6 +26,7 @@ const sidebarPosts =
     : recentPosts;
 const homeHref = isHome ? "#home" : "/#home";
 const projectsHref = "/projects";
+const gamesHref = "/games/";
 const blogHref = "/blog";
 const showRecentProjects = !isBlog && !isExperience && currentPath !== "/projects";
 const showRecentPosts = isBlog && currentPath !== "/blog";
@@ -107,6 +109,16 @@ const getProjectPoster = (slug: string) => `/project-thumbnails/${slug}.jpg`;
         >
           <Folder className="home-sidebar__icon" size={19} strokeWidth={1.7} />
           <span>Projects</span>
+        </a>
+      </li>
+      <li>
+        <a
+          class="home-sidebar__link"
+          href={gamesHref}
+          aria-current={isGames ? "page" : "false"}
+        >
+          <Gamepad2 className="home-sidebar__icon" size={19} strokeWidth={1.7} />
+          <span>Games</span>
         </a>
       </li>
       <li>
@@ -257,6 +269,7 @@ const getProjectPoster = (slug: string) => `/project-thumbnails/${slug}.jpg`;
     <a href={projectsHref} aria-current={isProjects ? "page" : "false"}
       >Projects</a
     >
+    <a href={gamesHref} aria-current={isGames ? "page" : "false"}>Games</a>
     <a href={blogHref} aria-current={isBlog ? "page" : "false"}>Blog</a>
   </nav>
 </header>
@@ -426,8 +439,12 @@ const getProjectPoster = (slug: string) => `/project-thumbnails/${slug}.jpg`;
     }
 
     .home-mobile-header nav {
-      gap: 1.1rem;
+      gap: clamp(0.5rem, 2.4vw, 1.1rem);
       padding: 0.25rem 0;
+    }
+
+    .home-mobile-header nav a {
+      font-size: clamp(0.8125rem, 3.6vw, 0.875rem);
     }
   }
 

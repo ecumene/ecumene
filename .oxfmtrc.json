@@ -6,7 +6,8 @@
     "**/node_modules/**",
     "**/package-lock.json",
     "**/yarn.lock",
-    "**/*.astro"
+    "**/*.astro",
+    "apps/mitchellhynes.com/public/games/oregon-god-willing/index.html"
   ],
   "proseWrap": "preserve",
   "sortImports": true

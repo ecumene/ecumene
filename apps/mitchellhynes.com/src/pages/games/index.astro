@@ -1,0 +1,170 @@
+---
+import { Download, Play } from "lucide-react";
+import BaseHead from "../../components/BaseHead.astro";
+import HomeShell from "../../components/HomeShell.astro";
+import { SITE_TITLE } from "../../consts";
+
+const game = "/games/oregon-god-willing/";
+const description = "Guide a Danish family west by wagon in 1853. Who will you stop for when your own family is running out of food?";
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <BaseHead
+      title={`Games | ${SITE_TITLE}`}
+      description={description}
+      image="/og/games.png"
+    />
+  </head>
+  <body>
+    <HomeShell>
+      <section class="games" aria-labelledby="games-title">
+        <h1 id="games-title">Games</h1>
+        <article aria-labelledby="oregon-title" data-project-preview>
+          <h2 id="oregon-title">Oregon, God Willing</h2>
+          <p class="description">{description}</p>
+          <a class="preview" href={game} aria-hidden="true" tabindex="-1">
+            <video
+              width="840"
+              height="308"
+              poster={`${game}trail.webp`}
+              src={`${game}trail.mp4`}
+              muted
+              playsinline
+              preload="none"
+              aria-hidden="true"
+              tabindex="-1"
+            ></video>
+          </a>
+          <a class="play" href={game}>
+            <Play size={17} fill="currentColor" aria-hidden="true" />
+            Play in browser
+          </a>
+          <a
+            class="download"
+            href={`${game}index.html`}
+            download="Oregon-God-Willing.html"
+          >
+            <Download size={17} aria-hidden="true" />
+            Download for offline play
+          </a>
+          <p class="note">
+            Choose <strong>Hard trail</strong> when naming your group to play
+            the game jam story. It includes illness, violence, and death.
+          </p>
+        </article>
+      </section>
+    </HomeShell>
+  </body>
+</html>
+
+<style>
+  .games {
+    max-width: 64rem;
+    margin-inline: auto;
+    padding: clamp(2.75rem, 8vh, 6rem) clamp(1.25rem, 5vw, 5rem) 4rem;
+    font-family: var(--font-body);
+  }
+
+  h1 {
+    width: fit-content;
+    margin: 0;
+    color: hsl(var(--brand));
+    font-size: 0.8125rem;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  h1::after {
+    display: block;
+    width: 3.5rem;
+    height: 2px;
+    margin-top: 1rem;
+    background: currentColor;
+    content: "";
+  }
+
+  article {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem 1.75rem;
+    margin-top: clamp(1.75rem, 5vh, 3rem);
+  }
+
+  h2 {
+    width: 100%;
+    margin: 0;
+    font: 400 clamp(2.65rem, 6.2vw, 4.875rem) / 1 var(--font-display);
+    letter-spacing: -0.03em;
+    text-wrap: balance;
+  }
+
+  p {
+    width: 100%;
+    margin: 0;
+    color: hsl(20 6% 31%);
+    line-height: 1.5;
+  }
+
+  .description {
+    max-width: 38rem;
+    font-size: 1.125rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .preview {
+    width: 100%;
+    margin-bottom: 0.5rem;
+  }
+
+  video {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 840 / 308;
+    border-radius: 0.5rem;
+    box-shadow: 0 1rem 2.5rem rgb(65 43 36 / 8%);
+  }
+
+  .play, .download {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    min-height: 2.875rem;
+    color: hsl(var(--brand));
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  .play {
+    padding: 0.75rem 1.35rem;
+    color: white;
+    border-radius: 0.5rem;
+    background: hsl(var(--brand));
+  }
+
+  .preview:hover + .play, .play:is(:hover, :focus-visible) {
+    background: hsl(343 76% 29%);
+  }
+
+  .download:hover {
+    text-decoration: underline;
+    text-underline-offset: 0.25em;
+  }
+
+  .play:focus-visible, .download:focus-visible {
+    outline: 2px solid hsl(var(--brand));
+    outline-offset: 4px;
+  }
+
+  .note {
+    margin-top: 0.25rem;
+    border-top: 1px solid hsl(var(--border));
+    padding-top: 1.25rem;
+    font-size: 0.9375rem;
+  }
+</style>

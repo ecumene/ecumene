@@ -26,6 +26,11 @@ const pages: Record<string, OGPage> = {
     description: "Essays, build logs, lessons, and experiments.",
     identity: "jester",
   },
+  games: {
+    title: "Oregon, God Willing",
+    description: "A wagon journey in 1853. Who will you stop for on the way west?",
+    identity: "profile",
+  },
   projects: {
     title: "Things I’ve built.",
     description: "Selected software projects, experiments, and games.",
