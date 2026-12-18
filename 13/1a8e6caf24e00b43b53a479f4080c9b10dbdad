@@ -1,0 +1,22 @@
+.oxfmtrc.json
+  h_ed211f23d02305 9-10
+apps/mitchellhynes.com/public/games/oregon-god-willing/index.html
+  h_ed211f23d02305 1-4480
+apps/mitchellhynes.com/src/components/HomeSidebar.astro
+  h_ed211f23d02305 3,19,29,114-123,272,442,445-448
+apps/mitchellhynes.com/src/pages/games/index.astro
+  h_ed211f23d02305 1-170
+apps/mitchellhynes.com/src/pages/og/[...slug].ts
+  h_ed211f23d02305 29-33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "131a8e6caf24e00b43b53a479f4080c9b10dbdad",
+  "prompts": {},
+  "humans": {
+    "h_ed211f23d02305": {
+      "author": "Mitchell Hynes <mitch@spellbook.legal>"
+    }
+  }
+}
