@@ -298,11 +298,13 @@ const getProjectPoster = (slug: string) => `/project-thumbnails/${slug}.jpg`;
     }
   }
 
-  @media (min-width: 80rem) {
+  @media (min-width: 90rem) {
     .project-directory__layout {
       grid-template-columns: minmax(17rem, 24rem) minmax(0, 1fr);
       align-items: start;
       gap: clamp(4rem, 7vw, 7rem);
+      margin-right: auto;
+      margin-left: 0;
     }
 
     .project-directory__intro {
@@ -312,13 +314,6 @@ const getProjectPoster = (slug: string) => `/project-thumbnails/${slug}.jpg`;
 
     .project-directory__list {
       padding-top: 0.75rem;
-    }
-  }
-
-  @media (min-width: 90rem) {
-    .project-directory__layout {
-      margin-right: auto;
-      margin-left: 0;
     }
   }
 

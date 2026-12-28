@@ -12,15 +12,20 @@ if (!policyPath || !sourceDirectory) {
 
 const mimeTypes = new Map([
   [".css", "text/css; charset=utf-8"],
+  [".gz", "application/gzip"],
+  [".hdr", "image/vnd.radiance"],
   [".html", "text/html; charset=utf-8"],
   [".jpg", "image/jpeg"],
   [".js", "text/javascript; charset=utf-8"],
   [".json", "application/json"],
+  [".m4a", "audio/mp4"],
   [".map", "application/octet-stream"],
   [".mjs", "text/javascript; charset=utf-8"],
   [".png", "image/png"],
   [".svg", "image/svg+xml"],
   [".wasm", "application/wasm"],
+  [".webp", "image/webp"],
+  [".woff2", "font/woff2"],
 ]);
 
 async function filesBelow(directory, prefix = "") {
