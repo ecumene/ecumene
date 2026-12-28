@@ -30,7 +30,7 @@ async function filesBelow(directory, prefix = "") {
     const relative = path.posix.join(prefix, entry.name);
     const absolute = path.join(directory, entry.name);
     if (entry.isDirectory()) {
-      files.push(...await filesBelow(absolute, relative));
+      files.push(...(await filesBelow(absolute, relative)));
     } else if (entry.isFile() && entry.name !== ".DS_Store") {
       files.push({ absolute, relative });
     }
@@ -54,15 +54,21 @@ async function upload(file) {
     if (name !== "key") form.append(name, value);
   }
   const key = keyTemplate.replace("${filename}", file.relative);
-  const type = mimeTypes.get(path.extname(file.relative).toLowerCase()) ||
-    "application/octet-stream";
+  const type =
+    mimeTypes.get(path.extname(file.relative).toLowerCase()) || "application/octet-stream";
   form.append("key", key);
   form.append("Content-Type", type);
-  form.append("file", new Blob([await readFile(file.absolute)], { type }), path.basename(file.relative));
+  form.append(
+    "file",
+    new Blob([await readFile(file.absolute)], { type }),
+    path.basename(file.relative),
+  );
 
   const response = await fetch(policy.url, { method: "POST", body: form });
   if (!response.ok) {
-    throw new Error(`Upload failed for ${file.relative}: ${response.status} ${await response.text()}`);
+    throw new Error(
+      `Upload failed for ${file.relative}: ${response.status} ${await response.text()}`,
+    );
   }
   completed += 1;
   console.log(`[${completed}/${files.length}] ${file.relative}`);
