@@ -1,0 +1,29 @@
+.github/workflows/mitchellhynes-com-deploy.yml
+  s_33771027c8223a::t_ebf71ec6d9b979 78-81
+.github/scripts/time-machine-deployment.md
+  s_33771027c8223a::t_036f5a2fdcee27 1-26
+apps/mitchellhynes.com/src/components/ProjectDirectory.astro
+  s_33771027c8223a::t_e90b487ead51f1 301,306-307
+apps/mitchellhynes.com/src/content/projects/st-johns-time-machine.mdx
+  s_33771027c8223a::t_a3b55b2521e638 1-25
+.github/workflows/halo-aws-bootstrap.yml
+  s_33771027c8223a::t_7af03761c57560 14-15,72
+.github/scripts/upload-halo-static.mjs
+  s_33771027c8223a::t_96572872813561 15-16,21,27-28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "095fa31893aa652f97707b2748dcf72eb73b0830",
+  "prompts": {},
+  "sessions": {
+    "s_33771027c8223a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ca5043d5-2e6f-4ce8-9c50-8f52e54dc85f",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Mitchell Hynes <mitch@spellbook.legal>"
+    }
+  }
+}
