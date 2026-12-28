@@ -75,6 +75,10 @@ jobs:
           --exclude "combat-lab/*"
           --exclude "combat-lab-preview"
           --exclude "combat-lab-preview/*"
+          --exclude "time-machine"
+          --exclude "time-machine/*"
+          --exclude "time-machine-preview"
+          --exclude "time-machine-preview/*"
           ./apps/mitchellhynes.com/dist/
           s3://${{ secrets.MH_BUCKET_ID }}
 

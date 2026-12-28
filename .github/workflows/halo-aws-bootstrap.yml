@@ -11,6 +11,8 @@ on:
         options:
           - combat-lab-preview
           - combat-lab
+          - time-machine-preview
+          - time-machine
 
 permissions:
   contents: read
@@ -67,7 +69,7 @@ jobs:
           from botocore.config import Config
 
           prefix = os.environ["UPLOAD_PREFIX"]
-          if prefix not in ("combat-lab", "combat-lab-preview"):
+          if prefix not in ("combat-lab", "combat-lab-preview", "time-machine", "time-machine-preview"):
               raise ValueError("Unsupported upload destination")
 
           client = boto3.client(
