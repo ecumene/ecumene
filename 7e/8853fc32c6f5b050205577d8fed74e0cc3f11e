@@ -1,0 +1,95 @@
+apps/mitchellhynes.com/src/content/projects/st-johns-time-machine.mdx
+  s_de8ae9c4cfa3f7::t_f52ef1d66d0981 3,13,15-17
+projects/time-machine/README.md
+  s_de8ae9c4cfa3f7::t_674b20504be626 3,42
+projects/time-machine/data/histories/42.json
+  s_de8ae9c4cfa3f7::t_c9dedc0070c140 1542-1548
+projects/time-machine/data/histories/43B.json
+  s_de8ae9c4cfa3f7::t_d85444839c5c04 583,589,6032
+projects/time-machine/data/histories/44.json
+  s_de8ae9c4cfa3f7::t_ee81feb17ac274 5626,5632
+projects/time-machine/data/histories/landmarks.json
+  s_de8ae9c4cfa3f7::t_06ed4fcf8c27d1 4-15,52-63,102-108,148-159,178-189,208-219,238-249,268-279,298-309,328-339,390-396,485-491,538-554,595-606,770-776,796-802,860-871,962-968,1001-1007,1023-1029,1800-1811,1813-1890,2034-2040,2042-2076,2236-2286
+projects/time-machine/data/histories/names.json
+  s_de8ae9c4cfa3f7::t_2e7a61aa49e435 2-5,8-10,13-14,16,18,20-21,26-28,31-34,36-38,43-45,47,49-50,52,56-57,60,62,64-70,73-74,76,78-81,83-87,89-93,95-97,99-106,108-110,112-115,117-138,140-141,143,145-150
+projects/time-machine/data/plan/late.json
+  s_de8ae9c4cfa3f7::t_a1126d1486dce8 513,677,707-718,765-771,790-801,852,890-896,976,1019,1067-1073,1083,1143,1162,1178,1246,1265,1304,1314,1341-1347,1410,1423,1436
+projects/time-machine/scripts/build_histories.py
+  s_de8ae9c4cfa3f7::t_2a3a6ba7a526b7 17-18
+projects/time-machine/scripts/build_today.py
+  s_de8ae9c4cfa3f7::t_bdfff188d7304d 1-370
+projects/time-machine/scripts/publish_histories.py
+  s_de8ae9c4cfa3f7::t_065534c330277d 7-8,141,159-171,211,222,244,277,280-281,288,312,316,321,329
+projects/time-machine/web/public/credits.html
+  s_de8ae9c4cfa3f7::t_f2372a3c191d56 47-52
+projects/time-machine/web/public/data/history/41.json
+  s_de8ae9c4cfa3f7::t_63ebf104770f9e 1
+projects/time-machine/web/public/data/history/42.json
+  s_de8ae9c4cfa3f7::t_b76768eb91da35 1
+projects/time-machine/web/public/data/history/43A.json
+  s_de8ae9c4cfa3f7::t_8c961041d94f81 1
+projects/time-machine/web/public/data/history/43B.json
+  s_de8ae9c4cfa3f7::t_daffa0b7d6eb1b 1
+projects/time-machine/web/public/data/history/44.json
+  s_de8ae9c4cfa3f7::t_a5fde1e79d7bbe 1
+projects/time-machine/web/public/data/history/45.json
+  s_de8ae9c4cfa3f7::t_f8867dcf91b090 1
+projects/time-machine/web/public/data/history/46.json
+  s_de8ae9c4cfa3f7::t_cbd925b15a9e37 1
+projects/time-machine/web/public/data/history/47.json
+  s_de8ae9c4cfa3f7::t_0bcaf0ec9013bd 1
+projects/time-machine/web/public/data/history/48.json
+  s_de8ae9c4cfa3f7::t_e021fa7049ac95 1
+projects/time-machine/web/public/data/history/49.json
+  s_de8ae9c4cfa3f7::t_3d079c2e44f082 1
+projects/time-machine/web/public/data/history/50.json
+  s_de8ae9c4cfa3f7::t_59b14010e634d4 1
+projects/time-machine/web/public/data/history/51.json
+  s_de8ae9c4cfa3f7::t_3780e8febdec68 1
+projects/time-machine/web/public/data/history/51A.json
+  s_de8ae9c4cfa3f7::t_8bb9f210d75c3f 1
+projects/time-machine/web/public/data/history/52.json
+  s_de8ae9c4cfa3f7::t_b42512df9036ba 1
+projects/time-machine/web/public/data/history/52A.json
+  s_de8ae9c4cfa3f7::t_f71f43e1c6d050 1
+projects/time-machine/web/public/data/history/53.json
+  s_de8ae9c4cfa3f7::t_cf036505614edf 1
+projects/time-machine/web/public/data/history/54.json
+  s_de8ae9c4cfa3f7::t_7331dd58962754 1
+projects/time-machine/web/public/data/history/55.json
+  s_de8ae9c4cfa3f7::t_8ca28feb7d33d5 1
+projects/time-machine/web/public/data/history/6-37.json
+  s_de8ae9c4cfa3f7::t_acb7b453e5ef91 1
+projects/time-machine/web/public/data/history/8-63.json
+  s_de8ae9c4cfa3f7::t_621fb61e060380 1
+projects/time-machine/web/public/data/history/LIVINGSTONE.json
+  s_de8ae9c4cfa3f7::t_1967f9583eb707 1
+projects/time-machine/web/public/data/history/WICKFORD.json
+  s_de8ae9c4cfa3f7::t_cf09bffb1b0c8e 1
+projects/time-machine/web/public/data/history/now.json
+  s_de8ae9c4cfa3f7::t_2ae106d8520fe1 1
+projects/time-machine/web/public/data/names.json
+  s_de8ae9c4cfa3f7::t_02e8ffdbf233c9 1
+projects/time-machine/web/public/data/signs.json
+  s_de8ae9c4cfa3f7::t_2187cf52bd9420 1
+projects/time-machine/web/public/data/sources.json
+  s_de8ae9c4cfa3f7::t_efa2946972e426 1
+projects/time-machine/web/public/today/today.json
+  s_de8ae9c4cfa3f7::t_653f80026c6a68 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7e8853fc32c6f5b050205577d8fed74e0cc3f11e",
+  "prompts": {},
+  "sessions": {
+    "s_de8ae9c4cfa3f7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c04f-a43b-7361-b393-6d03b6cce3f7",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Mitchell Hynes <6249465+ecumene@users.noreply.github.com>"
+    }
+  }
+}
