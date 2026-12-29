@@ -1,4 +1,4 @@
-name: Publish Combat Lab on mitchellhynes.com
+name: Refresh retired game redirects
 
 on:
   workflow_dispatch:
@@ -37,7 +37,7 @@ jobs:
           aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
           aws-region: us-east-1
 
-      - name: Publish Combat Lab and retire the old game URLs
+      - name: Refresh Open Community Edition redirects
         env:
           MH_BUCKET_ID: ${{ secrets.MH_BUCKET_ID }}
           MH_DISTRIBUTION_ID: ${{ secrets.MH_DISTRIBUTION_ID }}
