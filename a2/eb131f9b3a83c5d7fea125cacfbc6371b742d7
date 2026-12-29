@@ -1,0 +1,54 @@
+.github/scripts/build-site.test.mjs
+  s_0df164855ed7d6::t_7ae07a54815140 1-114
+.github/scripts/deploy-cloudflare.sh
+  s_0df164855ed7d6::t_0206e7cba5fc22 1-18
+.github/scripts/verify-cloudflare.mjs
+  s_0df164855ed7d6::t_7ae07a54815140 1-54,56-116
+  s_0df164855ed7d6::t_bfad7c47be7a29 55
+.github/workflows/ci.yml
+  s_0df164855ed7d6::t_0206e7cba5fc22 5-6,8-14,19,21-22,27-30,32-35,38-75
+.github/scripts/time-machine-deployment.md
+  s_0df164855ed7d6::t_0206e7cba5fc22 1,3,5,7,9-12
+wrangler.jester.jsonc
+  s_0df164855ed7d6::t_0206e7cba5fc22 10-11
+  s_0df164855ed7d6::t_7ae07a54815140 1-9,12
+.github/scripts/build-site.mjs
+  s_0df164855ed7d6::t_7ae07a54815140 1-77
+wrangler.site.jsonc
+  s_0df164855ed7d6::t_7ae07a54815140 1-9,12
+  s_0df164855ed7d6::t_0206e7cba5fc22 10-11
+package.json
+  s_0df164855ed7d6::t_736d6f87699e13 27-28
+.github/scripts/combat-lab-deployment.md
+  s_0df164855ed7d6::t_0206e7cba5fc22 3
+.github/scripts/build-jestersprivilege-redirects.mjs
+  s_0df164855ed7d6::t_10baf5afc69a04 1-2,5-15,17-34,36-38,40-47,49-58,60-67
+.github/scripts/build-jestersprivilege-redirects.test.mjs
+  s_0df164855ed7d6::t_ff4d707d3c4097 2,7,9-13,15-49,51-60,62-74
+.github/scripts/encode-reviewgpt.sh
+  s_0df164855ed7d6::t_cf0b7716c6d7e8 2,4-7
+.gitignore
+  s_0df164855ed7d6::t_0e898fe5c92d6a 3-5
+docs/cloudflare.md
+  s_0df164855ed7d6::t_cff28ae5077805 1-38
+docs/jestersprivilege-cutover.md
+  s_0df164855ed7d6::t_4ac8214292ac8a 1,3,5-10,12,14,16,18-21,23
+yarn.lock
+  s_0df164855ed7d6::t_cb38cdec6e4d15 631-718,837-845,862-868,876-882,890-896,904-910,918-924,932-938,946-952,960-966,974-980,988-994,1002-1008,1016-1022,1030-1036,1044-1050,1058-1064,1072-1078,1086-1092,1100-1106,1114-1120,1128-1134,1142-1148,1156-1162,1170-1176,1184-1190,1198-1204,1212-1218,1238-1249,1262-1273,1283-1291,1299-1305,1313-1319,1327-1333,1341-1347,1355-1361,1369-1375,1383-1389,1397-1403,1411-1417,1425-1431,1444-1455,1468-1479,1492-1503,1516-1527,1540-1551,1564-1575,1588-1599,1604-1616,1633-1641,1651-1659,1667-1673,1681-1687,1695-1701,1731-1737,1745-1751,1759-1768,2111-2137,2357-2370,2744-2768,3179-3185,3322,3484-3490,3536-3542,3557,3616-3622,3654-3742,4066,4076,5404-5425,5882-5895,6425-6514,6734-6740,6915-6921,6929-6937,7504-7558,7570-7584,7713-7742
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a2eb131f9b3a83c5d7fea125cacfbc6371b742d7",
+  "prompts": {},
+  "sessions": {
+    "s_0df164855ed7d6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c040-0999-7e62-a570-dc4a944f52c5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Mitchell Hynes <mitch@spellbook.legal>"
+    }
+  }
+}
