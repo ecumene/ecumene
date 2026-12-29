@@ -1,107 +1,68 @@
-import { mkdir, readFile, readdir, rm, writeFile } from "node:fs/promises";
-import { dirname, resolve } from "node:path";
+import { cp, mkdir, readFile, readdir, rm, writeFile } from "node:fs/promises";
+import { join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
-const rootDirectory = resolve(dirname(fileURLToPath(import.meta.url)), "../..");
-const defaultPostsDirectory = resolve(rootDirectory, "apps/mitchellhynes.com/src/content/posts");
+const root = fileURLToPath(new URL("../../", import.meta.url));
+const posts = join(root, "apps/mitchellhynes.com/src/content/posts");
+const media = join(root, "apps/jestersprivilege.ca/public");
 
-const fixedRedirects = [
-  ["index.html", "https://mitchellhynes.com/blog"],
-  ["blog", "https://mitchellhynes.com/blog"],
-  ["blog/index.html", "https://mitchellhynes.com/blog"],
-  ["devlog", "https://mitchellhynes.com/blog"],
-  ["devlog/index.html", "https://mitchellhynes.com/blog"],
-  ["about", "https://mitchellhynes.com/about"],
-  ["about/index.html", "https://mitchellhynes.com/about"],
-  ["rss.xml", "https://mitchellhynes.com/rss.xml"],
-  ["sitemap-0.xml", "https://mitchellhynes.com/sitemap-0.xml"],
-  ["sitemap-index.xml", "https://mitchellhynes.com/sitemap-index.xml"],
-];
-
-const readPostMetadata = (source, filename) => {
-  const frontmatter = source.match(/^---\r?\n([\s\S]*?)\r?\n---/);
-  if (!frontmatter) throw new Error(`Missing frontmatter in ${filename}`);
-
-  const kind = frontmatter[1].match(/^kind:\s*["']?(blog|devlog)["']?\s*$/m)?.[1];
-  if (!kind) throw new Error(`Missing blog or devlog kind in ${filename}`);
-
-  return {
-    kind,
-    draft: /^draft:\s*true\s*$/m.test(frontmatter[1]),
+export async function redirectRules(postsDirectory = posts) {
+  const rules = [];
+  const redirect = (from, to) => rules.push(`${from} https://mitchellhynes.com${to} 301`);
+  const page = (path, destination) => {
+    if (path) redirect(path, destination);
+    redirect(`${path}/`, destination);
+    redirect(`${path}/index.html`, destination);
   };
-};
+  for (const path of ["", "/blog", "/devlog"]) page(path, "/blog");
+  page("/about", "/about");
+  for (const file of ["/rss.xml", "/sitemap-0.xml", "/sitemap-index.xml"]) redirect(file, file);
 
-export const createRedirectDocument = (destination) => {
-  const escapedDestination = destination
-    .replaceAll("&", "&amp;")
-    .replaceAll('"', "&quot;")
-    .replaceAll("<", "&lt;")
-    .replaceAll(">", "&gt;");
-
-  return `<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="robots" content="noindex">
-    <meta http-equiv="refresh" content="0; url=${escapedDestination}">
-    <link rel="canonical" href="${escapedDestination}">
-    <title>Moved to Mitchell Hynes</title>
-    <script>window.location.replace(${JSON.stringify(destination)} + window.location.search + window.location.hash);</script>
-  </head>
-  <body>
-    <p>This page moved to <a href="${escapedDestination}">${escapedDestination}</a>.</p>
-  </body>
-</html>
-`;
-};
-
-export const buildRedirects = async (outputDirectory, postsDirectory = defaultPostsDirectory) => {
-  const redirects = new Map(fixedRedirects);
-  const postFiles = (await readdir(postsDirectory)).filter((file) => file.endsWith(".mdx"));
-
-  for (const filename of postFiles) {
-    const source = await readFile(resolve(postsDirectory, filename), "utf8");
-    const { kind, draft } = readPostMetadata(source, filename);
-    const slug = filename.replace(/\.mdx$/, "");
-    const legacyDirectory = kind === "devlog" ? "devlog" : "blog";
-    const destination = draft
-      ? "https://mitchellhynes.com/blog"
-      : `https://mitchellhynes.com/blog/${slug}`;
-
-    redirects.set(`${legacyDirectory}/${slug}`, destination);
-    redirects.set(`${legacyDirectory}/${slug}/index.html`, destination);
+  const files = await readdir(postsDirectory, { withFileTypes: true });
+  if (!files.length) throw new Error("Missing Jester redirect sources");
+  for (const file of files.sort((a, b) => a.name.localeCompare(b.name))) {
+    // A slug becomes part of the Cloudflare rules file. Allow only literal URL segments.
+    const slug = /^([a-z0-9]+(?:-[a-z0-9]+)*)\.mdx$/.exec(file.name)?.[1];
+    if (!slug || !file.isFile()) throw new Error(`Unexpected post: ${file.name}`);
+    const source = await readFile(join(postsDirectory, file.name), "utf8");
+    const metadata = source.match(/^---\r?\n([\s\S]*?)\r?\n---(?:\r?\n|$)/)?.[1];
+    const kind = metadata?.match(/^kind:[ \t]*(["']?)(blog|devlog)\1[ \t]*$/m)?.[2];
+    const draft = metadata?.match(/^draft:[ \t]*(.*)$/m)?.[1].trim();
+    if (!kind || (draft !== undefined && !["true", "false"].includes(draft))) {
+      throw new Error(`Invalid post metadata: ${file.name}`);
+    }
+    page(`/${kind}/${slug}`, draft === "true" ? "/blog" : `/blog/${slug}`);
   }
+  if (rules.length > 2000) throw new Error("Too many Cloudflare static redirect rules");
+  return rules;
+}
 
-  await rm(outputDirectory, { recursive: true, force: true });
-
-  const manifest = [...redirects]
-    .map(([key, destination]) => ({ key, destination }))
-    .sort((left, right) => left.key.localeCompare(right.key))
-    .map((redirect, index) => ({
-      ...redirect,
-      source: `objects/${String(index).padStart(3, "0")}.html`,
-    }));
-
-  for (const { source, destination } of manifest) {
-    const outputPath = resolve(outputDirectory, source);
-    await mkdir(dirname(outputPath), { recursive: true });
-    await writeFile(outputPath, createRedirectDocument(destination));
+export async function buildRedirects(outputDirectory, mediaDirectory = media) {
+  const rules = await redirectRules();
+  const assets = await readdir(mediaDirectory, { recursive: true, withFileTypes: true });
+  for (const entry of assets) {
+    if (entry.isDirectory()) continue;
+    if (!entry.isFile() || !/\.(jpg|png|webp|mp4|svg|jpg_original)$/.test(entry.name)) {
+      throw new Error(`Unexpected Jester asset: ${entry.name}`);
+    }
   }
+  await mkdir(outputDirectory, { recursive: true });
+  if ((await readdir(outputDirectory)).length)
+    throw new Error("Expected an empty output directory");
+  await cp(mediaDirectory, outputDirectory, {
+    recursive: true,
+    filter: (path) => !path.endsWith("_original"),
+  });
+  await writeFile(join(outputDirectory, "_redirects"), rules.join("\n") + "\n");
+  return rules;
+}
 
-  await writeFile(
-    resolve(outputDirectory, "redirects.json"),
-    `${JSON.stringify(manifest, null, 2)}\n`,
-  );
-
-  return manifest;
-};
-
-const invokedPath = process.argv[1] ? pathToFileURL(resolve(process.argv[1])).href : undefined;
-if (invokedPath === import.meta.url) {
-  const outputDirectory = process.argv[2];
-  if (!outputDirectory) throw new Error("Pass an output directory for the redirect objects");
-
-  const manifest = await buildRedirects(resolve(outputDirectory));
-  console.log(`Built ${manifest.length} Jester redirect objects.`);
+if (process.argv[1] && pathToFileURL(resolve(process.argv[1])).href === import.meta.url) {
+  const output = join(root, "dist/jester");
+  if (process.argv.length !== 3 || resolve(process.argv[2]) !== output) {
+    throw new Error("Usage: node .github/scripts/build-jestersprivilege-redirects.mjs dist/jester");
+  }
+  await rm(output, { recursive: true, force: true });
+  const rules = await buildRedirects(output);
+  console.log(`Packaged Jester media and ${rules.length} redirects.`);
 }

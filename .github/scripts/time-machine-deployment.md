@@ -1,27 +1,12 @@
-# St. John's Time Machine on the personal website
+# St. John’s Time Machine
 
-The time machine lives in `projects/time-machine/`. It is built on your own
-computer and uploaded separately from Astro. Its production prefix is
-`time-machine/`; previews use `time-machine-preview/`. The ordinary website sync
-excludes both, so it cannot delete them.
+The public source lives under `projects/time-machine/web/`. After checking the changes for unpublished research and personal information, push the public copy to a branch and run **CI** with the preview target. Check [the preview](https://mitchellhynes-preview.otherness-bugs.workers.dev/time-machine/) before merging to main. Never upload research folders, local credentials, or an unfiltered copy of `public/`.
 
-1. Build it: run `npm install && npm run build` in `projects/time-machine/web/`. The
-   output, `dist/`, is ready to publish. Photographs whose owners have not given
-   permission are left out of it.
-2. Dispatch **Prepare Time Machine AWS upload** (`halo-aws-bootstrap.yml`) with
-   `target=time-machine-preview`. Its `time-machine-preview-upload` artifact
-   holds a presigned S3 POST policy that expires after one hour. Treat it as a
-   credential, and delete the artifact from the run's page as soon as you have
-   downloaded it.
-3. Upload the build with that policy:
+The [site pipeline](../../docs/cloudflare.md) runs `npm ci` and `npm run build` in the web directory. Vite removes withheld photos and compresses models. The final bundle includes the Vite output at `/time-machine/` in the same deployment as the Astro site. Only fingerprinted assets are immutable. The deployment check verifies the entry script, world data, and compressed model bytes.
 
-   ```
-   node .github/scripts/upload-halo-static.mjs combat-lab-upload.json projects/time-machine/web/dist
-   ```
+For a local build, use Node 22 and run the following from the repository root.
 
-4. Look at `https://mitchellhynes.com/time-machine-preview/`, then repeat steps 2
-   and 3 with `target=time-machine`.
-
-Files are served with `max-age=0, must-revalidate`, so a new upload shows at once
-without a CloudFront invalidation. The upload never deletes anything: scripts of
-older builds stay under `time-machine/assets/` until they are removed by hand.
+```sh
+npm ci --prefix projects/time-machine/web
+npm run build --prefix projects/time-machine/web
+```

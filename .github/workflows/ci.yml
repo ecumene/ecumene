@@ -2,52 +2,74 @@ name: CI
 
 on:
   pull_request:
-    paths:
-      - "apps/mitchellhynes.com/**"
-      - "packages/**"
-      - "package.json"
-      - "yarn.lock"
-      - ".yarnrc.yml"
-      - ".github/scripts/**"
-      - ".github/workflows/**"
+  push:
+    branches: [main]
   workflow_dispatch:
+    inputs:
+      target:
+        description: Release destination (production requires main)
+        required: true
+        default: preview
+        type: choice
+        options: [preview, production]
 
 permissions:
   contents: read
 
+# Preview is shared. Never interrupt a release between the two site uploads.
 concurrency:
-  group: ci-${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true
+  group: ${{ github.event_name == 'pull_request' && format('ci-{0}', github.ref) || 'ecumene-cloudflare' }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      WRANGLER_SEND_METRICS: "false"
+      ASTRO_TELEMETRY_DISABLED: "1"
     steps:
-      - name: Check out repository
-        uses: actions/checkout@v4
-
-      - name: Set up Node.js
-        uses: actions/setup-node@v4
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
         with:
           node-version: 22
-
-      - name: Enable Corepack
-        run: corepack enable
-
-      - name: Install dependencies
-        run: yarn install --immutable
-
-      - name: Lint
-        run: yarn lint
-
-      - name: Check formatting
-        run: yarn format
-
-      - name: Validate redirect deployment script
-        run: bash -n .github/scripts/deploy-jestersprivilege-redirects.sh
-
-      - name: Test legacy redirects
-        run: node --test .github/scripts/build-jestersprivilege-redirects.test.mjs
-
-      - name: Build mitchellhynes.com
-        run: yarn mitchellhynes.com:build
+          package-manager-cache: false
+      - name: Install locked dependencies
+        run: |
+          corepack enable
+          yarn install --immutable
+          npm ci --prefix projects/time-machine/web
+      - name: Validate source and packaging
+        run: |
+          yarn lint
+          yarn format
+          node --test .github/scripts/*.test.mjs
+      - name: Prepare web video
+        run: |
+          if ! command -v ffmpeg >/dev/null; then
+            sudo apt-get update
+            sudo apt-get install -y --no-install-recommends ffmpeg
+          fi
+          bash .github/scripts/encode-reviewgpt.sh
+      - name: Build both Cloudflare sites
+        run: |
+          yarn mitchellhynes.com:build
+          npm run build --prefix projects/time-machine/web
+          node .github/scripts/build-site.mjs
+          node .github/scripts/build-jestersprivilege-redirects.mjs dist/jester
+          yarn wrangler deploy --dry-run --config wrangler.site.jsonc
+          yarn wrangler deploy --dry-run --config wrangler.jester.jsonc
+      - name: Publish and test previews
+        if: github.event_name != 'pull_request'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+        run: bash .github/scripts/deploy-cloudflare.sh preview
+      - name: Publish and test production
+        if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || inputs.target == 'production')
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+        run: bash .github/scripts/deploy-cloudflare.sh production
