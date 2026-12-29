@@ -1,0 +1,1101 @@
+{
+ "45-cartershill-1-3": {
+  "summary": "Two houses side by side, with a shop. The Molloys had No. 3 for some forty-five years. Mrs. Mary Molloy kept a grocery there in 1890; Edward Molloy, a shoemaker, and Miss Mary Molloy, who had the shop, are listed in 1898, and a Mrs. Mary Molloy still in 1936. Patrick Fleming, a labourer, lived at No. 1 from 1908 to 1919. Daniel O’Neill, a clerk at the General Post Office, was there from 1928 to 1936.",
+  "summary_src": [
+   {
+    "id": "dir-1890",
+    "page": 344
+   },
+   {
+    "id": "dir-1898",
+    "page": 276
+   },
+   {
+    "id": "dir-1936",
+    "page": 1303
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 193
+   },
+   {
+    "id": "dir-1919",
+    "page": 81
+   },
+   {
+    "id": "dir-1928",
+    "page": 361
+   },
+   {
+    "id": "dir-1936",
+    "page": 497
+   }
+  ],
+  "fix": [
+   {
+    "quote": "Vardy Mary emp Mrs bds 3 Carter's Hill.",
+    "work": null
+   },
+   {
+    "quote": "R—Vicars, Mrs. James, Res. #1 Carter's Hill, ps",
+    "work": null
+   },
+   {
+    "quote": "Brennan Walter 1 Carter’s....0.0000000000.0.:0.- ",
+    "who": "Walter Brennan",
+    "last": "Brennan"
+   }
+  ]
+ },
+ "45-cartershill-13": {
+  "summary": "Patrick Duke and Patrick Lundrigan, both shoemakers, were here in the mid-1890s. William Brennan, a blacksmith whose forge was at 24 George Street East, lived here from 1913 to 1928. Martin Brennan, at the same address, was with Steer Brothers. By 1928 the house was No. 15. George Picco, a labourer with Job Brothers, had it in 1936, and Mrs. J. Picco is listed in 1960.",
+  "summary_src": [
+   {
+    "id": "dir-1894-97",
+    "page": 184
+   },
+   {
+    "id": "dir-1894-97",
+    "page": 282
+   },
+   {
+    "id": "dir-1913",
+    "page": 64
+   },
+   {
+    "id": "dir-1928",
+    "page": 110
+   },
+   {
+    "id": "dir-1924",
+    "page": 95
+   },
+   {
+    "id": "dir-1936",
+    "page": 513
+   },
+   {
+    "id": "dir-1960-61",
+    "page": 566
+   }
+  ],
+  "fix": [
+   {
+    "quote": "BRENNAN WILLIAM Blacksmith, 24 George, E, h 13 Carter's Hill See adv.",
+    "who": "William Brennan",
+    "last": "Brennan",
+    "work": "blacksmith, 24 George Street East"
+   }
+  ]
+ },
+ "45-cartershill-15": {
+  "summary": "Tenants changed often here. Thomas Whelan and Frank McCarthy, both fishermen, are listed in the 1890s, Robert Brown, a carpenter, in 1904, and Jeremiah J. O’Grady, a painter, in 1913 and 1915. Leo Seyner, a barber, lived here from 1928 to 1936, when the house was No. 17. Edward McCarthy had a telephone here from 1942 to 1954.",
+  "summary_src": [
+   {
+    "id": "dir-1894-97",
+    "page": 394
+   },
+   {
+    "id": "dir-1898",
+    "page": 261
+   },
+   {
+    "id": "dir-1904",
+    "page": 97
+   },
+   {
+    "id": "dir-1913",
+    "page": 297
+   },
+   {
+    "id": "dir-1915",
+    "page": 261
+   },
+   {
+    "id": "dir-1928",
+    "page": 417
+   },
+   {
+    "id": "dir-1936",
+    "page": 565
+   },
+   {
+    "id": "tel-1942",
+    "page": 73
+   },
+   {
+    "id": "tel-1954",
+    "page": 126
+   }
+  ],
+  "fix": [
+   {
+    "quote": "» Edward, r 17 Carter's .. 299TW",
+    "who": "Edward McCarthy",
+    "last": "McCarthy"
+   },
+   {
+    "quote": "».McCarthy Edward 17 Carter's ..........00....... A McCauley Lt C H 1 Poplar .......",
+    "who": "Edward McCarthy",
+    "last": "McCarthy"
+   },
+   {
+    "quote": "McCarthy Julia con fr 96 Queen's rd h17 Carter's Hill",
+    "work": null
+   }
+  ]
+ },
+ "45-cartershill-15-b": {
+  "summary": "An earlier No. 15, on the plans of 1880 and 1889 but not on the plan of 1893. Joseph Reardon, a seaman, lived in it in 1890.",
+  "summary_src": [
+   {
+    "id": "plan-1880",
+    "page": 8
+   },
+   {
+    "id": "plan-1889",
+    "page": 7
+   },
+   {
+    "id": "plan-1893",
+    "page": 7
+   },
+   {
+    "id": "dir-1890",
+    "page": 275
+   }
+  ]
+ },
+ "45-cartershill-17-19": {
+  "summary": "A pair of houses on the plans of 1880 and 1889. In 1890 James, Michael and Thomas Morrissey, labourers, and Patrick Morrissey, a fisherman, all gave No. 19 as their address. Michael Byrne and George Madden, labourers, were at No. 17. James Morrissey was still at No. 19 in 1898.",
+  "summary_src": [
+   {
+    "id": "plan-1880",
+    "page": 8
+   },
+   {
+    "id": "plan-1889",
+    "page": 7
+   },
+   {
+    "id": "dir-1890",
+    "page": 249
+   },
+   {
+    "id": "dir-1890",
+    "page": 73
+   },
+   {
+    "id": "dir-1890",
+    "page": 236
+   },
+   {
+    "id": "dir-1898",
+    "page": 281
+   }
+  ]
+ },
+ "45-cartershill-19": {
+  "summary": "John Sullivan, a printer at the Daily News, and Edward Fitzgerald, a butcher, had this address in 1928. Stan Rideout, a marine engineer, was here in 1932, and Charles and Thomas Noseworthy, fishermen, in 1936. Thomas A. Bulger, a janitor with the telephone company, is listed in 1960.",
+  "summary_src": [
+   {
+    "id": "dir-1928",
+    "page": 440
+   },
+   {
+    "id": "dir-1928",
+    "page": 203
+   },
+   {
+    "id": "dir-1932",
+    "page": 336
+   },
+   {
+    "id": "dir-1936",
+    "page": 482
+   },
+   {
+    "id": "dir-1936",
+    "page": 484
+   },
+   {
+    "id": "dir-1960-61",
+    "page": 173
+   }
+  ],
+  "fix": [
+   {
+    "quote": "O’Brien Wm 19 Carter's 000.0... H",
+    "who": "William O’Brien",
+    "last": "O’Brien"
+   }
+  ]
+ },
+ "45-cartershill-21": {
+  "summary": "The Sullivans lived here from 1898 to 1924. William is listed first as a baker and later as a clerk. John was a printer, Frederick made cans for R. G. Rendell, Alexander was a shoemaker and Mary a dressmaker. John Cullen, who worked at the Star Theatre, had this address in 1928, and James, Leo and Thomas Whelan, all labourers, in 1932.",
+  "summary_src": [
+   {
+    "id": "dir-1898",
+    "page": 360
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 406
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 405
+   },
+   {
+    "id": "dir-1924",
+    "page": 335
+   },
+   {
+    "id": "dir-1913",
+    "page": 380
+   },
+   {
+    "id": "dir-1913",
+    "page": 381
+   },
+   {
+    "id": "dir-1928",
+    "page": 166
+   },
+   {
+    "id": "dir-1932",
+    "page": 395
+   }
+  ]
+ },
+ "45-cartershill-21-b": {
+  "summary": "An earlier No. 21, on the plans of 1880 and 1889. In 1890 four people named Skeans had this address: James, a fisherman, John, a cabinetmaker, Robert, a plumber, and Miss Maria, a milliner. John Shears, a trunk maker, was here too.",
+  "summary_src": [
+   {
+    "id": "plan-1880",
+    "page": 8
+   },
+   {
+    "id": "plan-1889",
+    "page": 7
+   },
+   {
+    "id": "dir-1890",
+    "page": 290
+   },
+   {
+    "id": "dir-1890",
+    "page": 288
+   }
+  ]
+ },
+ "45-cartershill-31-33": {
+  "summary": "A pair of houses. In 1890 William Foster, a cooper, was at No. 33 and Ellen Wiseman, the widow of John, at No. 31. Four Noftalls had No. 31 in 1898: Sarah, the widow of William, and Frederick, John and William, all labourers. William Hapgood, a carpenter, was at No. 33 in 1904, and William Kane, a tinsmith, at No. 31 from 1915 to 1919. The houses are on the plan of 1925 but not on that of 1946.",
+  "summary_src": [
+   {
+    "id": "dir-1890",
+    "page": 164
+   },
+   {
+    "id": "dir-1890",
+    "page": 323
+   },
+   {
+    "id": "dir-1898",
+    "page": 295
+   },
+   {
+    "id": "dir-1904",
+    "page": 182
+   },
+   {
+    "id": "dir-1915",
+    "page": 197
+   },
+   {
+    "id": "dir-1919",
+    "page": 81
+   },
+   {
+    "id": "plan-1925",
+    "page": 10
+   },
+   {
+    "id": "plan-1946",
+    "page": 9
+   }
+  ]
+ },
+ "45-cartershill-5": {
+  "title": "The White House",
+  "summary": "A three-storey house that took in boarders. John Gibbons, a carpenter, had it from 1908 to 1919. In 1913 a salesman and a clerk from Ayre & Sons and a clerk from Knowling’s gave this address. In 1924 it was the White House, run by William J. Bursey, a tidewaiter with the customs. The plans of 1925 and 1946 mark it as a boarding house, and Bursey still had a telephone here in 1951.",
+  "summary_src": [
+   {
+    "id": "dir-1908-09",
+    "page": 207
+   },
+   {
+    "id": "dir-1919",
+    "page": 81
+   },
+   {
+    "id": "dir-1913",
+    "page": 386
+   },
+   {
+    "id": "dir-1913",
+    "page": 417
+   },
+   {
+    "id": "dir-1924",
+    "page": 102
+   },
+   {
+    "id": "dir-1924",
+    "page": 357
+   },
+   {
+    "id": "plan-1925",
+    "page": 10
+   },
+   {
+    "id": "plan-1946",
+    "page": 9
+   },
+   {
+    "id": "tel-1951",
+    "page": 19
+   }
+  ],
+  "fix": [
+   {
+    "quote": "House Albert, machinist Angel Eng & Sup Co, Ltd, bds 5 Carter's Hill",
+    "who": "Albert House",
+    "last": "House"
+   },
+   {
+    "quote": "White House W J Bussey prop 5 Carter's Hill",
+    "who": "The White House",
+    "last": null,
+    "work": "boarding house, W. J. Bursey"
+   },
+   {
+    "quote": "5 Burney Wm J",
+    "who": "William J. Bursey",
+    "last": "Bursey"
+   },
+   {
+    "quote": "5 Sturge David W@  .",
+    "who": "David W. Sturge",
+    "last": "Sturge"
+   }
+  ]
+ },
+ "45-cartershill-5-7": {
+  "summary": "A pair of houses on the plans of 1880 and 1889. In 1890 Peter Constantine, a baker with Thomas Mitchell, Michael Power, a cooper, and John Brown, a fisherman, had No. 5. Joseph Gatherall and William Mugford, fishermen, and John Raynes, a labourer, were at No. 7. By 1893 a three-storey house stood at No. 5.",
+  "summary_src": [
+   {
+    "id": "plan-1880",
+    "page": 8
+   },
+   {
+    "id": "plan-1889",
+    "page": 7
+   },
+   {
+    "id": "dir-1890",
+    "page": 103
+   },
+   {
+    "id": "dir-1890",
+    "page": 271
+   },
+   {
+    "id": "dir-1890",
+    "page": 63
+   },
+   {
+    "id": "dir-1890",
+    "page": 174
+   },
+   {
+    "id": "dir-1890",
+    "page": 250
+   },
+   {
+    "id": "dir-1890",
+    "page": 275
+   },
+   {
+    "id": "plan-1893",
+    "page": 7
+   }
+  ]
+ },
+ "45-cartershill-7": {
+  "summary": "A three-storey double house. Thomas Noseworthy, a fisherman, is listed at No. 7 in 1904, Michael P. Hynes in 1915 and 1919, and Stephen Knight, a machinist, in 1924 and 1928. Fred F. Harris, a clerk at Martin’s hardware store, lived in the other half, No. 7½, in 1913 and 1915. By 1928 that half was No. 9 and George Bradley, a carpenter, had it. John Sullivan, a printer, was at No. 7 in 1932 and 1936.",
+  "summary_src": [
+   {
+    "id": "dir-1904",
+    "page": 266
+   },
+   {
+    "id": "dir-1915",
+    "page": 26
+   },
+   {
+    "id": "dir-1919",
+    "page": 81
+   },
+   {
+    "id": "dir-1924",
+    "page": 20
+   },
+   {
+    "id": "dir-1928",
+    "page": 281
+   },
+   {
+    "id": "dir-1913",
+    "page": 180
+   },
+   {
+    "id": "dir-1915",
+    "page": 172
+   },
+   {
+    "id": "dir-1928",
+    "page": 108
+   },
+   {
+    "id": "dir-1932",
+    "page": 371
+   },
+   {
+    "id": "dir-1936",
+    "page": 600
+   }
+  ],
+  "fix": [
+   {
+    "quote": "Waddleton John 9 Carter's .0..0.)....cc-..cecne  L",
+    "who": "John Waddleton",
+    "last": "Waddleton"
+   }
+  ]
+ },
+ "45-cartershill-9-11": {
+  "summary": "Two shops with rooms above, three storeys high. Richard Cleary, a former police sergeant, was at No. 9 in 1913. John, Leo and Robert Cleary, at the same address, worked for Ayre & Sons, the Reid Newfoundland Company and Steer Brothers. Captain Edward Wayte is listed there in 1915 and 1919. Mrs. Norah Colford, the widow of Richard, was at No. 11 from 1913 to 1936 and sold confectionery.",
+  "summary_src": [
+   {
+    "id": "plan-1914",
+    "page": 8
+   },
+   {
+    "id": "dir-1913",
+    "page": 96
+   },
+   {
+    "id": "dir-1915",
+    "page": 26
+   },
+   {
+    "id": "dir-1919",
+    "page": 81
+   },
+   {
+    "id": "dir-1913",
+    "page": 513
+   },
+   {
+    "id": "dir-1924",
+    "page": 124
+   },
+   {
+    "id": "dir-1936",
+    "page": 217
+   }
+  ],
+  "fix": [
+   {
+    "quote": "Brennan Edward, h 49 LeMarchant Road • Brennan Edward, blacksmith, h 11 Carter's Hill",
+    "work": "blacksmith"
+   },
+   {
+    "quote": "Greenslade, Mrs, EB. Tr 11 Carter's .. “",
+    "who": "Mrs. E. B. Greenslade",
+    "work": null
+   },
+   {
+    "quote": "Wiseman Jamss, fisherman, h 11 Carter's Hill",
+    "who": "James Wiseman"
+   }
+  ]
+ },
+ "45-cartershill-9-13": {
+  "summary": "A pair of houses on the plans of 1880 and 1889. Peter Morrissey, a painter, and Thomas Ryan, a tailor with P. Kelly, were at No. 9 in 1890. The plan of 1893 shows a three-storey building in their place.",
+  "summary_src": [
+   {
+    "id": "plan-1880",
+    "page": 8
+   },
+   {
+    "id": "plan-1889",
+    "page": 7
+   },
+   {
+    "id": "dir-1890",
+    "page": 249
+   },
+   {
+    "id": "dir-1890",
+    "page": 284
+   },
+   {
+    "id": "plan-1893",
+    "page": 7
+   }
+  ]
+ },
+ "45-gower-270-272": {
+  "title": "Nautical Academy",
+  "summary": "Miss Lucy Bulger lived at No. 270 in 1864 and 1870. In 1890 three shipwrights, Nicholas Chialett, James Foster and William Foster, had No. 272, and the coopers Robert Moore and William Hibbs No. 270. Francis J. Doyle, who taught navigation, was at No. 272 from 1904 to 1919; in 1913 it is listed as the Nautical Academy. Patrick J. Hickey, a tailor, was next door from 1908 to 1915. By 1936 the numbers were 166 and 168.",
+  "summary_src": [
+   {
+    "id": "dir-1864-65",
+    "page": 67
+   },
+   {
+    "id": "dir-1870-71",
+    "page": 14
+   },
+   {
+    "id": "dir-1890",
+    "page": 85
+   },
+   {
+    "id": "dir-1890",
+    "page": 164
+   },
+   {
+    "id": "dir-1890",
+    "page": 247
+   },
+   {
+    "id": "dir-1890",
+    "page": 203
+   },
+   {
+    "id": "dir-1904",
+    "page": 374
+   },
+   {
+    "id": "dir-1919",
+    "page": 89
+   },
+   {
+    "id": "dir-1913",
+    "page": 284
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 231
+   },
+   {
+    "id": "dir-1915",
+    "page": 181
+   },
+   {
+    "id": "dir-1936",
+    "page": 200
+   }
+  ],
+  "fix": [
+   {
+    "quote": "Nautical Academy, 272 Gower",
+    "who": "Nautical Academy",
+    "last": null
+   },
+   {
+    "quote": "Centenary Hall, Gilbert Parade Street, Parade Nautical Academy, 272 Gower",
+    "who": "Nautical Academy",
+    "last": null
+   },
+   {
+    "quote": "272 Dayle Francis J.",
+    "who": "Francis J. Doyle",
+    "last": "Doyle"
+   }
+  ]
+ },
+ "45-james-10-12": {
+  "summary": "A pair of houses. John Kennedy, a seaman, was at No. 12 in 1890 and 1894, and Mark Falconer, a fisherman, in 1894 and 1897. Mrs. Catherine Williams, a widow, had No. 12 from 1908 to 1919, and John Gray, a sailor, No. 10 from 1913 to 1919. By 1928 the numbers were 14 and 16. Michael Ryan, a labourer, was at No. 16 in 1932 and 1936.",
+  "summary_src": [
+   {
+    "id": "dir-1890",
+    "page": 218
+   },
+   {
+    "id": "dir-1894-97",
+    "page": 264
+   },
+   {
+    "id": "dir-1894-97",
+    "page": 196
+   },
+   {
+    "id": "dir-1897",
+    "page": 117
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 436
+   },
+   {
+    "id": "dir-1919",
+    "page": 91
+   },
+   {
+    "id": "dir-1913",
+    "page": 171
+   },
+   {
+    "id": "dir-1928",
+    "page": 403
+   },
+   {
+    "id": "dir-1928",
+    "page": 136
+   },
+   {
+    "id": "dir-1932",
+    "page": 347
+   },
+   {
+    "id": "dir-1936",
+    "page": 558
+   }
+  ],
+  "drop": [
+   "Ireland Joseph, captain, h 10 James."
+  ]
+ },
+ "45-james-14-18": {
+  "summary": "A row of three houses. William Foster, a cooper, was at No. 18 in 1894 and 1897. John Skeans, a labourer, lived at No. 14 from 1908 to 1924, and Mrs. Elizabeth Skeans, a widow, stayed on until 1936, when the door was No. 18. Mrs. Jane Burns, the widow of William, was at No. 16 in 1915 and 1919. In 1936 J. Luby had a grocery at No. 18.",
+  "summary_src": [
+   {
+    "id": "dir-1894-97",
+    "page": 206
+   },
+   {
+    "id": "dir-1897",
+    "page": 129
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 387
+   },
+   {
+    "id": "dir-1924",
+    "page": 322
+   },
+   {
+    "id": "dir-1928",
+    "page": 422
+   },
+   {
+    "id": "dir-1936",
+    "page": 570
+   },
+   {
+    "id": "dir-1915",
+    "page": 89
+   },
+   {
+    "id": "dir-1919",
+    "page": 91
+   },
+   {
+    "id": "dir-1936",
+    "page": 79
+   }
+  ],
+  "fix": [
+   {
+    "quote": "18 Grocery store J Luby",
+    "who": "J. Luby’s grocery",
+    "last": "Luby",
+    "work": "grocery"
+   }
+  ]
+ },
+ "45-james-20-22": {
+  "summary": "A pair of houses. James Kane, a seaman, was at No. 22 from 1890 to 1898, and William Maher, a watchman, in the 1890s. William Baker, a teamster, was at No. 20 in 1908 and 1913, and William Stamp, a stoker, is listed in these houses from 1908 to 1919. By 1928 they were Nos. 26 and 28, and Joseph Cooper, a labourer, was at No. 26 until 1932.",
+  "summary_src": [
+   {
+    "id": "dir-1890",
+    "page": 214
+   },
+   {
+    "id": "dir-1898",
+    "page": 231
+   },
+   {
+    "id": "dir-1897",
+    "page": 225
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 90
+   },
+   {
+    "id": "dir-1913",
+    "page": 46
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 399
+   },
+   {
+    "id": "dir-1919",
+    "page": 91
+   },
+   {
+    "id": "dir-1928",
+    "page": 158
+   },
+   {
+    "id": "dir-1932",
+    "page": 138
+   }
+  ],
+  "drop": [
+   "Lockyer Keziah (wid John), h 20 James."
+  ]
+ },
+ "45-james-24-26": {
+  "summary": "A pair of houses. The directory of 1894 lists James, John and William Meades at No. 24, and spells the name four ways: Mades, Meades, Meads and Meadows. Michael Flynn, a labourer, was there from 1904 to 1919. Bartholomew Knox, who worked for Bowring Brothers, had No. 26 from 1913 to 1919. By 1928 the numbers were 30 and 32. Thomas Peddle, a labourer, was at No. 30 in 1932 and 1936.",
+  "summary_src": [
+   {
+    "id": "dir-1894-97",
+    "page": 284
+   },
+   {
+    "id": "dir-1894-97",
+    "page": 306
+   },
+   {
+    "id": "dir-1904",
+    "page": 161
+   },
+   {
+    "id": "dir-1919",
+    "page": 91
+   },
+   {
+    "id": "dir-1913",
+    "page": 227
+   },
+   {
+    "id": "dir-1928",
+    "page": 277
+   },
+   {
+    "id": "dir-1932",
+    "page": 314
+   },
+   {
+    "id": "dir-1936",
+    "page": 507
+   }
+  ],
+  "fix": [
+   {
+    "quote": "Circular Michael, laborer, h 24 James.",
+    "who": "Michael Murray",
+    "last": "Murray"
+   }
+  ]
+ },
+ "45-james-28-30": {
+  "summary": "A pair of houses. Edward Tobin, a labourer, was at No. 30 from 1904 to 1924. Patrick Critch, a carpenter, is listed there from 1908 and at No. 36, the same door renumbered, in 1928; Critch’s widow was still there in 1936. Edward Murray, a labourer, had the other half in 1924 and 1928, and Leo Kielley, a labourer, from 1928 to 1936.",
+  "summary_src": [
+   {
+    "id": "dir-1904",
+    "page": 376
+   },
+   {
+    "id": "dir-1924",
+    "page": 342
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 155
+   },
+   {
+    "id": "dir-1928",
+    "page": 162
+   },
+   {
+    "id": "dir-1936",
+    "page": 241
+   },
+   {
+    "id": "dir-1924",
+    "page": 263
+   },
+   {
+    "id": "dir-1928",
+    "page": 338
+   },
+   {
+    "id": "dir-1928",
+    "page": 278
+   },
+   {
+    "id": "dir-1936",
+    "page": 381
+   }
+  ],
+  "fix": [
+   {
+    "quote": "The Wm, painter Nfd F & M Co, res 28 James.",
+    "who": "William Power",
+    "last": "Power"
+   },
+   {
+    "quote": "Henry John, captain, h 30 James.",
+    "who": "John Snow",
+    "last": "Snow"
+   }
+  ]
+ },
+ "45-james-4": {
+  "summary": "James Boland, a cooper, lived here from 1908 to 1936, while the number changed from 4 to 8. In the 1890s it was the home of Samuel Congdon, a shipwright. Richard Squires, a labourer, is listed in 1915 and 1919, and in 1915 James and John Squires, at the same address, were on active service. Mark Abbott, a seaman, was here in 1932 and 1936.",
+  "summary_src": [
+   {
+    "id": "dir-1908-09",
+    "page": 103
+   },
+   {
+    "id": "dir-1936",
+    "page": 158
+   },
+   {
+    "id": "dir-1890",
+    "page": 99
+   },
+   {
+    "id": "dir-1898",
+    "page": 143
+   },
+   {
+    "id": "dir-1915",
+    "page": 315
+   },
+   {
+    "id": "dir-1919",
+    "page": 91
+   },
+   {
+    "id": "dir-1915",
+    "page": 314
+   },
+   {
+    "id": "dir-1932",
+    "page": 75
+   },
+   {
+    "id": "dir-1936",
+    "page": 125
+   }
+  ],
+  "fix": [
+   {
+    "quote": "Andrews Robt lab 16%4 James",
+    "work": "labourer"
+   },
+   {
+    "quote": "Chafe Jos lab 12%4 James",
+    "work": "labourer"
+   }
+  ]
+ },
+ "45-james-6-8": {
+  "summary": "The Buckleys lived at No. 6 for nearly forty years. Thomas Buckley, a clerk, is listed in 1894. Margaret, his widow, was here from 1898 to 1928 and sold confectionery in 1919 and 1924. Annie Buckley was a stenographer, and John Buckley a labourer and later a seaman. By 1928 the numbers were 10 and 12. William Rose, a labourer, was at No. 10 in 1932 and 1936, and John McCarthy, a labourer, at No. 12.",
+  "summary_src": [
+   {
+    "id": "dir-1894-97",
+    "page": 124
+   },
+   {
+    "id": "dir-1898",
+    "page": 120
+   },
+   {
+    "id": "dir-1928",
+    "page": 116
+   },
+   {
+    "id": "dir-1919",
+    "page": 91
+   },
+   {
+    "id": "dir-1924",
+    "page": 99
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 111
+   },
+   {
+    "id": "dir-1915",
+    "page": 87
+   },
+   {
+    "id": "dir-1932",
+    "page": 342
+   },
+   {
+    "id": "dir-1936",
+    "page": 549
+   },
+   {
+    "id": "dir-1932",
+    "page": 284
+   },
+   {
+    "id": "dir-1936",
+    "page": 412
+   }
+  ],
+  "fix": [
+   {
+    "quote": "Backley Thomas, clerk, h 6 James.",
+    "who": "Thomas Buckley",
+    "last": "Buckley"
+   },
+   {
+    "quote": "Buckley Leo A, pressman, Herald Printing Office, bds 6 Gorman's Lane • Buckley Margaret, (wid Thomas), h 6 James",
+    "who": "Margaret Buckley",
+    "last": "Buckley",
+    "work": "widow of Thomas"
+   }
+  ]
+ },
+ "45-moore-2-18": {
+  "summary": "A row of small houses. James Power, a cooper with Alan Goodridge & Sons, lived here from 1898 to 1915, and Miss Bridget Fitzhenry is listed over the same years. Thomas Brown, a labourer, was at No. 2 from 1908 to 1915. In the 1920s Patrick and Thomas Knox, labourers, and Catherine Knox, a machinist at the White Clothing Company, were at No. 12. Michael O’Rourke, a clerk, was in the row from 1924 to 1936.",
+  "summary_src": [
+   {
+    "id": "dir-1898",
+    "page": 318
+   },
+   {
+    "id": "dir-1915",
+    "page": 280
+   },
+   {
+    "id": "dir-1898",
+    "page": 182
+   },
+   {
+    "id": "dir-1915",
+    "page": 152
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 110
+   },
+   {
+    "id": "dir-1915",
+    "page": 86
+   },
+   {
+    "id": "dir-1924",
+    "page": 223
+   },
+   {
+    "id": "dir-1928",
+    "page": 281
+   },
+   {
+    "id": "dir-1924",
+    "page": 279
+   },
+   {
+    "id": "dir-1936",
+    "page": 499
+   }
+  ],
+  "fix": [
+   {
+    "quote": "Pwoer James, cooper, h 12 Moore",
+    "who": "James Power",
+    "last": "Power"
+   },
+   {
+    "quote": "Rideout Mcl linesman Avalon Tel Co Ltd bds 16 Moore",
+    "who": "Michael Rideout"
+   }
+  ]
+ },
+ "45-wickford-5-11": {
+  "summary": "A row of four houses. The Noftalls were in it from 1908 to 1932, and William, Allan and Fred all worked for Bowring Brothers. Wilson Robertson, an engineer and later chief engineer of the Reid Newfoundland Company, is listed at No. 5 in 1908 and 1919. Alexander Pottle, a fisherman, was at No. 11 from 1913 to 1919; Herbert Pottle was a sailmaker and Julia worked at the Royal Stores.",
+  "summary_src": [
+   {
+    "id": "dir-1908-09",
+    "page": 320
+   },
+   {
+    "id": "dir-1932",
+    "page": 297
+   },
+   {
+    "id": "dir-1924",
+    "page": 270
+   },
+   {
+    "id": "dir-1928",
+    "page": 350
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 365
+   },
+   {
+    "id": "dir-1919",
+    "page": 217
+   },
+   {
+    "id": "dir-1913",
+    "page": 319
+   },
+   {
+    "id": "dir-1919",
+    "page": 210
+   }
+  ],
+  "fix": [
+   {
+    "quote": "Noitall Frederick lab 7 Wickford",
+    "who": "Frederick Noftall",
+    "last": "Noftall"
+   },
+   {
+    "quote": "Noitall John lab 9 Wickford",
+    "who": "John Noftall",
+    "last": "Noftall"
+   },
+   {
+    "quote": "Noitall William lab Bowring Bros 7 Wickford",
+    "who": "William Noftall",
+    "last": "Noftall"
+   },
+   {
+    "quote": "5 Nofiall Peter",
+    "who": "Peter Noftall",
+    "last": "Noftall"
+   }
+  ]
+ }
+}

@@ -1,0 +1,2157 @@
+{
+ "43A-adelaide-30": {
+  "title": "Salvation Army Citadel",
+  "summary": "This was the Salvation Army’s No. 2 Citadel, a wooden hall of one high storey on a concrete basement. It was built between 1915 and 1920 where the last house of the old row in Dammerill’s Lane had stood. On a Sunday in November 1922 there was “Knee Drill” at 7 in the morning, a Holiness Meeting at 11, a Praise Meeting at 3 and a Salvation Meeting at 7. The hall was still on the plan of 1946, and the Adelaide Street corps was in the telephone book of 1951. Doug Oliphant Ltd., tire rebuilders, had moved here from no. 32 by 1956, and by 1960 Allied Agencies sold confectionery wholesale from this address.",
+  "summary_src": [
+   {
+    "id": "dir-1924",
+    "page": 317
+   },
+   {
+    "id": "plan-1925",
+    "page": 10
+   },
+   {
+    "id": "dir-1915",
+    "page": 252
+   },
+   {
+    "id": "plan-1914",
+    "page": 8
+   },
+   {
+    "id": "news-evening-telegram-19200103",
+    "page": 9
+   },
+   {
+    "id": "news-evening-telegram-19221118",
+    "page": 11
+   },
+   {
+    "id": "plan-1946",
+    "page": 9
+   },
+   {
+    "id": "tel-1951",
+    "page": 99
+   },
+   {
+    "id": "tel-1954",
+    "page": 158
+   },
+   {
+    "id": "dir-1956",
+    "page": 132
+   },
+   {
+    "id": "dir-1960-61",
+    "page": 544
+   }
+  ],
+  "fix": [
+   {
+    "quote": "30 Allied Agencies Ltd confr whol ",
+    "who": "Allied Agencies Ltd",
+    "last": null,
+    "work": "wholesale confectionery"
+   },
+   {
+    "quote": "30 Allied Agencies Ltd confectionery whol",
+    "who": "Allied Agencies Ltd",
+    "last": null,
+    "work": "wholesale confectionery"
+   },
+   {
+    "quote": "Doug Oliphant Ltd., 30 Adelaide St.",
+    "who": "Doug Oliphant Ltd",
+    "last": null,
+    "work": "tire rebuilders"
+   }
+  ],
+  "signs": [
+   [
+    1920,
+    1953,
+    "SALVATION ARMY",
+    "Citadel"
+   ],
+   [
+    1956,
+    1959,
+    "DOUG. OLIPHANT LTD.",
+    "Tire Rebuilders"
+   ],
+   [
+    1960,
+    1966,
+    "ALLIED AGENCIES LTD.",
+    "Wholesale Confectionery"
+   ]
+  ],
+  "entries": [
+   {
+    "year": 1920,
+    "kind": "news",
+    "text": "The Salvation Army holds four meetings here on the first Sunday of the year. Colonel and Mrs. Adby lead those at 3 and at 7.",
+    "quote": "S. A. Citadel (Adelaide St.)—7 a.m., Prayer meeting; 11, Holiness meeting; 3, Free and Easy; 7, Salvation meeting; 3 and 7 p.m. service conducted by Col. and Mrs. Adby, Prov. Commander.",
+    "checked": true,
+    "src": "news-evening-telegram-19200103",
+    "page": 9,
+    "basis": "printed"
+   },
+   {
+    "year": 1920,
+    "kind": "news",
+    "text": "Colonel Martin, who commands the Salvation Army in Newfoundland, holds a Young People’s Council here on Empire Day. Everybody from 13 to 25 is invited.",
+    "quote": "Colonel Martin, the Territorial Commander of the Salvation Army in Newfoundland, will hold a Young People's Council in the S. A. Citadel, Adelaide Street, on Empire Day; all young people from 13 to 25 are invited to attend. The sessions will be 10.30, 2.30 and 7.30.",
+    "src": "news-evening-telegram-19200522",
+    "page": 6,
+    "basis": "printed"
+   },
+   {
+    "year": 1922,
+    "kind": "news",
+    "text": "The notices for Sunday list Knee Drill at 7 in the morning and three meetings after it.",
+    "quote": "SALVATION ARMY. No. 2 Corps (Adelaide St.)—7, Knee Drill; 11, Holiness Meeting; 3, Praise Meeting, leaders Adjt. and Mrs. Hillier; 7, Salvation Meeting, leader, Commandant Hurd.",
+    "checked": true,
+    "src": "news-evening-telegram-19221118",
+    "page": 11,
+    "basis": "printed"
+   },
+   {
+    "year": 1924,
+    "kind": "directory",
+    "text": "Salvation Army Citadel No. 2.",
+    "quote": "Salvation Army Citadel No 2 30 Adelaide",
+    "src": "dir-1924",
+    "page": 317,
+    "basis": "printed",
+    "who": "Salvation Army Citadel No. 2"
+   },
+   {
+    "year": 1928,
+    "kind": "directory",
+    "text": "Salvation Army Citadel No. 2.",
+    "quote": "Citadel No 2 Adelaide",
+    "src": "dir-1928",
+    "page": 141,
+    "basis": "printed",
+    "who": "Salvation Army Citadel No. 2"
+   },
+   {
+    "year": 1932,
+    "kind": "directory",
+    "text": "Salvation Army Citadel No. 2.",
+    "quote": "Salvation Army Citadel (No 2) Adelaide",
+    "src": "dir-1932",
+    "page": 125,
+    "basis": "printed",
+    "who": "Salvation Army Citadel No. 2"
+   },
+   {
+    "year": 1936,
+    "kind": "directory",
+    "text": "Salvation Army Citadel No. 2.",
+    "quote": "No 2 Citadel Adelaide",
+    "src": "dir-1936",
+    "page": 204,
+    "basis": "printed",
+    "who": "Salvation Army Citadel No. 2"
+   },
+   {
+    "year": 1951,
+    "kind": "telephone",
+    "text": "The Salvation Army’s Adelaide Street corps is still in the telephone book, with a residence at 259 Pennywell Road.",
+    "quote": "Adelaide St. Corps, Res., 259 Pennywell",
+    "src": "tel-1951",
+    "page": 99,
+    "basis": "likely",
+    "why": "The book names the corps by its street without a number. Its hall was at 30 Adelaide Street."
+   }
+  ]
+ },
+ "43A-adelaide-32": {
+  "summary": "John Chastey, a cooper, lived here from 1897 to 1904. William Chastey boarded here later: a tinsmith in 1908 and a steward on the S.S. Florizel in 1913. James Finn, a seaman, had the house in 1908, and his widow was still here in 1919. James Wiseman, a labourer, was here in 1936 and in 1960, when the number was 34.",
+  "summary_src": [
+   {
+    "id": "dir-1897",
+    "page": 53
+   },
+   {
+    "id": "dir-1904",
+    "page": 115
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 131
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 190
+   },
+   {
+    "id": "dir-1913",
+    "page": 91
+   },
+   {
+    "id": "dir-1913",
+    "page": 149
+   },
+   {
+    "id": "dir-1919",
+    "page": 84
+   },
+   {
+    "id": "dir-1936",
+    "page": 660
+   },
+   {
+    "id": "dir-1960-61",
+    "page": 544
+   },
+   {
+    "id": "plan-1946",
+    "page": 9
+   }
+  ],
+  "fix": [
+   {
+    "quote": "32 Cushing Wm.",
+    "who": "William Cashin",
+    "last": "Cashin"
+   },
+   {
+    "quote": "Cashen William, h 32 Adelaide",
+    "who": "William Cashin",
+    "last": "Cashin"
+   },
+   {
+    "quote": "32 Chesly Wm.",
+    "who": "William Chastey",
+    "last": "Chastey"
+   },
+   {
+    "quote": "Chastey Wliliam, tinsmith William Malcolm, bds 32 Adelaide",
+    "who": "William Chastey",
+    "last": "Chastey",
+    "work": "tinsmith, William Malcolm"
+   },
+   {
+    "quote": "Chasty John, cooper, 32 Adelaide",
+    "who": "John Chastey",
+    "last": "Chastey"
+   },
+   {
+    "quote": "Chastey William, stewart S S Florizel, bds 32 Adelaide",
+    "who": "William Chastey",
+    "last": "Chastey",
+    "work": "steward, S.S. Florizel"
+   }
+  ],
+  "signs": [],
+  "entries": [
+   {
+    "year": 1904,
+    "kind": "directory",
+    "text": "John Chastey, cooper, Bowring Bros.",
+    "quote": "Chastey John, cooper (Bowring Bros.), bds 32 Adelaide",
+    "src": "dir-1904",
+    "page": 115,
+    "basis": "printed",
+    "who": "John Chastey",
+    "work": "cooper, Bowring Bros.",
+    "tenure": "boarder"
+   },
+   {
+    "year": 1904,
+    "kind": "directory",
+    "text": "William Chastey, tinsmith, at this address, and boarding at Pilot’s Hill.",
+    "quote": "Chastey William, tinsmith, 32 Adelaide, bds Pilot's Hill",
+    "src": "dir-1904",
+    "page": 115,
+    "basis": "printed",
+    "who": "William Chastey",
+    "work": "tinsmith"
+   },
+   {
+    "year": 1919,
+    "kind": "directory",
+    "text": "Mrs. Mary Finn.",
+    "quote": "32 Finn Mrs M",
+    "src": "dir-1919",
+    "page": 84,
+    "basis": "printed",
+    "who": "Mrs. Mary Finn"
+   },
+   {
+    "year": 1936,
+    "kind": "directory",
+    "text": "Patrick Wiseman, labourer.",
+    "quote": "Wiseman Patrick lab h 32 Adelaide",
+    "checked": true,
+    "src": "dir-1936",
+    "page": 662,
+    "basis": "printed",
+    "who": "Patrick Wiseman",
+    "work": "labourer",
+    "tenure": "householder"
+   }
+  ]
+ },
+ "43A-adelaide-34": {
+  "summary": "The plans of 1880 and 1889 colour this building as a store or shed, though John Brown and Mark Hennebury already gave 34 Adelaide Street as their address in 1885. By the plan of 1893 it was a house. In 1904 it held five Mahers, Katie Seymour, a widow, Robert Clare, who rolled paper for Bowden & Co., and Patrick Brown, a fisherman. William Jamieson, a cooper, lived here from 1913 to 1919. The Butts followed in 1924, and William Butt, a fireman with Ayre & Sons in 1936, was still listed in 1960.",
+  "summary_src": [
+   {
+    "id": "plan-1880",
+    "page": 8
+   },
+   {
+    "id": "plan-1889",
+    "page": 7
+   },
+   {
+    "id": "plan-1893",
+    "page": 7
+   },
+   {
+    "id": "dir-1885-86",
+    "page": 37
+   },
+   {
+    "id": "dir-1885-86",
+    "page": 101
+   },
+   {
+    "id": "dir-1904",
+    "page": 225
+   },
+   {
+    "id": "dir-1904",
+    "page": 309
+   },
+   {
+    "id": "dir-1904",
+    "page": 116
+   },
+   {
+    "id": "dir-1904",
+    "page": 97
+   },
+   {
+    "id": "dir-1913",
+    "page": 206
+   },
+   {
+    "id": "dir-1919",
+    "page": 84
+   },
+   {
+    "id": "dir-1924",
+    "page": 105
+   },
+   {
+    "id": "dir-1936",
+    "page": 182
+   },
+   {
+    "id": "dir-1960-61",
+    "page": 544
+   }
+  ],
+  "drop": [
+   "34 Harlin Mrs Martin wid"
+  ],
+  "fix": [
+   {
+    "quote": "34 Seyneus Mrs. Wm.",
+    "who": "Mrs. William Seymour",
+    "last": "Seymour"
+   },
+   {
+    "quote": "34 Mahr Wm.",
+    "who": "William Maher",
+    "last": "Maher"
+   },
+   {
+    "quote": "Butt Wm fireman Ay.e & Sons Ltd h 34 Adelaide Farm and Forest, and will remit you prompt returns. If you have any local produce of any kind it will pay you to get in",
+    "who": "William Butt",
+    "last": "Butt",
+    "work": "fireman, Ayre & Sons Ltd"
+   }
+  ],
+  "signs": [],
+  "entries": [
+   {
+    "year": 1885,
+    "kind": "directory",
+    "text": "John Brown, labourer.",
+    "quote": "Brown, John, laborer, 34 Adelaide street.",
+    "src": "dir-1885-86",
+    "page": 37,
+    "basis": "printed",
+    "who": "John Brown",
+    "work": "labourer"
+   },
+   {
+    "year": 1885,
+    "kind": "directory",
+    "text": "Mark Hennebury, fisherman.",
+    "quote": "Hennebury, Mark, fisherman, 34 Adelaide street.",
+    "src": "dir-1885-86",
+    "page": 101,
+    "basis": "printed",
+    "who": "Mark Hennebury",
+    "work": "fisherman"
+   },
+   {
+    "year": 1908,
+    "kind": "directory",
+    "text": "Patrick Brown, labourer.",
+    "quote": "Brown Patrick, laborer, h 34a Adelaide",
+    "src": "dir-1908-09",
+    "page": 109,
+    "basis": "printed",
+    "who": "Patrick Brown",
+    "work": "labourer",
+    "tenure": "householder"
+   },
+   {
+    "year": 1913,
+    "kind": "directory",
+    "text": "Patrick Brown, labourer.",
+    "quote": "Brown Patrick, laborer, h 34a Adelaide",
+    "src": "dir-1913",
+    "page": 67,
+    "basis": "printed",
+    "who": "Patrick Brown",
+    "work": "labourer",
+    "tenure": "householder"
+   },
+   {
+    "year": 1915,
+    "kind": "directory",
+    "text": "Patrick Brown, labourer.",
+    "quote": "Brown Patrick, laborer, h 34a Adelaide",
+    "src": "dir-1915",
+    "page": 86,
+    "basis": "printed",
+    "who": "Patrick Brown",
+    "work": "labourer",
+    "tenure": "householder"
+   },
+   {
+    "year": 1919,
+    "kind": "directory",
+    "text": "William Jamieson.",
+    "quote": "34 Jamison Wm",
+    "src": "dir-1919",
+    "page": 84,
+    "basis": "printed",
+    "who": "William Jamieson"
+   }
+  ]
+ },
+ "43A-adelaide-36": {
+  "summary": "John Chasty, a cooper, lived here in 1894 and worked round the corner at 17 Dammerill’s Lane. Isaac Curnew, a carpenter, was here in 1904 and again in 1915. The house had two storeys on the plan of 1893 and three on the plan of 1914. Mrs. Martha Harbin, a charwoman, lived here from 1928 to 1936. So did Peter Tobin, an oiler on the S.S. Fort St. George in 1932 and a marine engineer with the Hudson’s Bay Company in 1936.",
+  "summary_src": [
+   {
+    "id": "dir-1894-97",
+    "page": 144
+   },
+   {
+    "id": "dir-1904",
+    "page": 133
+   },
+   {
+    "id": "dir-1915",
+    "page": 125
+   },
+   {
+    "id": "plan-1893",
+    "page": 7
+   },
+   {
+    "id": "plan-1914",
+    "page": 8
+   },
+   {
+    "id": "dir-1928",
+    "page": 17
+   },
+   {
+    "id": "dir-1932",
+    "page": 202
+   },
+   {
+    "id": "dir-1932",
+    "page": 378
+   },
+   {
+    "id": "dir-1936",
+    "page": 325
+   },
+   {
+    "id": "dir-1936",
+    "page": 619
+   }
+  ],
+  "fix": [
+   {
+    "quote": "Chasty John, cooper, 17 Damerill's Lane, h 36 Adelaide",
+    "work": "cooper, works at 17 Dammerill’s Lane"
+   },
+   {
+    "quote": "36 Cayew Isaac",
+    "who": "Isaac Curnew",
+    "last": "Curnew"
+   },
+   {
+    "quote": "Harbin Mrs Martha chrwmn h 36 Adelaide",
+    "work": "charwoman"
+   },
+   {
+    "quote": "Harbin Wilfred jr elk Ayre & Sons Ltd h 36 Adelaide",
+    "work": "clerk, Ayre & Sons Ltd"
+   },
+   {
+    "quote": "Malone Maurice F 38 Adelaide ............. Bs",
+    "who": "Maurice F. Malone",
+    "last": "Malone"
+   }
+  ],
+  "signs": [],
+  "entries": [
+   {
+    "year": 1908,
+    "kind": "directory",
+    "text": "Robert Pike, labourer.",
+    "quote": "Pike Robert, laborer, h 36a Adelaide",
+    "src": "dir-1908-09",
+    "page": 344,
+    "basis": "printed",
+    "who": "Robert Pike",
+    "work": "labourer",
+    "tenure": "householder"
+   },
+   {
+    "year": 1913,
+    "kind": "directory",
+    "text": "Robert Pike, employee of Harvey & Co’s factory.",
+    "quote": "Pike Robert, emp Harvey & Co's Factory, h 36a Adelaide",
+    "src": "dir-1913",
+    "page": 314,
+    "basis": "printed",
+    "who": "Robert Pike",
+    "work": "employee of Harvey & Co’s factory",
+    "tenure": "householder"
+   },
+   {
+    "year": 1915,
+    "kind": "directory",
+    "text": "Isaac Curnew, labourer.",
+    "quote": "Curnew Isaac, laborer, h 36a Adelaide",
+    "src": "dir-1915",
+    "page": 125,
+    "basis": "printed",
+    "who": "Isaac Curnew",
+    "work": "labourer",
+    "tenure": "householder"
+   },
+   {
+    "year": 1919,
+    "kind": "directory",
+    "text": "J. Curnew.",
+    "quote": "36 Curnew J",
+    "src": "dir-1919",
+    "page": 84,
+    "basis": "printed",
+    "who": "J. Curnew"
+   }
+  ]
+ },
+ "43A-dammerill-14-16": {
+  "summary": "Joseph Tilley, a labourer, lived here from 1890 to 1908, first at no. 16 and then at no. 14 under the same roof. In 1890 no. 14 was the home of James Tarrant, a fisherman, and of James P. Tarrant, a messenger for Ayre & Sons. The house was gone by 1914.",
+  "summary_src": [
+   {
+    "id": "plan-1889",
+    "page": 7
+   },
+   {
+    "id": "dir-1890",
+    "page": 307
+   },
+   {
+    "id": "dir-1894-97",
+    "page": 381
+   },
+   {
+    "id": "dir-1904",
+    "page": 333
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 415
+   },
+   {
+    "id": "dir-1890",
+    "page": 302
+   },
+   {
+    "id": "dir-1890",
+    "page": 303
+   },
+   {
+    "id": "plan-1914",
+    "page": 8
+   }
+  ],
+  "drop": [
+   "14 Flynn Patrick"
+  ],
+  "signs": [],
+  "entries": [
+   {
+    "year": 1885,
+    "kind": "directory",
+    "text": "James Tynan, fisherman.",
+    "quote": "Tynan, James, fisherman, 14 Dammerill's lane.",
+    "src": "dir-1885-86",
+    "page": 201,
+    "basis": "printed",
+    "who": "James Tynan",
+    "work": "fisherman"
+   },
+   {
+    "year": 1885,
+    "kind": "directory",
+    "text": "John Martin, fisherman.",
+    "quote": "Martin, John, fisherman, 16 Dammerill's lane.",
+    "src": "dir-1885-86",
+    "page": 133,
+    "basis": "printed",
+    "who": "John Martin",
+    "work": "fisherman"
+   },
+   {
+    "year": 1890,
+    "kind": "directory",
+    "text": "James P. Tarrant, messenger, Ayre & Sons.",
+    "quote": "James P. messenger Ayre & Sons, res 14 Dammerill's lane.",
+    "src": "dir-1890",
+    "page": 303,
+    "basis": "printed",
+    "who": "James P. Tarrant",
+    "work": "messenger, Ayre & Sons",
+    "tenure": "living here"
+   },
+   {
+    "year": 1890,
+    "kind": "directory",
+    "text": "Thomas Carroll, carman, McDougall & Templeton.",
+    "quote": "Thomas, carman McDougall & Templeton, res 16 Dammerill's lane.",
+    "src": "dir-1890",
+    "page": 81,
+    "basis": "printed",
+    "who": "Thomas Carroll",
+    "work": "carman, McDougall & Templeton",
+    "tenure": "living here"
+   },
+   {
+    "year": 1897,
+    "kind": "directory",
+    "text": "Joseph Tilley, labourer.",
+    "quote": "Tilley Joseph, laborer, 14 Damerill's lane",
+    "src": "dir-1897",
+    "page": 281,
+    "basis": "printed",
+    "who": "Joseph Tilley",
+    "work": "labourer"
+   },
+   {
+    "year": 1897,
+    "kind": "directory",
+    "text": "Michael T. Cole, shoemaker.",
+    "quote": "Cole Michael T., shoemaker, 16 Damerill's lane",
+    "src": "dir-1897",
+    "page": 65,
+    "basis": "printed",
+    "who": "Michael T. Cole",
+    "work": "shoemaker"
+   },
+   {
+    "year": 1898,
+    "kind": "directory",
+    "text": "Hugh Tilly, fisherman.",
+    "quote": "Tilly Hugh, fisherman, bds 14 Damaril's Lane",
+    "src": "dir-1898",
+    "page": 367,
+    "basis": "printed",
+    "who": "Hugh Tilly",
+    "work": "fisherman",
+    "tenure": "boarder"
+   },
+   {
+    "year": 1898,
+    "kind": "directory",
+    "text": "Joseph Tilley, labourer.",
+    "quote": "Tilley Joseph, laborer, h 14 Damaril's Lane",
+    "src": "dir-1898",
+    "page": 367,
+    "basis": "printed",
+    "who": "Joseph Tilley",
+    "work": "labourer",
+    "tenure": "householder"
+   },
+   {
+    "year": 1904,
+    "kind": "directory",
+    "text": "Joseph Tilley, labourer.",
+    "quote": "Tilley Joseph, laborer, h 14 Damaril",
+    "src": "dir-1904",
+    "page": 333,
+    "basis": "printed",
+    "who": "Joseph Tilley",
+    "work": "labourer",
+    "tenure": "householder"
+   },
+   {
+    "year": 1904,
+    "kind": "directory",
+    "text": "Mary Ryan, widow of Patrick.",
+    "quote": "Ryan Mary, wid. Patrick, h 16 Dammaril's Lane",
+    "src": "dir-1904",
+    "page": 303,
+    "basis": "printed",
+    "who": "Mary Ryan",
+    "work": "widow of Patrick",
+    "tenure": "householder"
+   }
+  ]
+ },
+ "43A-dammerill-18": {
+  "summary": "The Hoopers lived here from 1890 to 1908: Elizabeth, the widow of Charles, Thomas, a sailor, and Samuel, a labourer. The house was gone by 1914.",
+  "summary_src": [
+   {
+    "id": "dir-1890",
+    "page": 206
+   },
+   {
+    "id": "dir-1894-97",
+    "page": 246
+   },
+   {
+    "id": "dir-1898",
+    "page": 219
+   },
+   {
+    "id": "dir-1898",
+    "page": 220
+   },
+   {
+    "id": "dir-1904",
+    "page": 193
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 234
+   },
+   {
+    "id": "plan-1914",
+    "page": 8
+   }
+  ],
+  "signs": [],
+  "entries": [
+   {
+    "year": 1885,
+    "kind": "directory",
+    "text": "John Sullivan, labourer.",
+    "quote": "Sullivan, John, laborer, 18 Dammerill's lane.",
+    "src": "dir-1885-86",
+    "page": 193,
+    "basis": "printed",
+    "who": "John Sullivan",
+    "work": "labourer"
+   },
+   {
+    "year": 1898,
+    "kind": "directory",
+    "text": "Elizabeth Hooper, widow of Charles.",
+    "quote": "Hooper Elizabeth, wid Charles, h 18 Damaril's Lane",
+    "src": "dir-1898",
+    "page": 219,
+    "basis": "printed",
+    "who": "Elizabeth Hooper",
+    "work": "widow of Charles",
+    "tenure": "householder"
+   },
+   {
+    "year": 1898,
+    "kind": "directory",
+    "text": "Thomas Hooper, sailor.",
+    "quote": "Hooper Thomas, sailor, bds 18 Damaril's Lane",
+    "src": "dir-1898",
+    "page": 220,
+    "basis": "printed",
+    "who": "Thomas Hooper",
+    "work": "sailor",
+    "tenure": "boarder"
+   },
+   {
+    "year": 1904,
+    "kind": "directory",
+    "text": "Eliza Hooper, widow of Charles.",
+    "quote": "Hooper Eliza, wid. Charles, h 18 Damaril's Lane",
+    "src": "dir-1904",
+    "page": 193,
+    "basis": "printed",
+    "who": "Eliza Hooper",
+    "work": "widow of Charles",
+    "tenure": "householder"
+   }
+  ]
+ },
+ "43A-dammerill-2": {
+  "summary": "The plans of 1880, 1889 and 1893 mark a shop in this corner house, but not who kept it. Patrick Murphy, a fisherman, lived here in 1885 and James Walsh, fireman on the S.S. Clyde, in 1908. The house was gone by 1914.",
+  "summary_src": [
+   {
+    "id": "plan-1880",
+    "page": 8
+   },
+   {
+    "id": "plan-1889",
+    "page": 7
+   },
+   {
+    "id": "plan-1893",
+    "page": 7
+   },
+   {
+    "id": "dir-1885-86",
+    "page": 146
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 427
+   },
+   {
+    "id": "plan-1914",
+    "page": 8
+   }
+  ],
+  "entries": [
+   {
+    "year": 1885,
+    "kind": "directory",
+    "text": "Patrick Murphy, fisherman.",
+    "quote": "Murphy, Patrick, fisherman, 2 Dammerill's lane.",
+    "src": "dir-1885-86",
+    "page": 146,
+    "basis": "printed",
+    "who": "Patrick Murphy",
+    "work": "fisherman"
+   },
+   {
+    "year": 1898,
+    "kind": "directory",
+    "text": "Thomas Butler, labourer.",
+    "quote": "Butler Thomas, laborer, h 2 Damarils Lane",
+    "src": "dir-1898",
+    "page": 123,
+    "basis": "printed",
+    "who": "Thomas Butler",
+    "work": "labourer",
+    "tenure": "householder"
+   },
+   {
+    "year": 1904,
+    "kind": "directory",
+    "text": "James Butler, labourer.",
+    "quote": "Butler James, laborer, h 2 Damaril's Lane",
+    "src": "dir-1904",
+    "page": 101,
+    "basis": "printed",
+    "who": "James Butler",
+    "work": "labourer",
+    "tenure": "householder"
+   }
+  ]
+ },
+ "43A-dammerill-20": {
+  "summary": "Thomas Martin lived here in 1885 and 1890, first as a fisherman, then as a labourer. Thomas Gorman, a labourer, had the house from 1894 to 1904. Bridget Fowler, the widow of Stephen, was here in 1898 and again in 1908. The house was gone by 1914.",
+  "summary_src": [
+   {
+    "id": "dir-1885-86",
+    "page": 133
+   },
+   {
+    "id": "dir-1890",
+    "page": 241
+   },
+   {
+    "id": "dir-1894-97",
+    "page": 218
+   },
+   {
+    "id": "dir-1897",
+    "page": 144
+   },
+   {
+    "id": "dir-1898",
+    "page": 199
+   },
+   {
+    "id": "dir-1904",
+    "page": 175
+   },
+   {
+    "id": "dir-1898",
+    "page": 186
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 197
+   },
+   {
+    "id": "plan-1914",
+    "page": 8
+   }
+  ],
+  "fix": [
+   {
+    "quote": "Morey M & Co (Mathais Morey), Shipping Agents, Importers of Coal and Foreign Produce, 173 Water. (See adv page 111) Foreign Nicholas, laborer, h 20 Dammerill's lane.",
+    "who": "Nicholas Morey",
+    "last": "Morey",
+    "work": "labourer"
+   }
+  ],
+  "signs": [],
+  "entries": [
+   {
+    "year": 1885,
+    "kind": "directory",
+    "text": "Thomas Martin, fisherman.",
+    "quote": "Martin, Thomas, fisherman, 20 Dammerill's lane.",
+    "src": "dir-1885-86",
+    "page": 133,
+    "basis": "printed",
+    "who": "Thomas Martin",
+    "work": "fisherman"
+   },
+   {
+    "year": 1885,
+    "kind": "directory",
+    "text": "James Martin, fisherman.",
+    "quote": "Martin, James, fisherman, 20 Dammerill's lane.",
+    "src": "dir-1885-86",
+    "page": 133,
+    "basis": "printed",
+    "who": "James Martin",
+    "work": "fisherman"
+   },
+   {
+    "year": 1897,
+    "kind": "directory",
+    "text": "Thomas Gorman, labourer.",
+    "quote": "Gorman Thomas, laborer, 20 Damerill's lane",
+    "src": "dir-1897",
+    "page": 144,
+    "basis": "printed",
+    "who": "Thomas Gorman",
+    "work": "labourer"
+   },
+   {
+    "year": 1897,
+    "kind": "directory",
+    "text": "William Tobin, labourer.",
+    "quote": "Tobin William, laborer, 20 Damerill's lane",
+    "src": "dir-1897",
+    "page": 281,
+    "basis": "printed",
+    "who": "William Tobin",
+    "work": "labourer"
+   },
+   {
+    "year": 1898,
+    "kind": "directory",
+    "text": "Bridget Fowler, widow of Stephen.",
+    "quote": "Fowler Bridget, wid Stephen, h 20 Damaril's Lane",
+    "src": "dir-1898",
+    "page": 186,
+    "basis": "printed",
+    "who": "Bridget Fowler",
+    "work": "widow of Stephen",
+    "tenure": "householder"
+   },
+   {
+    "year": 1898,
+    "kind": "directory",
+    "text": "Martin Gorman, labourer.",
+    "quote": "Gorman Martin, laborer, bds 20 Damaril's Dane",
+    "src": "dir-1898",
+    "page": 199,
+    "basis": "printed",
+    "who": "Martin Gorman",
+    "work": "labourer",
+    "tenure": "boarder"
+   },
+   {
+    "year": 1898,
+    "kind": "directory",
+    "text": "Thomas Gorman, labourer.",
+    "quote": "Gorman Thos, laborer, h 20 Damaril's Lane",
+    "src": "dir-1898",
+    "page": 199,
+    "basis": "printed",
+    "who": "Thomas Gorman",
+    "work": "labourer",
+    "tenure": "householder"
+   },
+   {
+    "year": 1898,
+    "kind": "directory",
+    "text": "James Maddigan, labourer.",
+    "quote": "Maddigan James, laborer, bds 20 Damaril's Lane",
+    "src": "dir-1898",
+    "page": 254,
+    "basis": "printed",
+    "who": "James Maddigan",
+    "work": "labourer",
+    "tenure": "boarder"
+   },
+   {
+    "year": 1904,
+    "kind": "directory",
+    "text": "Thomas Gorman, labourer.",
+    "quote": "Gorman Thomas, laborer, h 20 Damaril's Lane",
+    "src": "dir-1904",
+    "page": 175,
+    "basis": "printed",
+    "who": "Thomas Gorman",
+    "work": "labourer",
+    "tenure": "householder"
+   },
+   {
+    "year": 1904,
+    "kind": "directory",
+    "text": "James Maddigan, labourer.",
+    "quote": "Maddigan James, laborer, h 20 Damaril's Lane",
+    "src": "dir-1904",
+    "page": 224,
+    "basis": "printed",
+    "who": "James Maddigan",
+    "work": "labourer",
+    "tenure": "householder"
+   }
+  ]
+ },
+ "43A-dammerill-24": {
+  "summary": "There were two houses here under one roof, at the corner of Adelaide Street. No. 24 had a grocery: Mrs. Catherine Maher, a widow, kept it in 1890 and Mrs. William Flinn in 1894. John Butt, a seaman, lived at no. 22 from 1894 to 1908. By 1914 no. 24 was the only house left on this side of the lane. Mary O’Neil, the widow of Constantine, was here in 1913 and 1915, and by 1925 the Salvation Army’s hall stood on the spot.",
+  "summary_src": [
+   {
+    "id": "plan-1893",
+    "page": 7
+   },
+   {
+    "id": "dir-1890",
+    "page": 237
+   },
+   {
+    "id": "dir-1890",
+    "page": 344
+   },
+   {
+    "id": "dir-1894-97",
+    "page": 204
+   },
+   {
+    "id": "dir-1894-97",
+    "page": 126
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 116
+   },
+   {
+    "id": "plan-1914",
+    "page": 8
+   },
+   {
+    "id": "dir-1913",
+    "page": 299
+   },
+   {
+    "id": "dir-1915",
+    "page": 252
+   },
+   {
+    "id": "plan-1925",
+    "page": 10
+   }
+  ],
+  "signs": [
+   [
+    1890,
+    1893,
+    "MRS. C. MAHER",
+    "Grocer"
+   ],
+   [
+    1894,
+    1897,
+    "MRS. W. FLINN",
+    "Grocer"
+   ]
+  ],
+  "entries": [
+   {
+    "year": 1885,
+    "kind": "directory",
+    "text": "William Fling, fisherman.",
+    "quote": "Fling, William, fisherman, 24 Dammerill's lane.",
+    "src": "dir-1885-86",
+    "page": 77,
+    "basis": "printed",
+    "who": "William Fling",
+    "work": "fisherman"
+   },
+   {
+    "year": 1885,
+    "kind": "directory",
+    "text": "William Noftal, labourer.",
+    "quote": "Noftal, William, laborer, 22 Dammerill's lane.",
+    "src": "dir-1885-86",
+    "page": 151,
+    "basis": "printed",
+    "who": "William Noftal",
+    "work": "labourer"
+   },
+   {
+    "year": 1885,
+    "kind": "directory",
+    "text": "Mrs. Percy, widow.",
+    "quote": "Percy, Mrs., widow, 22 Dammerill's lane.",
+    "src": "dir-1885-86",
+    "page": 161,
+    "basis": "printed",
+    "who": "Mrs. Percy",
+    "work": "widow"
+   },
+   {
+    "year": 1890,
+    "kind": "directory",
+    "text": "Mrs. Catherine Maher, grocer, widow of William.",
+    "quote": "“ Catherine (wid Wm), grocer 24 Dammerill's lane, res same.",
+    "src": "dir-1890",
+    "page": 237,
+    "basis": "printed",
+    "who": "Mrs. Catherine Maher",
+    "work": "grocer, widow of William",
+    "tenure": "living here"
+   },
+   {
+    "year": 1890,
+    "kind": "directory",
+    "text": "Mrs. Catherine Maher, grocer.",
+    "quote": "Maher Mrs Catherine, 24 Dammerill's lane.",
+    "src": "dir-1890",
+    "page": 344,
+    "basis": "printed",
+    "who": "Mrs. Catherine Maher",
+    "work": "grocer"
+   },
+   {
+    "year": 1894,
+    "kind": "directory",
+    "text": "William Flinn, fisherman.",
+    "quote": "Flinn William, fisherman, h 24 Dammerill's Lane",
+    "src": "dir-1894-97",
+    "page": 204,
+    "basis": "printed",
+    "who": "William Flinn",
+    "work": "fisherman",
+    "tenure": "householder"
+   },
+   {
+    "year": 1894,
+    "kind": "directory",
+    "text": "Mrs. William Flinn, grocer.",
+    "quote": "Flinn Mrs William, grocer, 24 Dammerill's Lane, h do",
+    "src": "dir-1894-97",
+    "page": 204,
+    "basis": "printed",
+    "who": "Mrs. William Flinn",
+    "work": "grocer",
+    "tenure": "householder"
+   },
+   {
+    "year": 1897,
+    "kind": "directory",
+    "text": "Thomas Butler, labourer.",
+    "quote": "Butler Thomas, laborer, 22 Damerill's lane",
+    "src": "dir-1897",
+    "page": 41,
+    "basis": "printed",
+    "who": "Thomas Butler",
+    "work": "labourer"
+   },
+   {
+    "year": 1897,
+    "kind": "directory",
+    "text": "John Butt, seaman.",
+    "quote": "Butt John, seaman, 22 Damerill's lane",
+    "src": "dir-1897",
+    "page": 41,
+    "basis": "printed",
+    "who": "John Butt",
+    "work": "seaman"
+   },
+   {
+    "year": 1897,
+    "kind": "directory",
+    "text": "William Flynn, labourer.",
+    "quote": "Flynn William, laborer, 24 Damerill's lane",
+    "src": "dir-1897",
+    "page": 128,
+    "basis": "printed",
+    "who": "William Flynn",
+    "work": "labourer"
+   },
+   {
+    "year": 1898,
+    "kind": "directory",
+    "text": "John Brennan, fisherman.",
+    "quote": "Brennan John, fisherman, h 22 Damaril's Lane",
+    "src": "dir-1898",
+    "page": 115,
+    "basis": "printed",
+    "who": "John Brennan",
+    "work": "fisherman",
+    "tenure": "householder"
+   },
+   {
+    "year": 1898,
+    "kind": "directory",
+    "text": "Fred Butt, labourer.",
+    "quote": "Butt Fred, laborer, bds 22 Damarils Lane",
+    "src": "dir-1898",
+    "page": 123,
+    "basis": "printed",
+    "who": "Fred Butt",
+    "work": "labourer",
+    "tenure": "boarder"
+   },
+   {
+    "year": 1898,
+    "kind": "directory",
+    "text": "John Butt, seaman.",
+    "quote": "Butt John, seaman, h 22 Damaril's Lane",
+    "src": "dir-1898",
+    "page": 123,
+    "basis": "printed",
+    "who": "John Butt",
+    "work": "seaman",
+    "tenure": "householder"
+   },
+   {
+    "year": 1898,
+    "kind": "directory",
+    "text": "William Butt, labourer.",
+    "quote": "Butt Wm, laborer, bds 22 Damaril's Lane",
+    "src": "dir-1898",
+    "page": 124,
+    "basis": "printed",
+    "who": "William Butt",
+    "work": "labourer",
+    "tenure": "boarder"
+   },
+   {
+    "year": 1898,
+    "kind": "directory",
+    "text": "William Flynn, labourer.",
+    "quote": "Flynn Wm, laborer, h 24 Damaril's Lane",
+    "src": "dir-1898",
+    "page": 183,
+    "basis": "printed",
+    "who": "William Flynn",
+    "work": "labourer",
+    "tenure": "householder"
+   },
+   {
+    "year": 1904,
+    "kind": "directory",
+    "text": "Frederick Bishop, seaman.",
+    "quote": "Bishop Fredrick, seaman, h 22 Damarils Lane",
+    "src": "dir-1904",
+    "page": 90,
+    "basis": "printed",
+    "who": "Frederick Bishop",
+    "work": "seaman",
+    "tenure": "householder"
+   },
+   {
+    "year": 1904,
+    "kind": "directory",
+    "text": "John Butt, seaman.",
+    "quote": "Butt John, seaman, h 22 Damaril's Lane",
+    "src": "dir-1904",
+    "page": 103,
+    "basis": "printed",
+    "who": "John Butt",
+    "work": "seaman",
+    "tenure": "householder"
+   },
+   {
+    "year": 1904,
+    "kind": "directory",
+    "text": "William Flynn, labourer.",
+    "quote": "Flynn William, laborer, h 24 Damaril's Lane",
+    "src": "dir-1904",
+    "page": 162,
+    "basis": "printed",
+    "who": "William Flynn",
+    "work": "labourer",
+    "tenure": "householder"
+   },
+   {
+    "year": 1908,
+    "kind": "directory",
+    "text": "John Butt, seaman.",
+    "quote": "Butt John, seaman, h 22 Dammerill's Lane",
+    "src": "dir-1908-09",
+    "page": 116,
+    "basis": "printed",
+    "who": "John Butt",
+    "work": "seaman",
+    "tenure": "householder"
+   },
+   {
+    "year": 1908,
+    "kind": "directory",
+    "text": "Jeremiah Penny, labourer.",
+    "quote": "Penny Jeremiah, laborer, h 22½ Dammerill's lane",
+    "src": "dir-1908-09",
+    "page": 339,
+    "basis": "printed",
+    "who": "Jeremiah Penny",
+    "work": "labourer",
+    "tenure": "householder"
+   }
+  ]
+ },
+ "43A-dammerill-4": {
+  "summary": "Coopers lived here first: William Buckley in 1885, William J. Buckley in 1890 and Thomas Doheney from 1894 to 1897. Robert Peddigrew, a labourer, lived across the lane at no. 3 in 1897 and here from 1898 to 1908. The house was gone by 1914.",
+  "summary_src": [
+   {
+    "id": "dir-1885-86",
+    "page": 38
+   },
+   {
+    "id": "dir-1890",
+    "page": 65
+   },
+   {
+    "id": "dir-1894-97",
+    "page": 176
+   },
+   {
+    "id": "dir-1897",
+    "page": 95
+   },
+   {
+    "id": "dir-1897",
+    "page": 256
+   },
+   {
+    "id": "dir-1898",
+    "page": 307
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 337
+   },
+   {
+    "id": "plan-1914",
+    "page": 8
+   }
+  ],
+  "fix": [
+   {
+    "quote": "Backley Catherine (wid William), h 4 Dammerill's lane.",
+    "who": "Catherine Buckley",
+    "last": "Buckley"
+   },
+   {
+    "quote": "Backley William J, cooper, res 4 Dammerill's lane.",
+    "who": "William J. Buckley",
+    "last": "Buckley"
+   },
+   {
+    "quote": "4 Petegree Robert",
+    "who": "Robert Peddigrew",
+    "last": "Peddigrew"
+   },
+   {
+    "quote": "Pedgrew Robert, laborer, h 4 Dammerill's Lane",
+    "who": "Robert Peddigrew",
+    "last": "Peddigrew"
+   },
+   {
+    "quote": "Peddigrew Robert, sr, laborer, h 4 Dammerill's lane",
+    "who": "Robert Peddigrew sr",
+    "last": "Peddigrew"
+   }
+  ],
+  "signs": [],
+  "entries": [
+   {
+    "year": 1885,
+    "kind": "directory",
+    "text": "William Buckley, cooper.",
+    "quote": "Buckley, William, cooper, 4 Dammerill's lane.",
+    "src": "dir-1885-86",
+    "page": 38,
+    "basis": "printed",
+    "who": "William Buckley",
+    "work": "cooper"
+   },
+   {
+    "year": 1885,
+    "kind": "directory",
+    "text": "James Sears, labourer.",
+    "quote": "Sears, James, laborer, 4 Dammerill's lane.",
+    "src": "dir-1885-86",
+    "page": 179,
+    "basis": "printed",
+    "who": "James Sears",
+    "work": "labourer"
+   },
+   {
+    "year": 1897,
+    "kind": "directory",
+    "text": "Thomas Doheney, cooper.",
+    "quote": "Doheney Thomas, cooper, 4 Damerill's lane",
+    "src": "dir-1897",
+    "page": 95,
+    "basis": "printed",
+    "who": "Thomas Doheney",
+    "work": "cooper"
+   },
+   {
+    "year": 1897,
+    "kind": "directory",
+    "text": "William Seynear, seaman.",
+    "quote": "Seynear William, seaman, 4 Damerill's lane",
+    "src": "dir-1897",
+    "page": 269,
+    "basis": "printed",
+    "who": "William Seynear",
+    "work": "seaman"
+   },
+   {
+    "year": 1898,
+    "kind": "directory",
+    "text": "Robert Pedigrew, labourer.",
+    "quote": "Pedigrew Robt, laborer, h 4 Damaril's Lane",
+    "src": "dir-1898",
+    "page": 307,
+    "basis": "printed",
+    "who": "Robert Pedigrew",
+    "work": "labourer",
+    "tenure": "householder"
+   },
+   {
+    "year": 1908,
+    "kind": "directory",
+    "text": "Robert Peddigrew jr, apprentice, Spurrell Bros.",
+    "quote": "Peddigrew Robert, jr, apprentice Spurrell Bros, bds 4 Dammerill's lane",
+    "src": "dir-1908-09",
+    "page": 337,
+    "basis": "printed",
+    "who": "Robert Peddigrew jr",
+    "work": "apprentice, Spurrell Bros.",
+    "tenure": "boarder"
+   }
+  ]
+ },
+ "43A-dammerill-6-10": {
+  "summary": "This was one long house with three numbers. The Grahams at no. 8 were painters: James in 1885 and 1890, Charles and John in 1898. James’s widow was still here in 1908, when Charles was a brakeman with the Reid Newfoundland Company. Constantine O’Neill, a labourer, lived at no. 6 in 1894 and 1898 and his widow Mary in 1908. By 1913 she was at no. 24, the only house of the row left on the plan of 1914.",
+  "summary_src": [
+   {
+    "id": "plan-1893",
+    "page": 7
+   },
+   {
+    "id": "dir-1885-86",
+    "page": 89
+   },
+   {
+    "id": "dir-1890",
+    "page": 182
+   },
+   {
+    "id": "dir-1898",
+    "page": 200
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 213
+   },
+   {
+    "id": "dir-1894-97",
+    "page": 332
+   },
+   {
+    "id": "dir-1898",
+    "page": 300
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 331
+   },
+   {
+    "id": "dir-1913",
+    "page": 299
+   },
+   {
+    "id": "plan-1914",
+    "page": 8
+   }
+  ],
+  "fix": [
+   {
+    "quote": "Graham Charles, brakeman R N Co, bds 8 Dammerill's lane",
+    "work": "brakeman, Reid Newfoundland Co"
+   }
+  ],
+  "signs": [],
+  "entries": [
+   {
+    "year": 1885,
+    "kind": "directory",
+    "text": "Thomas Hines, ship carpenter.",
+    "quote": "Hines, Thomas, ship carpenter, 6 Dammerill's lane.",
+    "src": "dir-1885-86",
+    "page": 102,
+    "basis": "printed",
+    "who": "Thomas Hines",
+    "work": "ship carpenter"
+   },
+   {
+    "year": 1885,
+    "kind": "directory",
+    "text": "Richard King, labourer.",
+    "quote": "King, Richard, laborer, 6 Dammerill's lane.",
+    "src": "dir-1885-86",
+    "page": 115,
+    "basis": "printed",
+    "who": "Richard King",
+    "work": "labourer"
+   },
+   {
+    "year": 1885,
+    "kind": "directory",
+    "text": "James Grahame, painter.",
+    "quote": "Grahame, James, painter, 8 Dammerill's lane.",
+    "src": "dir-1885-86",
+    "page": 89,
+    "basis": "printed",
+    "who": "James Grahame",
+    "work": "painter"
+   },
+   {
+    "year": 1885,
+    "kind": "directory",
+    "text": "Jeremiah Power, labourer.",
+    "quote": "Power, Jeremiah, laborer, 8 Dammerill's lane.",
+    "src": "dir-1885-86",
+    "page": 167,
+    "basis": "printed",
+    "who": "Jeremiah Power",
+    "work": "labourer"
+   },
+   {
+    "year": 1885,
+    "kind": "directory",
+    "text": "George Pitman, ship carpenter.",
+    "quote": "Pitman, George, ship carpenter, 10 Dammerill's lane.",
+    "src": "dir-1885-86",
+    "page": 163,
+    "basis": "printed",
+    "who": "George Pitman",
+    "work": "ship carpenter"
+   },
+   {
+    "year": 1890,
+    "kind": "directory",
+    "text": "Mary A. Power, widow of William.",
+    "quote": "“ Mary A (wid Wm), h 10 Dammerill's lane.",
+    "src": "dir-1890",
+    "page": 271,
+    "basis": "printed",
+    "who": "Mary A. Power",
+    "work": "widow of William",
+    "tenure": "householder"
+   },
+   {
+    "year": 1897,
+    "kind": "directory",
+    "text": "Edward McGinn, labourer.",
+    "quote": "McGinn Edward, laborer, 6 Damerill's lane",
+    "src": "dir-1897",
+    "page": 235,
+    "basis": "printed",
+    "who": "Edward McGinn",
+    "work": "labourer"
+   },
+   {
+    "year": 1897,
+    "kind": "directory",
+    "text": "Cornelius O'Neil, labourer.",
+    "quote": "O'Neil Cornelius, laborer, 6 Damerill's lane",
+    "src": "dir-1897",
+    "page": 253,
+    "basis": "printed",
+    "who": "Cornelius O'Neil",
+    "work": "labourer"
+   },
+   {
+    "year": 1897,
+    "kind": "directory",
+    "text": "Martin Redmond, labourer.",
+    "quote": "Redmond Martin, laborer, 8 Damerill's lane",
+    "src": "dir-1897",
+    "page": 262,
+    "basis": "printed",
+    "who": "Martin Redmond",
+    "work": "labourer"
+   },
+   {
+    "year": 1898,
+    "kind": "directory",
+    "text": "Charles Graham, painter.",
+    "quote": "Graham Chas, painter, bds 8 Damaril's Lane",
+    "src": "dir-1898",
+    "page": 200,
+    "basis": "printed",
+    "who": "Charles Graham",
+    "work": "painter",
+    "tenure": "boarder"
+   },
+   {
+    "year": 1898,
+    "kind": "directory",
+    "text": "John Graham, painter.",
+    "quote": "Graham John, painter, bds 8 Damaril's Lane",
+    "src": "dir-1898",
+    "page": 200,
+    "basis": "printed",
+    "who": "John Graham",
+    "work": "painter",
+    "tenure": "boarder"
+   },
+   {
+    "year": 1898,
+    "kind": "directory",
+    "text": "Mary Graham, widow of James.",
+    "quote": "Graham Mary, wid James, h 8 Damaril's Lane",
+    "src": "dir-1898",
+    "page": 200,
+    "basis": "printed",
+    "who": "Mary Graham",
+    "work": "widow of James",
+    "tenure": "householder"
+   },
+   {
+    "year": 1898,
+    "kind": "directory",
+    "text": "Constantine O'Neil, labourer.",
+    "quote": "O'Neil Constantine, laborer, h 6 Damaril's Lane",
+    "src": "dir-1898",
+    "page": 300,
+    "basis": "printed",
+    "who": "Constantine O'Neil",
+    "work": "labourer",
+    "tenure": "householder"
+   },
+   {
+    "year": 1898,
+    "kind": "directory",
+    "text": "John Power, labourer.",
+    "quote": "Power John, laborer, bds 10 Damaril's Lane",
+    "src": "dir-1898",
+    "page": 318,
+    "basis": "printed",
+    "who": "John Power",
+    "work": "labourer",
+    "tenure": "boarder"
+   },
+   {
+    "year": 1898,
+    "kind": "directory",
+    "text": "Mary Ann Power, widow of William.",
+    "quote": "Power Mary Ann, wid William, h 10 Damaril's Lane",
+    "src": "dir-1898",
+    "page": 319,
+    "basis": "printed",
+    "who": "Mary Ann Power",
+    "work": "widow of William",
+    "tenure": "householder"
+   },
+   {
+    "year": 1898,
+    "kind": "directory",
+    "text": "Mary White, widow of John.",
+    "quote": "White Mary, wid John, bds 6 Damaril's Lane",
+    "src": "dir-1898",
+    "page": 386,
+    "basis": "printed",
+    "who": "Mary White",
+    "work": "widow of John",
+    "tenure": "boarder"
+   },
+   {
+    "year": 1904,
+    "kind": "directory",
+    "text": "Charles Graham, painter.",
+    "quote": "Graham Charles, painter, h 8 Damaril's Lane",
+    "src": "dir-1904",
+    "page": 175,
+    "basis": "printed",
+    "who": "Charles Graham",
+    "work": "painter",
+    "tenure": "householder"
+   },
+   {
+    "year": 1904,
+    "kind": "directory",
+    "text": "Cornelius Neil, sanitary worker.",
+    "quote": "Neil Cornelius, sanitary, h 6 Damail's Lane",
+    "src": "dir-1904",
+    "page": 260,
+    "basis": "printed",
+    "who": "Cornelius Neil",
+    "work": "sanitary worker",
+    "tenure": "householder"
+   },
+   {
+    "year": 1904,
+    "kind": "directory",
+    "text": "Mary Power, widow of William.",
+    "quote": "Power Mary, wid. William, h 10 Damarel's Lane",
+    "src": "dir-1904",
+    "page": 286,
+    "basis": "printed",
+    "who": "Mary Power",
+    "work": "widow of William",
+    "tenure": "householder"
+   }
+  ]
+ },
+ "43A-lime-31": {
+  "summary": "Richard Stamp, a truckman, lived here from 1904 to 1919. Stamp drove for Baird, Gordon & Co. in 1908 and by 1913 was keeper of the Longshoremen’s union hall. In the same house Mary Stamp made dresses for the Royal Stores, Bride Stamp made hats for S. Milley and Patrick Stamp drove a cab. Michael Barron, a labourer, was here from 1915 to 1936, when four households shared the house: Barron, Crimp, Knox and Stamp.",
+  "summary_src": [
+   {
+    "id": "dir-1904",
+    "page": 321
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 398
+   },
+   {
+    "id": "dir-1913",
+    "page": 372
+   },
+   {
+    "id": "dir-1913",
+    "page": 373
+   },
+   {
+    "id": "dir-1915",
+    "page": 74
+   },
+   {
+    "id": "dir-1919",
+    "page": 93
+   },
+   {
+    "id": "dir-1936",
+    "page": 145
+   },
+   {
+    "id": "dir-1936",
+    "page": 81
+   }
+  ],
+  "drop": [
+   "Hennessey Sarah (wid Patrick), h 31 Williams.",
+   "Gillately Alexander, boilermaker, h 31 Lime",
+   "31 Cobb Joseph"
+  ],
+  "fix": [
+   {
+    "quote": "Leonard Grank book binder Dicks & Co h 31 Lime",
+    "who": "Frank Leonard",
+    "last": "Leonard",
+    "work": "bookbinder, Dicks & Co"
+   },
+   {
+    "quote": "Barron MI lab res 31 Lime",
+    "who": "Michael Barron",
+    "last": "Barron"
+   },
+   {
+    "quote": "Stamp Richard, keeper Longshoremen's P U Hall, h 31 Lime",
+    "work": "keeper, Longshoremen’s Protective Union Hall"
+   },
+   {
+    "quote": "Stamp Richard, caretaker Laborer's Union Hall, h 31 Lime",
+    "work": "caretaker, Labourers’ Union Hall"
+   }
+  ],
+  "signs": [],
+  "entries": [
+   {
+    "year": 1898,
+    "kind": "directory",
+    "text": "Richard Stamp, carter.",
+    "quote": "Stamp Richard, carter, h 29 Lime",
+    "src": "dir-1898",
+    "page": 357,
+    "basis": "likely",
+    "why": "The directory of 1898 gives 29 Lime Street. Richard Stamp is at 31 from 1904, when the numbers on this row had gone up by two.",
+    "who": "Richard Stamp",
+    "work": "carter",
+    "tenure": "householder"
+   },
+   {
+    "year": 1908,
+    "kind": "directory",
+    "text": "Patrick John Stamp, apprentice tinsmith.",
+    "quote": "Stamp Patrick John, apprentice tinsmith, bds 31 Lime",
+    "src": "dir-1908-09",
+    "page": 398,
+    "basis": "printed",
+    "who": "Patrick John Stamp",
+    "work": "apprentice tinsmith",
+    "tenure": "boarder"
+   },
+   {
+    "year": 1919,
+    "kind": "directory",
+    "text": "Richard Stamp.",
+    "quote": "31 Barron Michael Stamp Richard",
+    "src": "dir-1919",
+    "page": 93,
+    "basis": "printed",
+    "who": "Richard Stamp"
+   }
+  ]
+ },
+ "43A-lime-33-35": {
+  "summary": "Two houses stood here under one peaked roof. Alexander Gillately, a boilermaker, lived at no. 33 in 1904 and 1908. Alphonsus Perks had it next: foreman at the Trade Review office in 1915 and a printer with the Daily News in 1928. At no. 35 were Robert Pierce, a shoemaker, in 1904 and John Hayes, a labourer, from 1924 to 1936.",
+  "summary_src": [
+   {
+    "id": "plan-1925",
+    "page": 10
+   },
+   {
+    "id": "dir-1904",
+    "page": 171
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 207
+   },
+   {
+    "id": "dir-1915",
+    "page": 272
+   },
+   {
+    "id": "dir-1928",
+    "page": 375
+   },
+   {
+    "id": "dir-1904",
+    "page": 281
+   },
+   {
+    "id": "dir-1924",
+    "page": 42
+   },
+   {
+    "id": "dir-1932",
+    "page": 206
+   },
+   {
+    "id": "dir-1936",
+    "page": 331
+   }
+  ],
+  "drop": [
+   "Cunningham Ellen (wid Michael), h 33 Williams.",
+   "Gatherall Margaret (wid Wm), h 33 Williams.",
+   "Barrett James, seaman, bds 33 Williams",
+   "Barrett Joseph, watchman, h 33 Williams",
+   "33 Brophy John",
+   "35 Gladney James",
+   "Rose Miss Ethel M dietcn Grace Hospital bds do h 33 Lime"
+  ],
+  "fix": [
+   {
+    "quote": "Gillatley Alexander, boilermaker, h 33 Lime",
+    "who": "Alexander Gillately",
+    "last": "Gillately"
+   },
+   {
+    "quote": "Gellately Alexander, boiler mkr Ry Dk R Nfld Co, h 33 Lime",
+    "who": "Alexander Gillately",
+    "last": "Gillately",
+    "work": "boilermaker, railway dock, Reid Newfoundland Co"
+   },
+   {
+    "quote": "KEHOE JOHN, Captain, h 35 Lime Large black capital “K” mark. Lanterns and Lantern Globes, Carriage Lamps,Whips & Lashes, Etc. Wholesale and Retail.",
+    "who": "John Kehoe",
+    "last": "Kehoe",
+    "work": "captain"
+   },
+   {
+    "quote": "35 Hayse John",
+    "who": "John Hayes",
+    "last": "Hayes"
+   },
+   {
+    "quote": "Perks Alp S printer Nfld Pub Ltd h 33 Lime",
+    "who": "Alphonsus S. Perks",
+    "last": "Perks",
+    "work": "printer, Nfld Pub Ltd"
+   },
+   {
+    "quote": "33 Feild Thomas",
+    "who": "Thomas Field",
+    "last": "Field"
+   }
+  ],
+  "signs": [],
+  "entries": [
+   {
+    "year": 1898,
+    "kind": "directory",
+    "text": "Alexander Gillately, boilermaker.",
+    "quote": "Gillately Alexander, boilermaker, h 31 Lime",
+    "src": "dir-1898",
+    "page": 197,
+    "basis": "likely",
+    "why": "The directory of 1898 gives 31 Lime Street. Alexander Gillately is at 33 from 1904, when the numbers on this row had gone up by two.",
+    "who": "Alexander Gillately",
+    "work": "boilermaker",
+    "tenure": "householder"
+   },
+   {
+    "year": 1904,
+    "kind": "directory",
+    "text": "Robert Pearce, shoemaker, William Pearce.",
+    "quote": "Pearce Robert, shoemaker (William Pearce), bds 35 Lime",
+    "src": "dir-1904",
+    "page": 277,
+    "basis": "printed",
+    "who": "Robert Pearce",
+    "work": "shoemaker, William Pearce",
+    "tenure": "boarder"
+   },
+   {
+    "year": 1904,
+    "kind": "directory",
+    "text": "Charles Pierce, labourer.",
+    "quote": "Pierce Charles, laborer, bds 35 Lime",
+    "src": "dir-1904",
+    "page": 281,
+    "basis": "printed",
+    "who": "Charles Pierce",
+    "work": "labourer",
+    "tenure": "boarder"
+   },
+   {
+    "year": 1904,
+    "kind": "directory",
+    "text": "Horace Pierce, seaman.",
+    "quote": "Pierce Horace, seaman, h 35 Lime",
+    "src": "dir-1904",
+    "page": 281,
+    "basis": "printed",
+    "who": "Horace Pierce",
+    "work": "seaman",
+    "tenure": "householder"
+   },
+   {
+    "year": 1904,
+    "kind": "directory",
+    "text": "Robert Pierce, shoemaker.",
+    "quote": "Pierce Robert, shoemaker, h 35 Lime",
+    "src": "dir-1904",
+    "page": 281,
+    "basis": "printed",
+    "who": "Robert Pierce",
+    "work": "shoemaker",
+    "tenure": "householder"
+   },
+   {
+    "year": 1913,
+    "kind": "directory",
+    "text": "Charles Neilson jr, employee of M. Connors.",
+    "quote": "Neilson Charles, Jr, emp M Connors, bds 33 Lime",
+    "src": "dir-1913",
+    "page": 285,
+    "basis": "printed",
+    "who": "Charles Neilson jr",
+    "work": "employee of M. Connors",
+    "tenure": "boarder"
+   },
+   {
+    "year": 1936,
+    "kind": "directory",
+    "text": "John Hayes jr, labourer.",
+    "quote": "Hayes John Jr lab h 35 Lime",
+    "src": "dir-1936",
+    "page": 331,
+    "basis": "printed",
+    "who": "John Hayes jr",
+    "work": "labourer",
+    "tenure": "householder"
+   }
+  ]
+ },
+ "43A-lime-37": {
+  "summary": "In 1880 this was the only house on its side of the lane, set back about six metres from the street. James and Patrick Stamp, both labourers, lived here in 1890, when the street was called Limekiln Hill. James drove a cab from 1897 and was still here in 1908. The number changed from 35 to 37 by 1904. John Fagan was here from 1915 to 1928, and John McGrath, a ship’s cook in 1924, cooked for the railway by 1928. The plan of 1946 marks the house “OLD & DIL.”, old and dilapidated.",
+  "summary_src": [
+   {
+    "id": "plan-1880",
+    "page": 8
+   },
+   {
+    "id": "dir-1890",
+    "page": 296
+   },
+   {
+    "id": "dir-1897",
+    "page": 274
+   },
+   {
+    "id": "dir-1898",
+    "page": 357
+   },
+   {
+    "id": "dir-1904",
+    "page": 321
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 398
+   },
+   {
+    "id": "dir-1915",
+    "page": 149
+   },
+   {
+    "id": "dir-1928",
+    "page": 199
+   },
+   {
+    "id": "dir-1924",
+    "page": 235
+   },
+   {
+    "id": "dir-1928",
+    "page": 301
+   },
+   {
+    "id": "plan-1946",
+    "page": 9
+   }
+  ],
+  "drop": [
+   "Avery John, fisherman, h 35 Williams.",
+   "Parsons Robert, laborer W & G Rendell, h 35 Williams.",
+   "Pearce Robert, shoemaker (William Pearce), bds 35 Lime",
+   "Pierce Charles, laborer, bds 35 Lime",
+   "Pierce Horace, seaman, h 35 Lime",
+   "Pierce Robert, shoemaker, h 35 Lime",
+   "37 Sutton John"
+  ],
+  "signs": [],
+  "entries": [
+   {
+    "year": 1890,
+    "kind": "directory",
+    "text": "James Stamp, labourer.",
+    "quote": "Stamp James, laborer res 35 Limekiln Hill.",
+    "src": "dir-1890",
+    "page": 296,
+    "basis": "printed",
+    "who": "James Stamp",
+    "work": "labourer",
+    "tenure": "living here"
+   },
+   {
+    "year": 1890,
+    "kind": "directory",
+    "text": "Patrick Stamp, labourer.",
+    "quote": "“ Patrick, laborer, h 35 Limekiln Hill.",
+    "src": "dir-1890",
+    "page": 296,
+    "basis": "printed",
+    "who": "Patrick Stamp",
+    "work": "labourer",
+    "tenure": "householder"
+   },
+   {
+    "year": 1904,
+    "kind": "directory",
+    "text": "James Stamp, cabman.",
+    "quote": "Stamp James, cabman, h 37 Lime",
+    "src": "dir-1904",
+    "page": 321,
+    "basis": "printed",
+    "who": "James Stamp",
+    "work": "cabman",
+    "tenure": "householder"
+   },
+   {
+    "year": 1904,
+    "kind": "directory",
+    "text": "Patrick Stamp, labourer.",
+    "quote": "Stamp Patrick, laborer, h 37 Lime",
+    "src": "dir-1904",
+    "page": 321,
+    "basis": "printed",
+    "who": "Patrick Stamp",
+    "work": "labourer",
+    "tenure": "householder"
+   },
+   {
+    "year": 1928,
+    "kind": "directory",
+    "text": "John Fagan, employee of His Majesty’s Customs.",
+    "quote": "Fagan John emp HMC h 37 Lime",
+    "src": "dir-1928",
+    "page": 199,
+    "basis": "printed",
+    "who": "John Fagan",
+    "work": "employee of His Majesty’s Customs",
+    "tenure": "householder"
+   },
+   {
+    "year": 1932,
+    "kind": "directory",
+    "text": "John Gray.",
+    "quote": "37 Gray John",
+    "checked": true,
+    "src": "dir-1932",
+    "page": 46,
+    "basis": "printed",
+    "who": "John Gray"
+   }
+  ]
+ }
+}

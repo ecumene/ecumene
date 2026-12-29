@@ -1,0 +1,11 @@
+# Sheet 7, 1846, block 56 (east of Carter's Hill, north of Gower St; numbered on the 1880 sheet 7), traced from the map of the great fire of 9 June 1846 (printed for the House of Commons in 1851). The points that tie it to the 1914 frame are in data/plan/old-maps/1846.json; places are good to about 2 m. Format: see scripts/plan_tool.py
+# The map shows outlines only: hatched in the pink wash = burned on 9 June 1846, plain outside it = survived. It gives no storeys, walls, roofs, uses, house numbers or owners (so ? and 'other'), and a row of houses is one outline without partitions. It does not say whether sheds and other small buildings were left out.
+# Printed here: GOWER. Carter's Hill has no name on this map.
+# Everything here survived. The block goes on to the east and north beyond the sheet; only its street lines are drawn here.
+
+56-cartershill-a01 | main |  | ? | ? | ? | Carter's Hill | other |  | survived; corner of Carter's Hill and Gower Street. Perhaps the corner house of 1880, whose front on Carter's Hill runs 11 degrees differently: not certain | 2544.0,994.3 2625.5,983.4 2631.8,1044.3 2540.5,1056.6
+56-gower-a01 | main |  | ? | ? | ? | Gower | other |  | survived; no house stands here in 1880: gone by then | 2657.6,973.7 2703.5,962.2 2722.3,1036.0 2676.6,1046.1
+56-cartershill-a02 | main |  | ? | ? | ? | Carter's Hill | other |  | survived; the houses of 1880 near it (reference numbers 57 and 58) stand 5 m further north and are deeper: probably other buildings, so gone by then | 2618.7,602.3 2732.2,601.0 2728.7,657.7 2615.0,662.3
+
+fence | street line of Carter's Hill, east side | 2570.7,-1.6 2584.9,171.1 2587.1,375.3 2576.3,620.3 2564.5,793.0 2544.0,994.3
+fence | street line of Gower Street, north side | 2722.3,1036.0 2822.0,1004.0 2908.1,977.1

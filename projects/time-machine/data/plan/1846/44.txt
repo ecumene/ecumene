@@ -1,0 +1,21 @@
+# Sheet 7, 1846, block 44 (the later Lime St, James St, New Gower St), traced from the map of the great fire of 9 June 1846 (printed for the House of Commons in 1851). The points that tie it to the 1914 frame are in data/plan/old-maps/1846.json; places are good to about 2 m. Format: see scripts/plan_tool.py
+# The map shows outlines only: hatched in the pink wash = burned on 9 June 1846, plain outside it = survived. It gives no storeys, walls, roofs, uses, house numbers or owners (so ? and 'other'), and a row of houses is one outline without partitions. It does not say whether sheds and other small buildings were left out.
+# Printed here: JAMES STREET, DUCKWORTH STREET (the later New Gower St), and Anderson in the open field, probably the owner's name.
+# In 1846 this block, block 45 and block WICKFORD were one piece of land: Moore Street is not drawn. The line towards block 45 at the top of James Street is a straight line put in here.
+# Only a small strip on New Gower Street burned. The middle of the block is an empty field.
+# Compared with the 1880 sheet the houses on New Gower Street stand 3 to 12 m further into the street, and at another slant.
+block | 44 | 1394.8,121.2 1499.9,332.5 1595.2,513.0 1685.8,641.5 1707.7,674.4 1729.2,730.6 1758.8,825.4 1769.9,930.9 1770.3,1014.9 1761.8,1122.1 1744.4,1182.3 1879.6,1216.6 1904.0,1132.7 2082.0,1180.6 2110.8,1104.4 2143.0,1013.3 2207.7,824.3 2286.6,571.1 2341.2,400.9 2368.2,323.7 2297.8,310.5 2310.7,252.9 2321.5,137.2 1946.1,129.4 1799.8,125.8 1653.0,125.1 1523.2,123.8
+
+44-newgower-a01 | main |  | ? | ? | ? | New Gower | other |  | burned 9 June 1846; corner of the later Lime Street | 1761.8,1122.1 1897.1,1156.1 1879.6,1216.6 1744.4,1182.3
+44-newgower-a02 | main |  | ? | ? | ? | New Gower | other |  | burned 9 June 1846; corner of James Street; the back steps out by about 2 m in the east half | 1926.2,1065.6 2042.2,1101.9 2052.0,1086.7 2110.8,1104.4 2082.0,1180.6 1904.0,1132.7
+44-lime-a01 | main |  | ? | ? | ? | Lime | other |  | survived; the west side is not drawn: the outline is open towards the lane and is closed here by a straight line. Perhaps the house with the reference number 61 of 1880 (44-lime-18), which reaches further west: not certain | 1707.7,674.4 1776.6,672.4 1785.9,721.2 1744.5,721.2
+44-james-a01 | main |  | ? | ? | ? | James | other |  | survived; same as 1880? one outline here, there the houses with the reference numbers 30 to 32 (30 and 31 are the later 44-james-27-29); both ends agree | 2271.1,387.8 2341.2,400.9 2286.6,571.1 2220.4,552.7
+44-james-a02 | main |  | ? | ? | ? | James | other |  | survived; same as 1880? one outline here, there the houses with the reference numbers 34 to 38 (the later 44-james-17-21, 44-james-15 and the upper half of 44-james-11-13); the south end agrees with the partition between 38 and 39, so 39 was probably built on later | 2206.7,593.0 2273.9,612.6 2207.7,824.3 2143.6,806.7
+44-james-a03 | main |  | ? | ? | ? | James | other |  | survived; same as 1880? one outline here, there the houses with the reference numbers 41 to 43 (the lower three of the later 44-james-3-9); 40 was probably built on later at the north end | 2114.2,897.1 2174.8,913.0 2143.0,1013.3 2082.5,995.3
+
+fence | east side of the later Lime Street, upper part | 1394.9,121.4 1499.9,332.5 1595.2,513.0 1686.1,641.2 1707.7,674.4
+fence | east side of the later Lime Street, lower part | 1729.2,730.6 1758.8,825.4 1769.9,930.9 1770.3,1014.9 1761.8,1122.1
+fence | street line of James Street, west side | 2368.2,323.7 2341.2,400.9
+fence | street line of James Street, west side | 2286.6,571.1 2273.9,612.6
+fence | street line of James Street, west side | 2207.7,824.3 2174.8,913.0
+fence | street line of James Street, west side | 2143.0,1013.3 2110.8,1104.4

@@ -1,0 +1,876 @@
+[
+  {
+    "id": "blue-puttees",
+    "title": "Legion Magazine, Blue Puttees",
+    "holder": "legionmagazine.com",
+    "url": "https://legionmagazine.com/blue-puttees/",
+    "rights": "No rights stated"
+  },
+  {
+    "id": "constabulary-monument",
+    "title": "Text of the Royal Newfoundland Constabulary monument",
+    "holder": "www.hmdb.org",
+    "url": "https://www.hmdb.org/m.asp?m=79138",
+    "rights": "No rights stated"
+  },
+  {
+    "id": "escort-force",
+    "title": "Wikipedia, Newfoundland Escort Force",
+    "holder": "en.wikipedia.org",
+    "url": "https://en.wikipedia.org/wiki/Newfoundland_Escort_Force",
+    "rights": "No rights stated"
+  },
+  {
+    "id": "lowell-1858",
+    "title": "R. T. S. Lowell, The New Priest in Conception Bay",
+    "year": 1858,
+    "holder": "Internet Archive",
+    "url": "https://archive.org/details/newpriestinconce01lowerich",
+    "rights": "No rights stated"
+  },
+  {
+    "id": "mccrea-1869",
+    "title": "R. B. McCrea, Lost Amid the Fogs",
+    "year": 1869,
+    "holder": "distantreader.org",
+    "url": "https://distantreader.org/stacks/trust/aeu/aeu_ark+=13960=t5w66wg6h.txt",
+    "rights": "No rights stated"
+  },
+  {
+    "id": "navy-uniform",
+    "title": "Uniform of Canadian naval ratings, on a museum’s page",
+    "holder": "www.mpmuseum.org",
+    "url": "https://www.mpmuseum.org/rcn_uniform_ratings1.html",
+    "rights": "No rights stated"
+  },
+  {
+    "id": "news-evening-telegram-19200703",
+    "title": "Evening Telegram, 3 July 1920",
+    "year": 1920,
+    "holder": "Memorial University Digital Archives Initiative",
+    "url": "https://dai.mun.ca/PDFs/telegram/19200703.pdf",
+    "rights": "No rights stated"
+  },
+  {
+    "id": "news-evening-telegram-19200717",
+    "title": "Evening Telegram, 17 July 1920",
+    "year": 1920,
+    "holder": "Memorial University Digital Archives Initiative",
+    "url": "https://dai.mun.ca/PDFs/telegram/19200717.pdf",
+    "rights": "No rights stated"
+  },
+  {
+    "id": "news-evening-telegram-19200828",
+    "title": "Evening Telegram, 28 August 1920",
+    "year": 1920,
+    "holder": "Memorial University Digital Archives Initiative",
+    "url": "https://dai.mun.ca/PDFs/telegram/19200828.pdf",
+    "rights": "No rights stated"
+  },
+  {
+    "id": "news-evening-telegram-19210820",
+    "title": "Evening Telegram, 20 August 1921",
+    "year": 1921,
+    "holder": "Memorial University Digital Archives Initiative",
+    "url": "https://dai.mun.ca/PDFs/telegram/19210820.pdf",
+    "rights": "No rights stated"
+  },
+  {
+    "id": "news-evening-telegram-19220729",
+    "title": "Evening Telegram, 29 July 1922",
+    "year": 1922,
+    "holder": "Memorial University Digital Archives Initiative",
+    "url": "https://dai.mun.ca/PDFs/telegram/19220729.pdf",
+    "rights": "No rights stated"
+  },
+  {
+    "id": "news-evening-telegram-19221104",
+    "title": "Evening Telegram, 4 November 1922",
+    "year": 1922,
+    "holder": "Memorial University Digital Archives Initiative",
+    "url": "https://dai.mun.ca/PDFs/telegram/19221104.pdf",
+    "rights": "No rights stated"
+  },
+  {
+    "id": "news-evening-telegram-19230519",
+    "title": "Evening Telegram, 19 May 1923",
+    "year": 1923,
+    "holder": "Memorial University Digital Archives Initiative",
+    "url": "https://dai.mun.ca/PDFs/telegram/19230519.pdf",
+    "rights": "No rights stated"
+  },
+  {
+    "id": "pepperrell",
+    "title": "Wikipedia, Pepperrell Air Force Base",
+    "holder": "en.wikipedia.org",
+    "url": "https://en.wikipedia.org/wiki/Pepperrell_Air_Force_Base",
+    "rights": "No rights stated"
+  },
+  {
+    "id": "photo-andrews-range-1915",
+    "title": "Row of houses with children in front, New Gower Street, probably about 1890",
+    "year": 1890,
+    "holder": "Memorial University Digital Archives Initiative",
+    "url": "https://collections.mun.ca/digital/collection/lebanesenl/id/9",
+    "rights": "CC BY-NC 4.0 (Memorial University Digital Archives Initiative)"
+  },
+  {
+    "id": "photo-cbc-portuguese-quay-1967",
+    "title": "Portuguese fishermen on the harbour apron, film of 1967",
+    "year": 1967,
+    "holder": "CBC News",
+    "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/portuguese-white-fleet-fishing-cod-grand-banks-1967-1.4515645",
+    "rights": "Copyright CBC / John O'Brien: reference only"
+  },
+  {
+    "id": "photo-chinese-411",
+    "title": "Portrait of a Chinese man of St. John’s, May 1922",
+    "year": 1922,
+    "holder": "Memorial University Digital Archives Initiative",
+    "url": "https://collections.mun.ca/digital/collection/chinese/id/411",
+    "rights": "The Rooms. Provincial Archives Division (Memorial University Digital Archives Initiative)"
+  },
+  {
+    "id": "photo-chinese-413",
+    "title": "Street outside a Chinese laundry, May 1922",
+    "year": 1922,
+    "holder": "Memorial University Digital Archives Initiative",
+    "url": "https://collections.mun.ca/digital/collection/chinese/id/413",
+    "rights": "The Rooms. Provincial Archives Division (Memorial University Digital Archives Initiative)"
+  },
+  {
+    "id": "photo-chinese-415",
+    "title": "A Chinese laundry, May 1922",
+    "year": 1922,
+    "holder": "Memorial University Digital Archives Initiative",
+    "url": "https://collections.mun.ca/digital/collection/chinese/id/415",
+    "rights": "The Rooms. Provincial Archives Division (Memorial University Digital Archives Initiative)"
+  },
+  {
+    "id": "photo-chinese-417",
+    "title": "Police outside a Chinese laundry, May 1922",
+    "year": 1922,
+    "holder": "Memorial University Digital Archives Initiative",
+    "url": "https://collections.mun.ca/digital/collection/chinese/id/417",
+    "rights": "The Rooms. Provincial Archives Division (Memorial University Digital Archives Initiative)"
+  },
+  {
+    "id": "photo-city-01-05-006",
+    "title": "The Belmont Hotel being torn down, New Gower Street, 1975",
+    "year": 1975,
+    "holder": "City of St. John’s Archives",
+    "url": "https://archives.stjohns.ca/dbtw-wpd/Photos/01-05-006.gif",
+    "rights": "Copyright owner unknown (City of St. John's Archives)"
+  },
+  {
+    "id": "photo-city-01-11-010",
+    "title": "Soldier on a bicycle, Water Street, 1940s",
+    "year": 1942,
+    "holder": "City of St. John’s Archives",
+    "url": "https://archives.stjohns.ca/dbtw-wpd/Photos/01-11-010.gif",
+    "rights": "Public Domain (City of St. John's Archives)"
+  },
+  {
+    "id": "photo-city-01-11-015",
+    "title": "Adelaide Street at New Gower Street, about 1950",
+    "year": 1950,
+    "holder": "City of St. John’s Archives",
+    "url": "https://archives.stjohns.ca/dbtw-wpd/Photos/01-11-015.gif",
+    "rights": "Copyright owner unknown (City of St. John's Archives)"
+  },
+  {
+    "id": "photo-city-01-11-023",
+    "title": "Grocery at 71 Casey Street, 1910s",
+    "year": 1915,
+    "holder": "City of St. John’s Archives",
+    "url": "https://archives.stjohns.ca/dbtw-wpd/Photos/01-11-023.gif",
+    "rights": "Public Domain (City of St. John's Archives)"
+  },
+  {
+    "id": "photo-city-01-12-016",
+    "title": "Bakery on New Gower Street at Christmas, 1910s",
+    "year": 1916,
+    "holder": "City of St. John’s Archives",
+    "url": "https://archives.stjohns.ca/dbtw-wpd/Photos/01-12-016.gif",
+    "rights": "Public Domain (City of St. John's Archives)"
+  },
+  {
+    "id": "photo-city-01-12-018",
+    "title": "Women beside a grocer’s truck, about 1928 to 1935",
+    "year": 1930,
+    "holder": "City of St. John’s Archives",
+    "url": "https://archives.stjohns.ca/dbtw-wpd/Photos/01-12-018.gif",
+    "rights": "Public Domain (City of St. John's Archives)"
+  },
+  {
+    "id": "photo-city-01-12-020",
+    "title": "Traffic constable at Adelaide and New Gower Streets, 1950s",
+    "year": 1953,
+    "holder": "City of St. John’s Archives",
+    "url": "https://archives.stjohns.ca/dbtw-wpd/Photos/01-12-020.gif",
+    "rights": "Public Domain (City of St. John's Archives)"
+  },
+  {
+    "id": "photo-city-01-13-021",
+    "title": "Battery Road, 1930s",
+    "year": 1935,
+    "holder": "City of St. John’s Archives",
+    "url": "https://archives.stjohns.ca/dbtw-wpd/Photos/01-13-021.gif",
+    "rights": "Public Domain (City of St. John's Archives)"
+  },
+  {
+    "id": "photo-city-01-13-047",
+    "title": "Bakery at 46 New Gower Street, 1910s",
+    "year": 1915,
+    "holder": "City of St. John’s Archives",
+    "url": "https://archives.stjohns.ca/dbtw-wpd/Photos/01-13-047.gif",
+    "rights": "Public Domain (City of St. John's Archives)"
+  },
+  {
+    "id": "photo-city-01-18-047",
+    "title": "Children in Bowring Park, 1980s",
+    "year": 1985,
+    "holder": "City of St. John’s Archives",
+    "url": "https://archives.stjohns.ca/dbtw-wpd/Photos/01-18-047.gif",
+    "rights": "Copyright owner unknown (City of St. John's Archives)"
+  },
+  {
+    "id": "photo-city-01-21-012",
+    "title": "Police wagon, about 1905 to 1915",
+    "year": 1910,
+    "holder": "City of St. John’s Archives",
+    "url": "https://archives.stjohns.ca/dbtw-wpd/Photos/01-21-012.gif",
+    "rights": "Public Domain (City of St. John's Archives)"
+  },
+  {
+    "id": "photo-city-01-22-001",
+    "title": "Taxi stand on George Street, 1952",
+    "year": 1952,
+    "holder": "City of St. John’s Archives",
+    "url": "https://archives.stjohns.ca/dbtw-wpd/Photos/01-22-001.gif",
+    "rights": "Copyright owner unknown (City of St. John's Archives)"
+  },
+  {
+    "id": "photo-city-01-29-007",
+    "title": "Water Street, 1880s",
+    "year": 1885,
+    "holder": "City of St. John’s Archives",
+    "url": "https://archives.stjohns.ca/dbtw-wpd/Photos/01-29-007.gif",
+    "rights": "Public Domain (City of St. John's Archives)"
+  },
+  {
+    "id": "photo-city-01-41-053",
+    "title": "Men on the waterfront, November 1904",
+    "year": 1904,
+    "holder": "City of St. John’s Archives",
+    "url": "https://archives.stjohns.ca/dbtw-wpd/Photos/01-41-053.gif",
+    "rights": "Public Domain (City of St. John's Archives)"
+  },
+  {
+    "id": "photo-city-01-41-136",
+    "title": "Dock workers beside piles of fish, 1910s",
+    "year": 1915,
+    "holder": "City of St. John’s Archives",
+    "url": "https://archives.stjohns.ca/dbtw-wpd/Photos/01-41-136.gif",
+    "rights": "Public Domain (City of St. John's Archives)"
+  },
+  {
+    "id": "photo-city-01-45-010",
+    "title": "American soldier on guard, 1940 to 1945",
+    "year": 1942,
+    "holder": "City of St. John’s Archives",
+    "url": "https://archives.stjohns.ca/dbtw-wpd/Photos/01-45-010.gif",
+    "rights": "Public Domain (City of St. John's Archives)"
+  },
+  {
+    "id": "photo-city-01-46-008",
+    "title": "Boys on Barter’s Hill, 1952-53",
+    "year": 1952,
+    "holder": "City of St. John’s Archives",
+    "url": "https://archives.stjohns.ca/dbtw-wpd/Photos/01-46-008.gif",
+    "rights": "Copyright - City of St. John's (City of St. John's Archives)"
+  },
+  {
+    "id": "photo-city-01-66-001",
+    "title": "Truck and men at Beck’s Cove, 1938",
+    "year": 1938,
+    "holder": "City of St. John’s Archives",
+    "url": "https://archives.stjohns.ca/dbtw-wpd/Photos/01-66-001.gif",
+    "rights": "Public Domain (City of St. John's Archives)"
+  },
+  {
+    "id": "photo-city-01-68-001",
+    "title": "Four children on a corner, July 1945",
+    "year": 1945,
+    "holder": "City of St. John’s Archives",
+    "url": "https://archives.stjohns.ca/dbtw-wpd/Photos/01-68-001.gif",
+    "rights": "Public Domain (City of St. John's Archives)"
+  },
+  {
+    "id": "photo-city-01-76-008",
+    "title": "Grocery at 185 New Gower Street, about 1912 to 1917",
+    "year": 1915,
+    "holder": "City of St. John’s Archives",
+    "url": "https://archives.stjohns.ca/dbtw-wpd/Photos/01-76-008.gif",
+    "rights": "Public Domain (City of St. John's Archives)"
+  },
+  {
+    "id": "photo-city-01-85-007",
+    "title": "New drinking fountain in Victoria Park, 1970s",
+    "year": 1975,
+    "holder": "City of St. John’s Archives",
+    "url": "https://archives.stjohns.ca/dbtw-wpd/Photos/01-85-007.gif",
+    "rights": "Public Domain (City of St. John's Archives)"
+  },
+  {
+    "id": "photo-city-01-85-008",
+    "title": "Playground in Victoria Park, 1970s",
+    "year": 1975,
+    "holder": "City of St. John’s Archives",
+    "url": "https://archives.stjohns.ca/dbtw-wpd/Photos/01-85-008.gif",
+    "rights": "Public Domain (City of St. John's Archives)"
+  },
+  {
+    "id": "photo-city-01-89-021",
+    "title": "Soldier with his family, 1915",
+    "year": 1915,
+    "holder": "City of St. John’s Archives",
+    "url": "https://archives.stjohns.ca/dbtw-wpd/Photos/01-89-021.gif",
+    "rights": "Public Domain (City of St. John's Archives)"
+  },
+  {
+    "id": "photo-city-02-02-109",
+    "title": "Water Street in slush, winter of 1998-99",
+    "year": 1998,
+    "holder": "City of St. John’s Archives",
+    "url": "https://archives.stjohns.ca/dbtw-wpd/Photos/02-02-109.gif",
+    "rights": "Copyright - City of St. John's (City of St. John's Archives)"
+  },
+  {
+    "id": "photo-city-03-01-009",
+    "title": "Relief for people burnt out by the fire, 1892",
+    "year": 1892,
+    "holder": "City of St. John’s Archives",
+    "url": "https://archives.stjohns.ca/dbtw-wpd/Photos/03-01-009.gif",
+    "rights": "Public Domain (City of St. John's Archives)"
+  },
+  {
+    "id": "photo-city-03-04-124",
+    "title": "Presentation of the civic symbols, October 1965",
+    "year": 1965,
+    "holder": "City of St. John’s Archives",
+    "url": "https://archives.stjohns.ca/dbtw-wpd/Photos/03-04-124.gif",
+    "rights": "Copyright - City of St. John's (City of St. John's Archives)"
+  },
+  {
+    "id": "photo-city-03-05-052",
+    "title": "Visit of the Governor General, June 1968",
+    "year": 1968,
+    "holder": "City of St. John’s Archives",
+    "url": "https://archives.stjohns.ca/dbtw-wpd/Photos/03-05-052.gif",
+    "rights": "Copyright - City of St. John's (City of St. John's Archives)"
+  },
+  {
+    "id": "photo-city-03-08-039",
+    "title": "Peter Pan Day in Bowring Park, 20 August 1995",
+    "year": 1995,
+    "holder": "City of St. John’s Archives",
+    "url": "https://archives.stjohns.ca/dbtw-wpd/Photos/03-08-039.gif",
+    "rights": "Copyright - City of St. John's (City of St. John's Archives)"
+  },
+  {
+    "id": "photo-city-03-08-040",
+    "title": "Children at Peter Pan Day in Bowring Park, 20 August 1995",
+    "year": 1995,
+    "holder": "City of St. John’s Archives",
+    "url": "https://archives.stjohns.ca/dbtw-wpd/Photos/03-08-040.gif",
+    "rights": "Copyright - City of St. John's (City of St. John's Archives)"
+  },
+  {
+    "id": "photo-city-03-08-048",
+    "title": "Crowd at Peter Pan Day in Bowring Park, 20 August 1995",
+    "year": 1995,
+    "holder": "City of St. John’s Archives",
+    "url": "https://archives.stjohns.ca/dbtw-wpd/Photos/03-08-048.gif",
+    "rights": "Copyright - City of St. John's (City of St. John's Archives)"
+  },
+  {
+    "id": "photo-city-03-08-062",
+    "title": "Children at Mundy Pond, 1993",
+    "year": 1993,
+    "holder": "City of St. John’s Archives",
+    "url": "https://archives.stjohns.ca/dbtw-wpd/Photos/03-08-062.gif",
+    "rights": "Copyright - City of St. John's (City of St. John's Archives)"
+  },
+  {
+    "id": "photo-city-03-08-084",
+    "title": "Crowd outside City Hall, New Gower Street, Christmas 1990",
+    "year": 1990,
+    "holder": "City of St. John’s Archives",
+    "url": "https://archives.stjohns.ca/dbtw-wpd/Photos/03-08-084.gif",
+    "rights": "Copyright - City of St. John's (City of St. John's Archives)"
+  },
+  {
+    "id": "photo-city-03-08-089",
+    "title": "Children outside City Hall, New Gower Street, Christmas 1990",
+    "year": 1990,
+    "holder": "City of St. John’s Archives",
+    "url": "https://archives.stjohns.ca/dbtw-wpd/Photos/03-08-089.gif",
+    "rights": "Copyright - City of St. John's (City of St. John's Archives)"
+  },
+  {
+    "id": "photo-city-03-08-114",
+    "title": "Young people in Bowring Park, summer 1990",
+    "year": 1990,
+    "holder": "City of St. John’s Archives",
+    "url": "https://archives.stjohns.ca/dbtw-wpd/Photos/03-08-114.gif",
+    "rights": "Copyright - City of St. John's (City of St. John's Archives)"
+  },
+  {
+    "id": "photo-city-04-21-020",
+    "title": "Men outside a shop on Water Street, 1880s",
+    "year": 1885,
+    "holder": "City of St. John’s Archives",
+    "url": "https://archives.stjohns.ca/dbtw-wpd/Photos/04-21-020.gif",
+    "rights": "Public Domain (City of St. John's Archives)"
+  },
+  {
+    "id": "photo-city-04-21-022",
+    "title": "Truckmen at Market Square, 1880s",
+    "year": 1885,
+    "holder": "City of St. John’s Archives",
+    "url": "https://archives.stjohns.ca/dbtw-wpd/Photos/04-21-022.gif",
+    "rights": "Public Domain (City of St. John's Archives)"
+  },
+  {
+    "id": "photo-city-11-01-064",
+    "title": "Children behind the houses off George Street, 1930s",
+    "year": 1935,
+    "holder": "City of St. John’s Archives",
+    "url": "https://archives.stjohns.ca/dbtw-wpd/Photos/11-01-064.gif",
+    "rights": "Copyright - City of St. John's (City of St. John's Archives)"
+  },
+  {
+    "id": "photo-commons-iwm-a13395",
+    "title": "Canadian sailors in St. John’s, September to October 1942",
+    "year": 1942,
+    "holder": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Battling_Bulldog_Emblem_on_Canadian_Corvette._St_Johns_Newfoundland,_22_September_To_20_October_1942._A13395.jpg",
+    "rights": "Public domain on Commons (Imperial War Museums)"
+  },
+  {
+    "id": "photo-commons-nl-1980-83-19832668023",
+    "title": "Constable, 1980 to 1983",
+    "year": 1981,
+    "holder": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Newfoundland_1980-1983_(19832668023).jpg",
+    "rights": "CC0 on Commons"
+  },
+  {
+    "id": "photo-commons-nl-1980-83-20265494320",
+    "title": "Two boys in melting snow, 1980 to 1983",
+    "year": 1981,
+    "holder": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Newfoundland_1980-1983_(20265494320).jpg",
+    "rights": "CC0 on Commons"
+  },
+  {
+    "id": "photo-commons-nl-1980-83-20265517320",
+    "title": "Man and child, 1980 to 1983",
+    "year": 1981,
+    "holder": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Newfoundland_1980-1983_(20265517320).jpg",
+    "rights": "CC0 on Commons"
+  },
+  {
+    "id": "photo-commons-nl-1980-83-20444888092",
+    "title": "Women in the street, 1980 to 1983",
+    "year": 1981,
+    "holder": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Newfoundland_1980-1983_(20444888092).jpg",
+    "rights": "CC0 on Commons"
+  },
+  {
+    "id": "photo-hnl-police-1890",
+    "title": "Mounted force of the Newfoundland Constabulary, about 1890",
+    "year": 1890,
+    "holder": "The Rooms, shown by Heritage NL",
+    "url": "https://heritagenl.ca/discover/provincial-historic-commemorations-program-designations/founding-of-the-royal-newfoundland-constabulary/",
+    "rights": "The Rooms archives, shown on the Heritage NL page: reference only, no licence stated; the copy is about 220 pixels wide (item number B 23-86 in the file name)"
+  },
+  {
+    "id": "photo-hnl-police-1910",
+    "title": "Men of the East End Precinct, Newfoundland Constabulary, about 1910",
+    "year": 1910,
+    "holder": "The Rooms, shown by Heritage NL",
+    "url": "https://heritagenl.ca/discover/provincial-historic-commemorations-program-designations/founding-of-the-royal-newfoundland-constabulary/",
+    "rights": "The Rooms archives, shown on the Heritage NL page: reference only, no licence stated; the copy is about 220 pixels wide (item number B 15-174 in the file name)"
+  },
+  {
+    "id": "photo-ich-avalon-6376",
+    "title": "Woman with a pram on a gravel road, colour slide, 1954",
+    "year": 1954,
+    "holder": "Memorial University Digital Archives Initiative",
+    "url": "https://collections.mun.ca/digital/collection/ich_avalon/id/6376",
+    "rights": "CC BY-NC 2.0 CA (Memorial University Digital Archives Initiative)"
+  },
+  {
+    "id": "photo-ich-avalon-6386",
+    "title": "St. John’s War Memorial, colour slide, 1954",
+    "year": 1954,
+    "holder": "Memorial University Digital Archives Initiative",
+    "url": "https://collections.mun.ca/digital/collection/ich_avalon/id/6386",
+    "rights": "CC BY-NC 2.0 CA (Memorial University Digital Archives Initiative)"
+  },
+  {
+    "id": "photo-ich-avalon-6444",
+    "title": "Duckworth Street, colour slide, about 1960",
+    "year": 1960,
+    "holder": "Memorial University Digital Archives Initiative",
+    "url": "https://collections.mun.ca/digital/collection/ich_avalon/id/6444",
+    "rights": "CC BY-NC 2.0 CA (Memorial University Digital Archives Initiative)"
+  },
+  {
+    "id": "photo-ich-avalon-6468",
+    "title": "Corner of Water and Queen Streets, colour slide, about 1960",
+    "year": 1960,
+    "holder": "Memorial University Digital Archives Initiative",
+    "url": "https://collections.mun.ca/digital/collection/ich_avalon/id/6468",
+    "rights": "CC BY-NC 2.0 CA (Memorial University Digital Archives Initiative)"
+  },
+  {
+    "id": "photo-ich-avalon-6510",
+    "title": "People at the St. John’s Regatta, colour slide, about 1960",
+    "year": 1960,
+    "holder": "Memorial University Digital Archives Initiative",
+    "url": "https://collections.mun.ca/digital/collection/ich_avalon/id/6510",
+    "rights": "CC BY-NC 2.0 CA (Memorial University Digital Archives Initiative)"
+  },
+  {
+    "id": "photo-lebanesenl-114",
+    "title": "Houses being torn down on New Gower Street, May 1964",
+    "year": 1964,
+    "holder": "Memorial University Digital Archives Initiative",
+    "url": "https://collections.mun.ca/digital/collection/lebanesenl/id/114",
+    "rights": "CC BY-NC 4.0 (Memorial University Digital Archives Initiative)"
+  },
+  {
+    "id": "photo-lebanesenl-199",
+    "title": "School class of 1933",
+    "year": 1933,
+    "holder": "Memorial University Digital Archives Initiative",
+    "url": "https://collections.mun.ca/digital/collection/lebanesenl/id/199",
+    "rights": "CC BY-NC 4.0 (Memorial University Digital Archives Initiative)"
+  },
+  {
+    "id": "photo-lebanesenl-20",
+    "title": "Couple on the roof of a building, about 1931 to 1934",
+    "year": 1932,
+    "holder": "Memorial University Digital Archives Initiative",
+    "url": "https://collections.mun.ca/digital/collection/lebanesenl/id/20",
+    "rights": "CC BY-NC 4.0 (Memorial University Digital Archives Initiative)"
+  },
+  {
+    "id": "photo-lebanesenl-36",
+    "title": "Woman in front of a shop on Water Street, about 1940",
+    "year": 1940,
+    "holder": "Memorial University Digital Archives Initiative",
+    "url": "https://collections.mun.ca/digital/collection/lebanesenl/id/36",
+    "rights": "CC BY-NC 4.0 (Memorial University Digital Archives Initiative)"
+  },
+  {
+    "id": "photo-lebanesenl-5",
+    "title": "Outside a grocery on Gower Street, about 1915",
+    "year": 1915,
+    "holder": "Memorial University Digital Archives Initiative",
+    "url": "https://collections.mun.ca/digital/collection/lebanesenl/id/5",
+    "rights": "CC BY-NC 4.0 (Memorial University Digital Archives Initiative)"
+  },
+  {
+    "id": "photo-lebanesenl-86",
+    "title": "Outside a shop on New Gower Street, 1970s",
+    "year": 1975,
+    "holder": "Memorial University Digital Archives Initiative",
+    "url": "https://collections.mun.ca/digital/collection/lebanesenl/id/86",
+    "rights": "CC BY-NC 4.0 (Memorial University Digital Archives Initiative)"
+  },
+  {
+    "id": "photo-lebanesenl-88",
+    "title": "Shopkeepers on New Gower Street, 1940s",
+    "year": 1945,
+    "holder": "Memorial University Digital Archives Initiative",
+    "url": "https://collections.mun.ca/digital/collection/lebanesenl/id/88",
+    "rights": "CC BY-NC 4.0 (Memorial University Digital Archives Initiative)"
+  },
+  {
+    "id": "photo-m-job-2225",
+    "title": "Office and shop men of the Royal Stores, 1903",
+    "year": 1903,
+    "holder": "Memorial University Digital Archives Initiative",
+    "url": "https://collections.mun.ca/digital/collection/m_job/id/2225",
+    "rights": "All rights reserved. Reproduction in whole or in part of this site or its contents is prohibited without the expressed written permission of the Maritime History Archive. (Memorial University Digital Archives Initiative)"
+  },
+  {
+    "id": "photo-m-job-2255",
+    "title": "Cooper with a herring barrel, March 1903",
+    "year": 1903,
+    "holder": "Memorial University Digital Archives Initiative",
+    "url": "https://collections.mun.ca/digital/collection/m_job/id/2255",
+    "rights": "All rights reserved. Reproduction in whole or in part of this site or its contents is prohibited without the expressed written permission of the Maritime History Archive. (Memorial University Digital Archives Initiative)"
+  },
+  {
+    "id": "photo-m-job-2349",
+    "title": "Crowd of striking sealers, 1902",
+    "year": 1902,
+    "holder": "Memorial University Digital Archives Initiative",
+    "url": "https://collections.mun.ca/digital/collection/m_job/id/2349",
+    "rights": "All rights reserved. Reproduction in whole or in part of this site or its contents is prohibited without the expressed written permission of the Maritime History Archive. (Memorial University Digital Archives Initiative)"
+  },
+  {
+    "id": "photo-m-job-2531",
+    "title": "Sealers getting ready for a voyage, about 1905",
+    "year": 1905,
+    "holder": "Memorial University Digital Archives Initiative",
+    "url": "https://collections.mun.ca/digital/collection/m_job/id/2531",
+    "rights": "All rights reserved. Reproduction in whole or in part of this site or its contents is prohibited without the expressed written permission of the Maritime History Archive. (Memorial University Digital Archives Initiative)"
+  },
+  {
+    "id": "photo-m-job-2562",
+    "title": "Laying cobblestones on Water Street, about 1898",
+    "year": 1898,
+    "holder": "Memorial University Digital Archives Initiative",
+    "url": "https://collections.mun.ca/digital/collection/m_job/id/2562",
+    "rights": "All rights reserved. Reproduction in whole or in part of this site or its contents is prohibited without the expressed written permission of the Maritime History Archive. (Memorial University Digital Archives Initiative)"
+  },
+  {
+    "id": "photo-mosesharvey-91",
+    "title": "Fishermen on the deck of their ship, 1890s",
+    "year": 1895,
+    "holder": "Memorial University Digital Archives Initiative",
+    "url": "https://collections.mun.ca/digital/collection/mosesharvey/id/91",
+    "rights": "Creative Commons (Memorial University Digital Archives Initiative)"
+  },
+  {
+    "id": "photo-mun-2703",
+    "title": "Labour Day parade on Duckworth Street, about 1900 to 1908",
+    "year": 1905,
+    "holder": "Geography Collection, Archives and Special Collections, Memorial University",
+    "url": "https://collections.mun.ca/digital/collection/arch_geog/id/2703",
+    "rights": "not stated in the record (Memorial University Digital Archives Initiative)"
+  },
+  {
+    "id": "photo-mun-2710",
+    "title": "Union of Municipal Workers on parade, Duckworth Street, mid 1930s",
+    "year": 1935,
+    "holder": "Geography Collection, Archives and Special Collections, Memorial University",
+    "url": "https://collections.mun.ca/digital/collection/arch_geog/id/2710",
+    "rights": "not stated in the record (Memorial University Digital Archives Initiative)"
+  },
+  {
+    "id": "photo-mun-2754",
+    "title": "Grocery at Rawlins Cross, about 1948 to 1950",
+    "year": 1949,
+    "holder": "Geography Collection, Archives and Special Collections, Memorial University",
+    "url": "https://collections.mun.ca/digital/collection/arch_geog/id/2754",
+    "rights": "not stated in the record (Memorial University Digital Archives Initiative)"
+  },
+  {
+    "id": "photo-mun-2756",
+    "title": "Inside a grocery at Rawlins Cross, about 1905 to 1912",
+    "year": 1908,
+    "holder": "Geography Collection, Archives and Special Collections, Memorial University",
+    "url": "https://collections.mun.ca/digital/collection/arch_geog/id/2756",
+    "rights": "not stated in the record (Memorial University Digital Archives Initiative)"
+  },
+  {
+    "id": "photo-mun-2767",
+    "title": "193 to 197 Water Street, about 1915 to 1925",
+    "year": 1920,
+    "holder": "Geography Collection, Archives and Special Collections, Memorial University",
+    "url": "https://collections.mun.ca/digital/collection/arch_geog/id/2767",
+    "rights": "not stated in the record (Memorial University Digital Archives Initiative)"
+  },
+  {
+    "id": "photo-mun-2774",
+    "title": "Inside Bowring’s store, about 1924 to 1928",
+    "year": 1926,
+    "holder": "Geography Collection, Archives and Special Collections, Memorial University",
+    "url": "https://collections.mun.ca/digital/collection/arch_geog/id/2774",
+    "rights": "not stated in the record (Memorial University Digital Archives Initiative)"
+  },
+  {
+    "id": "photo-mun-2825",
+    "title": "Laying of the corner stone of the Church of England Girls’ Orphanage, 22 June 1926",
+    "year": 1926,
+    "holder": "Geography Collection, Archives and Special Collections, Memorial University",
+    "url": "https://collections.mun.ca/digital/collection/arch_geog/id/2825",
+    "rights": "not stated in the record (Memorial University Digital Archives Initiative)"
+  },
+  {
+    "id": "photo-mun-2940",
+    "title": "Weighing fish in a harbour warehouse, about 1885 to 1895",
+    "year": 1890,
+    "holder": "Geography Collection, Archives and Special Collections, Memorial University",
+    "url": "https://collections.mun.ca/digital/collection/arch_geog/id/2940",
+    "rights": "not stated in the record (Memorial University Digital Archives Initiative)"
+  },
+  {
+    "id": "photo-mun-2949",
+    "title": "Men unloading cargo on the Southside, about 1935 to 1955",
+    "year": 1945,
+    "holder": "Geography Collection, Archives and Special Collections, Memorial University",
+    "url": "https://collections.mun.ca/digital/collection/arch_geog/id/2949",
+    "rights": "not stated in the record (Memorial University Digital Archives Initiative)"
+  },
+  {
+    "id": "photo-mun-3123",
+    "title": "Women and men drying fish at the Battery, before 1898",
+    "year": 1895,
+    "holder": "Geography Collection, Archives and Special Collections, Memorial University",
+    "url": "https://collections.mun.ca/digital/collection/arch_geog/id/3123",
+    "rights": "not stated in the record (Memorial University Digital Archives Initiative)"
+  },
+  {
+    "id": "photo-mun-3141",
+    "title": "Salvation Army officers in uniform, about 1910 to 1916",
+    "year": 1913,
+    "holder": "Geography Collection, Archives and Special Collections, Memorial University",
+    "url": "https://collections.mun.ca/digital/collection/arch_geog/id/3141",
+    "rights": "not stated in the record (Memorial University Digital Archives Initiative)"
+  },
+  {
+    "id": "photo-mun-3151",
+    "title": "Band of H.M.S. Tenedos on deck, December 1884",
+    "year": 1884,
+    "holder": "Geography Collection, Archives and Special Collections, Memorial University",
+    "url": "https://collections.mun.ca/digital/collection/arch_geog/id/3151",
+    "rights": "not stated in the record (Memorial University Digital Archives Initiative)"
+  },
+  {
+    "id": "photo-mun-3160",
+    "title": "First Teachers’ Convention, Colonial Building, 1898",
+    "year": 1898,
+    "holder": "Geography Collection, Archives and Special Collections, Memorial University",
+    "url": "https://collections.mun.ca/digital/collection/arch_geog/id/3160",
+    "rights": "not stated in the record (Memorial University Digital Archives Initiative)"
+  },
+  {
+    "id": "photo-mun-3174",
+    "title": "Visit of the Duke and Duchess of York, 24 October 1901",
+    "year": 1901,
+    "holder": "Geography Collection, Archives and Special Collections, Memorial University",
+    "url": "https://collections.mun.ca/digital/collection/arch_geog/id/3174",
+    "rights": "not stated in the record (Memorial University Digital Archives Initiative)"
+  },
+  {
+    "id": "photo-mun-3656",
+    "title": "Family in front of a store, about 1878 to 1885",
+    "year": 1882,
+    "holder": "Geography Collection, Archives and Special Collections, Memorial University",
+    "url": "https://collections.mun.ca/digital/collection/arch_geog/id/3656",
+    "rights": "not stated in the record (Memorial University Digital Archives Initiative)"
+  },
+  {
+    "id": "photo-mun-3687",
+    "title": "Children in front of a school, about 1885 to 1892",
+    "year": 1889,
+    "holder": "Geography Collection, Archives and Special Collections, Memorial University",
+    "url": "https://collections.mun.ca/digital/collection/arch_geog/id/3687",
+    "rights": "not stated in the record (Memorial University Digital Archives Initiative)"
+  },
+  {
+    "id": "photo-mun-3876",
+    "title": "Duckworth Street at Cochrane Street in snow, December 1904",
+    "year": 1904,
+    "holder": "Geography Collection, Archives and Special Collections, Memorial University",
+    "url": "https://collections.mun.ca/digital/collection/arch_geog/id/3876",
+    "rights": "not stated in the record (Memorial University Digital Archives Initiative)"
+  },
+  {
+    "id": "photo-mun-4024",
+    "title": "Newsboys of the Evening Telegram, 3 April 1929",
+    "year": 1929,
+    "holder": "Geography Collection, Archives and Special Collections, Memorial University",
+    "url": "https://collections.mun.ca/digital/collection/arch_geog/id/4024",
+    "rights": "not stated in the record (Memorial University Digital Archives Initiative)"
+  },
+  {
+    "id": "photo-mun-4036",
+    "title": "Jubilee crowd in Bannerman Park, May 1935",
+    "year": 1935,
+    "holder": "Geography Collection, Archives and Special Collections, Memorial University",
+    "url": "https://collections.mun.ca/digital/collection/arch_geog/id/4036",
+    "rights": "not stated in the record (Memorial University Digital Archives Initiative)"
+  },
+  {
+    "id": "photo-mun-4040",
+    "title": "Peace parade on Job Street, 5 August 1919",
+    "year": 1919,
+    "holder": "Geography Collection, Archives and Special Collections, Memorial University",
+    "url": "https://collections.mun.ca/digital/collection/arch_geog/id/4040",
+    "rights": "not stated in the record (Memorial University Digital Archives Initiative)"
+  },
+  {
+    "id": "photo-mun-4044",
+    "title": "Schoolgirls on parade before the Royal Stores, 1 July 1924",
+    "year": 1924,
+    "holder": "Geography Collection, Archives and Special Collections, Memorial University",
+    "url": "https://collections.mun.ca/digital/collection/arch_geog/id/4044",
+    "rights": "not stated in the record (Memorial University Digital Archives Initiative)"
+  },
+  {
+    "id": "photo-mun-4047",
+    "title": "Parade in the rain before the Royal Stores, 1 July 1924",
+    "year": 1924,
+    "holder": "Geography Collection, Archives and Special Collections, Memorial University",
+    "url": "https://collections.mun.ca/digital/collection/arch_geog/id/4047",
+    "rights": "not stated in the record (Memorial University Digital Archives Initiative)"
+  },
+  {
+    "id": "photo-new-gower-looking-east-c1925",
+    "title": "New Gower Street in snow, looking east, about 1925",
+    "year": 1925,
+    "holder": "Geography Collection, Archives and Special Collections, Memorial University",
+    "url": "https://collections.mun.ca/digital/collection/arch_geog/id/2715",
+    "rights": "not stated in the record (Memorial University Digital Archives Initiative)"
+  },
+  {
+    "id": "photo-noah-grocery-1910s",
+    "title": "Family in the doorway of a grocery on New Gower Street, 1910s",
+    "year": 1915,
+    "holder": "Memorial University Digital Archives Initiative",
+    "url": "https://collections.mun.ca/digital/collection/lebanesenl/id/19",
+    "rights": "CC BY-NC 4.0 (Memorial University Digital Archives Initiative)"
+  },
+  {
+    "id": "photo-nq-portuguese-harbour-side",
+    "title": "Portuguese crew on the harbour side, early 1980s",
+    "year": 1982,
+    "holder": "Newfoundland Quarterly",
+    "url": "https://nqonline.ca/article/friends-from-away-the-portugese-crews-of-the-1980s-in-pictures/",
+    "rights": "Copyright Newfoundland Quarterly / the photographer: reference only"
+  },
+  {
+    "id": "salvation-army-uniform",
+    "title": "Salvation Army International Heritage Centre, on the uniform",
+    "holder": "salvationarmy.org.uk",
+    "url": "https://salvationarmy.org.uk/about-us/international-heritage-centre/virtual-heritage-centre/who-are-the-salvation-army",
+    "rights": "No rights stated"
+  },
+  {
+    "id": "taylor-1859",
+    "title": "Bayard Taylor, At Home and Abroad",
+    "year": 1859,
+    "holder": "Internet Archive",
+    "url": "https://archive.org/details/athomeabroadsket1859tayl",
+    "rights": "No rights stated"
+  },
+  {
+    "id": "wilson-1866",
+    "title": "W. Wilson, Newfoundland and its Missionaries",
+    "year": 1866,
+    "holder": "Internet Archive",
+    "url": "https://archive.org/details/newfoundlandand01wilsgoog",
+    "rights": "No rights stated"
+  }
+]

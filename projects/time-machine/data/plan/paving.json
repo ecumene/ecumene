@@ -1,0 +1,584 @@
+{
+ "new-gower": {
+  "surface": [
+   [
+    1850,
+    "mud"
+   ],
+   [
+    1931,
+    "asphalt"
+   ]
+  ],
+  "footway": [
+   [
+    1850,
+    "earth",
+    2.2
+   ],
+   [
+    1929,
+    "concrete",
+    1.8
+   ]
+  ],
+  "src": [
+   {
+    "id": "news-evening-telegram-19280630",
+    "page": 4
+   },
+   {
+    "id": "news-evening-telegram-19311031",
+    "page": 9
+   },
+   {
+    "id": "news-evening-telegram-19211119",
+    "page": 8
+   }
+  ]
+ },
+ "duckworth": {
+  "surface": [
+   [
+    1850,
+    "mud"
+   ],
+   [
+    1890,
+    "macadam"
+   ],
+   [
+    1931,
+    "asphalt"
+   ]
+  ],
+  "footway": [
+   [
+    1850,
+    "earth",
+    2.2
+   ],
+   [
+    1926,
+    "concrete",
+    1.9
+   ]
+  ],
+  "src": [
+   {
+    "id": "news-evening-telegram-19311003",
+    "page": 4
+   }
+  ]
+ },
+ "gower": {
+  "surface": [
+   [
+    1850,
+    "mud"
+   ],
+   [
+    1900,
+    "macadam"
+   ],
+   [
+    1945,
+    "asphalt"
+   ]
+  ],
+  "footway": [
+   [
+    1850,
+    "earth",
+    2.0
+   ],
+   [
+    1928,
+    "concrete",
+    1.8
+   ]
+  ]
+ },
+ "water": {
+  "surface": [
+   [
+    1850,
+    "mud"
+   ],
+   [
+    1889,
+    "macadam"
+   ],
+   [
+    1900,
+    "sett"
+   ],
+   [
+    1949,
+    "asphalt"
+   ]
+  ],
+  "footway": [
+   [
+    1850,
+    "earth",
+    2.4
+   ],
+   [
+    1875,
+    "flag",
+    2.4
+   ],
+   [
+    1907,
+    "concrete",
+    2.4
+   ]
+  ],
+  "src": [
+   {
+    "id": "dir-1936",
+    "page": 34
+   },
+   {
+    "id": "news-evening-telegram-19000501",
+    "page": 4
+   }
+  ]
+ },
+ "adelaide": {
+  "surface": [
+   [
+    1850,
+    "mud"
+   ],
+   [
+    1890,
+    "macadam"
+   ],
+   [
+    1947,
+    "asphalt"
+   ]
+  ],
+  "footway": [
+   [
+    1850,
+    "earth",
+    2.0
+   ],
+   [
+    1928,
+    "concrete",
+    1.8
+   ]
+  ],
+  "src": [
+   {
+    "id": "news-evening-telegram-19260703",
+    "page": 3
+   }
+  ]
+ },
+ "adelaide-upper": {
+  "surface": [
+   [
+    1850,
+    "mud"
+   ],
+   [
+    1936,
+    "macadam"
+   ]
+  ],
+  "footway": [
+   [
+    1850,
+    "earth",
+    1.8
+   ]
+  ]
+ },
+ "barters-hill": {
+  "surface": [
+   [
+    1850,
+    "mud"
+   ]
+  ],
+  "footway": [
+   [
+    1850,
+    "earth",
+    1.6
+   ]
+  ]
+ },
+ "queen": {
+  "surface": [
+   [
+    1850,
+    "mud"
+   ],
+   [
+    1900,
+    "macadam"
+   ],
+   [
+    1945,
+    "asphalt"
+   ]
+  ],
+  "footway": [
+   [
+    1850,
+    "earth",
+    1.8
+   ],
+   [
+    1930,
+    "concrete",
+    1.7
+   ]
+  ]
+ },
+ "holdsworth": {
+  "surface": [
+   [
+    1850,
+    "mud"
+   ],
+   [
+    1920,
+    "macadam"
+   ],
+   [
+    1950,
+    "asphalt"
+   ]
+  ],
+  "footway": [
+   [
+    1850,
+    "earth",
+    1.6
+   ],
+   [
+    1935,
+    "concrete",
+    1.6
+   ]
+  ]
+ },
+ "george": {
+  "surface": [
+   [
+    1850,
+    "mud"
+   ],
+   [
+    1945,
+    "asphalt"
+   ]
+  ],
+  "footway": [
+   [
+    1850,
+    "earth",
+    1.8
+   ],
+   [
+    1960,
+    "concrete",
+    1.7
+   ]
+  ]
+ },
+ "becks-cove": {
+  "surface": [
+   [
+    1850,
+    "mud"
+   ],
+   [
+    1945,
+    "asphalt"
+   ]
+  ],
+  "footway": [
+   [
+    1850,
+    "earth",
+    1.6
+   ]
+  ]
+ },
+ "becks-cove-hill": {
+  "surface": [
+   [
+    1850,
+    "mud"
+   ],
+   [
+    1920,
+    "macadam"
+   ],
+   [
+    1950,
+    "asphalt"
+   ]
+  ],
+  "footway": [
+   [
+    1850,
+    "earth",
+    1.6
+   ]
+  ]
+ },
+ "lime": {
+  "surface": [
+   [
+    1850,
+    "mud"
+   ],
+   [
+    1958,
+    "asphalt"
+   ]
+  ],
+  "footway": [
+   [
+    1850,
+    "earth",
+    1.5
+   ]
+  ]
+ },
+ "carters-hill": {
+  "surface": [
+   [
+    1850,
+    "mud"
+   ],
+   [
+    1930,
+    "macadam"
+   ],
+   [
+    1959,
+    "asphalt"
+   ]
+  ],
+  "footway": [
+   [
+    1850,
+    "earth",
+    1.8
+   ],
+   [
+    1890,
+    "plank",
+    1.6
+   ],
+   [
+    1930,
+    "earth",
+    1.7
+   ],
+   [
+    1959,
+    "concrete",
+    1.7
+   ]
+  ]
+ },
+ "cuddihys": {
+  "surface": [
+   [
+    1850,
+    "mud"
+   ]
+  ],
+  "footway": [
+   [
+    1850,
+    "none",
+    0
+   ]
+  ]
+ },
+ "finns": {
+  "surface": [
+   [
+    1850,
+    "mud"
+   ]
+  ],
+  "footway": [
+   [
+    1850,
+    "none",
+    0
+   ]
+  ]
+ },
+ "notre-dame": {
+  "surface": [
+   [
+    1850,
+    "mud"
+   ]
+  ],
+  "footway": [
+   [
+    1850,
+    "none",
+    0
+   ]
+  ]
+ },
+ "simms": {
+  "surface": [
+   [
+    1850,
+    "mud"
+   ]
+  ],
+  "footway": [
+   [
+    1850,
+    "none",
+    0
+   ]
+  ]
+ },
+ "lion-square": {
+  "surface": [
+   [
+    1850,
+    "mud"
+   ]
+  ],
+  "footway": [
+   [
+    1850,
+    "none",
+    0
+   ]
+  ]
+ },
+ "barters-passage": {
+  "surface": [
+   [
+    1850,
+    "mud"
+   ]
+  ],
+  "footway": [
+   [
+    1850,
+    "none",
+    0
+   ]
+  ]
+ },
+ "dammerills": {
+  "surface": [
+   [
+    1850,
+    "mud"
+   ]
+  ],
+  "footway": [
+   [
+    1850,
+    "none",
+    0
+   ]
+  ]
+ },
+ "moore": {
+  "surface": [
+   [
+    1850,
+    "mud"
+   ]
+  ],
+  "footway": [
+   [
+    1850,
+    "none",
+    0
+   ]
+  ]
+ },
+ "james": {
+  "surface": [
+   [
+    1850,
+    "mud"
+   ]
+  ],
+  "footway": [
+   [
+    1850,
+    "none",
+    0
+   ]
+  ]
+ },
+ "codners-lane": {
+  "surface": [
+   [
+    1850,
+    "mud"
+   ]
+  ],
+  "footway": [
+   [
+    1850,
+    "none",
+    0
+   ]
+  ]
+ },
+ "codners-cove": {
+  "surface": [
+   [
+    1850,
+    "mud"
+   ],
+   [
+    1950,
+    "asphalt"
+   ]
+  ],
+  "footway": [
+   [
+    1850,
+    "none",
+    0
+   ]
+  ]
+ },
+ "stewarts-cove": {
+  "surface": [
+   [
+    1850,
+    "mud"
+   ],
+   [
+    1950,
+    "asphalt"
+   ]
+  ],
+  "footway": [
+   [
+    1850,
+    "none",
+    0
+   ]
+  ]
+ }
+}

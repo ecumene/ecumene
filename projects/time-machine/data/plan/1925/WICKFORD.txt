@@ -1,0 +1,21 @@
+# Sheet 7, 1925, block WICKFORD (south side of Wickford St: houses 31 to 51 and the open land behind them). Format: see scripts/plan_tool.py
+# This is the north end of block 44. No line is printed between the two, so the south side of the outline follows the north side of the outline in 44.txt.
+block | WICKFORD | 1360.5,116 1401.6,115.6 1470.8,114.2 1471.3,129.6 1516.3,129.2 1558.1,127.6 1624.4,126.8 1685.6,127.6 1786.5,128.7 1827.4,129 1904.6,129.2 1948.3,128.3 1949.6,142.4 2002,141 2118.7,136.5 2095,275 2007,267 2077.7,341 2055.4,352 1970,362 1882,350.5 1638,320.5 1480,292
+WICKFORD-wickford-51 | main | 51 | 1.5 | wood | x | Wickford | D | D |  | 1423.7,114.6 1470.8,114.2 1472.4,160.5 1426.5,161.7
+WICKFORD-wickford-51 | ext |  | 1 | wood | x | Wickford | D |  | one-storey west part on the street line, now with an opening to the house | 1401.6,115.6 1423.7,114.6 1426.5,161.7 1403.7,162.4
+WICKFORD-wickford-49 | main | 49 | 2 | wood | P | Wickford | D | D | drawn about 1.7 m deeper at the back than in 1914 | 1471.3,129.6 1516.3,129.2 1519,179.6 1472.6,181.9
+WICKFORD-wickford-49 | ext |  | 1 | wood | ? | Wickford | D |  | small back porch, new since 1914 | 1506.5,180.1 1519,179.6 1519.6,191.9 1508.3,191.9
+WICKFORD-wickford-47 | main | 47 | 1.5 | wood | x | Wickford | S | S | plain house in 1914 | 1516.3,129.2 1558.1,127.6 1560.1,178.6 1519,179.6
+WICKFORD-wickford-45 | main | 45 | 2;3 | wood | P | Wickford | D | D | 2 storeys on the street, 3 at the back (the ground falls away) | 1579.1,127.6 1624.4,126.8 1628.1,193.6 1582.1,195.1
+WICKFORD-wickford-41 | main | 41 | 1.5 | wood | x | Wickford | S | S | the letter and the 1 1/2 are badly printed; both agree with the 1914 sheet | 1639.4,127.3 1685.6,127.6 1687.1,167.4 1641.1,167.6
+WICKFORD-wickford-41 | ext |  | 2 | wood | P | Wickford | S |  | back part, new since 1914, opening to the house | 1660.6,167.6 1687.1,167.4 1690.1,207.1 1662.1,207.6
+WICKFORD-wickford-37-39 | main | 39;37 | 2;3 | wood | P | Wickford | D | D; D | dashed partition: 2 units, 39 west, 37 east; 2 storeys on the street, 3 at the back (the ground falls away) | 1694.2,127.4 1786.5,128.7 1789.6,190.5 1697.4,189.2
+WICKFORD-wickford-35 | main | 35 | 2.5 | wood | x | Wickford | D | D | a map-maker's number at right angles beside the 35, not readable | 1786.5,128.7 1827.4,129 1830.5,190.5 1789.6,190.5
+WICKFORD-wickford-31-33 | main | 31 | 2 | wood | P | Wickford | D | D | the east half of the 1914 pair; 33, the west half, is gone and its number is struck out on the open lot (1877,121); a map-maker's number at right angles beside the 31, not readable | 1904.6,129.2 1948.3,128.3 1950.4,169.9 1906,171.9
+WICKFORD-wickford-31-33 | ext |  | 1 | wood | P | Wickford | D |  | open to the house in the middle | 1906,171.9 1940.1,171.5 1941,189.2 1906.5,189.8
+fence | dashed line at the east end of the land, from Wickford St to Moore St | 2118.7,136.5 2095,275
+alarm | 227 (Lime St and Wickford Court), figures blurred, number as on the 1914 sheet and in the 1924 directory | 1329,101
+hydrant | two plain connections drawn, corner of Lime St and Wickford St | 1265,120
+hydrant | two plain connections drawn, in Wickford St opposite 31, not on the 1914 sheet | 1948,62
+# North side of Wickford St (that land is on sheet 19): 1329,5 1343,64 1376,64 1376,54 1515,52 1513,15, then Goodview St, then 1630,13 1631,27 1748,33 1748,48 1918,55
+# Water mains: 6 inch in Wickford St, line from 1328,83 to 1440,84; 12 inch in Lime St

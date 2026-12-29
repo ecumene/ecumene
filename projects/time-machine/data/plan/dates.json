@@ -1,0 +1,569 @@
+[
+ {
+  "places": [
+   "55-duckworth-354"
+  ],
+  "year": 1919,
+  "what": [
+   "built",
+   "changed",
+   "gone"
+  ],
+  "basis": "printed",
+  "src": [
+   {
+    "id": "cinema-69772"
+   }
+  ]
+ },
+ {
+  "places": [
+   "46-postoffice"
+  ],
+  "year": 1886,
+  "what": [
+   "built"
+  ],
+  "basis": "likely",
+  "src": [
+   {
+    "id": "dir-1894-97",
+    "page": 86
+   },
+   {
+    "id": "dir-1885-86",
+    "page": 12
+   },
+   {
+    "id": "almanac-1888",
+    "page": 106
+   }
+  ],
+  "sure": 7
+ },
+ {
+  "places": [
+   "51a-cityhall"
+  ],
+  "year": 1886,
+  "what": [
+   "built"
+  ],
+  "basis": "printed",
+  "src": [
+   {
+    "id": "dir-1890",
+    "page": 438
+   }
+  ]
+ },
+ {
+  "places": [
+   "51a-cityhall",
+   "51a-cityhall-annex"
+  ],
+  "year": 1977,
+  "what": [
+   "gone"
+  ],
+  "basis": "guess"
+ },
+ {
+  "places": [
+   "51a-cityhall-annex"
+  ],
+  "year": 1930,
+  "what": [
+   "built"
+  ],
+  "basis": "guess",
+  "src": [
+   {
+    "id": "photo-mun-2886"
+   }
+  ]
+ },
+ {
+  "places": [
+   "46-queen-14"
+  ],
+  "year": 1861,
+  "what": [
+   "built"
+  ],
+  "basis": "printed",
+  "src": [
+   {
+    "id": "survey-7915"
+   }
+  ]
+ },
+ {
+  "places": [
+   "54-water-295-297",
+   "54-water-299-301",
+   "54-water-291",
+   "54-water-293"
+  ],
+  "year": 1849,
+  "what": [
+   "built"
+  ],
+  "basis": "printed",
+  "src": [
+   {
+    "id": "hp-2154"
+   }
+  ]
+ },
+ {
+  "places": [
+   "52-water-288"
+  ],
+  "year": 1849,
+  "what": [
+   "built"
+  ],
+  "basis": "likely",
+  "src": [
+   {
+    "id": "hp-5341"
+   }
+  ]
+ },
+ {
+  "places": [
+   "54-beckscove-43"
+  ],
+  "year": 1849,
+  "what": [
+   "built"
+  ],
+  "basis": "printed",
+  "src": [
+   {
+    "id": "hp-12929"
+   }
+  ]
+ },
+ {
+  "places": [
+   "54-water-291",
+   "54-water-293"
+  ],
+  "year": 1915,
+  "what": [
+   "gone"
+  ],
+  "basis": "likely",
+  "src": [
+   {
+    "id": "dir-1915",
+    "page": 71
+   }
+  ]
+ },
+ {
+  "places": [
+   "54-water-bank"
+  ],
+  "year": 1915,
+  "what": [
+   "built"
+  ],
+  "basis": "likely",
+  "src": [
+   {
+    "id": "dir-1915",
+    "page": 71
+   }
+  ]
+ },
+ {
+  "places": [
+   "54-water-bank"
+  ],
+  "year": 1963,
+  "what": [
+   "gone"
+  ],
+  "basis": "likely",
+  "src": [
+   {
+    "id": "city-drawings"
+   }
+  ]
+ },
+ {
+  "places": [
+   "54-water-bank-b"
+  ],
+  "year": 1963,
+  "what": [
+   "built"
+  ],
+  "basis": "likely",
+  "src": [
+   {
+    "id": "city-drawings"
+   }
+  ]
+ },
+ {
+  "places": [
+   "8-65-1"
+  ],
+  "year": 1898,
+  "what": [
+   "built"
+  ],
+  "basis": "printed",
+  "src": [
+   {
+    "id": "survey-7415"
+   }
+  ]
+ },
+ {
+  "places": [
+   "8-65-38"
+  ],
+  "year": 1906,
+  "what": [
+   "built"
+  ],
+  "basis": "printed",
+  "src": [
+   {
+    "id": "survey-7415"
+   }
+  ]
+ },
+ {
+  "places": [
+   "8-57-1"
+  ],
+  "year": 1908,
+  "what": [
+   "built"
+  ],
+  "basis": "printed",
+  "src": [
+   {
+    "id": "heritage-nl-holloway"
+   }
+  ]
+ },
+ {
+  "places": [
+   "8-63-52"
+  ],
+  "year": 1911,
+  "what": [
+   "built"
+  ],
+  "basis": "likely",
+  "src": [
+   {
+    "id": "plan-1893"
+   }
+  ]
+ },
+ {
+  "places": [
+   "8-63-28",
+   "8-65-4"
+  ],
+  "year": 1905,
+  "what": [
+   "built"
+  ],
+  "basis": "guess"
+ },
+ {
+  "places": [
+   "56-cartershill-a01",
+   "56-cartershill-a02",
+   "56-gower-a01",
+   "96-lime-a01"
+  ],
+  "year": 1892,
+  "what": [
+   "gone"
+  ],
+  "basis": "guess",
+  "sure": 30
+ },
+ {
+  "places": [
+   "54-yard-28",
+   "54-yard-34"
+  ],
+  "year": 1849,
+  "what": [
+   "built"
+  ],
+  "basis": "likely",
+  "src": [
+   {
+    "id": "hp-2232"
+   }
+  ]
+ },
+ {
+  "places": [
+   "41-bartershill-12-16",
+   "41-bartershill-20",
+   "41-bartershill-22-26",
+   "41-bartershill-34",
+   "41-bartershill-36",
+   "41-bartershill-garage",
+   "41-cuddihy-3",
+   "41-cuddihy-5",
+   "41-cuddihy-7-13",
+   "41-newgower-48",
+   "41-newgower-50-52",
+   "41-newgower-54",
+   "41-newgower-58",
+   "41-newgower-60",
+   "41-newgower-62",
+   "42-adelaide-23",
+   "42-adelaide-23h",
+   "42-adelaide-25",
+   "42-adelaide-27",
+   "42-adelaide-29",
+   "42-adelaide-31",
+   "42-adelaide-33",
+   "42-adelaide-35",
+   "42-adelaide-70",
+   "42-adelaide-ellis",
+   "42-lion-4-6",
+   "42-newgower-30",
+   "42-newgower-34",
+   "42-newgower-38",
+   "42-newgower-40",
+   "42-newgower-42",
+   "43A-adelaide-32",
+   "43A-adelaide-34",
+   "43A-adelaide-36",
+   "43B-adelaide-20",
+   "43B-newgower-24",
+   "43B-newgower-halley",
+   "44-newgower-2-4",
+   "45-cartershill-1-3",
+   "45-cartershill-15",
+   "45-cartershill-19",
+   "47-newgower-31"
+  ],
+  "year": 1963,
+  "what": [
+   "gone"
+  ],
+  "basis": "likely",
+  "src": [
+   {
+    "id": "dir-1960-61"
+   },
+   {
+    "id": "dir-1966"
+   }
+  ]
+ },
+ {
+  "places": [
+   "42-adelaide-19",
+   "43A-adelaide-30",
+   "43B-adelaide-24",
+   "43B-newgower-18",
+   "43B-newgower-20",
+   "43B-newgower-22",
+   "45-cartershill-13",
+   "45-cartershill-5",
+   "45-cartershill-7",
+   "45-cartershill-9-11",
+   "49-newgower-13"
+  ],
+  "year": 1967,
+  "what": [
+   "gone"
+  ],
+  "basis": "likely",
+  "src": [
+   {
+    "id": "dir-1966"
+   },
+   {
+    "id": "dir-1968"
+   }
+  ]
+ },
+ {
+  "places": [
+   "44-lime-2-4",
+   "46-holdsworth-21-23",
+   "46-newgower-47-53",
+   "46-newgower-55",
+   "46-newgower-57-59",
+   "46-newgower-61-63",
+   "47-adelaide-15-whse",
+   "47-newgower-27-29",
+   "48-adelaide-1",
+   "48-adelaide-7-9",
+   "49-newgower-9-13"
+  ],
+  "year": 1968,
+  "what": [
+   "gone"
+  ],
+  "basis": "likely",
+  "src": [
+   {
+    "id": "dir-1968"
+   },
+   {
+    "id": "plan-1968"
+   }
+  ]
+ },
+ {
+  "places": [
+   "41-bartershill-12",
+   "41-bartershill-28-30",
+   "41-bartershill-32",
+   "41-bartershill-4",
+   "41-cuddihy-15",
+   "41-cuddihy-17",
+   "41-cuddihy-21",
+   "41-cuddihy-23-25",
+   "41-cuddihy-27",
+   "41-cuddihy-33-43",
+   "41-finn-14-18",
+   "41-finn-20-24",
+   "42-finn-2-4",
+   "42-finn-4a",
+   "42-finn-6-8",
+   "42-lion-2",
+   "42-newgower-32",
+   "42-newgower-46",
+   "42-newgower-48-50",
+   "42-notredame-14",
+   "42-notredame-16",
+   "42-notredame-18",
+   "42-notredame-6",
+   "42-notredame-8",
+   "42-simms-1",
+   "42-simms-11-13",
+   "42-simms-15-17",
+   "42-simms-3",
+   "42-simms-5",
+   "42-simms-9h",
+   "43A-lime-31",
+   "43A-lime-33-35",
+   "43A-lime-37",
+   "43B-dammerill-1",
+   "43B-dammerill-3",
+   "43B-dammerill-5",
+   "43B-dammerill-7-9",
+   "43B-newgower-14",
+   "43B-newgower-16",
+   "44-gower-274",
+   "44-gower-276",
+   "44-gower-278-282",
+   "44-james-11-13",
+   "44-james-15",
+   "44-james-17-21",
+   "44-james-3-9",
+   "44-lime-10",
+   "44-lime-14-16",
+   "44-lime-18",
+   "44-lime-28",
+   "44-lime-30-32",
+   "44-lime-32half",
+   "44-lime-40",
+   "44-lime-6",
+   "44-lime-8",
+   "44-lime-new16-18",
+   "44-yard-arb119",
+   "45-gower-270-272",
+   "45-james-10-12",
+   "45-james-14-18",
+   "45-james-20-22",
+   "45-james-24-26",
+   "45-james-28-30",
+   "45-james-4",
+   "45-james-6-8",
+   "45-moore-2-18",
+   "45-wickford-5-11",
+   "46-george-16B",
+   "46-george-40",
+   "46-george-41",
+   "46-george-a24",
+   "46-holdsworth-19",
+   "46-holdsworth-a30",
+   "46-postoffice",
+   "46-queen-14",
+   "46-queen-16",
+   "46-queen-2",
+   "46-queen-4-6",
+   "46-queen-a58",
+   "46-water-356",
+   "46-water-358-360",
+   "47-blockpump",
+   "48-holdsworth-10",
+   "49-george-12-16",
+   "49-george-18-20",
+   "49-george-22-store",
+   "49-newgower-15",
+   "49-newgower-17",
+   "49-yard-a40",
+   "53-water-349",
+   "53-water-351-353",
+   "53-water-355",
+   "53-water-357",
+   "53-water-359",
+   "54-water-329-333",
+   "54-water-bank",
+   "WICKFORD-wickford-31-33",
+   "WICKFORD-wickford-35",
+   "WICKFORD-wickford-37-39",
+   "WICKFORD-wickford-41",
+   "WICKFORD-wickford-45",
+   "WICKFORD-wickford-47",
+   "WICKFORD-wickford-49",
+   "WICKFORD-wickford-51"
+  ],
+  "year": 1959,
+  "what": [
+   "gone"
+  ],
+  "basis": "likely",
+  "src": [
+   {
+    "id": "dir-1960-61"
+   }
+  ]
+ },
+ {
+  "blocks": [
+   "41",
+   "42",
+   "43A",
+   "43B",
+   "44",
+   "45",
+   "WICKFORD",
+   "46",
+   "47",
+   "48",
+   "49",
+   "53",
+   "54",
+   "WATERFRONT"
+  ],
+  "year": 1964,
+  "what": [
+   "gone"
+  ],
+  "basis": "guess"
+ }
+]

@@ -1,0 +1,19 @@
+# Sheet 7, 1846, block 41 (Barter's Hill, Cuddihy's Lane, New Gower St), traced from the map of the great fire of 9 June 1846 (printed for the House of Commons in 1851). The points that tie it to the 1914 frame are in data/plan/old-maps/1846.json; places are good to about 2 m. Format: see scripts/plan_tool.py
+# The map shows outlines only: hatched in the pink wash = burned on 9 June 1846, plain outside it = survived. It gives no storeys, walls, roofs, uses, house numbers or owners (so ? and 'other'), and a row of houses is one outline without partitions. It does not say whether sheds and other small buildings were left out.
+# Printed here: Barters Hill, DUCKWORTH STREET (the later New Gower St). The later Cuddihy's Lane is drawn without a name; Finn's Lane is not drawn.
+# The dashed edge of the fire crosses the block: the lower four buildings burned, the upper two survived. The ground north of them is open and empty up to the edge of the sheet; the block line is closed there by a straight line between the last points that are drawn.
+# The curved line east of the upper lane (last 'fence' line) is not explained: a path, a bank or a pond.
+block | 41 | 161.6,353.7 151.2,569.1 140.8,789.5 133.1,1000.9 127.7,1122.8 125.2,1194.1 452.9,1201.5 450.8,1129.0 441.8,1035.4 436.8,996.2 418.8,954.9 375.8,857.2 381.0,761.0 401.0,697.6 398.0,645.0 390.7,644.6 332.2,409.3
+
+41-newgower-a01 | main |  | ? | ? | ? | New Gower | other |  | burned 9 June 1846; one outline from Barter's Hill to the later Cuddihy's Lane, no partitions shown | 127.7,1122.8 450.8,1129.0 452.9,1201.5 125.2,1194.1
+41-cuddihy-a01 | main |  | ? | ? | ? | Cuddihy's Lane | other |  | burned 9 June 1846 | 381.5,1004.3 436.8,996.2 441.8,1035.4 392.0,1046.6
+41-cuddihy-a02 | main |  | ? | ? | ? | Cuddihy's Lane | other |  | burned 9 June 1846 | 359.1,875.5 418.8,954.9 366.0,992.1 305.5,911.8
+41-cuddihy-a03 | main |  | ? | ? | ? | Cuddihy's Lane | other |  | burned 9 June 1846; last burned house on the lane | 316.1,767.9 380.3,768.2 375.8,857.2 310.6,859.2
+41-cuddihy-a04 | main |  | ? | ? | ? | Cuddihy's Lane | other |  | survived; first house above the edge of the fire. Perhaps the east half (reference number 14) of 41-finn-14-18 of 1880, same size and 2 m off, but it stands alone here: not certain | 334.6,643.5 398.0,645.0 401.0,697.6 331.3,698.1
+41-bartershill-a01 | main |  | ? | ? | ? | Barter's Hill | other |  | survived; the only house on this side of Barter's Hill above the fire. In 1880 one house stands alone here too (41-bartershill-arb55), but it is a third smaller and about 2 m further south: not certain | 214.7,425.5 284.7,429.0 283.1,478.1 209.5,474.3
+
+fence | street line of Barter's Hill, east side, going on to the north | 188.2,-293.3 178.1,-29.5 161.6,353.7
+fence | west side of the later Cuddihy's Lane | 332.6,409.2 390.4,646.4
+fence | line from the house north of the fire line to the first burned house | 399.3,702.3 381.0,761.0
+fence | west side of the later Cuddihy's Lane above New Gower Street | 441.8,1035.4 450.8,1129.0
+fence | line without a name, open to the north: a path, a bank or a pond, not said | 371.1,462.9 374.5,503.1 387.1,527.2 427.3,565.8 442.5,611.9 463.8,641.6 472.6,623.4 468.2,573.8 441.4,468.4

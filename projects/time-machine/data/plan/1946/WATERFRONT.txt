@@ -1,0 +1,28 @@
+# Sheet 7, 1946, WATERFRONT: finger piers and harbour edge south of blocks 53 and 54. Format: see scripts/plan_tool.py
+# Printed heights: ground at the heads of Stewart's Cove, pier 35, Codner's Cove and Beck's Cove (10').
+# The 'block' lines are not street lines: they go round pier 35 and round the small building over the water, only there so that the check command looks at the right places.
+# Piers 30, 33 and 35 run on past the bottom edge of the drawing; their lower ends here are where the drawing stops. Numbers 31, 34, 41 and 45 are not used on this sheet as pier numbers.
+# Changed since 1925 (both sheets laid over each other): the quay between piers 30 and 33 was moved out about 10 m into the harbour, so only the outer part of pier 32 is left; pier 33 is about 9 m wide (6 m in 1925) and its note "Wooden Trestle 10' High" is gone; piers 40, 42 and 43 were joined and the water between them filled, one broad wharf numbered 42 (the numbers 40 and 43 are still printed but struck out).
+# On and by that wharf stand the big coal shed 23 and the lumber shed 22, see block 54. The sheds 4A and 4B on the root and the end of pier 32 and the shed 60 that covers all of pier 36 are in block 53.
+# The strip of 1925's pier 43 is still outlined by a dashed line on the east side of the wharf, lettered "Wooden Trestle" and "Deck Head".
+# No number is printed on pier 44 any more; it is called 44 here as in 1925.
+# The crossed lines over the wharf and the water between piers 42 and 44 are the north arrow of the sheet, not a structure.
+block | WATERFRONT | 648,2749 725.2,2804 732.7,2842 797.6,3118 830.8,3251 769.6,3253.6 738.6,3131.6 672.7,2856
+block | WATERFRONT | 1230.1,2643.8 1262,2640.6 1265,2679.6 1231.6,2681.3
+WATERFRONT-pier35-65 | main |  | 1 | ironclad | m | pier 35 | warehouse | Fish & Oil in Drums | arbitrary 65. Long shed on pier 35, all iron, corrugated iron sides (chain line). The Freight Shed of 1925, now for fish and oil in drums | 672.7,2856.3 732.7,2842.3 797.6,3118.2 738.6,3131.6
+WATERFRONT-oh-posts | out |  | 1 | ironclad | ? | harbour edge | shed | OH | small outhouse built over the water against the quay between piers 38 and 39. Wood in 1925; yellow with a grey edge here = iron clad. The words (on Posts) are not printed any more. The roof mark is only a short stroke (read as metal in 1925) | 1236,2643.8 1261.5,2642 1263.5,2675.6 1238.4,2677
+wharf | 30 | 128,3033 122,3094 109,3250 173,3250 196,3022
+wharf | 32 | 331,3031.5 335,3143 336.8,3240.2 401,3240.2 398.5,3144 396.5,3056.5
+wharf | 33 | 457,3056.5 468,3257 545,3253 533.6,3056.5
+wharf | 35 | 648,2749 672.7,2856 738.6,3131.6 769.6,3253.6 830.8,3251 797.6,3118 732.7,2842 725.2,2804
+wharf | 36 | 789.5,2760 805.6,2821.6 901.6,2798 892,2755
+wharf | 37 | 970,2767 1026.4,3064 1069.4,3058 1017,2761.5
+wharf | 38 | 1147,2735.6 1204,3122 1254,3117 1201,2720
+wharf | 39 | 1305.6,2637 1323,3052 1360,3048.7 1349.5,2723.8 1409,2720.7 1406,2657
+wharf | 42/40;43 (broad filled wharf, the piers 40, 42 and 43 of 1925 joined) | 1551,2654 1552,2700.7 1572,3216 1649,3218.5 1830,3214 1951,3206 2091,3205 2149,3195 2126,3100 2100,3000 2081,2921 2029,2700 2013,2627
+wharf | 44 (no number printed) | 2181,2740 2200,2804 2207,2829.5 2257,2820 2260,2795 2334,2704
+wharf | 46 | 2334,2704 2328,2850 2321,2980 2314,3104 2380.5,3109 2391,2980 2402,2850 2411,2734
+wharf | 47 | 2561,2850 2549,2950 2522.5,3168 2588,3174 2640,2847
+wharf | harbour edge | 6,2927 21,2927 42,2997 101,2999 128,3033 196,3022 231,3024.7 331,3031.5 396.5,3056.5 457,3056.5 533.6,3056.5 518,2787 648,2749 725.2,2804 796.8,2788.5 899,2784 970,2767 1017,2761.5 1147,2735.6 1201,2720 1193,2666 1190,2647 1305.6,2637 1349.5,2723.8 1409,2720.7 1406,2657 1551,2654 2013,2627 2020,2613 2110,2592 2137,2640 2170,2700 2181,2740 2334,2704 2411,2733.5 2444,2735 2446,2715 2515,2718 2485,2833.5 2561,2850 2640,2847 2679,2855
+fence | dashed outline on the east side of wharf 42, lettered Wooden Trestle and Deck Head: the line of the old pier 43 | 2026,2949 2049,3040 2035.6,3042 2050,3105 2067.6,3102 2084,3164 2092,3194 2146,3185
+fence | dashed line on pier 44 south of the warehouse 43C, with a word best read as Platform | 2208,2771 2222,2827

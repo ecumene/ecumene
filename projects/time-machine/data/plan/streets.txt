@@ -1,0 +1,33 @@
+# Streets and lanes of sheet 7, as centre lines in 1914 sheet pixels (200 dpi, 1 px = 0.115 m), read off the space between the traced blocks.
+# id | name | kind (street, lane, cove) | names in other years: from-to=name; ... | greatest half width in m | x,y x,y ...
+# A last field from-to gives the years a street was there; without it, all of them. Twelve went when the hill north of New Gower Street was cleared in 1966.
+# Edges come from the block outlines of each plan year; this file only says which street is which and which way it runs.
+new-gower | New Gower Street | street | | 11 | -120,1310 0,1304 160,1294 500,1280 800,1266 1040,1244 1200,1226 1440,1212 1660,1200 1790,1194
+gower | Gower Street | street | | 10 | 1790,1194 2000,1168 2200,1138 2400,1105 2600,1070 2790,1040 2900,1022
+duckworth | Duckworth Street | street | | 11 | 1790,1200 1830,1230 2000,1275 2200,1345 2400,1420 2600,1505 2760,1580 2880,1636
+barters-hill | Barter’s Hill | street | | 7 | 218,60 213,156 173,286 131,720 127,754 93,1054 93,1184 104,1296
+queen | Queen Street | street | | 7 | 108,1300 105,1612 98,1840 92,2076 90,2160
+cuddihys | Cuddihy’s Lane | lane | | 5 | 376,100 380,180 390,300 418,400 430,500 442,600 410,720 422,860 450,960 460,1000 500,1100 522,1200 534,1280 | 1850-1966
+barters-passage | Finn’s Lane | lane | | 5.5 | 130,738 250,730 340,722 412,716 | 1850-1966
+finns | Finn’s Lane | lane | | 5 | 446,652 490,642 600,624 710,608 780,600 | 1850-1966
+notre-dame | Notre Dame Street | lane | | 6 | 880,1256 866,1120 820,988 800,900 782,830 770,760 750,680 770,610 | 1850-1966
+simms | Simms Street | lane | | 4 | 414,792 444,786 580,768 712,750 770,744 | 1850-1966
+lion-square | Lion Square | lane | | 5 | 462,1010 540,1008 680,1002 816,1000 | 1850-1966
+adelaide-upper | Adelaide Street | street | | 9 | 1084,236 1088,500 1098,800 1116,1000 1122,1180 1132,1240 | 1850-1966
+adelaide | Adelaide Street | street | | 8 | 1160,1236 1172,1290 1190,1554 1200,1670 1222,1970 1238,2050
+holdsworth | Holdsworth Street | street | | 6 | 836,1270 838,1290 854,1580 860,1692 888,2010 898,2100
+george | George Street | street | | 8 | 600,1660 800,1636 910,1632 1120,1622 1250,1600 1500,1586 1740,1572 1840,1580 2080,1630 2260,1676 2440,1744 2600,1810 2656,1836
+williams | Williams’ Lane | lane | | 5 | 1838,1240 1828,1310 1794,1514 1762,1640 1774,1920 1778,2004
+mahons | Mahon’s Lane | lane | | 4 | 2342,1400 2326,1474 2272,1636 2244,1716 2200,1934 2190,2012
+water | Water Street | street | | 11 | -120,2176 0,2170 140,2158 320,2168 600,2150 800,2124 960,2086 1160,2052 1300,2036 1660,2006 1900,1996 2180,2014 2500,2048 2660,2080 2790,2104 2900,2124
+stewarts-cove | Stewart’s Cove | cove | | 7 | 92,2170 78,2400 50,2700 40,2860
+codners-cove | Codner’s Cove | cove | | 6 | 1240,2050 1250,2300 1262,2640
+becks-cove | Beck’s Cove | cove | | 9 | 2600,2070 2584,2170 2524,2400 2472,2660
+becks-cove-hill | Beck’s Cove Hill | street | | 7 | 2606,2060 2606,1990 2632,1870 2676,1772 2724,1644 2752,1580
+lime | Lime Street | street | | 7 | 1330,120 1370,190 1480,360 1554,470 1620,586 1654,660 1676,724 1710,810 1724,900 1718,1040 1692,1130 1690,1198 | 1850-1966
+dammerills | Dammerill’s Lane | lane | | 4 | 1104,730 1180,722 1400,708 1610,692 1660,688 | 1850-1966
+codners-lane | Codner’s Lane | lane | | 4 | 1380,212 1256,240 1166,258 1000,300 850,350 700,388 600,370 500,350 430,330 392,310 | 1850-1966
+moore | Moore Street | lane | | 5 | 2060,318 2220,344 2360,380 2510,402 2570,408 | 1850-1966
+james | James Street | lane | | 6 | 2364,384 2280,700 2196,1040 2176,1136 | 1850-1966
+carters-hill | Carter’s Hill | street | | 7 | 2546,40 2544,150 2552,346 2544,450 2548,560 2528,900 2516,1000 2500,1086
+wickford | Wickford Street | street | 1958-2001=Livingstone Street | 6 | 1340,70 1700,92 2000,104 2300,108 2550,108

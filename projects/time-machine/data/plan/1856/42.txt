@@ -1,0 +1,14 @@
+# Sheet 7, 1856, block 42 (Adelaide St, New Gower St and two cross lanes), traced from F. R. Page's plan of St. John's, surveyed to 10 June 1856, 300 feet to the inch. The points that tie it to the 1914 frame are in data/plan/old-maps/1856.json; places are good to about 1.7 m, nine points in ten to 2.7 m. Format: see scripts/plan_tool.py
+# NO BUILDINGS ARE DRAWN HERE, and that means not shown, not empty: the words REAR PART OF THE TOWN run across all the ground north of New Gower Street. The map of 1846 shows houses here that the fire of that June spared.
+# Only street and plot lines are drawn, and they are sketched, not surveyed like the lower town. The map of 1846 and the plan of 1880 agree with each other; against them the corners on Adelaide Street stand 11 to 13 m too far west and 6 m too far north, and higher up the street 16 to 18 m too far west. So the lines stand here as 'fence' lines and not as 'block' lines: for the streets of 1856 take the block lines of 1846 or 1880.
+# Lettered: NEW GOWER STREET, ADELAIDE STREET. Two cross lanes without a name run west from Adelaide Street; by their order they may be Simms Street and Lion Square, but nothing on the map says so. Finn's Lane is not drawn.
+# --- street and plot lines
+fence | north side of the upper cross lane, no name on the map, perhaps the later Simms Street | 390.6,652.9 421.3,643.7 478.8,635.7 535.7,623.5 622.6,608.3 675.5,597.1 786.0,577.3 869.9,564.3
+fence | south side of the upper cross lane | 395.8,712.6 441.3,702.4 537.2,685.6 631.8,666.3 658.1,664.7 707.8,652.3 771.3,642.0 846.0,629.6 860.9,629.5
+fence | north side of the lower cross lane, no name on the map, perhaps the later Lion Square | 412.5,887.2 482.8,878.5 596.5,860.5 695.4,846.1 766.4,836.7 831.4,823.8 888.8,819.0
+fence | south side of the lower cross lane | 629.6,916.0 696.7,904.0 775.9,892.6 854.6,879.6 901.9,875.0
+fence | street line of Adelaide Street, west side | 869.9,564.3 863.6,534.2 856.2,486.2 849.2,434.4 843.4,393.9 834.2,337.8 825.5,281.6 817.8,231.5 808.3,161.0 797.0,96.5 786.3,36.2 782.2,-14.1
+fence | street line of Adelaide Street, west side | 860.9,629.5 866.0,642.8 872.6,690.3 883.1,758.1 888.8,819.0
+fence | street line of Adelaide Street, west side | 901.9,875.0 909.3,920.8 913.5,968.9 926.5,1032.4 940.0,1122.9
+fence | street line of New Gower Street, north side | 662.8,1141.7 702.5,1137.5 781.9,1130.7 860.8,1126.2 940.0,1122.9
+fence | east side of the later Cuddihy's Lane, lower part | 629.6,916.0 637.0,979.7 648.4,1048.8 662.8,1141.7

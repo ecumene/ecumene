@@ -1,0 +1,76 @@
+# Sheet 7, 1880 ("Surveyed November 1880. Revised to March 1884"), block 43B (New Gower, Adelaide, Dammerill's Lane, Lime). Format: see scripts/plan_tool.py
+# Key of this sheet: "NUMBERS PARALLEL with direction of Streets are existing Street numbers. REFERENCE NUMBERS are arbitrary, each block numbered separately." So the number field holds only the parallel ones, here the houses 17 to 1 on Dammerill's Lane. Adelaide, New Gower and Lime houses show only a reference number at right angles to the street: it stands in the note, the number field is empty. It is not an address.
+# The name of Dammerill's Lane is not lettered on this sheet (it is on the 1893 sheet).
+# Roof: "WOODEN HOUSES, if not otherwise marked, have shingled roofs" (key), so ? means unmarked and, by the key, shingled.
+# A plain yellow house carries no letter: use D on those lines is inferred from that, not printed (label left empty).
+# "slip" in a note = drawn on the paler paper pasted over Dammerill's Lane and the yard behind it; its slanting edge runs from the corner of Adelaide St through house 17, past the cooper's shop to the north end of the bakery. It shows the state of the revision between November 1880 and March 1884. The 1889 copy has the same slip.
+# The yard north of the cooper's shop is empty; the colour check reports the paper of the slip and pencil scribble there, no building is drawn.
+# A green H (specially hazardous) stands behind the dye works at 1306,830 and another between the bakery and Lime St at 1650,885.
+block | 43B | 1195,680 1283,675 1329.5,671.5 1401,666 1410.5,659 1472,655.5 1484,654.5 1586,647.5 1694,639.5 1698,699 1731,730 1747.5,878 1742.5,927.5 1737,973.5 1729,1049.5 1649,1055.5 1589,1061 1494,1070.5 1380.5,1080.5 1311,1086 1262,1090 1216,1095.5 1209,1005.5 1206,972 1204.5,911 1201.5,833 1199,785.5
+
+# --- Dammerill's Lane, south side: real street numbers 17 to 1 (the reference numbers between them are not legible)
+43B-dammerill-17 | main | 17 | 2 | wood | ? | Dammerill's Lane | D |  | slip | 1283,675 1329.5,671.5 1331.5,720 1283.5,720.5
+43B-yard-stable | ext |  | 1 | shed | ? | Dammerill's Lane | shed |  | grey back part of 17 Dammerill's Lane, opening to it; no X here. It has the id of the 2-storey stable that stands on the same walls behind 17 on the 1893 and 1914 sheets: raised or built anew between 1889 and about 1911 | 1283.5,720.5 1331.5,720 1332,731 1329,731 1329.5,747 1285,749.5
+43B-dammerill-13-15 | main | 15;13 | 2 | wood | ? | Dammerill's Lane | D |  | slip; dashed partition: 2 units, 15 west, 13 east; 2 is printed in 15 | 1329.5,671.5 1401,666 1403.5,707 1331.5,711.5
+43B-dammerill-9-11 | main | 11;9 | 2 | wood | ? | Dammerill's Lane | D |  | slip; dashed lines divide it into four: 11 west and 9 east, each with a front and a back part; still drawn on the 1893 sheet of September 1893, gone on the later paper pasted over it there, by the directories between 1898 and 1904 | 1410.5,659 1472,655.5 1475.5,728 1415,730
+43B-dammerill-7-9 | main | 7 | 2 | wood | P | Dammerill's Lane | D |  | slip; number 7 only (9;7 in 1914); dashed partition to 5, where the roof mark is printed | 1484,654.5 1537.5,651 1541,703.5 1488,707
+43B-dammerill-5 | main | 5 | 2 | wood | P | Dammerill's Lane | D |  | slip; 2 is printed in 7 | 1537.5,651 1586,647.5 1590,700 1541,703.5
+43B-dammerill-3 | main | 3 | 2.5 | wood | ? | Dammerill's Lane | D |  | slip; dashed partition to 1 | 1586,647.5 1641,643.5 1645,704 1591.5,706.5
+43B-dammerill-1 | main | 1 | 2.5 | wood | ? | Dammerill's Lane | S | S | slip in the west half; shop, corner of Lime St; 2 1/2 is printed in 3 | 1641,643.5 1694,639.5 1698,699 1662,700 1662,703.5 1645,704
+
+# --- Adelaide St, east side: reference numbers 54 to 52, and the yard behind
+43B-adelaide-arb54 | main |  | 2 | shed | ? | Adelaide | stable |  | stable (X); reference number 54; "OLD & DIL" on the 1893 sheet, gone by 1914 | 1199,785.5 1282,784 1284,831 1201.5,833
+43B-adelaide-24-b | main |  | 2 | wood | ? | Adelaide | factory | Dye Works ; ? | dye works, opening to the stable; two circles with a tiny vertical word beside them, not legible (vats or boilers); reference number 53; red number 24 on the 1889 sheet; replaced by the 3-storey 43B-adelaide-24 between 1889 and about 1911 (corrected 1893 sheet), by the directories probably between 1898 and 1904 | 1201.5,833 1284,831 1284.5,880 1204,882
+43B-adelaide-arb52 | main |  | 1 | shed | ? | Adelaide | stable |  | stable (X); reference number 52; gone by about 1911 (corrected 1893 sheet), probably by 1904 (43B-adelaide-20 stands on its ground) | 1204,882 1249.5,881 1250.5,908 1204.5,911
+43B-adelaide-arb52 | ext |  | 1.5 | shed | ? | Adelaide | shed |  | grey building behind the stable and the dye works, no word printed | 1249.5,881 1284.5,880 1286,907 1280,949 1270.5,949 1271.5,967.5 1254,969 1250.5,908
+43B-yard-privy | out |  | ? | shed | ? | yard | shed |  | tiny building in the yard behind the dye works, no storeys printed (probably a privy) | 1299,870 1309,870 1309,880.5 1300,880.5
+43B-yard-shed | out |  | 1 | shed | ? | yard | shed |  | small grey shed in the yard, no number | 1329,896.5 1347,895.5 1348.5,926.5 1332,927.5
+43B-yard-arb60 | main |  | 1 | wood | ? | yard | D |  | reference number 60; yellow building behind 26 and 24 New Gower, no word printed; gone by about 1911 (corrected 1893 sheet), separate back parts of 24 and 22 stand there | 1294,963 1339.5,961 1341.5,1012 1294.5,1013.5
+43B-yard-arb60 | ext |  | 1 | wood | ? | yard | D |  | north part, opening between the two | 1293,941 1333.5,939 1335.5,961 1294,963
+
+# --- New Gower St, north side: reference numbers 46 to 35 (red 28 to 6 on the 1889 sheet)
+43B-newgower-28 | main |  | 2.5 | brick | ? | New Gower | S | Gro ; Sal. | grocery and saloon, corner of Adelaide St; reference number 46; red number 28 on the 1889 sheet; dots along the Adelaide St wall mark the windows | 1209,1005.5 1257,1003 1257.5,1015 1262,1090 1216,1095.5
+43B-newgower-28 | ext |  | 1.5 | wood | ? | New Gower | S |  | back part, opening to the shop; red strip 2 m deep along Adelaide St: brick there | 1206,972 1255,969 1257,1003 1209,1005.5
+43B-newgower-28 | ext |  | 2 | wood | ? | New Gower | S |  | small yellow building behind the back part | 1232,929 1251.5,928 1254,969 1234,970.5
+43B-newgower-28 | ext |  | ? | wood | ? | New Gower | S |  | small porch on Adelaide St, not coloured, no storeys printed | 1200,1049 1212,1048 1213,1059.5 1202,1060.5
+43B-newgower-26 | main |  | 3 | brick | ? | New Gower | S | S | shop; reference number 45; red number 26 on the 1889 sheet | 1257.5,1015.5 1305,1013 1311,1086 1262,1090
+43B-newgower-26 | ext |  | 2 | wood | P | New Gower | S |  | back part, opening to the shop; the roof mark is broken, read as P | 1255,969 1279,967 1282,1014.5 1257.5,1015.5
+43B-newgower-24 | main |  | 2.5 | wood | ? | New Gower | S | S | shop; reference number 44; red number 24 on the 1889 sheet; dashed partition to 43, where 2 1/2 is printed | 1308,1037 1342,1034 1346.5,1083.2 1311,1086
+43B-newgower-24 | ext |  | 1 | wood | ? | New Gower | S |  | link to the building behind, opening to the shop | 1305,1013 1322,1012 1322,1036 1308,1037
+43B-newgower-22-b | main |  | 2.5 | wood | ? | New Gower | D |  | reference number 43; red number 22 on the 1889 sheet; east half of the house 44-43; replaced by the deeper 3-storey 43B-newgower-22 between 1889 and about 1911 (corrected 1893 sheet) | 1342,1034 1376,1031 1380.5,1081 1346.5,1083.2
+43B-newgower-22-b | ext |  | ? | wood | ? | New Gower | D |  | back part, no storeys printed | 1359.5,1003 1375,1002.5 1376,1031 1360.5,1032
+43B-newgower-20 | main |  | 2.5 | wood | ? | New Gower | D |  | reference number 42; red number 20 on the 1889 sheet; no word printed (S on the 1893 sheet); dashed partition to 41 | 1375.5,1007.5 1421,1005 1427,1076 1380.5,1080.5
+43B-newgower-18 | main |  | 2.5 | wood | ? | New Gower | S | Gro | grocery; reference number 41; red number 18 on the 1889 sheet | 1421,1005 1489,1000.5 1494,1070.5 1427,1076
+43B-newgower-18 | ext |  | 1 | wood | ? | New Gower | S |  | back part, opening to the shop | 1463,968 1486,965 1489,1000 1466,1001.5
+43B-newgower-18 | ext |  | 1 | shed | ? | New Gower | shed |  | small grey part behind it | 1467,952 1486,951 1487,965 1468,967
+43B-yard-arb62 | out |  | 1.5 | shed | ? | yard | shed |  | grey shed behind 42 and 41, reference number 62, no word printed; gone by about 1911 (corrected 1893 sheet) | 1418,931 1445,933 1442,971 1416,969.5
+43B-yard-arb62 | out |  | 1 | shed | ? | yard | shed |  | grey link between the shed and the house 42-41 | 1416,970 1427,971 1423,1003.5 1412.5,1005
+43B-newgower-16 | main |  | 3 | brick | o | New Gower | S | Gro ; ? | grocery; reference number 40; red number 16 on the 1889 sheet; the passage bay at the west end (lines with curved ends at front and back) belongs to it, dashed lines divide the bay, 40 and 39; roof mark printed in 39; a yellow strip along the west wall: that wall is of wood, with tiny vertical lettering, not legible. The 1893 sheet draws the same building as wood with only the back wall brick nogged | 1490,994 1561,990.3 1549,1063.9 1494,1070.5
+43B-newgower-16 | ext |  | 1 | shed | ? | New Gower | shed |  | grey shed behind the passage bay | 1487,956 1506,955 1505,993 1490,994
+43B-newgower-16 | ext |  | 1 | bricknogged | ? | New Gower | S | Bk nog'd | red: wooden frame filled with brick; opening to the shop | 1531.5,957.5 1566,957 1562,990 1528,992
+43B-newgower-16 | ext |  | 1 | shed | ? | New Gower | shed |  | small grey shed behind the brick nogged part | 1535,932.5 1570,932.5 1566,957 1531.5,957.5
+43B-newgower-14 | main |  | 3 | brick | o | New Gower | S |  | reference number 39; red number 14 on the 1889 sheet; no word of its own; 3 is printed in the passage bay; a yellow strip along the east wall: that wall is of wood, with tiny vertical lettering, not legible | 1561,990.3 1600,988 1589,1061 1549,1063.9
+43B-yard-arb65 | main |  | 1 | wood | ? | yard | factory | Bakery | bakery, reference number 65, reaching from the cooper's shop to the back wall of 39, with an opening to that house; gone by about 1911 (corrected 1893 sheet) (a short back part of 14 New Gower on the south end of its ground) | 1571,923 1611,924 1601,987 1562,990
+43B-yard-arb65 | ext |  | 1 | wood | ? | yard | factory |  | north part of the bakery, opening between the two | 1583,855 1624,861 1613.5,904 1611,924 1571,923
+43B-newgower-10-12 | main |  | 2.5 | wood | ? | New Gower | S | S | dashed partition: 2 units, reference number 38 west (2 1/2 printed), 37 east (S printed); red numbers 12 and 10 on the 1889 sheet | 1600,996.5 1655.5,995.5 1649,1055 1589,1061
+43B-newgower-10-12 | ext |  | 1 | shed | ? | New Gower | shed |  | small grey back part of 38 | 1602,981 1618,981 1617,996 1600.5,997
+43B-newgower-10-12 | ext |  | 1 | shed | ? | New Gower | shed |  | small grey back part of 37 | 1640.5,979.5 1657,979 1655.5,995.5 1639,996
+43B-newgower-8 | main |  | 2.5 | wood | ? | New Gower | S | S. | shop; reference number 36; red number 8 on the 1889 sheet; dashed partition to 35 | 1656.5,976.5 1676.5,976 1697,975.1 1691,1052.4 1649,1055.5
+43B-newgower-6 | main |  | 2.5 | wood | ? | New Gower | S | S. | shop, corner of Lime St; reference number 35; red number 6 on the 1889 sheet; 2 1/2 is printed in 36; east half of one building with it, gone by about 1911 (corrected 1893 sheet): John Hart keeps the shop until the directory of 1904, a vacant house in that of 1908-09 (Lime St widened) | 1697,975.1 1737,973.5 1729,1049.5 1691,1052.4
+
+# --- Lime St, west side, and the cooper's shop
+43B-lime-7 | main |  | 2.5 | wood | ? | Lime | D |  | reference number 32; red number 3 on the 1889 sheet; dashed partition to 33 | 1690.5,869.5 1747.5,878 1742.5,927.5 1683.5,923.5
+43B-lime-3-5 | main |  | 2.5 | wood | ? | Lime | D |  | reference number 33; red number 1 on the 1889 sheet; 2 1/2 is printed in 32 | 1683.5,923.5 1742.5,927.5 1737,973.5 1676.5,976
+43B-cooperage | main |  | 2 | shed | P | yard | factory | Cooper | cooper's shop, reference number 64; two halves, both 2 storeys, with a solid wall between them; the word stands in the east half, the P in the west half, which is drawn on the slip; entered as one outline because the 1893 and 1914 sheets show one shop with an opening in that wall | 1541,796 1594,800.5 1659,803.5 1653.5,859 1590,854 1538,848
+
+# --- lot lines and water supply
+fence | solid line on Dammerill's Lane from the corner of Adelaide St to 17 | 1195,680 1283,675
+fence | front line of Dammerill's Lane between 9 and 7 | 1472,655.5 1484,654.5
+fence | solid line on Adelaide St from the corner of Dammerill's Lane to the stable | 1195,680 1199,785.5
+fence | dashed line behind the empty corner lot, from 17 to the stable | 1283,749 1283,784
+fence | solid line on Adelaide St between the stable 52 and the back part of 46 New Gower | 1204.5,911 1206,972
+fence | dashed yard line between 44 and 43 New Gower | 1342,1014 1342,1034
+fence | dashed line from the bakery to 32 Lime St (reference numbers) | 1623,861 1690,869
+fence | dashed line from the bakery to the partition of 32 and 33 Lime St (reference numbers) | 1611,922 1683.5,925
+fence | solid line on Lime St north of 32 | 1731,730 1747.5,878
+hydrant | blue circle in New Gower St opposite the end of Lime St, no pipe size printed | 1717,1166

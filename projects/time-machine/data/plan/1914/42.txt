@@ -1,0 +1,143 @@
+# Sheet 7, 1914, block 42 (New Gower, Adelaide, Notre Dame, Lion Square, Cuddihy's Lane, Simms, Finn). Format: see scripts/plan_tool.py
+# 1914 letters only shops and works: a plain yellow house without a word in it is entered as use D (inferred, not printed). Roof ? = no roof mark is printed.
+# Numbers at right angles to the street are the map-maker's own and stand in the note as "arbitrary N". Small lanes run through the block, so it has several block outlines.
+# Simms 10 and 8 are printed on empty ground on the north side (the house and stable of the 1893 plan are gone); Lion Square 5 is printed at the yard entrance between 46 and 40 New Gower.
+block | 42-finn | 467,428 772,395 789,438 817,508 821,562 773,566 727,571 674,578 581,588 494,599 487,546
+block | 42-simms-north | 481,682 707,656 710,678 714,723 674,727 627,732 583,738 540,743 502,748 452,755 438,757 432,698 452,696 466,694 484,703
+block | 42-simms-lion | 449,816 488,810 525,804 568,798 613,791 653,785 705,777 716,830 718,848 745,844 759,842 763,871 754,886 763,943 717,951 672,958 631,963 575,972 523,981 479,988 470,926 462,876 457,857
+block | 42-simms-notredame | 798,767 837,757 873,749 910,740 918,769 929,797 888,809 851,820 812,831 803,797
+block | 42-lion-newgower | 531,1027 617,1034 710,1039 743,1042 767,1043 818,1047 824,1121 828,1198 775,1203 718,1206 656,1202 611,1200 611,1207 542,1203 545,1142 531,1142
+block | 42-notredame-adelaide | 817,508 928,502 955,498 1007,493 1010,537 1014,573 1018,612 1021,646 1022,688 1025,729 1027,773 1029,820 1037,958 1039,1021 1044,1070 1046,1108 1050,1174 1015,1177 978,1182 928,1187 919,1125 914,1101 908,1072 873,1073 867,1029 858,973 843,868 944,841 944,827 943,804 934,747 934,735 910,740 893,698 890,692 825,698 821,659 876,653 850,588 833,549
+
+# --- Finn's St, north side
+42-finn-10-12 | main | 12;10 | 2.5 | wood | ? | Finn | D |  | dashed partition: 2 units, 12 west (arbitrary 77), 10 east (arbitrary 78) | 487,546 575,535 581,588 494,599
+42-finn-10-12 | ext |  | 1 | wood | ? | Finn | D |  | small front porch of 12 | 494,599 516,596 517,604 494,607
+42-finn-6-8 | main | 8;6 | 2.5 | wood | ? | Finn | D |  | dashed partition: 2 units, 8 west (arbitrary 79), 6 east (arbitrary 80) | 575,535 669,523 674,578 581,588
+42-finn-6-8 | ext |  | 1 | wood | m | Finn | D |  | back porch, mostly behind 6 | 616,505 638,502 634,526 618,528
+42-finn-4a | main | 4A | 3 | wood | P | Finn | D |  | number printed 4A, partly broken | 722,509 767,504 773,566 727,571
+42-finn-2-4 | main | 4;2 | 2 | wood | ? | Finn | D |  | no partition is drawn although two numbers are printed; arbitrary number begins with 8, second figure unclear (82, 83 or 86) | 768,511 817,508 821,562 773,566
+42-finn-stable | out |  | 1 | shed | P | Finn | stable |  | stable (X); arbitrary 71; at the east end of Finn's St; gone by 1925 | 820.7,659.0 876.7,653.3 890.0,691.7 825.0,698.3
+
+# --- Simms St, north side
+42-simms-22 | main | 22 | 2.5 | wood | ? | Simms | S | S | dashed partition to 20 (one building); 2 1/2 is printed in the half of 20; arbitrary 57 | 446.7,708.3 497.7,701.7 501.7,748.3 451.7,755.0
+42-simms-22 | ext |  | 1 | wood | ? | Simms | S |  | small back porch | 452,696 466,694 467,705 454,707
+42-simms-22 | ext |  | ? | wood | ? | Simms | other |  | gallery or verandah along the west wall (dashed outline, see key), not coloured, no storeys printed | 432,698 452,696 454,707.5 446.7,708.3 450.5,744 437,746
+42-simms-20 | main | 20 | 2.5 | wood | ? | Simms | D |  | dashed partition to 22 (one building), solid wall to 18; arbitrary 58 (not certain) | 497.7,701.7 535.0,696.7 540.0,743.3 501.7,748.3
+42-simms-18 | main | 18 | 2 | wood | ? | Simms | D |  | 18, 16, 14 and 12 are one building with dashed partitions; arbitrary number not legible | 535.0,696.7 578.3,692.3 583.3,737.7 540.0,743.3
+42-simms-16 | main | 16 | 2 | wood | ? | Simms | D |  | dashed partitions to 18 and 14; 2 is printed in 18 and 14, not in this part; arbitrary number not legible | 578.3,692.3 622.7,687.7 627.3,732.3 583.3,737.7
+42-simms-14 | main | 14 | 2 | wood | ? | Simms | D |  | dashed partitions to 16 and 12; arbitrary number not legible; gone by 1925 | 622.7,687.7 669.3,682.7 674.3,727.3 627.3,732.3
+42-simms-12 | main | 12 | 2 | wood | ? | Simms | D |  | dashed partition to 14; arbitrary number not legible; gone by 1925 | 669.3,682.7 709.3,678.3 714.3,723.3 674.3,727.3
+42-simms-12 | ext |  | 1 | wood | m | Simms | D |  | back porch, wholly behind 12 (its west wall lies on the partition line to 14); opening into the house | 664.3,665.0 686.7,662.0 689.0,680.0 666.7,682.7
+
+# --- Simms St, south side, and Cuddihy's Lane
+42-simms-21 | main | 21 | 2 | wood | ? | Simms | D |  | dashed partition to 19 (one building, 21 lower) | 449.0,815.7 488.3,810.0 493.3,851.7 456.7,857.3
+42-simms-21 | ext |  | 1 | wood | ? | Simms | D |  |  | 456.7,857.3 491.0,852.3 492.3,869.3 460.7,875.0
+42-simms-19 | main | 19 | 2.5 | wood | ? | Simms | D |  | dashed partition to 21, solid wall to 17 | 488.3,810.0 525.0,804.3 531.7,846.7 493.3,851.7
+42-simms-15-17 | main | 17;15 | 2.5 | wood | ? | Simms | D |  | dashed partition to 13-11; none is drawn between 17 and 15 | 525.0,804.3 568.3,798.3 575.0,840.0 531.7,846.7
+42-simms-11-13 | main | 13;11 | 2.5 | wood | ? | Simms | D |  | dashed partition to 17-15, where 2 1/2 is printed; none is drawn between 13 and 11 | 568.3,798.3 612.7,790.7 619.0,833.3 575.0,840.0
+42-simms-9h | main | 9 1/2 | 2.5 | wood | ? | Simms | D |  |  | 612.7,790.7 653.3,785.0 661.7,829.0 619.0,833.3
+42-simms-9h | ext |  | 1 | wood | ? | Simms | D |  |  | 620.7,834.0 646.7,831.0 649.0,851.7 624.3,856.0
+42-simms-7-9 | main | 9;7 | 2.5 | shed | ? | Simms | stable |  | stable (X); arbitrary 501 | 653.3,785.0 705.0,776.7 715.7,830.0 663.3,834.3
+42-simms-7-9 | ext |  | 1 | wood | ? | Simms | stable |  | yellow lean-to behind the stable; gone by 1925 | 663.3,835.0 690.0,832.3 692.3,847.3 666.0,850.7
+42-cuddihy-stable | main |  | 1 | shed | P | Cuddihy's Lane | stable |  | stable (X); arbitrary 513 | 461.7,875.7 505.0,870.0 513.3,919.3 470.0,926.0
+
+# --- Lion Square, north side
+42-lion-18 | main | 18 | 2.5;1.5 | wood | ? | Lion Square | D |  | corner of Cuddihy's Lane; 2 1/2 is printed at the front and 1 1/2 at the back, no line between; arbitrary 112 | 470.0,926.0 513.3,919.3 522.7,981.7 479.3,988.3
+42-lion-14-16 | main | 16;14 | 2.5 | wood | ? | Lion Square | stable |  | stable (X); arbitrary 516 (or 515) and 514; a slanting 110 is printed in front | 516.0,931.7 566.0,925.0 575.0,972.3 523.3,980.7
+42-lion-10-12 | main | 12;10 | 2.5 | wood | ? | Lion Square | stable |  | stable (X): the diagonals run on into the grey back part; dashed partition to 8; arbitrary 512 and 510 | 567.3,922.7 622.7,915.0 631.0,963.3 575.0,972.3
+42-lion-10-12 | ext |  | 1.5 | shed | ? | Lion Square | stable |  | grey back part of the same stable (X), opening to the front part | 559.3,866.7 603.3,860.0 612.7,915.0 567.3,922.7
+42-lion-10-12 | ext |  | ? | wood | ? | Lion Square | stable |  | small front porch or landing, not coloured, no storeys printed | 596.5,970 609.5,968 611.5,976 598.5,978
+42-lion-8 | main | 8 | 2.5 | wood | ? | Lion Square | D |  | dashed partitions on both sides; 2 1/2 is printed in 6-4 and in 12-10, not in this part; arbitrary 508 | 622.7,915.0 664.3,907.7 672.3,957.7 631.0,963.3
+42-lion-8 | ext |  | 1 | wood | ? | Lion Square | D |  |  | 629.0,898.3 653.3,894.0 655.7,907.7 631.0,911.7
+42-lion-4-6 | main | 6;4 | 2.5 | wood | ? | Lion Square | D |  | dashed partition to 8; none is drawn between 6 and 4; arbitrary 506 and 504 | 664.3,907.7 706.7,901.0 716.7,950.0 672.3,957.7
+42-lion-4-6 | ext |  | 1 | wood | ? | Lion Square | D |  |  | 686.0,890.7 706.0,887.7 707.7,900.0 688.3,902.7
+42-lion-2 | main | 2 | 2.5 | wood | ? | Lion Square | D |  | arbitrary 502 | 707.3,891.7 754.0,886.0 763.3,943.3 717.3,950.7
+42-lion-2 | ext |  | 1 | wood | P | Lion Square | D |  | opening to the house | 700.0,850.0 745.0,844.0 754.0,886.0 707.3,891.7
+42-lion-2 | ext |  | 1 | wood | ? | Lion Square | D |  | narrow strip on the east side | 745.0,844.0 759.0,841.7 763.3,870.7 750.0,873.3
+42-lion-2 | ext |  | 1 | wood | ? | Lion Square | D |  | small porch on the west side | 682,853 699.5,850 702.5,867 686.5,870
+
+# --- Simms St 1-5 and Notre Dame St 14-18: one building on the slope, dashed partitions
+42-simms-5 | main | 5 | 2 | wood | ? | Simms | D |  | one building with 3 and 1 Simms and 14-18 Notre Dame, dashed partitions; 2 storeys on Simms, 3 1/2 on Notre Dame (sloping ground); the west wall line is missing in the scan, placed on the edge of the colour | 798.3,766.7 837.3,757.3 844.3,787.3 803.3,796.7
+42-simms-3 | main | 3 | 2 | wood | ? | Simms | D |  | see 42-simms-5 | 837.3,757.3 873.3,749.0 880.0,778.3 844.3,787.3
+42-simms-1 | main | 1 | 2 | wood | ? | Simms | D |  | see 42-simms-5 | 873.3,749.0 910.0,740.0 918.3,769.3 880.0,778.3
+42-notredame-14 | main | 14 | 3.5 | wood | ? | Notre Dame | D |  | see 42-simms-5; arbitrary 114 | 803.3,796.7 844.3,787.3 850.7,820.0 811.7,831.0
+42-notredame-16 | main | 16 | 3.5 | wood | ? | Notre Dame | D |  | see 42-simms-5; arbitrary 116 | 844.3,787.3 880.0,778.3 888.3,809.3 850.7,820.0
+42-notredame-18 | main | 18 | 3.5 | wood | ? | Notre Dame | D |  | see 42-simms-5; arbitrary 118 | 880.0,778.3 918.3,769.3 929.0,796.7 888.3,809.3
+
+# --- New Gower St 38-46, between Cuddihy's Lane and Notre Dame St
+42-newgower-46 | main | 46 | 3 | wood | P | New Gower | S | Conf'y | confectionery | 545.0,1123.3 613.3,1126.0 611.0,1206.7 541.7,1203.3
+42-newgower-46 | ext |  | 2;3 | wood | P | New Gower | factory | Candy Fac. | 2 at the Lion Square end, 3 at the New Gower end; arbitrary 45 | 531.0,1026.7 616.7,1034.3 613.3,1126.0 545.0,1123.3 531.0,1122.3
+42-newgower-46 | ext |  | 1 | wood | P | New Gower | S |  | small part on the Cuddihy's Lane side | 531.0,1122.3 545.0,1123.3 543.7,1142.3 531.0,1141.7
+42-newgower-44 | main | 44 | 2.5 | wood | ? | New Gower | D |  | no word printed (S on the 1893 plan) | 614.0,1119.0 659.3,1121.0 656.0,1202.3 611.7,1200.0
+42-newgower-44 | ext |  | ? | wood | ? | New Gower | D |  | no storeys printed (1 in 1925) | 614.0,1100.0 643.3,1101.0 642.7,1120.0 614.0,1119.0
+42-newgower-42 | main | 42 | 3 | wood | P | New Gower | S | Gro |  | 659.3,1135.7 717.3,1137.7 718.3,1205.7 656.0,1202.3
+42-newgower-42 | ext |  | 1 | wood | P | New Gower | S |  |  | 660.0,1084.3 706.0,1085.0 711.7,1136.7 659.3,1135.7
+42-newgower-40 | main | 40 | 3 | wood | P | New Gower | S | Gro |  | 718.3,1135.0 770.7,1134.3 775.0,1203.3 718.3,1205.7
+42-newgower-40 | ext |  | 3 | wood | P | New Gower | S |  | long back building on Lion Square | 710.0,1040.0 743.3,1041.7 747.3,1101.7 715.0,1101.7
+42-newgower-40 | ext |  | 3 | wood | P | New Gower | S |  | link to the shop; first of three parts side by side divided by dashed lines | 715.5,1101.7 735,1102 738,1134.5 718.3,1135
+42-newgower-40 | ext |  | 2 | wood | P | New Gower | S |  | second of the three parts | 735,1102 747,1102 749.5,1134.5 738,1134.5
+42-newgower-40 | ext |  | 1 | wood | P | New Gower | S |  | third of the three parts | 747,1102 756.5,1102.3 756.7,1134.3 749.5,1134.5
+42-newgower-40 | ext |  | 1 | shed | P | New Gower | shed |  | grey strip between the back building and the sail maker | 743,1040.8 764.3,1041.5 766,1069 745,1069
+42-newgower-38 | main | 38 | 3 | wood | P | New Gower | S | Furn'e | furniture; opening to the sail maker behind | 770.7,1123.3 824.3,1121.0 828.3,1198.3 775.0,1203.3
+42-newgower-38 | ext |  | 3;4 | shed | P | New Gower | factory | Sail Maker | 3 at the Lion Square end, 4 at the south end; diagonal lines of a stable run across it (one half faint); arbitrary 54; most of the west wall line is missing in the scan | 764.3,1041.5 818.3,1046.7 824.3,1121.0 770.0,1123.3 766,1069
+
+# --- Notre Dame St, east side
+42-notredame-8 | main | 8 | 3 | wood | ? | Notre Dame | D |  | arbitrary 152 | 858.3,973.3 920.7,963.3 929.3,1021.7 866.7,1029.0
+42-notredame-6 | main | 6 | ? | wood | P | Notre Dame | other | Stge 1st | storage on the ground floor; no storeys printed in this part (3 is printed in 8, the line between them is broken); arbitrary 150 | 866.7,1029.0 929.3,1021.7 935.0,1070.0 872.7,1073.3
+42-notredame-6 | ext |  | 1 | wood | P | Notre Dame | other |  |  | 929.3,1021.7 955.0,1019.0 958.3,1067.7 935.0,1070.0
+42-notredame-6 | ext |  | 1 | wood | ? | Notre Dame | other |  | small porch at the south-east corner | 951,1067.5 966,1066 968,1081 952.5,1082
+
+# --- Adelaide St, west side, 19 to 21, and New Gower St 30-34
+42-adelaide-ellis | main | 21 | 3;4 | shed | P | Adelaide | factory | Builders Supplies | the name runs across both parts; 3 on Adelaide, 4 at the back corner; the wall to the west part is only partly drawn (opening); arbitrary 120 and a second blurred number (29 or 89) | 956.5,825.5 1029.3,820.0 1036.7,957.7 981.7,961.7 981.0,951.7 960,956.3 956.5,839
+42-adelaide-ellis | ext |  | 2 | shed | P | Notre Dame | factory | Builders Supplies | west part on Notre Dame St; arbitrary 66 | 843.3,868.3 944.5,841.5 956.5,839 960,956.3 858.3,973.3
+42-adelaide-ellis | ext |  | ? | ? | ? | Notre Dame | ? |  | small box beside 23 Adelaide, outlined but not coloured and without a storey figure (2 on the 1893 plan; part of the west building in 1925) | 944,826.5 956.5,825.5 956.5,839 944.5,841.5
+42-adelaide-75 | main |  | 2 | shed | P | Adelaide | shed |  | grey, no word printed; arbitrary 75 (no street number); marked as a stable on the 1893 plan | 981.7,961.7 1036.7,957.7 1039.3,1020.7 985.0,1023.3
+42-adelaide-70 | main |  | 3 | wood | P | Adelaide | D |  | arbitrary 70 (no street number) | 985.0,1023.3 1039.3,1020.7 1044.0,1070.0 990.0,1071.7
+42-adelaide-19 | main |  | 2 | wood | ? | Adelaide | ? |  | no number and no word printed; the wall to 30 New Gower is drawn with a gap of about 1 m (opening or dashed partition), the wall to the north is faint | 1012.0,1071.0 1044.0,1070.0 1046.4,1108.0 1014.0,1109.6
+42-newgower-34 | main | 34 | 3.5 | wood | ? | New Gower | D |  | corner of Notre Dame St | 919.0,1125.0 971.6,1122.4 977.6,1181.6 928.0,1187.0
+42-newgower-34 | ext |  | 1 | wood | P | New Gower | D |  |  | 914.4,1101.6 970.6,1098.0 971.6,1122.4 919.0,1125.0
+42-newgower-32 | main | 32 | 3.5 | wood | ? | New Gower | S | S | dashed partition to 30 (one building) | 972.6,1112.0 1011.0,1110.0 1015.0,1177.0 977.6,1181.6
+42-newgower-32 | ext |  | 1 | wood | ? | New Gower | S |  |  | 970.6,1098.0 989.0,1097.4 990.6,1110.6 972.6,1112.0
+42-newgower-30 | main | 30 | 3.5 | wood | ? | New Gower | S | Impl. | implements; dashed partition to 32, where 3 1/2 is printed; corner of Adelaide | 1011.0,1110.0 1046.4,1108.0 1050.0,1174.0 1015.0,1177.0
+
+# --- Adelaide St, west side, 23 to 35
+42-adelaide-35 | main | 35 | 2.5 | wood | ? | Adelaide | D |  | dashed partition to 33 (one building) | 955.0,498.3 1006.7,493.3 1010.0,536.7 960.0,541.0
+42-adelaide-33 | main | 33 | 2.5 | wood | ? | Adelaide | D |  | dashed partition to 35, where 2 1/2 is printed | 960.0,541.0 1010.0,536.7 1014.3,572.7 962.7,576.7
+42-adelaide-33 | ext |  | 2 | wood | P | Adelaide | D |  |  | 924.0,544.3 960.0,541.0 962.7,576.7 928.3,580.7
+42-adelaide-33 | out |  | 1 | shed | ? | Adelaide | shed |  | grey shed at the bottom of the lot of 33 | 833,549 878,547 878,567 842,569
+42-adelaide-31 | main | 31 | 2.5 | wood | ? | Adelaide | D |  | dashed partition to 29 (one building) | 962.7,576.7 1014.3,572.7 1017.7,611.7 966.7,615.7
+42-adelaide-31 | ext |  | 1 | wood | ? | Adelaide | D |  |  | 945.0,596.7 964.3,594.3 966.7,615.7 947.3,616.7
+42-adelaide-29 | main | 29 | 2.5 | wood | ? | Adelaide | D |  | dashed partition to 31, where 2 1/2 is printed | 966.7,615.7 1017.7,611.7 1020.7,646.0 970.0,649.3
+42-adelaide-29 | ext |  | 1 | wood | ? | Adelaide | D |  |  | 947.3,616.7 966.7,615.7 969.0,641.7 948.3,643.3
+42-adelaide-27 | main | 27 | 2.5 | wood | ? | Adelaide | D |  | dashed partition to 25 (one building) | 961.0,651.7 1020.7,646.0 1022.3,688.3 962.3,692.3
+42-adelaide-27 | ext |  | 1 | wood | P | Adelaide | D |  |  | 912.7,654.3 961.0,651.7 962.3,675.7 915.0,678.3
+42-adelaide-25 | main | 25 | 2.5 | wood | ? | Adelaide | D |  | dashed partition to 27, where 2 1/2 is printed | 962.3,692.3 1022.3,688.3 1025.0,729.3 965.0,733.3
+42-adelaide-25 | ext |  | 1 | wood | ? | Adelaide | D |  |  | 941.7,717.3 964.0,716.0 965.0,733.3 942.7,734.0
+42-adelaide-23h | main | 23 1/2 | 2.5 | wood | ? | Adelaide | D |  |  | 965.0,733.3 1025.0,729.3 1026.7,772.7 966.7,776.0
+42-adelaide-23h | ext |  | 1 | wood | P | Adelaide | D | S.P.? | L-shaped; two tiny letters above the roof mark, probably S.P. = stove pipe | 934.0,735.0 965.0,733.3 966.7,766.0 950.0,767.3 949.0,746.7 935.0,746.7
+42-adelaide-23 | main | 23 | 4 | wood | P | Adelaide | D |  |  | 966.7,776.0 1026.7,772.7 1029.3,820.0 969.3,824.3
+42-adelaide-23 | ext |  | 1 | wood | P | Adelaide | D |  |  | 942.7,804.3 967.7,801.7 969.3,824.3 944.0,826.7
+
+# --- lot lines, ground and water supply
+stairs | steps at the south end of the verandah of 22 Simms | 436.5,746 450.5,744 451.7,755 438,757
+fence | solid line: north limit of the Finn's St lots, at the top of the slope | 467,428 772,395
+fence | solid line: west limit of the lot of 12 Finn's St | 467,428 487,546
+fence | dashed lot line between 12 and 10 Finn's St | 514,423 528,541
+fence | dashed lot line between 10 and 8 Finn's St | 562,416 575,535
+fence | dashed lot line between 8 and 6 Finn's St | 607,411 616,503
+fence | dashed lot line east of 6 Finn's St | 668,405 683,577
+fence | dashed lot line between 4A and 4-2 Finn's St | 738,399 766,504
+fence | dashed back limit of the Adelaide St lots, along 2 Finn's St and the stable | 772,395 789,438 817,508 833,549 850,588 876,653
+fence | dashed back limit of the Adelaide St lots, down to the corner of 1 Simms | 893,698 910,740
+fence | dashed north limit of the lot of 35 Adelaide | 817,510 928,502
+fence | dashed lot line between 35 and 33 Adelaide | 878,548 923,543
+fence | dashed lot line between 33 and 31 Adelaide | 850,588 925,581
+fence | dashed lot line between 27 and 25 Adelaide | 893,698 962,692
+fence | solid front line on Finn's St between 6 and 4A | 674,578 727,571
+fence | dashed back limit of the Simms St lots 20 to 12 | 484,703 481,682 707,656 710,678
+fence | yard wall behind the stable at 7-9 Simms | 715.7,830 718,848
+fence | solid yard line on Lion Square between 46 and 40 New Gower; number 5 Lion Square is printed at it | 616.7,1034.3 710,1040
+fence | dashed line in the yard between 44 and 42 New Gower | 652,1035 659,1084
+fence | street wall on Notre Dame St between 6 and 34 New Gower | 908,1072 914.4,1101.6
+bank | steep bank above the Finn's St and Adelaide St lots | 416,312 421,345 434,360 452,383 490,397 535,410 580,422 640,422 705,422 765,420 820,410 870,395 915,380 960,355 1000,335 1045,315 1090,300 1160,285
+# The "3 WAY" hydrant in Adelaide St opposite 33 (1129,535) is recorded with block 43A.

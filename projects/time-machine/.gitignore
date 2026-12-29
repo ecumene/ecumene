@@ -1,0 +1,9 @@
+node_modules/
+web/dist/
+__pycache__/
+
+# The scans, what was read from them and what the scripts keep for later: large, and the rights to many are not cleared
+/sources/
+/data/index/
+/data/histories/candidates/
+/data/plan/cache/

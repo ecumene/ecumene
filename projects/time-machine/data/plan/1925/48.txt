@@ -1,0 +1,23 @@
+# Sheet 7, 1925, block 48 (George / Holdsworth / Water / Adelaide, the Gear Building block). Format: see scripts/plan_tool.py
+# place_ids use the 1914 number where the building is the same one. 'a' before a number = the map-maker's arbitrary number of 1914.
+# Numbers: new ones first, then the 1914 numbers they strike out, in the order they stand (west to east, north to south). In 1925 every wooden building is coloured yellow, sheds too.
+block | 48 | 904,1681 1107,1662 1122,1778 1128,1826 1133,1884 1145,1965 1087,1974 943,1993 931,1890 916,1780 910,1729
+# George St, south side, west to east
+48-holdsworth-a2 | main |  | 1.5 | wood | P | Holdsworth | stable |  | stable (diagonal cross), corner of George St and Holdsworth St. Arbitrary 2 struck out, no new number | 904,1681 964,1676 969,1722 910,1729
+48-george-a103 | main | 10A | 2 | brickveneer | P | George | ? |  | arbitrary 103 struck out | 964,1676 1007,1672 1013,1717 969,1722
+gate | open passage from George St into the yard | 1007,1672 1023,1670
+48-george-a4 | main |  | 1 | wood | P | George | ? |  | arbitrary 4 struck out. One storey now, 2 in 1914. Opening to the auction room, so probably used with it | 1023,1670 1054,1668 1061,1729 1031,1732
+# Holdsworth St, east side, north to south
+48-holdsworth-a14 | main | 10;8 | 2 | wood | P | Holdsworth | warehouse | Hay & Feed Stge | arbitrary 14 struck out | 910,1729 964,1723 971,1773 916,1780
+48-holdsworth-a12 | main | 6;4 | 3 | stone | mansard | Holdsworth | factory | Bsm. 1st | blacksmith on the first floor. Arbitrary 12 struck out. Mansard, slopes o (slate), flat top P. "NONE" lettered along the north wall = no windows there (also on the 1946 sheet) | 916,1780 971,1773 990,1771 993,1787 1004,1868 1004,1882 931,1890
+48-holdsworth-a12 | ext |  | 2 | stone | o | Holdsworth | factory |  |  | 993,1787 1021,1784 1030,1865 1004,1868
+# Water St, north side, west to east
+48-water-342-346 | main | 346;342 | 3 | concrete | P | Water | S | Offices over H.W. 1st ; 3 (conc) ; "Gear Building" | hardware store with offices over, finished since 1914. Skylight mark on the roof, elevator at 1063-1077, 1893-1907. Metal cornice (solid double line) on Holdsworth St and Water St. Dashed partition: 2 units (346 west, 342 east), partition 1009,1900 to 1020,1983. Wall-thickness figures in inches on the wall to 340, one per floor: 16, 16 and a third that is blurred (16 on the 1946 sheet) | 931,1890 1004,1882 1009,1900 1077,1892 1087,1974 943,1993
+48-water-342-346 | ext |  | 1 | concrete | P | Water | S | (conc) | one-storey concrete part behind; a small peak mark on the roof (skylight or ridge) | 1027,1838 1069,1834 1077,1892 1009,1900 1004,1868 1031,1865
+48-water-340 | main | 340 | 3 | brick | P | Water | S | Who. & Retail D.G. | wholesale and retail dry goods, corner of Adelaide St. Roof P now, slate in 1914. Metal cornice (solid double line). Fire wall to the Gear Building | 1077,1892 1133,1884 1145,1965 1087,1974
+# Adelaide St, west side, south to north
+48-adelaide-3 | main | /3 | 3 | concrete | P | Adelaide | ? | (conc blks) | concrete blocks. The old 3 is struck out and no new number is printed; opening to 340 Water St, so probably used with it. "NONE" lettered along the north wall = no windows there; "W D W S" along the west wall = windows, above the one-storey part | 1069,1834 1128,1826 1133,1884 1077,1892
+48-adelaide-5 | main | 1/5 | 2 | brickfront | o | Adelaide | S | Cobbler (Elec) | electric light. Red edge on the street front | 1069,1785 1123,1779 1128,1826 1074,1832
+48-adelaide-5 | ext |  | 1 | wood | ? | Adelaide | shed |  | the southern part of the 1914 shed is gone | 1042,1787 1069,1785 1071,1801 1044,1804
+48-adelaide-7-9 | main | 9;7;5;3/7 | 3 | roughcast | P | Adelaide | S+D | (R.C.) ; Auction Room ; Dwg over ; (R.C.) | R.C. = roughcast over wood, printed once in each unit. Auction room with dwelling over; the lettering runs through both units. Dashed partition: 2 units at about y 1727. Only the old 7 is shown struck out; by their places 5 and 3 replace the old 7, and 9 and 7 the old 9 | 1054,1668 1107,1662 1122,1778 1069,1785
+alarm | 31 (Water St corner Adelaide St) | 1126,2014

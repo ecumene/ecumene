@@ -1,0 +1,19 @@
+# Sheet 7, 1946, block 55. Carried over from 1925 by plan_tool.py carry. Every line needs a look: 'same' fits the ink here, 'CHECK' does not.
+55-duckworth-354 | main | 390/354 | 1=3 | wood | P? | Duckworth | public | Majestic Theatre ; Moving Pictures ; Stage ; Gallery ; Operator's Box | same | 2136.4,1214.4 2440.2,1144.5 2451.9,1247.0 2418.2,1333.4 2137.5,1247.0
+55-gower-267-271 | main | 165/271;163/269;161/267 | 3 | wood | mansard;P;x | Queen's Road | D | D ; D ; D | same | 2457.0,1139.7 2600.9,1112.2 2602.4,1179.0 2464.5,1199.3
+55-gower-267-271 | ext |  | 1 | wood | P | Queen's Road | D |  | same | 2464.5,1199.3 2498.8,1194.2 2502.7,1225.8 2490.6,1226.0 2489.1,1242.2 2471.0,1244.4
+55-gower-267-271 | ext |  | 2 | wood | x | Queen's Road | D |  | same | 2509.0,1192.7 2536.1,1188.7 2537.6,1208.3 2511.1,1211.5
+55-gower-267-271 | ext |  | 2 | wood | ? | Queen's Road | D |  | same | 2584.9,1181.6 2602.4,1179.0 2603.3,1198.2 2586.4,1199.9
+55-gower-261-265 | main | 159/265;157/263;155/261 | 3 | wood | mansard;P;o | Queen's Road | D | D ; D ; D | same | 2600.9,1112.2 2735.7,1089.7 2735.9,1159.0 2602.4,1179.0
+55-bateshill-a117 | main |  | 2 | wood | P | Bates Hill | D | 2 & Bt ? ; Conc ? ; D | same | 2644.2,1202.9 2736.2,1201.7 2735.8,1278.5 2644.1,1278.8
+55-bateshill-13 | main | 13 | 2 | wood | x | Bates Hill | D | D | same | 2651.5,1278.7 2735.8,1278.5 2734.3,1336.4 2652.5,1335.5
+55-bateshill-13 | ext |  | 1 | wood | x | Bates Hill | D |  | same | 2630.8,1278.4 2651.5,1278.7 2652.1,1311.1 2629.5,1310.8
+55-duckworth-348 | main | 386/348;388/348½ | 3 | wood | P | Duckworth | S | S ; Saddler | CHECK walls on ink 63%, colour looks like no colour | 2444.6,1265.7 2514.9,1293.9 2481.7,1369.1 2420.5,1346.6 2431.5,1318.3 2424.8,1316.6
+55-duckworth-342-348 | main | 384/346;382/344;380/342 | 2.5 | wood | P;x | Duckworth | S+D | D ; Vac S ; D | same | 2513.2,1297.8 2595.2,1331.8 2611.0,1338.5 2615.4,1330.2 2667.3,1352.4 2634.8,1427.2 2484.5,1362.7
+55-duckworth-342-348 | ext |  | 2 | wood | x | Duckworth | D |  | same | 2521.7,1277.2 2544.1,1280.2 2536.7,1307.5 2513.2,1297.8
+55-duckworth-342-348 | ext |  | 1 | wood | P | Duckworth | D |  | same | 2604.5,1309.0 2641.2,1323.5 2634.8,1338.5 2615.4,1330.2 2611.0,1338.5 2595.2,1331.8
+55-duckworth-340 | main | 378/340 | 3 | wood | mansard;P;x | Duckworth | S+D | Boarding Hse over ; Rest & S | same | 2667.3,1352.4 2735.7,1380.2 2703.6,1456.5 2634.8,1427.2
+block | 55 | 2130.4,1219.9 2438.7,1146.8 2454.9,1142.7 2602.9,1112.1 2740.7,1087.5 2741.6,1277.5 2738.8,1335.4 2737.1,1380.8 2707.5,1457.6 2633.8,1427.1 2485.1,1363.4 2430.0,1340.0 2417.8,1333.7 2129.6,1251.8
+fence | dashed, from Bates Hill along the north side of the new house | 2645.1,1192.5 2677.7,1188.6 2741.1,1182.2
+hydrant | three-way (two plain connections and one forked drawn), at the junction of Queen's Road and Duckworth Street | 2107.4,1257.0
+alarm | 26 (Queen's Road corner Duckworth St) | 2164.2,1292.5

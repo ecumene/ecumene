@@ -1,0 +1,23 @@
+# Sheet 7, 1914, block 48 (George / Holdsworth / Water / Adelaide, the Gear Building block). Format: see scripts/plan_tool.py
+# place_ids use the 1914 number. 'a' before a number = the map-maker's arbitrary number (printed at right angles to the street or inside it).
+block | 48 | 908,1691 1010,1684 1055,1681 1108,1676 1121,1791 1126,1839 1132,1897 1141,1980 1083,1987 943,2005 929,1900 918,1789 913,1738
+# George St, south side, west to east
+48-holdsworth-a2 | main |  | 1.5 | shed | ? | Holdsworth | stable |  | arbitrary 2. Stable (diagonal cross), corner of George St and Holdsworth St | 908,1691 968,1687 972,1732 913,1738
+48-george-a103 | main |  | 2 | brickveneer | P | George | ? |  | arbitrary 103; a single struck-out figure beside it looks like 3. Red edges round a small pale centre: wood, brick veneered or nogged | 968,1687 1010,1684 1013,1730 967,1733
+gate | open passage from George St into the yard, between arbitrary 103 and arbitrary 4 | 1010,1684 1024,1683
+48-george-a4 | main |  | 2 | shed | P | George | shed | IR.CL. | arbitrary 4. "IR.CL." runs along the west wall (iron clad) | 1024,1683 1055,1681 1062,1741 1031,1744
+48-yard-stable | out |  | 2 | shed | P | yard | stable |  | stable (diagonal cross) behind the Adelaide St houses | 1033,1762 1057,1760 1061,1797 1036,1799
+# Holdsworth St, east side, north to south
+48-holdsworth-a14 | main |  | 2 | shed | P | Holdsworth | warehouse | Hay & Feed Stge | arbitrary 14 | 913,1738 967,1733 972,1784 918,1789
+48-holdsworth-a12 | main |  | 3 | stone | o | Holdsworth | factory | B Sm. 1st | arbitrary 12. Blacksmith on the first floor | 918,1789 972,1784 992,1783 995,1798 1002,1879 1004,1892 929,1900
+48-holdsworth-a12 | ext |  | 2 | stone | ? | Holdsworth | factory |  |  | 995,1798 1021,1795 1029,1875 1002,1879
+# Water St, north side, west to east
+48-water-342-346 | main | 346;342/346;344;342 | 3 | concrete | P | Water | S | 3 (conc) (Under Const'n) ; GEAR BUILDING | concrete building, still under construction; the name is printed below the numbers in the street. 346 and 342 stand; a second 346, a 344 (its middle figure looks like a 6) and a second 342 are struck out. Dashed partition: 2 units (346 west, 342 east), partition 1007,1911 to 1018,1996. Metal cornice (solid double line) on Water St. Wall-thickness figures in inches on the wall to 340, one per floor: 16, 16 and a third that is blurred (16 on the 1946 sheet) | 929,1900 1004,1892 1008,1911 1074,1904 1083,1987 943,2005
+48-water-342-346 | ext |  | 1 | concrete | P | Water | S | (conc) | one-storey concrete part behind; a small peak mark on the roof (skylight or ridge) | 1026,1850 1067,1846 1074,1904 1008,1911 1002,1879 1029,1875
+48-water-340 | main | 340 | 3 | brick | o | Water | S | D.G. | corner of Adelaide St | 1074,1904 1132,1897 1141,1980 1083,1987
+# Adelaide St, west side, south to north
+48-adelaide-3 | main | 3 | 3 | concrete | P | Adelaide | ? | (conc. blks) | concrete blocks. Openings to 340 Water and to the one-storey part of the Gear Building | 1067,1846 1073,1845 1126,1839 1132,1897 1074,1904
+48-adelaide-5 | main | 5 | 2 | brickfront | o | Adelaide | ? |  | red edge on the street front | 1068,1797 1121,1791 1126,1839 1073,1845
+48-adelaide-5 | ext |  | 1 | shed | ? | Adelaide | shed |  | two one-storey parts, each marked 1 | 1041,1799 1068,1797 1073,1845 1054,1847 1050,1816 1043,1817
+48-adelaide-7-9 | main | 9;7 | 3 | roughcast | P | Adelaide | S | (R.C.) Rest. ; (R.C.) S. | R.C. = roughcast over wood. Dashed partition: 2 units (9 north, Rest.; 7 south, S.), partition 1061,1742 to 1114,1737. Corner of George St | 1055,1681 1108,1676 1121,1791 1068,1797 1062,1741
+alarm | 31 (Water St corner Adelaide St) | 1144,2016

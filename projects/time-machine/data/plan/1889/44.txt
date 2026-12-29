@@ -1,0 +1,98 @@
+# Sheet 7, 1889 (a copy of the 1880 print as revised to March 1884, with a second row of street numbers written in red ink), block 44 (Williams' Lane = later Lime St, east side, with the lane off it; Moore St; James St west side; Gower / New Gower north side). Format: see scripts/plan_tool.py
+# Numbers are written red/printed. The printed ones are the map-maker's reference numbers (key of the 1880 sheet: "REFERENCE NUMBERS are arbitrary, each block numbered separately"). They never were addresses: only what stands before the slash is a street number. A number with nothing before the slash has no red one. Exceptions: 286, 284, 282, 280 and 278 stand on the slip along the street, so they are printed street numbers, without red ones; 34 Williams' Lane is red only.
+# RED NUMBERS stand at all houses of Williams' Lane but the top one (71) and at 276 and 274 Gower St. James St, the yard and the later Moore St have none. The red numbers are those of the directory of 1885-86, where the lane is called Limekiln Hill, and they held until 1914.
+# WHAT THIS SHEET PROVES: outlines, storeys, colours and words are the print of 1880-1884, with the same pasted slip over the corner of Williams' Lane and New Gower St as the 1880 copy ("slip" in the notes). The buildings are therefore certain for March 1884; that they all still stood in 1889 is likely, not proved. No building was added or struck out by hand in this block.
+# Roof: "WOODEN HOUSES, if not otherwise marked, have shingled roofs" (key of the 1880 sheet), so ? on a yellow house means unmarked and, by the key, shingled.
+# A plain yellow house carries no letter: use D on those lines is inferred from that, not printed (label left empty).
+# DAMAGE. The sheet has faded to olive green. Yellow and grey were told apart by eye with the 1880 sheet beside it; the colour warnings of plan_tool.py check mean nothing here. Ink blots lie on the back part of 17-21 James St, beside the stable 86, on the front of 27-29 James St, on the line of the later Moore St at 2230,277 and at the south-west corner of 18 Williams' Lane.
+# Street names on the sheet: WILLIAMS' LANE (the side lane is lettered only LANE), COURTING LANE, JAMES ST, GOWER, NEW GOWER. Moore St has no name yet; the street field keeps it so that the years can be compared.
+# The pair of houses with the reference numbers 80 and 81 on the open land behind Courting Lane is in WICKFORD.txt.
+block | 44 | 1566.9,277.4 1582.6,258.2 1687.5,248.4 1892.9,280.9 2014.9,286.9 2102.9,278.2 2125.8,266.9 2167.9,272.6 2248,288.9 2365.8,313.4 2347,400.9 2326.5,486.7 2321.3,514.5 2283.2,647 2273.1,689.3 2243.6,775.2 2194.4,927.8 2187.1,952.6 2168.4,1017.1 2084.3,1021.3 2002,1029 1871.7,1038.7 1778.6,1045 1788.1,971.6 1796,918.7 1787.4,861.2 1790.6,812.7 1791.4,783.5 1790.6,737.4 1768.5,733.6 1775.2,677.6 1736.4,635.3 1733,581.7 1732.3,541.5 1693,504.8 1636,388
+
+# --- Williams' Lane, houses at the top of the lot, north of the side lane
+44-lime-40 | main | /71 | 2 | wood | ? | Williams' Lane | D |  | reference number 71, printed at the street line, no red one; stands back from the street at the top of the lot; 40 on the 1893 sheet, and Joseph Eastman is at 40 Limekiln Hill in the directory of 1885-86 | 1609.6,280.7 1690.1,275.5 1693.2,320.7 1612.7,323.3
+44-lime-40 | ext |  | 1 | wood | ? | Williams' Lane | D |  | strip along the north side, solid line to the house | 1608.1,256.6 1686.1,252.6 1690.1,275.5 1609.6,280.7
+44-lime-34-36 | main | 34 | 2 | wood | ? | Williams' Lane | D |  | red 34 only, below the house; no printed number. A red 70 on the open ground south of it is probably the reference number that the print left out | 1734.5,337 1798.3,333.9 1799.1,379.6 1741,381
+44-lime-34-36 | ext |  | 1 | shed | ? | Williams' Lane | D |  | grey west part, opening to the house; the house itself reaches to here on the 1893 sheet | 1712.7,338.5 1734.5,337 1741,381 1715.5,383.7
+
+# --- the side lane (later lots 22 to 32)
+44-lime-30-32 | main | 32/64;30/65 | 2.5 | wood | ? | Williams' Lane | D |  | faces the side lane; dashed partition: 2 units, red 32 west (reference number 64), red 30 east (65) | 1688.4,439.6 1788.5,434.4 1790.4,497.6 1693,504.8
+44-lime-30-32 | ext |  | ? | wood | ? | Williams' Lane | D |  | tiny porch at the lane, not coloured, no figure | 1711.6,503.4 1723.9,502.5 1723.9,510.9 1712.6,512
+44-lime-22-24 | main | 24/66;22/67 | 2.5 | wood | ? | Williams' Lane | D |  | faces the side lane; dashed partition: 2 units, red 24 west (reference number 66), red 22 east (67). The lot between this house and 30-32 is empty (28 Lime St later) | 1869.5,446.7 1993,439.7 1992.2,485.9 1870.9,492.8
+44-lime-20 | main | 20/62 | 2 | wood | ? | Williams' Lane | D |  | red 20, reference number 62; corner of the side lane | 1732.3,541.5 1796.2,536.6 1797.5,582.4 1733,581.7
+44-lime-18 | main | 18/61 | 2 | wood | ? | Williams' Lane | D |  | red 18, blotted, reference number 61; set back about 1.7 m behind the street line | 1749,581.9 1826,583 1826.3,632.6 1750.4,634.2
+
+# --- Williams' Lane, lower part
+44-lime-14-16 | main | 16/90;14/90 | 2 | wood | ? | Williams' Lane | D |  | one reference number, 90, and two red ones: 16 north and 14 (smeared) south, at the wall to 12; behind the street, no partition drawn; both numbers are in the directory of 1885-86 | 1901.3,636.7 1947,650.6 1925.5,719 1881.3,705.8
+44-lime-12 | main | 12/91 | 2 | wood | ? | Williams' Lane | D |  | red 12, reference number 91; solid wall to the house north of it | 1881.3,705.8 1925.5,719 1910.8,767.9 1866.7,754.9
+44-lime-12 | ext |  | 1 | wood | ? | Williams' Lane | D |  | strip on the south side, not coloured | 1877.2,758 1910.8,767.9 1908.2,777.1 1875.6,769.9
+44-lime-10 | main | 10/59 | 2.5 | wood | ? | Williams' Lane | D |  | red 10, reference number 59; an open wall cuts off the east third, which has no figure of its own | 1775.2,677.6 1835.3,686.6 1825.5,743.3 1768.5,733.6
+44-lime-8 | main | 8/58 | 2.5 | wood | ? | Williams' Lane | D |  | red 8, reference number 58 | 1790.6,737.4 1850.1,747.6 1843.7,791.1 1791.4,783.5
+44-lime-6 | main | 6/57 | 2.5 | wood | ? | Williams' Lane | D |  | red 6, reference number 57 | 1791.4,783.5 1843.7,791.1 1838.1,819.2 1790.6,812.7
+44-lime-2-4-b | main | 4/56;2/56 | 2.5 | wood | ? | Williams' Lane | D |  | dashed partition: 2 units; one printed reference number, 56, repeated in red below the south wall, with a red 4 west and a red 2 east of it; not the 44-lime-2-4 of 1925 | 1790.6,812.7 1888.3,826.1 1870.8,874.4 1787.4,861.2
+44-lime-2-4-b | ext |  | 1 | wood | ? | Williams' Lane | D |  | north-east part, opening to the house; not on the pasted slip of the 1893 sheet (about 1905 to 1911) | 1842.8,795.7 1896.3,805.3 1888.3,826.1 1838.1,819.2
+
+# --- New Gower St corner, on the slip: printed street numbers, no red ones
+44-newgower-2-4 | main | 286;284 | 2.5 | wood | ? | New Gower | S+D | S ; BRITISH HOUSE HOTEL | slip; corner of Williams' Lane; dashed partition: 2 units, 286 west with the S (store) and the 2 1/2, 284 east with the hotel. The numbers were not changed on this copy although they were out of date: William Wilkinson keeps the "British House, New Gower street" in the directory of 1885-86 and a boarding house at 2 New Gower in 1890, so 284 became 2 and 286 became 4 New Gower St between March 1884 and 1890 | 1788.1,971.6 1891.3,974.3 1871.7,1038.7 1778.6,1045
+44-newgower-2-4 | ext |  | 2 | wood | P | New Gower | D |  | slip; behind 286, on Williams' Lane, opening to the shop; the figure is washed out here, 2 on the 1880 copy | 1796,918.7 1823.5,926 1816,972.3 1788.1,971.6
+44-newgower-2-4 | ext |  | 1 | wood | ? | New Gower | D |  | slip; behind 286, opening to the house | 1823.5,926 1843.7,931 1848.2,955 1843.4,973 1815.9,972.3
+44-newgower-2-4 | ext |  | 1 | wood | P | New Gower | D |  | slip; behind the hotel, opening to it; 2 storeys on the 1893 sheet | 1874.9,931.7 1902.8,938.3 1891.3,974.3 1860.3,973.5
+44-newgower-2-4 | ext |  | 1 | shed | P | New Gower | shed |  | grey link between the back of the hotel and the grey building 100, open to both; roof mark smudged, read as P | 1878.1,917 1906.2,924.8 1902.8,938.3 1874.9,931.7
+44-newgower-2-4 | ext | /100 | 1.5 | shed | ? | New Gower | shed |  | grey building, printed 100 (reference number), no red one; yellow (wood) and 2 storeys on the 1893 sheet | 1884.8,875.5 1918.3,886.7 1906.2,924.8 1872.8,915.5
+
+# --- Gower St row
+44-gower-278-282 | main | 282;280;278 | 2.5 | wood;brick | o | Gower | D |  | slip; printed street numbers, no red ones; dashed partition: 3 units, 282 west, 280, 278 east; yellow (wood) with a strip of red (brick) about 2.4 m wide along the back wall, no line between the two; all brick on the 1893 sheet, on the same walls; set back a little behind the street line | 1902.8,938.3 2029,944.5 2002,1029 1876.2,1023.9
+44-gower-278-282 | ext |  | 1 | wood | P | Gower | D |  | behind 280 and 278, opening to 278; roof mark P clear here; 2 storeys on the 1893 sheet | 1965.6,929.3 2010.3,929.9 2010.3,943.6 1964.6,941.3
+44-yard-privy-282 | out |  | 1 | wood | ? | yard | shed |  | small outhouse on the lot line behind 282; not on the pasted slip of the 1893 sheet (about 1905 to 1911) | 1955.6,872.2 1967.1,875.6 1960.2,893.8 1948.7,890.1
+44-yard-privy-278 | out |  | 1 | wood | ? | yard | shed |  | small outhouse on the lot line behind 280 and 278; not on the pasted slip of the 1893 sheet (about 1905 to 1911) | 1991.6,890.6 2011.6,897.4 2004.8,914.5 1984.3,909.5
+44-gower-276 | main | 276/46 | 2.5 | brick | o | Gower | factory | Marble Works | reference number 46 struck through in red, red 276 below it; St. John's Marble Works of Alexander Smith in the directories from 1864-65 to 1890; James Black's dry goods shop by that of 1897 | 2029,944.5 2101.2,954.4 2084.3,1021.3 2002,1029
+44-gower-276 | ext |  | 1 | wood | o | Gower | factory |  | behind the marble works, wide opening to it; brick on the 1893 sheet. The 1 stands at its west end | 2045.9,908 2113.9,929.8 2106.7,954.7 2029,944.5
+44-gower-274 | main | 274/45 | 3.5 | brick | o | Gower | D |  | reference number 45 struck through in red, red 274 below it; corner of James St; no S here, only the fisherman Patrick Costigan at 274 in the directory of 1885-86, but Mary Costigan keeps a grocery there in that of 1890; DRUGS on the pasted slip of the 1893 sheet; a dashed strip along the James St side is probably an awning or gallery over the footpath | 2101.2,954 2187.1,952.6 2168.4,1017.1 2084.3,1021.3
+44-gower-274 | ext |  | 1 | wood | o | Gower | D |  | behind the house, opening to it | 2113.9,929.8 2153,943 2149,953 2106.7,954
+44-gower-274 | ext |  | 1 | wood | ? | Gower | D |  | small triangle at the James St corner; the slanting stroke in it is read as 1 storey | 2153,943 2187,952.7 2149,953
+
+# --- James St, west side: reference numbers only, no red ones
+44-james-27-29 | main | /30;/31 | 2.5 | wood | ? | James | D |  | reference numbers 30 north and 31 south, no red ones; corner of the later Moore St; no partition drawn. A black blot lies on the box-shaped mark below the 2 1/2 | 2327.6,305.4 2365.8,313.4 2347,400.9 2308.1,390.4
+44-james-27-29 | ext |  | 1 | wood | ? | James | D |  | opening to the house | 2296.9,342.1 2318.2,346.3 2308.1,390.4 2287.6,383.5
+44-james-23-25 | main | /32 | 2.5 | wood | ? | James | D |  | reference number 32, no red one; no partition drawn. 25 and 23 James St in the directories; the directories have people at 25 until 1904; the lot is empty on the pasted slip of the 1893 sheet, so gone between 1904 and about 1911 (the street list of 1908-09 has a vacant house at 25, but so has that of 1915, when the 1914 sheet shows the lot empty) | 2303.3,388.8 2347,400.9 2326.5,486.7 2281.8,473.4
+44-james-23-25 | ext |  | 1 | wood | ? | James | D |  | opening to the house | 2269.2,443.6 2288.1,448.4 2281.8,473.4 2262,469.2
+44-james-17-21 | main | /34;/35;/36 | 2.5 | wood | ? | James | D |  | reference numbers 34 north, 35 and 36 south, no red ones; dashed partition: 3 units | 2276.5,500.7 2321.3,514.5 2283.2,647 2239.9,636.3
+44-james-17-21 | ext |  | 2 | wood | ? | James | D |  | behind the north unit, opening to it; a large ink blot covers its south wall, drawn from the 1880 copy | 2227.5,487.1 2276.5,500.7 2265.2,542.7 2215.7,527.3
+44-james-17-21 | ext |  | 1 | wood | ? | James | D |  | behind the middle unit, open to it | 2235.5,554.9 2260.1,561.6 2250.8,596.1 2225.2,587.6
+44-james-17-21 | ext |  | 1 | wood | ? | James | D |  | behind the south unit, opening to it | 2232.3,589.9 2250.8,596.1 2242,628.7 2222.9,622.5
+44-james-15 | main | /37 | 2 | wood | ? | James | D |  | reference number 37, no red one; dashed line to the house north of it | 2239.9,636.3 2283.2,647 2273.1,689.3 2228.6,676
+44-james-15 | ext |  | 1 | shed | ? | James | D |  | small part behind, opening to the house | 2224.4,648 2235.8,650.8 2231.9,664.6 2219.5,660.9
+44-james-11-13 | main | /38;/39 | 2.5 | wood | ? | James | D |  | reference numbers 38 north and 39 south, no red ones; dashed partition: 2 units | 2221.2,673.8 2273.1,689.3 2243.6,775.2 2192.1,758.5
+44-james-3-9 | main | /40;/41;/42;/43 | 2.5 | wood | ? | James | D |  | reference numbers 40 north, 41, 42 and 43 south, no red ones; dashed partition: 4 units; no S at the south end here; Mrs Cofield keeps a grocery at 3 James in the directory of 1890, S on the pasted slip of the 1893 sheet | 2192.1,758.5 2243.6,775.2 2194.4,927.8 2140.7,907
+44-james-3-9 | ext |  | 1 | wood | ? | James | D |  | behind the south unit, opening to it | 2138.2,866.3 2152.9,871.7 2140.7,907 2124.4,901.4
+44-james-3-9 | ext |  | 1 | wood | ? | James | D |  | porch behind the two middle units | 2162.5,809.3 2173.4,812.5 2163.2,841.9 2151.7,836.9
+
+# --- yard and the later Moore St: no red numbers
+44-moore-arb35 | main | /35 | 1.5 | shed | ? | Moore | factory | Cooper | small grey cooperage on the later Moore St line behind the corner house; printed 35 (reference number, the same number stands at a house on James St), no red one; not on the 1893 sheet, where a slip covers the ground | 2247.5,287.1 2274.9,293.2 2255.5,375.9 2229.5,369.4
+44-moore-cooperage | main |  | 2;3 | shed | P | Moore | factory | Cooper | grey cooperage, 2 storeys at the north end, 3 at the south end (the ground falls away); no number of any kind; replaced by the larger store 44-moore-arb36 before about 1911 | 2092.7,273.9 2155.7,294 2141.3,340.9 2078.2,321.1
+44-yard-arb86 | out | /86 | 1 | shed | ? | yard | stable | stable (X) | printed 86 (reference number), no red one; ink blot at its east end; replaced by the stables of the 1893 sheet before about 1911 | 2033.3,514.3 2146.6,558.7 2130.8,593.9 2017.8,547.5
+44-yard-arb86 | ext |  | 1 | shed | ? | yard | shed |  | small part at the west end of the stable | 2017.8,547.5 2045.5,558.9 2038.8,581.7 2008.8,568.9
+44-yard-arb93-94 | main | /93;/94 | 2.5 | wood | ? | yard | D |  | printed 93 north and 94 south (reference numbers), no red ones; dashed partition: 2 units; stands alone in the yard; replaced by the cooperage 44-yard-arb94 before about 1911 | 2072.9,692.8 2116,710.2 2085.9,783.6 2041.5,765.4
+
+# --- other features
+stairs | flight of steps behind 282 Gower St | 1906,928.5 1926.5,928.5 1924.5,938.8 1903.2,938.2
+fence | street line of Williams' Lane, from the open land down to the corner below the top house | 1566.9,277.4 1636,388
+fence | solid line from that corner to the front of the house 34 | 1636,388 1716,383
+fence | north side of the side lane, between the houses 30-32 and 22-24 | 1790.9,497.5 1871.4,492.9
+fence | closed east end of the side lane | 1991.8,485.9 1992,518.2
+fence | south side of the side lane, from the corner house to the stable 86 | 1797.2,536.6 1992,518.2 2034,514.5
+fence | street line in front of the house 18, with a narrow strip behind it | 1733,581.7 1736.4,635.3 1750.4,634.2
+fence | street line of New Gower and Gower St in front of the houses 282 to 278, which stand up to 1.6 m behind it | 1871.7,1038.7 2002,1029
+fence | street line of the later Moore St, from the open land to the corner of James St | 2104,259 2167.9,272.6 2248,288.9 2365.8,313.4
+fence | dashed line between the small cooperage and the house 27-29 James St | 2255.5,375.9 2287.6,383.5
+fence | dashed line from the stable 86 down the yard to 2 Williams' Lane | 2007.5,571 1990,609 1974.5,641 1962.5,666 1949.5,695 1935.5,726 1917.5,762 1902,795 1896.3,805.3
+fence | dashed line from the house 93/94 to the lots behind the Gower St row | 2037.9,777.1 1998.6,885.5
+fence | dashed line in the yard south of the house 93/94 | 2092.9,791.6 2070.3,851.9
+fence | dashed line along the back of the James St lots | 2146.6,558.7 2177.6,569.4 2180,640.6 2167.2,680.8 2101.4,888.6
+fence | dashed line from 2 Williams' Lane to the back of 286 New Gower St | 1869.8,875.6 1852,910.8 1843.7,931
+fence | dashed line behind the row, between 282 and 280 | 1956.8,904.9 1949,940
+fence | solid lot line behind 282 Gower St | 1919.8,887.2 1927.6,863.1 1997.6,886.5
+fence | solid lot line behind 280 to 274 Gower St up to James St | 1991.6,890.6 2045.9,908 2187.1,952.6
+fence | solid line at the foot of the James St lots | 2065.3,863.9 2060.4,879 2194.4,927.8
+hydrant | corner of James St and Gower St, no type printed; 10 inch water pipe in Gower St | 2202.9,1034.8
+# Printed widths: James St 38', New Gower St (50').

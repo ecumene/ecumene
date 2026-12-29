@@ -1,0 +1,31 @@
+# Sheet 7, 1889 (a copy of the 1880 print as revised to March 1884, with a second row of street numbers written in red ink), block 47 (New Gower south side, Adelaide west side, George, Holdsworth). Format: see scripts/plan_tool.py
+# NO RED NUMBER is written on any house of this block. The printed ones (2, 3, 6, 8, 9, 12, 15) are the map-maker's reference numbers (key of the 1880 sheet: "REFERENCE NUMBERS are arbitrary, each block numbered separately"). They never were addresses, so nothing stands before the slash. The red row on the south side of New Gower St stops at 37 west of Holdsworth St and starts again at 23 east of Adelaide St: 35 to 27 would fall on this block, as on the 1893 sheet, but they are not written.
+# WHAT THIS SHEET PROVES: it is the print of November 1880. The slip of the winter of 1883-84 that is pasted over the south half of the block on the 1880 copy (building 14 "UNDER CONSTRUC. DEC 1883", "Furn'e" at 12, "Coffee House", the street numbers 15, 13 and 11) is missing here, although the title says "REVISED TO MARCH, 1884". So this half shows an older state than the 1880 copy, and the use of the buildings in 1889 is not known.
+# Building 14 (47-blockpump) is not on this copy: open ground is drawn there. But it was under construction in December 1883 and stands on the 1893 sheet with the same outline, height and roof, so it must have stood in 1889. The line is ready below and only switched off, because it is not on this sheet.
+# The south-east corner (lower half of 9) is washed out by a reflection in the scan.
+# Roof: "WOODEN HOUSES, if not otherwise marked, have shingled roofs" (key of the 1880 sheet), so ? means unmarked and, by the key, shingled.
+# A plain yellow house carries no letter: use D on those lines is inferred from that, not printed (label left empty).
+block | 47 | 913.4,1251 980.1,1246.5 1028.7,1243 1095.2,1237.2 1108.6,1364.7 1113.4,1412.6 1122.1,1490.7 1056.4,1496.7 1017.5,1498.5 931,1507 927,1450.5 921.8,1371.6 919,1333.9 917.4,1311.9
+
+# --- New Gower St, south side
+47-newgower-33-35 | main | /2 | 2.5 | wood | ? | New Gower | D |  | corner of Holdsworth St; no word printed; printed 2 only, the reference number, no red one; 35 and 33 on the 1893 sheet | 913.4,1251 980.1,1246.5 984.6,1308.4 917.4,1311.9
+47-newgower-33-35 | ext | /15 | 1 | shed | ? | Holdsworth | shed |  | grey shed on Holdsworth St behind the house; printed 15 only, the reference number, no red one | 919,1333.9 968.9,1331 972.7,1369.3 921.5,1371.6
+47-newgower-31-b | main | /3 | 2.5 | wood | ? | New Gower | D |  | no word printed; printed 3 only, the reference number, no red one; replaced by the deeper 3-storey 47-newgower-31 by about 1911 (corrected 1893 sheet) | 980.1,1246.5 1028.7,1243 1034.7,1305.8 984.6,1308.4
+47-newgower-31-b | ext |  | 1 | wood | ? | New Gower | D |  | L-shaped back part, opening to the house | 1001,1307.5 1034.7,1305.8 1037.4,1333.8 1026.4,1334.5 1025.2,1319.1 1002.6,1320.8
+47-newgower-27-29 | main | /6 | 2 | wood | ? | New Gower | D |  | corner of Adelaide St; no word and no roof mark printed, so D is inferred like everywhere, but the corner holds a sail loft by the directories: George Dicks, sail maker, at 29 New Gower in 1864 and 1871 and at 17 Adelaide in 1885, J. & G. Dicks at the corner in 1890 and 1894; printed 6 only (on the Adelaide St side), the reference number, no red one; 3 storeys with composition roof on the 1893 sheet, same outline | 1028.7,1243 1095.2,1237.2 1108.6,1364.7 1040.8,1369.3
+47-newgower-31 | ext |  | 3 | wood | ? | New Gower | D |  | tall back building in the yard, opening to the corner building 47-newgower-27-29 here; it has the id of 47-newgower-31 because it is the same building that is drawn as the back part of 31 in 1914 | 1010.3,1347.2 1038.5,1345.5 1040.8,1369.3 1013.5,1372.2
+
+# --- Adelaide St, west side, and George St corner
+47-adelaide-15 | main | /8 | 2.5 | wood | ? | Adelaide | D |  | no word printed; printed 8 only, the reference number, no red one; the street number 15 is on the 1880 copy | 1047.6,1368.8 1108.6,1364.7 1113.4,1412.6 1054.4,1418.8
+47-adelaide-15 | ext |  | 1 | wood | ? | Adelaide | D |  | back part, opening to the house | 1025.5,1370.9 1047.6,1368.8 1052.2,1402.2 1028.2,1403.5
+47-adelaide-11-13 | main | /9 | ? | wood | ? | Adelaide | other |  | corner of George St; printed 9 only, the reference number, no red one; the whole number of storeys is washed out in the scan, only a 1/2 is left, and no word can be read (3 1/2 storeys, "Coffee House" and the numbers 13 and 11 on the 1880 copy) | 1048.8,1419.4 1113.4,1412.6 1122.1,1490.7 1056.4,1496.7
+
+# --- Holdsworth St, east side, and George St corner
+# not on this copy, see above: 47-blockpump | main |  | 2.5 | wood | mansard | Holdsworth | other |  | not drawn on this copy, taken from the slip of the 1880 copy (UNDER CONSTRUC. DEC 1883) and the 1893 sheet; reference number 14 | 922.5,1379.5 985.5,1376 990.5,1445.5 927,1450.5
+47-blacksmith | main | /12 | 2.5 | wood | ? | George | other | Sail Loft. | sail loft, corner of Holdsworth St; printed 12 only, the reference number, no red one; "Furn'e" (furniture) on the 1880 copy with its slip of 1883-84, smithy on the 1893 sheet | 927,1450.5 1012,1443.5 1017.5,1498.5 931,1507
+
+# --- lot lines and water supply
+fence | solid line on Holdsworth St between the house on the corner and the grey shed | 917.4,1311.9 919,1333.9
+fence | solid line on Holdsworth St between the grey shed and the sail loft, in front of open ground | 921.8,1371.6 927,1450.5
+fence | solid line on George St between 12 and 9 | 1017.5,1498.5 1056.4,1496.7
+hydrant | blue circle in New Gower St at the corner of Holdsworth St, no pipe size printed | 951.5,1221

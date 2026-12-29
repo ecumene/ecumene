@@ -1,0 +1,31 @@
+# Sheet 7, 1880 ("Surveyed November 1880. Revised to March 1884"), WATERFRONT: finger piers and harbour edge south of blocks 53 and 54. Format: see scripts/plan_tool.py
+# Printed heights: ground at the heads of Stewart's Cove, Warren's Cove and Beck's Cove and on the quays (10'); high water H.W.=6'; low water L.W.=0'. So the quays stand about 4 feet above high water.
+# The 'block' lines are not street lines: they are the places that carry small buildings, only there so that the check command looks at the right places.
+# Piers 30, 32, 33, 35, 36 and 47 run to the bottom edge of the sheet or close to it; the lower ends of 30, 32 and 33 are where the drawing stops. Numbers 31, 34 and 41 are not used on this sheet.
+# The long wedge-shaped shed on the east side of pier 44 is in 54.txt (54-yard-47), the lumber piles on pier 40 and on the quay west of it are there too.
+# The two joined wooden buildings east of Beck's Cove belong to the premises next door (Bowring Bros.), which are drawn on the neighbouring sheet; they are entered here because this sheet shows them on the quay.
+block | WATERFRONT | 377.0,2858.0 420.0,2857.0 446.0,2852.0 443.0,2870.0 439.0,3191.0 378.0,3190.0
+block | WATERFRONT | 2611.0,2752.0 2671.0,2805.0 2611.0,3183.0 2598.0,3190.0 2562.0,3191.0 2545.0,3170.0
+block | WATERFRONT | 2581.0,2620.0 2619.0,2633.0 2606.0,2676.0 2600.0,2674.0 2588.0,2712.0 2556.0,2701.0
+WATERFRONT-pier32-8 | out |  | 1 | ? | ? | pier 32 | other | Off. | reference number 8; office at the head of pier 32, on its east side, not coloured; it stands at the end of the dashed shed 7 of block 53 | 420.0,2864.0 444.0,2866.0 442.0,2922.0 421.0,2922.0
+WATERFRONT-pier47-shed | out |  | ? | ? | ? | pier 47 | shed |  | small box on pier 47, no number, no figure and no words, not coloured | 2595.0,2978.0 2620.0,2983.0 2614.0,3016.0 2590.0,3013.0
+WATERFRONT-beckscove-east | out |  | ? | wood | ? | Beck's Cove | shed |  | small yellow building on the quay east of Beck's Cove, premises of Bowring Bros.; no number, figure or word; one opening in the wall to the part south of it; gone by 1914 | 2582.0,2623.0 2616.0,2635.0 2604.0,2672.0 2570.0,2662.0
+WATERFRONT-beckscove-east | ext |  | ? | wood | ? | Beck's Cove | shed |  | south part, yellow, its west wall stands on the edge of the quay | 2570.0,2662.0 2598.0,2671.0 2586.0,2708.0 2559.0,2700.0
+wharf | 30 | 186.0,2805.0 247.0,2853.0 211.0,3190.0 150.0,3189.0
+wharf | 32 | 377.0,2858.0 446.0,2852.0 443.0,2870.0 439.0,3191.0 378.0,3190.0
+wharf | 33 | 499.0,2855.0 553.0,2838.0 554.0,3194.0 506.0,3190.0
+wharf | 35 | 702.0,2672.0 768.0,2693.0 780.0,2772.0 851.0,3153.0 792.0,3164.0 722.0,2790.0
+wharf | 36 | 841.0,2709.0 898.0,2698.0 904.0,2741.0 968.0,3049.0 913.0,3058.0 849.0,2755.0
+wharf | 37 | 1013.0,2672.0 1047.0,2597.0 1061.0,2692.0 1087.0,2894.0 1041.0,2898.0 1016.0,2707.0
+wharf | 38 | 1179.0,2588.0 1229.0,2588.0 1277.0,3015.0 1225.0,3021.0
+wharf | 39 | 1354.0,2616.0 1408.0,2597.0 1402.0,2889.0 1345.0,2886.0
+wharf | 40 | 1519.0,2660.0 1669.0,2695.0 1667.0,3019.0 1561.0,3019.0 1559.0,2769.0 1516.0,2768.0
+wharf | 42 | 1807.0,2659.0 1887.0,2722.0 1973.0,3100.0 1912.0,3112.0
+wharf | 43 | 2021.0,2690.0 2050.0,2568.0 2107.0,2827.0 2101.0,2830.0 2174.0,3173.0 2125.0,3183.0 2053.0,2836.0
+wharf | 44 | 2157.0,2512.0 2228.0,2573.0 2295.0,2559.0 2297.0,2590.0 2294.0,2604.0 2288.0,2879.0 2236.0,2890.0 2198.0,2700.0
+wharf | 45 (no pier: the quay edge between piers 44 and 46, bold number on the shed beside it) | 2294.0,2604.0 2371.0,2600.0
+wharf | 46 | 2371.0,2600.0 2454.0,2607.0 2424.0,2838.0 2400.0,3095.0 2337.0,3089.0 2373.0,2645.0
+wharf | 47 | 2611.0,2752.0 2671.0,2805.0 2611.0,3183.0 2598.0,3190.0 2562.0,3191.0 2545.0,3170.0
+wharf | harbour edge | 95.0,2772.0 101.0,2772.0 101.0,2790.0 186.0,2805.0 247.0,2853.0 377.0,2858.0 446.0,2852.0 499.0,2855.0 553.0,2838.0 553.0,2713.0 702.0,2672.0 768.0,2693.0 836.0,2681.0 841.0,2709.0 898.0,2698.0 1013.0,2672.0 1016.0,2707.0 1061.0,2692.0 1047.0,2597.0 1139.0,2592.0 1179.0,2588.0 1229.0,2588.0 1342.0,2582.0 1354.0,2616.0 1408.0,2597.0 1461.0,2597.0 1461.0,2561.0 1506.0,2561.0 1520.0,2574.0 1519.0,2660.0 1669.0,2695.0 1736.0,2694.0 1735.0,2672.0 1807.0,2659.0 1887.0,2722.0 2021.0,2690.0 2050.0,2568.0 2056.0,2531.0 2157.0,2512.0 2228.0,2573.0 2294.0,2604.0 2371.0,2600.0 2454.0,2607.0 2568.0,2662.0 2550.0,2729.0 2611.0,2752.0 2671.0,2805.0
+fence | dashed line from pier 35 to pier 36: Flake over at times (a fish-drying platform laid across the slip) | 768.0,2693.0 836.0,2681.0
+fence | dashed line inside the west part of the head of pier 37 | 1033.0,2611.0 1048.0,2709.0

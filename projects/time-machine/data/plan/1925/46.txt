@@ -1,0 +1,88 @@
+# Sheet 7, 1925, block 46 (New Gower / Queen St / George / Holdsworth / Water, with the General Post Office). Format: see scripts/plan_tool.py
+# place_ids use the 1914 number where the building is the same one; new buildings have a new id and a note. 'a' before a number = the map-maker's arbitrary number of 1914.
+# Numbers: new ones first, then the 1914 numbers they strike out, in the order they stand (west to east, north to south). In 1925 every wooden building is coloured yellow, sheds too.
+block | 46 north and west | 138,1371 203,1367 342,1354 433,1346 571,1335 769,1326 773,1377 777,1430 782,1494 788,1574 723,1580 607,1588 555,1593 534,1594 413,1603 373,1606 361,1608 355,1628 347,1663 342,1680 337,1727 332,1773 333,1801 329,1828 324,1895 318,1964 308,2088 130,2080 132,1951 132,1843 133,1749 135,1622 136,1471 138,1423
+block | 46 post office | 366,1722 405,1721 457,1720 457,1714 528,1714 528,1719 591,1719 591,1803 598,1803 598,1888 592,1888 592,1980 407,1981 406,2045 328,2043 329,1889 401,1889 401,1823 366,1824
+block | 46 south-east | 667,1696 801,1685 816,1846 821,1904 829,1995 836,1996 841,2001 843,2007 840,2014 834,2018 827,2018 820,2010 693,2027 689,1920 686,1856 686,1778 672,1761
+# New Gower St, south side, west to east
+46-newgower-65 | main | 77;75/65 | 2.5 | wood | x | New Gower | S | S ; Cobbler | corner of Queen St. Dashed partition: 2 units (77 west, S; 75 east, Cobbler), partition 173,1370 to 175,1421 | 138,1371 203,1367 204,1420 138,1423
+46-newgower-61-63 | main | 73;71/63;61 | 3 | wood | P | New Gower | S | S | 3 storeys now, 2½ in 1914 | 203,1367 260,1362 262,1430 205,1434
+46-newgower-57-59 | main | 69;67;65/59;57 | 2.5 | wood | x | New Gower | S+D | D ; S | 2½ storeys now, 2 in 1914. Dashed partition: 2 units (69 west, old 59, D; 67-65 east, old 57, S), partition 299,1358 to 303,1410 | 260,1362 342,1354 348,1408 262,1415
+46-newgower-57-59 | ext |  | 1 | wood | ? | New Gower | other |  | behind 69 | 262,1415 285,1413 285,1428 264,1430
+46-newgower-57-59 | ext |  | 1 | wood | P | New Gower | other |  | behind 67-65 | 310,1411 348,1408 349,1429 312,1432
+46-newgower-55 | main | 63/55 | 2.5 | wood | x | New Gower | S+D | S ; Board'g House | shop and boarding house | 342,1354 382,1350 386,1411 348,1413
+46-newgower-55 | ext |  | 1 | wood | m | New Gower | other |  |  | 348,1413 374,1412 376,1441 349,1443
+46-newgower-47-53 | main | 61;59;57;55;53/53;51;49;47 | 2.5 | wood | x;P | New Gower | S+D | D ; Gro. ; S | dashed partition: 3 units, west to east 61 (old 53, D, 2½, roof x), 59-57 (old 51-49, Gro., roof P, no storeys printed), 55-53 (old 47, S, 2½, roof x); partitions 433,1346 to 438,1407 and 494,1341 to 499,1404. The boarding house of 1914 at 47 is now a shop | 382,1350 571,1335 577,1406 500,1411 499,1404 386,1411
+46-newgower-47-53 | ext |  | 1 | wood | P | New Gower | other |  | behind 61, new since 1914 | 386,1411 412,1409 416,1448 390,1450
+46-newgower-47-53 | ext |  | 1 | wood | ? | New Gower | other |  | porch behind 61 | 412,1409 423,1409 423,1419 412,1420
+46-newgower-47-53 | ext |  | 1 | wood | x | New Gower | other |  | behind 59-57 | 438,1407 499,1404 500,1424 440,1421
+46-newgower-47-53 | ext |  | ? | wood | ? | New Gower | other |  | gallery or verandah behind 55-53 (dashed outer line, left uncoloured) | 500,1411 577,1406 579,1427 501,1424
+gate | open passage between 53 and 51, closed by a line at the street | 571,1335 585,1334
+46-newgower-43-45 | main | 51;49/45;43 | 3;2.5 | wood | P | New Gower | S+D | D ; VAC S | dashed partition: 2 units (51 west, old 45, D, 3 storeys; 49 east, old 43, vacant store, 2½ storeys), partition 624,1333 to 628,1382. The wall to 47 is solid | 585,1334 660,1331 663,1380 588,1384
+46-newgower-37-41 | main | 47;45;43/41;39;37 | 3 | wood | P | New Gower | S | Gro ; Chinese Laundry | dashed partition: 2 units (47-45 west, old 41-39, Gro; 43 east, old 37, Chinese laundry), partition 728,1328 to 731,1379. 3 storeys now, 2½ printed in 1914. Arbitrary 138. Corner of Holdsworth St | 660,1331 769,1326 773,1377 663,1381
+# Holdsworth St, west side, north to south
+46-holdsworth-25 | main | 29;27/25 | 2.5 | wood | x | Holdsworth | S | S |  | 714,1380 773,1377 777,1431 718,1434
+46-holdsworth-25 | ext |  | 1 | wood | x | Holdsworth | other |  | dashed line to the main house | 681,1381 714,1380 717,1411 685,1413
+46-holdsworth-21-23 | main | 25;23/23;21 | 2.5 | wood | P | Holdsworth | S | S. 1st |  | 711,1434 777,1430 782,1494 717,1499
+46-holdsworth-21-23 | ext |  | 1 | wood | ? | Holdsworth | other |  |  | 700,1479 715,1477 717,1499 702,1500
+46-holdsworth-9-19 | main | 21;19;17;15/19;17;15;13;9 | 2.5 | wood | P | Holdsworth | D | D | corner of George St. No partition drawn; by their places 21 and 19 (north half) replace 19 and 17, and 17 and 15 (south half) replace 15, 13 and 9. The struck-out 15 looks like 10 | 717,1499 782,1494 788,1574 723,1580
+# George St (the dead end west of Holdsworth), north side, east to west
+46-george-34 | main | 34 | 2 | wood | x | George | factory | Work Shop 1st |  | 677,1534 719,1531 723,1580 680,1582
+46-george-36-38 | main | 38;36 | 2 | wood | x | George | D | D ; D | dashed partition: 2 units (38 west, 36 east), partition 638,1537 to 642,1586 | 603,1540 677,1534 680,1582 607,1588
+46-george-40 | main | 40 | 2.5 | wood | P | George | D | D |  | 551,1544 603,1540 607,1588 555,1593
+46-george-40 | ext |  | 2 | wood | P | George | other |  | 2 storeys now, 1½ in 1914 | 544,1467 595,1462 603,1540 551,1544
+46-george-40 | ext |  | 1 | wood | x | George | other |  |  | 524,1447 555,1444 557,1465 544,1467 547,1497 528,1498
+46-george-shed | out |  | 1 | wood | x | George | shed | OH | faint lettering; OH = outhouse or shed | 511,1548 529,1546 534,1594 515,1596
+46-george-a24 | out | 16A | 2 | wood | P | George | stable |  | arbitrary 24 struck out, 16A printed instead. Stable (diagonal cross). The stable and shed that stood behind it in 1914 are gone | 371,1550 409,1549 413,1603 373,1606
+# Queen St, east side, north to south
+46-queen-16 | main | 18/16 | 2.5 | brickfront | mansard | Queen | D | D | mansard, flat top P, slope x on the Queen St side only, as the drawn profile shows. Red edge on the Queen St front, grey-green edge on the east side = iron clad | 138,1423 204,1420 205,1474 136,1471
+46-queen-14 | main | 16/14 | 2.5 | stone | o | Queen | warehouse | Hay, Feed & Produce Wh'se. ; F. McNamara ; (Elec) ; [E] | electric light. Elevator (E in a box). Set back from the street line. Fire walls at both ends. Window marks in the north and south walls | 148,1497 347,1508 340,1610 146,1601
+46-queen-14 | ext |  | 1 | wood | ? | Queen | warehouse |  | strip along the east end | 347,1507.5 369,1508.5 360,1611 340,1609.6
+46-queen-14 | ext | 16A | 2 | wood | P | Queen | warehouse | Hay | 16A is printed at its west end | 217,1475 350,1482 347,1508 215,1499
+46-queen-12 | main | 14/12 | 2.5 | brick | o | Queen | S+D | 25"? WALL ; Who. D.G. Dwg over | wholesale dry goods with dwelling over; it was a saloon in 1914. The strip along the north side and the east part (x 219-241) are coloured stone. The north wall is marked as about 25 inches thick (tiny figure, perhaps 20) | 135,1622 242,1626 240,1681 134,1678
+46-queen-12 | ext |  | 2 | wood | m | Queen | other | BR. 1ST | brick first storey, wood above (plain yellow; marked iron clad in 1914). 2 storeys now, 1½ in 1914 | 242,1626 296,1629 295,1653 241,1650
+46-queen-12 | ext |  | 1 | wood | ? | Queen | shed | O.H. | outhouse or shed | 241,1667 293,1669 292,1683 240,1681
+46-queen-14A | out | 14A | 1 | ironclad | P | Queen | other | Auto | motor car garage, new since 1914 | 305,1629 352,1630 350,1656 305,1654
+46-queen-8-10 | main | 12;10/8 | 3 | stone | o | Queen | S+D | 25"? WALL ; Off. Dwg over | offices with dwelling over; no partition drawn. 12 is printed close to the party wall; the old 10 is not shown. The north wall is marked as about 25 inches thick (tiny figure, perhaps 23). Window mark in the south wall | 134,1678 216,1682 215,1750 132,1749
+46-queen-8-10 | ext |  | 1 | wood | ? | Queen | other |  |  | 216,1682 231,1683 231,1696 216,1696
+46-queen-8-10 | ext |  | 1 | wood | x | Queen | other |  |  | 215,1726 263,1727 262,1751 215,1750
+46-queen-a109 | out | 10A | 1 | wood | P | Queen | other | Auto | motor car garage. Arbitrary 109 struck out. Stands on the same spot as the brick-edged 1½-storey building of 1914, altered or rebuilt | 293,1683 340,1686 337,1727 290,1725
+46-queen-4-6 | main | 8;6/6;4 | 3.5 | brick | o | Queen | D | Boarding Houses | dashed partition: 2 units (8 north, old 6; 6 south, old 4), partition at about y 1789 | 133,1749 241,1751 240,1829 131,1827
+46-queen-4-6 | ext |  | ? | brick | ? | Queen | other |  | no storeys and no roof mark printed (1 and o in 1914). The dashed partition carries on through it | 241,1769 262,1768 260,1814 240,1813
+46-queen-2 | main | 4;2 | 2 | ironclad | P | Queen | warehouse | Drug Wh'se | the 2 stands as in 1914 and a 4 is added at the north end. Red edge (brick) on the street front and north side, grey-green edge (iron clad) on the east and south. Windows in the north wall | 132,1843 219,1843 220,1884 223,1885 222,1939 202,1938 201,1955 131,1951
+46-queen-2 | ext |  | 1.5 | wood | o | Queen | warehouse |  | red edge and a window in the north wall | 219,1843 271,1844 270,1884 220,1884
+46-queen-a58 | main |  | 2.5 | brick | o | Queen | warehouse | Drug Wh'se | arbitrary 58. Windows in the south wall | 273,1824 329,1828 324,1895 270,1891
+46-queen-a58 | ext |  | 2 | ironclad | P | Queen | warehouse |  | grey-green edge = iron clad | 291,1892 324,1897 319,1949 298,1948 297,1962 285,1961
+46-queen-a56 | out |  | 2 | brick | o | Queen | stable |  | arbitrary 56. Stable (diagonal cross). The narrower west third is not coloured brick; no wall is drawn between them | 280,1804 304,1805 304,1799 333,1801 329,1828 279,1825
+# Water St, north side, west to east
+46-water-358-360 | main | 360;358 | 3.5 | stone | o | Water | S | Club Rms over Drugs ; Lodge & Club Rms over Off. 1st | corner of Queen St. Dashed partition: 2 units (360 west, club rooms over drug store; 358 east, lodge and club rooms over offices), partition 231,1957 to 223,2083. Fire walls at both ends. Windows marked on the east wall | 132,1951 318,1964 308,2088 130,2080
+46-water-358-360 | ext |  | 1 | ironclad | ? | Water | other | IR.CL. |  | 248,1941 266,1941 265,1959 248,1958
+46-postoffice | main | 352 | 2;2.5 | brick | ? | Water | public | Post Office (Wdws all sides) ; 2 & Bt ; 2½ ; 2 & Bt ; [E] | General Post Office. 2½ storeys in the centre (x 458-530), 2 storeys and basement at the sides, windows on all sides. Arbitrary 100 struck out. Elevator at 446-471, 1751-1775. The tower corner is traced on its own | 405,1721 457,1720 457,1714 528,1714 528,1719 591,1719 591,1803 598,1803 598,1888 592,1888 592,1938 555,1938 554,1980 407,1981 407,1889 401,1889 401,1807 406,1806
+46-postoffice | ext |  | 3 | brick | ? | Water | public | Wood Cupola 20' over | corner tower, 3 storeys, wooden cupola 20 feet high on top | 555,1938 592,1938 592,1980 554,1980
+46-postoffice | ext |  | 1 | brick | P | Water | public |  | west wing at the back | 366,1722 405,1721 406,1807 401,1807 401,1823 366,1824
+46-postoffice | ext |  | 1 | wood | P | Water | public |  | north porch | 469,1699 491,1698 491,1714 469,1714
+46-water-356 | main | 356 | 3 | brick | mansard | Water | public | 3 & Bt | new since 1914: wing of the Post Office, 3 storeys and basement. Mansard, slopes metal, flat top P. Windows along the west wall | 329,1948 407,1948 406,2045 328,2043
+46-water-356 | ext |  | 2 | brick | P | Water | public | 2 & Bt | rear part of the new wing, 2 storeys and basement | 329,1889 407,1889 407,1948 329,1948
+46-george-33-39 | main | 39;35;33 | 3 | brickfront | o | George | ? |  | corner of Holdsworth St, where 13 and 11 are printed. Arbitrary 28 struck out | 667,1696 801,1685 805,1726 741,1732 702,1735 704,1759 672,1761
+46-holdsworth-a29 | main | 9;7 | 3 | brickfront | o | Holdsworth | ? |  | arbitrary 29 struck out | 741,1732 805,1726 809,1768 744,1774
+46-holdsworth-a30 | main | 5 | 3 | ironclad | P | Holdsworth | warehouse | Feed Storage ; [E] Hand ; (Light Gas) | arbitrary 30 struck out. Hand elevator, gas light. Fire wall tick at the south-east corner | 686,1778 744,1774 809,1768 816,1846 749,1852 691,1855
+46-water-a112 | main |  | 1 | brick | P | Water | S | VAC | vacant. Arbitrary 112, behind 350. "W D W S" lettered along its south wall = windows of the taller 350 look out over its roof. Five small marks along its east wall cannot be read | 686,1856 749,1852 754,1911 689,1920
+46-holdsworth-a31 | main | 3 | 3 | brick | P | Holdsworth | S+D | Brick oven ; Bakery ; Kitchen over | arbitrary 31 struck out. 3 storeys now (the figure is partly covered by the Y of Bakery), 2 in 1914 | 749,1852 816,1847 821,1904 761,1911 754,1911
+46-water-350 | main | 350 | 3 | brick | ? | Water | S+D | Dw'gs over S ; 8" BR. NOGGED | the wall to 348 is an 8" brick-nogged partition (the figure is blurred here but a clear 8 on the 1893 sheet). Windows ("W D W S") and a fire wall on the west side | 689,1920 754,1911 761,1911 770,2016 693,2027
+46-water-348 | main | 348 | ? | brick | P | Water | S | Rest over S | corner of Holdsworth St, where 1 is printed. No storeys printed in this half (3 printed in 350, the other side of the nogged partition). Round corner turret, centre about 829,2007 | 761,1911 821,1904 829,1995 836,1996 841,2001 843,2007 840,2014 834,2018 827,2018 822,2014 820,2010 770,2016
+# Yard lines, steps and hydrant
+fence | rear yard line behind 53 to 43 New Gower | 564,1444 711,1434
+fence | yard of 25-23 Holdsworth | 668,1437 673,1500 702,1500
+fence | rear lot line behind 14 Queen | 361,1608 355,1628 347,1663 342,1680
+fence | rear lot line behind 10 to 6 Queen | 336,1735 332,1797
+fence | between the yards of 10 and 8 Queen | 283,1751 330,1751
+fence | between the yards of 8 and 6 Queen | 262,1789 303,1780 332,1773
+fence | solid line on the street line in front of 16 (old 14) Queen St, which stands back about 11 px (yard wall or fence) | 136,1472 136,1550 135,1621
+fence | solid line along the north side of George St, from 16A to the shed | 413,1603 515,1596
+gate | gap between the shed and 40 George St, closed by a line at the street | 534,1594 555,1593
+gate | narrow gap between 16 Queen's back strip and 16A, closed by a line at the street | 361,1607.5 373,1606
+gate | alley between 6 and 4 Queen St, closed by a line at the street | 132,1828 132,1843
+fence | wall closing the small light well between arbitrary 58 and 358 Water St on its east side | 319,1949 318,1964
+stairs | main steps of the Post Office | 450,1988 533,1988 533,2005 450,2005
+stairs | side steps of the Post Office, under the tower | 562,1980 588,1980 588,1998 562,1998
+hydrant | circle with a tick, no words, New Gower corner of Queen St | 68,1355
