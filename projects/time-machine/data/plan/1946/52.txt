@@ -1,0 +1,14 @@
+# Sheet 7, 1946, block 52. Carried over from 1925 by plan_tool.py carry. Every line needs a look: 'same' fits the ink here, 'CHECK' does not.
+52-water-292-300 | main | 300;298;296;294;292 | 3.5;3 | brick | o | Water | S | Tailor 1st ; Work Sh 2nd ; Who S 1st ; Dentist 2nd ; S ; Tailor 1st ; Work Sh 2nd | same | 2215.3,1825.2 2430.3,1840.4 2420.8,1939.0 2196.7,1921.2
+52-water-292-300 | ext |  | ? | wood | ? | Water | ? |  | CHECK colour looks like no colour | 2370.1,1794.3 2390.6,1797.9 2388.8,1837.5 2371.6,1836.2
+52-water-292-300 | ext |  | 1 | wood | ? | Water | ? |  | CHECK walls on ink 52%, colour looks like no colour | 2337.4,1818.0 2359.8,1816.1 2360.9,1835.5 2337.2,1833.8
+52-water-292-300 | ext |  | ? | ? | ? | Water | ? |  | same | 2389.3,1825.5 2405.4,1824.9 2399.8,1838.2 2388.7,1837.5
+52-water-290 | main | 290 | 3.5 | stone | o | Water | S | D.G. | same | 2430.3,1840.4 2493.4,1845.0 2479.6,1944.2 2420.8,1939.0
+52-water-290 | ext |  | 1.5 | wood | P | Water | warehouse |  | same | 2434.6,1794.1 2495.8,1799.6 2509.2,1804.6 2487.7,1844.6 2430.3,1840.4
+52-water-288 | main | 288 | 3.5 | stone | o | Water | S | Stge over Gro ; J.J. Mulcahy ? | same | 2493.4,1845.0 2567.9,1850.8 2531.6,1948.0 2479.6,1944.2
+52-water-288 | ext |  | 2 | concrete | ? | Water | warehouse | Conc. Blks | same | 2503.3,1802.4 2577.1,1827.7 2567.9,1850.8 2487.7,1844.6
+block | 52 | 2234.9,1709.2 2304.5,1732.5 2406.3,1768.4 2488.9,1798.0 2509.3,1804.2 2579.3,1828.4 2570.9,1849.4 2532.8,1947.7 2421.3,1938.4 2194.1,1921.7 2212.8,1825.2 2223.9,1777.2
+stairs | steps on the west side of the back part behind 294 Water | 2358.3,1786.9 2366.9,1788.8 2365.5,1802.8 2356.9,1801.9
+fence | dashed line from Mahon's Lane to the steps behind 294 Water, with an empty lot north of it | 2223.9,1777.2 2294.9,1782.5 2358.8,1787.9
+fence | dashed line, west side of a passage from George Street to the yard behind 292 Water | 2387.4,1761.7 2386.7,1790.1
+fence | dashed line, east side of the same passage | 2403.7,1768.0 2398.3,1824.9

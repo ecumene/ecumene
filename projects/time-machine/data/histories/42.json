@@ -1,0 +1,4608 @@
+{
+ "42-newgower-46": {
+  "title": "Ayre’s bakery",
+  "summary": "George Ayre had a bakery here by 1870. By 1885 it was John B. & G. Ayre, bakers, who also sold glass and stoneware on Water Street. John B. Ayre carried it on as the Anglo-American Bakery and lived at the shop. In 1913 five saleswomen of the shop boarded there too: Phenie Abbott, Mary Adams, Mary Brace, Maud Burke and Kitty O’Brien. The 1914 plan shows the confectionery shop in front and a candy factory behind. By 1924 it was Murphy’s “job house”, later a wholesale dry goods store, and the number had changed to 54.",
+  "summary_src": [
+   {
+    "id": "dir-1870-71",
+    "page": 71
+   },
+   {
+    "id": "dir-1885-86",
+    "page": 21
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 88
+   },
+   {
+    "id": "dir-1913",
+    "page": 45
+   },
+   {
+    "id": "dir-1913",
+    "page": 36
+   },
+   {
+    "id": "dir-1913",
+    "page": 37
+   },
+   {
+    "id": "dir-1913",
+    "page": 61
+   },
+   {
+    "id": "dir-1913",
+    "page": 72
+   },
+   {
+    "id": "dir-1913",
+    "page": 294
+   },
+   {
+    "id": "plan-1914",
+    "page": 8
+   },
+   {
+    "id": "dir-1924",
+    "page": 49
+   },
+   {
+    "id": "dir-1932",
+    "page": 279
+   }
+  ],
+  "fix": [
+   {
+    "quote": "ANGLO-AMERICAN BAKERY, 46 New Gower",
+    "who": "Anglo-American Bakery",
+    "last": null
+   }
+  ],
+  "signs": [
+   [
+    1870,
+    1876,
+    "G. AYRE",
+    "Baker"
+   ],
+   [
+    1877,
+    1891,
+    "J. B. & G. AYRE",
+    "Bakers & Confectioners"
+   ],
+   [
+    1892,
+    1922,
+    "JOHN B. AYRE",
+    "Anglo-American Bakery"
+   ],
+   [
+    1923,
+    1931,
+    "J. MURPHY",
+    "Job House"
+   ],
+   [
+    1932,
+    1945,
+    "JOS. MURPHY",
+    "Wholesale Dry Goods"
+   ]
+  ],
+  "entries": [
+   {
+    "year": 1890,
+    "kind": "directory",
+    "text": "John B. and George Ayre advertise bread, cakes, crackers and confectionery made here, with wedding cakes to order, and crockery at 202 Water Street.",
+    "quote": "HARD AND SOFT BREAD, Cakes, Crackers and Confectionery, 46 NEW GOWER STREET, ST. JOHN'S, N.F.",
+    "src": "dir-1890",
+    "page": 28,
+    "basis": "printed"
+   },
+   {
+    "year": 1904,
+    "kind": "directory",
+    "text": "George W. B. Ayre, a baker here in 1894 and a law student in 1897, is now a barrister on Duckworth Street and still boards on New Gower Street.",
+    "quote": "Ayre George, W. B., barrister, 266 Duckworth, bds New Gower",
+    "src": "dir-1904",
+    "page": 77,
+    "basis": "likely",
+    "why": "The directory gives the street without the number; Ayre was at 46 in 1898."
+   },
+   {
+    "year": 1908,
+    "kind": "directory",
+    "text": "John B. Ayre’s advertisement sends customers to “the Old Stand” here, or to the new store on Water Street.",
+    "quote": "At the Old Stand, 46 NEW GOWER STREET",
+    "src": "dir-1908-09",
+    "page": 88,
+    "basis": "printed"
+   },
+   {
+    "year": 1919,
+    "kind": "directory",
+    "text": "The Anglo-American Bakery is the first house listed on the west side of Cuddihy’s Lane, which began beside this shop.",
+    "quote": "3 Anglo-American Bakery",
+    "src": "dir-1919",
+    "page": 84,
+    "basis": "printed"
+   }
+  ]
+ },
+ "42-newgower-30": {
+  "summary": "John Carter sold groceries and liquor on this corner from 1864, and the plans of 1880 and 1889 mark a saloon. By 1885 it was Edward F. Carter’s. Carter sold wines and spirits, then groceries, and by 1913 was agent for harvesting machines. John Basha had a dry goods shop here by 1919; a notice of 1922 asked for an experienced girl. L. F. Kennedy’s grocery followed in 1928 and the Adelaide Grocery in 1932. In 1936 it was one of the two shops of Mammy’s Bakery. V. J. Nugent had a store here by 1948 and was still selling groceries in 1956. By 1960 it was Adelaide TV Service.",
+  "summary_src": [
+   {
+    "id": "dir-1864-65",
+    "page": 71
+   },
+   {
+    "id": "plan-1880",
+    "page": 8
+   },
+   {
+    "id": "plan-1889",
+    "page": 7
+   },
+   {
+    "id": "dir-1885-86",
+    "page": 45
+   },
+   {
+    "id": "dir-1898",
+    "page": 133
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 127
+   },
+   {
+    "id": "dir-1913",
+    "page": 85
+   },
+   {
+    "id": "dir-1919",
+    "page": 118
+   },
+   {
+    "id": "news-evening-telegram-19220515",
+    "page": 1
+   },
+   {
+    "id": "dir-1928",
+    "page": 73
+   },
+   {
+    "id": "dir-1932",
+    "page": 423
+   },
+   {
+    "id": "dir-1936",
+    "page": 422
+   },
+   {
+    "id": "tel-1948",
+    "page": 116
+   },
+   {
+    "id": "dir-1956",
+    "page": 125
+   },
+   {
+    "id": "dir-1960-61",
+    "page": 642
+   }
+  ],
+  "fix": [
+   {
+    "quote": "Bashaw — storekpr 30 New Gower",
+    "who": "Basha",
+    "last": "Basha",
+    "work": "storekeeper"
+   },
+   {
+    "quote": "KENNEDY L. F. groceries, confectionery, drinks and tobaccos. Address 32 New Gower",
+    "who": "L. F. Kennedy",
+    "last": "Kennedy",
+    "work": "groceries, confectionery, drinks and tobaccos"
+   },
+   {
+    "quote": "Adelaide Grocery 32 New Gower",
+    "who": "Adelaide Grocery",
+    "last": null,
+    "work": "groceries"
+   },
+   {
+    "quote": "32 Adelaide Grocery Store",
+    "who": "Adelaide Grocery",
+    "last": null,
+    "work": "groceries"
+   },
+   {
+    "quote": "Mammy's Bakery prop W G Stephens Water and 32 New Gower",
+    "who": "Mammy’s Bakery",
+    "last": null,
+    "work": "bakery shop, W. G. Stephens proprietor"
+   },
+   {
+    "quote": "Nugent Vincent Store 32 New Gower.......... ",
+    "who": "Vincent Nugent",
+    "last": "Nugent",
+    "work": "store"
+   },
+   {
+    "quote": "V. J. Nugent, 32 New Gower Street.",
+    "who": "V. J. Nugent",
+    "last": "Nugent",
+    "work": "grocer"
+   },
+   {
+    "quote": "32 Adelaide TV Ser, Ltd",
+    "who": "Adelaide TV Service Ltd.",
+    "last": null,
+    "work": null
+   }
+  ],
+  "drop": [
+   "Brown Phil 32 New Gower",
+   "Malone, T. J.. Grocer, 32 New Gower B22 -",
+   "30 Brown Chas conf",
+   "Notre Dame St. Nunnery Hill From 32 New Gower St., North to Finn Street."
+  ],
+  "signs": [
+   [
+    1864,
+    1877,
+    "JOHN CARTER",
+    "Groceries & Liquors"
+   ],
+   [
+    1885,
+    1903,
+    "E. F. CARTER",
+    "Wines & Spirits"
+   ],
+   [
+    1904,
+    1912,
+    "E. F. CARTER",
+    "Groceries & Provisions"
+   ],
+   [
+    1913,
+    1918,
+    "E. F. CARTER",
+    "Agricultural Implements"
+   ],
+   [
+    1919,
+    1927,
+    "JOHN BASHA",
+    "Dry Goods"
+   ],
+   [
+    1928,
+    1931,
+    "L. F. KENNEDY",
+    "Groceries & Confectionery"
+   ],
+   [
+    1932,
+    1935,
+    "ADELAIDE GROCERY",
+    ""
+   ],
+   [
+    1936,
+    1936,
+    "MAMMY’S BAKERY",
+    "W. G. Stephens, Prop."
+   ],
+   [
+    1948,
+    1956,
+    "V. J. NUGENT",
+    "Groceries"
+   ],
+   [
+    1957,
+    1959,
+    "",
+    "Groceries"
+   ],
+   [
+    1960,
+    1961,
+    "ADELAIDE TV SERVICE",
+    ""
+   ]
+  ],
+  "entries": [
+   {
+    "year": 1877,
+    "kind": "directory",
+    "text": "John Carter, wines and spirits, retail.",
+    "quote": "Carter John, 30 New Gower st",
+    "src": "dir-1877",
+    "page": 13,
+    "basis": "printed",
+    "who": "John Carter",
+    "work": "wines and spirits, retail"
+   },
+   {
+    "year": 1885,
+    "to": 1913,
+    "kind": "directory",
+    "text": "Edward F. Carter, liquors, then agent for harvesting machines.",
+    "quote": "Carter, E. F., liquors, 30 New Gower street.",
+    "src": "dir-1885-86",
+    "page": 45,
+    "basis": "printed",
+    "who": "Edward F. Carter",
+    "work": "liquors, then agent for harvesting machines",
+    "tenure": "householder",
+    "seen": [
+     [
+      1885,
+      "dir-1885-86",
+      45,
+      "Carter, E. F., liquors, 30 New Gower street.",
+      "liquors"
+     ],
+     [
+      1894,
+      "dir-1894-97",
+      140,
+      "Carter Edward F, liquors, 30 New Gower, h do",
+      "liquors"
+     ],
+     [
+      1898,
+      "dir-1898",
+      133,
+      "Carter Edw F, wines and spirits, 30 New Gower, h do",
+      "wines and spirits"
+     ],
+     [
+      1913,
+      "dir-1913",
+      85,
+      "Carter E F, agent Harvesting machines 30-32 New Gower, h do",
+      "agent for harvesting machines"
+     ]
+    ]
+   },
+   {
+    "year": 1922,
+    "kind": "news",
+    "text": "John Basha wants a girl for the shop.",
+    "src": "news-evening-telegram-19220515",
+    "basis": "printed",
+    "quote": "WANTED—An Experienced Girl for Dry Goods; apply JOHN BASHA, 30 New Gower Street.",
+    "page": 1,
+    "checked": true
+   },
+   {
+    "year": 1924,
+    "kind": "directory",
+    "text": "John Basha, dry goods.",
+    "quote": "26 Basha J dry goods",
+    "src": "dir-1924",
+    "page": 48,
+    "basis": "likely",
+    "who": "John Basha",
+    "work": "dry goods",
+    "why": "The 1924 street list numbers this side of the street in its own way. Basha’s dry goods shop is the first house west of Adelaide Street."
+   },
+   {
+    "year": 1926,
+    "kind": "vital",
+    "text": "Sophie Cecilia Basha, John Basha’s third daughter, is buried from here at the age of 19.",
+    "src": "news-evening-telegram-19260403",
+    "basis": "likely",
+    "quote": "Sophie Cecilia, aged 19 years, third daughter of John and the late Mrs. Basha. Funeral will take place on Tuesday from 32 New Gower Street.",
+    "page": 6,
+    "why": "The notice gives 32, the number this corner took when the street was renumbered in the mid-1920s.",
+    "checked": true
+   },
+   {
+    "year": 1948,
+    "to": 1950,
+    "kind": "telephone",
+    "text": "Vincent Nugent, store.",
+    "quote": "Nugent, Vincent, Store, 32 New Gower …",
+    "src": "tel-1948",
+    "page": 116,
+    "basis": "printed",
+    "who": "Vincent Nugent",
+    "work": "store",
+    "seen": [
+     [
+      1948,
+      "tel-1948",
+      116,
+      "Nugent, Vincent, Store, 32 New Gower …",
+      "store"
+     ],
+     [
+      1950,
+      "tel-1950",
+      134,
+      "Nugent, Vincent, Store, 32 New Gower …",
+      "store"
+     ]
+    ],
+    "checked": true
+   },
+   {
+    "year": 1954,
+    "kind": "telephone",
+    "text": "S/Sgt. Ralph Massee.",
+    "quote": "Massee S/Sgt Ralph 32 New Gower",
+    "src": "tel-1954",
+    "page": 135,
+    "basis": "printed",
+    "who": "S/Sgt. Ralph Massee"
+   }
+  ]
+ },
+ "42-newgower-32": {
+  "summary": "In 1870 the photographers Colin and Duncan Chisholm lived here; their gallery was at 4 Beck’s Cove. In 1871 John Carter was listed here with a tavern. The plans of 1880 and 1889 show a dwelling, the plan of 1893 a shop. James Enon sold fruit and confectionery by 1915, W. H. Goudie had a bakery in 1919, and in 1924 John Basha kept a confectionery shop beside the dry goods shop. J. Nugent’s Adelaide Grocery was here in 1931 and Mrs. Nugent’s confectionery store in 1932. Cyril Tucker was the grocer in 1936 and Vincent Nugent had the store from 1942 to 1946. In 1954 Avalon Gardens sold flowers here.",
+  "summary_src": [
+   {
+    "id": "dir-1870-71",
+    "page": 17
+   },
+   {
+    "id": "dir-1871",
+    "page": 304
+   },
+   {
+    "id": "plan-1880",
+    "page": 8
+   },
+   {
+    "id": "plan-1889",
+    "page": 7
+   },
+   {
+    "id": "plan-1893",
+    "page": 7
+   },
+   {
+    "id": "dir-1915",
+    "page": 146
+   },
+   {
+    "id": "dir-1919",
+    "page": 159
+   },
+   {
+    "id": "dir-1924",
+    "page": 48
+   },
+   {
+    "id": "dir-1924",
+    "page": 88
+   },
+   {
+    "id": "tel-1931",
+    "page": 163
+   },
+   {
+    "id": "dir-1932",
+    "page": 53
+   },
+   {
+    "id": "dir-1936",
+    "page": 622
+   },
+   {
+    "id": "tel-1942",
+    "page": 89
+   },
+   {
+    "id": "tel-1946",
+    "page": 117
+   },
+   {
+    "id": "tel-1954",
+    "page": 78
+   },
+   {
+    "id": "tel-1954",
+    "page": 225
+   }
+  ],
+  "fix": [
+   {
+    "quote": "Burfett Thos, drug clerk, h 32 New Gower",
+    "who": "Thomas Burfitt",
+    "last": "Burfitt"
+   },
+   {
+    "quote": "Goudie N H 32 New Gower",
+    "who": "W. H. Goudie",
+    "last": "Goudie",
+    "work": "bakery"
+   },
+   {
+    "quote": "Enon James, 32 New Gower",
+    "work": "fruit and confectionery"
+   },
+   {
+    "quote": "32 Enon James, confect",
+    "who": "James Enon",
+    "last": "Enon",
+    "work": "confectionery"
+   },
+   {
+    "quote": "—Nugent, J. “Adelaide Grocery,” 34 New Gower St:",
+    "who": "J. Nugent",
+    "last": "Nugent",
+    "work": "“Adelaide Grocery”"
+   },
+   {
+    "quote": "Nugent Mrs 34 New Gower",
+    "who": "Mrs. Nugent",
+    "last": "Nugent",
+    "work": "confectionery"
+   },
+   {
+    "quote": "Nugent, Vincent, str. 34 New Gower ",
+    "who": "Vincent Nugent",
+    "last": "Nugent",
+    "work": "store"
+   },
+   {
+    "quote": "Store 34 New Gower...000.........00.cccccccceeeeeee ",
+    "who": "Avalon Gardens",
+    "last": null,
+    "work": "florists’ store, R. G. Reid"
+   }
+  ],
+  "signs": [
+   [
+    1915,
+    1918,
+    "JAMES ENON",
+    "Fruit & Confectionery"
+   ],
+   [
+    1919,
+    1923,
+    "W. H. GOUDIE",
+    "Bakery"
+   ],
+   [
+    1924,
+    1924,
+    "JOHN BASHA",
+    "Confectionery"
+   ],
+   [
+    1931,
+    1931,
+    "ADELAIDE GROCERY",
+    "J. Nugent"
+   ],
+   [
+    1932,
+    1935,
+    "NUGENT’S",
+    "Confectionery"
+   ],
+   [
+    1936,
+    1941,
+    "CYRIL TUCKER",
+    "Groceries"
+   ],
+   [
+    1942,
+    1946,
+    "V. NUGENT",
+    "Store"
+   ],
+   [
+    1954,
+    1954,
+    "AVALON GARDENS",
+    "Flowers"
+   ]
+  ],
+  "entries": [
+   {
+    "year": 1885,
+    "kind": "directory",
+    "text": "Robert Robins, engineer.",
+    "quote": "Robins, Robert, engineer, 32 New Gower street.",
+    "src": "dir-1885-86",
+    "page": 175,
+    "basis": "printed",
+    "who": "Robert Robins",
+    "work": "engineer"
+   },
+   {
+    "year": 1924,
+    "kind": "directory",
+    "text": "John Basha, shop.",
+    "quote": "Basha John shop 32 New Gower h Adelaide",
+    "src": "dir-1924",
+    "page": 88,
+    "basis": "likely",
+    "who": "John Basha",
+    "work": "shop",
+    "why": "The number 32 is the one the shop had before 1924. The street list of the same book has Basha’s confectionery next to the dry goods shop on the corner."
+   },
+   {
+    "year": 1936,
+    "kind": "directory",
+    "text": "Cyril Tucker, grocery store.",
+    "quote": "Tucker Cyril gro store 34 New Gower h do",
+    "src": "dir-1936",
+    "page": 622,
+    "basis": "printed",
+    "who": "Cyril Tucker",
+    "work": "grocery store",
+    "tenure": "householder"
+   },
+   {
+    "year": 1944,
+    "to": 1946,
+    "kind": "telephone",
+    "text": "Vincent Nugent, store.",
+    "quote": "Nugent, Vincent, Store, 34 New Gower",
+    "src": "tel-1944",
+    "page": 104,
+    "basis": "printed",
+    "who": "Vincent Nugent",
+    "work": "store",
+    "seen": [
+     [
+      1944,
+      "tel-1944",
+      104,
+      "Nugent, Vincent, Store, 34 New Gower",
+      "store"
+     ],
+     [
+      1946,
+      "tel-1946",
+      117,
+      "Nugent, Vincent, Store, 34 New Gower …",
+      "store"
+     ]
+    ]
+   }
+  ]
+ },
+ "42-newgower-34": {
+  "summary": "John Trelegan, boot and shoemaker, had this corner from 1870 to 1890, and Richard Trelegan, shoemaker, until 1908. The builders Spratt Brothers were here in 1915, and in 1919 Miss Trelegan had a grocery store. In 1932 it was a shop of Mammy’s Bakery. In 1936 Mrs. George Tiller sold confectionery and Alex Bruff was the barber. W. J. Groves had a sign shop, Signs and Displays, here in 1944 and 1946. Beauty Land, a beauty parlour, followed in 1948 and the photographers Camera Craft Centre in 1954. In 1960 it was Gray Motors, who repaired electric motors.",
+  "summary_src": [
+   {
+    "id": "dir-1870-71",
+    "page": 66
+   },
+   {
+    "id": "dir-1890",
+    "page": 309
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 418
+   },
+   {
+    "id": "dir-1915",
+    "page": 313
+   },
+   {
+    "id": "dir-1915",
+    "page": 411
+   },
+   {
+    "id": "dir-1919",
+    "page": 235
+   },
+   {
+    "id": "dir-1932",
+    "page": 256
+   },
+   {
+    "id": "dir-1936",
+    "page": 617
+   },
+   {
+    "id": "dir-1936",
+    "page": 1299
+   },
+   {
+    "id": "tel-1944",
+    "page": 69
+   },
+   {
+    "id": "tel-1946",
+    "page": 78
+   },
+   {
+    "id": "dir-1948",
+    "page": 7
+   },
+   {
+    "id": "tel-1954",
+    "page": 41
+   },
+   {
+    "id": "tel-1954",
+    "page": 235
+   },
+   {
+    "id": "dir-1960-61",
+    "page": 642
+   }
+  ],
+  "fix": [
+   {
+    "quote": "Trelligan J. boot and shoemaker, 34 New Gower",
+    "who": "J. Trelegan",
+    "last": "Trelegan"
+   },
+   {
+    "quote": "Trellegan Jas, clerk, bds 34 New Gower",
+    "who": "James Trelegan",
+    "last": "Trelegan"
+   },
+   {
+    "quote": "Trellegan John, carpenter, bds 34 New Gower",
+    "who": "John Trelegan",
+    "last": "Trelegan"
+   },
+   {
+    "quote": "Trelligan John, carpe ter, bds 34 New Gower",
+    "who": "John Trelegan",
+    "last": "Trelegan",
+    "work": "carpenter"
+   },
+   {
+    "quote": "Spratt Bros, 34 New Gower",
+    "who": "Spratt Bros.",
+    "last": null,
+    "work": "builders and contractors"
+   },
+   {
+    "quote": "Mammy's Bakery Store W G Stephens prop 36 New Gower",
+    "who": "Mammy’s Bakery",
+    "last": null,
+    "work": "bakery shop, W. G. Stephens proprietor"
+   },
+   {
+    "quote": "36 Mammy's Bakery",
+    "who": "Mammy’s Bakery",
+    "last": null,
+    "work": null
+   },
+   {
+    "quote": "Bruff Alex 36 New Gower",
+    "who": "Alexander Bruff",
+    "last": "Bruff",
+    "work": "barber"
+   },
+   {
+    "quote": "Signs lays, 36 New Gower ",
+    "who": "Signs and Displays",
+    "last": null
+   },
+   {
+    "quote": "lett, Harry, 68 Quidi Vidi ........ H | Beauty Land, 36 New Gower . ",
+    "who": "Beauty Land",
+    "last": null,
+    "work": "beauty parlour"
+   },
+   {
+    "quote": "36 Gray Motors elec mtr Iepr ",
+    "who": "Gray Motors",
+    "last": null,
+    "work": "electric motor repairs"
+   }
+  ],
+  "signs": [
+   [
+    1870,
+    1893,
+    "JOHN TRELEGAN",
+    "Boot & Shoe Maker"
+   ],
+   [
+    1894,
+    1912,
+    "RICHARD TRELEGAN",
+    "Boot & Shoe Maker"
+   ],
+   [
+    1915,
+    1918,
+    "SPRATT BROS.",
+    "Contractors & Builders"
+   ],
+   [
+    1919,
+    1921,
+    "MISS TRELEGAN",
+    "Groceries"
+   ],
+   [
+    1924,
+    1924,
+    "C. BROWN",
+    "Confectionery"
+   ],
+   [
+    1932,
+    1935,
+    "MAMMY’S BAKERY",
+    "W. G. Stephens, Prop."
+   ],
+   [
+    1936,
+    1936,
+    "MRS. G. TILLER",
+    "Confectionery"
+   ],
+   [
+    1936,
+    1936,
+    "ALEX. BRUFF",
+    "Barber"
+   ],
+   [
+    1944,
+    1947,
+    "W. J. GROVES",
+    "Signs & Displays"
+   ],
+   [
+    1948,
+    1953,
+    "BEAUTY LAND",
+    "Beauty Parlour"
+   ],
+   [
+    1954,
+    1959,
+    "CAMERA CRAFT CENTRE",
+    "Photographers"
+   ],
+   [
+    1960,
+    1961,
+    "GRAY MOTORS",
+    "Electric Motor Repairs"
+   ]
+  ],
+  "entries": [
+   {
+    "year": 1877,
+    "to": 1890,
+    "kind": "directory",
+    "text": "John Trelegan, boot and shoemaker.",
+    "quote": "Trelligan J., 34 New Gower st",
+    "src": "dir-1877",
+    "page": 9,
+    "basis": "printed",
+    "who": "John Trelegan",
+    "work": "boot and shoemaker",
+    "tenure": "householder",
+    "seen": [
+     [
+      1877,
+      "dir-1877",
+      9,
+      "Trelligan J., 34 New Gower st",
+      "boot and shoemaker"
+     ],
+     [
+      1885,
+      "dir-1885-86",
+      201,
+      "Trelligan, John, boot and shoe maker, 34 New Gower street.",
+      "boot and shoemaker"
+     ],
+     [
+      1890,
+      "dir-1890",
+      309,
+      "John, shoemaker 34 New Gower, h same.",
+      "shoemaker"
+     ]
+    ]
+   },
+   {
+    "year": 1894,
+    "to": 1908,
+    "kind": "directory",
+    "text": "Richard Trelegan, boot and shoemaker.",
+    "quote": "Trelegan Richard, boot and shoemaker, 34 New Gower. h do",
+    "src": "dir-1894-97",
+    "page": 382,
+    "basis": "printed",
+    "who": "Richard Trelegan",
+    "work": "boot and shoemaker",
+    "seen": [
+     [
+      1894,
+      "dir-1894-97",
+      382,
+      "Trelegan Richard, boot and shoemaker, 34 New Gower. h do",
+      "boot and shoemaker"
+     ],
+     [
+      1898,
+      "dir-1898",
+      369,
+      "Trellegan Richard, shoemaker, 34 New Gower, h do",
+      "shoemaker"
+     ],
+     [
+      1904,
+      "dir-1904",
+      335,
+      "Trelligan Richard, shoemaker, 34 New Gower, h do.",
+      "shoemaker"
+     ],
+     [
+      1908,
+      "dir-1908-09",
+      418,
+      "Trelegan Richard, shoemaker, 34 New Gower, bds 12 Queen",
+      "shoemaker"
+     ]
+    ]
+   },
+   {
+    "year": 1922,
+    "kind": "news",
+    "text": "Mrs. C. W. Brown advertises for a servant.",
+    "src": "news-evening-telegram-19221117",
+    "basis": "printed",
+    "quote": "WANTED—A General Servant, reference required; apply to MRS. C. W. BROWN, 34 New Gower Street.",
+    "page": 1,
+    "checked": true
+   },
+   {
+    "year": 1924,
+    "kind": "directory",
+    "text": "Charles Brown, confectioner.",
+    "quote": "Brown Chas conf 30 New Gowe",
+    "src": "dir-1924",
+    "page": 98,
+    "basis": "likely",
+    "who": "Charles Brown",
+    "work": "confectioner",
+    "why": "The 1924 street list numbers this side of the street in its own way. Its number 30 is the corner before Notre Dame Street begins, and Mrs. C. W. Brown was at 34 in 1922."
+   },
+   {
+    "year": 1936,
+    "kind": "directory",
+    "text": "Mrs. George Tiller, confectionery.",
+    "quote": "Tiller Mrs George confy 36 New Gower h 15 Balsam",
+    "src": "dir-1936",
+    "page": 617,
+    "basis": "printed",
+    "who": "Mrs. George Tiller",
+    "work": "confectionery"
+   },
+   {
+    "year": 1944,
+    "to": 1946,
+    "kind": "telephone",
+    "text": "W. J. Groves, signs and displays.",
+    "quote": "SIGNS W. J. GROVES 36 New Gower Street",
+    "src": "tel-1944",
+    "page": 69,
+    "basis": "printed",
+    "who": "W. J. Groves",
+    "work": "signs and displays",
+    "seen": [
+     [
+      1944,
+      "tel-1944",
+      69,
+      "SIGNS W. J. GROVES 36 New Gower Street",
+      "signs"
+     ],
+     [
+      1946,
+      "tel-1946",
+      78,
+      "SIGNS & DISPLAYS W. J. GROVES 36 New Gower Street",
+      "signs and displays"
+     ]
+    ]
+   },
+   {
+    "year": 1954,
+    "kind": "telephone",
+    "text": "Camera Craft Centre, photographers.",
+    "quote": "CAMERA CRAFT CENTRE 36 New Gower",
+    "src": "tel-1954",
+    "page": 41,
+    "basis": "printed",
+    "who": "Camera Craft Centre",
+    "work": "photographers",
+    "checked": true
+   }
+  ]
+ },
+ "42-newgower-38-b": {
+  "summary": "John Bovey, a carpenter, was here from 1864 to 1871; the book of 1870 has “joiner and dealer”. The plans of 1880 and 1889 show a grocery in a wooden house of two and a half storeys. John Martin was the grocer in 1890. The cabinetmaker and undertaker James T. Martin was at this number by 1894, and by 1914 his three-storey shop stood in place of the old house.",
+  "summary_src": [
+   {
+    "id": "dir-1864-65",
+    "page": 63
+   },
+   {
+    "id": "dir-1870-71",
+    "page": 13
+   },
+   {
+    "id": "dir-1871",
+    "page": 301
+   },
+   {
+    "id": "plan-1880",
+    "page": 8
+   },
+   {
+    "id": "plan-1889",
+    "page": 7
+   },
+   {
+    "id": "dir-1890",
+    "page": 241
+   },
+   {
+    "id": "dir-1894-97",
+    "page": 294
+   },
+   {
+    "id": "plan-1914",
+    "page": 8
+   }
+  ],
+  "fix": [
+   {
+    "quote": "Barey John, 38 New Gower",
+    "who": "John Bovey",
+    "last": "Bovey",
+    "work": "builder and carpenter"
+   }
+  ],
+  "drop": [
+   "Lion's sq runs north from 38 New Gower."
+  ],
+  "signs": [
+   [
+    1870,
+    1871,
+    "JOHN BOVEY",
+    "Joiner & Dealer"
+   ],
+   [
+    1890,
+    1893,
+    "JOHN MARTIN",
+    "Grocer"
+   ],
+   [
+    1894,
+    1899,
+    "JAMES T. MARTIN",
+    "Cabinet Maker & Undertaker"
+   ]
+  ],
+  "entries": [
+   {
+    "year": 1885,
+    "kind": "directory",
+    "text": "John Martin, fisherman.",
+    "quote": "Martin, John, fisherman, 38 New Gower street.",
+    "src": "dir-1885-86",
+    "page": 133,
+    "basis": "printed",
+    "who": "John Martin",
+    "work": "fisherman"
+   },
+   {
+    "year": 1890,
+    "kind": "directory",
+    "text": "John Martin, grocer.",
+    "quote": "John, grocer 38 New Gower, h same.",
+    "src": "dir-1890",
+    "page": 241,
+    "basis": "printed",
+    "who": "John Martin",
+    "work": "grocer",
+    "tenure": "householder"
+   },
+   {
+    "year": 1894,
+    "to": 1898,
+    "kind": "directory",
+    "text": "James T. Martin, cabinetmaker and undertaker.",
+    "quote": "MARTIN JAMES T, Cabinet Maker, 38 New Gower, h do.",
+    "src": "dir-1894-97",
+    "page": 294,
+    "basis": "likely",
+    "who": "James T. Martin",
+    "work": "cabinetmaker and undertaker",
+    "tenure": "householder",
+    "why": "His three-storey shop is on the 1893 plan only as a later correction. Until it was built this house carried the number 38.",
+    "seen": [
+     [
+      1894,
+      "dir-1894-97",
+      294,
+      "MARTIN JAMES T, Cabinet Maker, 38 New Gower, h do.",
+      "cabinetmaker"
+     ],
+     [
+      1898,
+      "dir-1898",
+      260,
+      "MARTIN JAMES T, Cabinetmaker, Upholsterer, & Undertaker, 38 New Gower, h do",
+      "cabinetmaker, upholsterer and undertaker"
+     ]
+    ],
+    "checked": true
+   }
+  ]
+ },
+ "42-newgower-38": {
+  "title": "Martin’s Mortuary Rooms",
+  "summary": "James T. Martin was an undertaker round the corner at 3 Lion Square in 1890. By 1894 he was here as cabinetmaker and undertaker. He lived on the premises, and had a workshop of three and four storeys behind the shop. In May 1922 So Ho Kai, Hong Lon and Hong Kam, who had been shot dead, were buried from his mortuary rooms; about 70 of their countrymen made up the procession. By 1928 Martin was a city councillor too. By 1942 Caul Brothers ran the business under his name. From 1948 it was William J. Caul’s funeral home, and in 1960 there was still a funeral director here.",
+  "summary_src": [
+   {
+    "id": "dir-1890",
+    "page": 241
+   },
+   {
+    "id": "dir-1894-97",
+    "page": 294
+   },
+   {
+    "id": "plan-1893",
+    "page": 7
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 292
+   },
+   {
+    "id": "news-evening-telegram-19220508",
+    "page": 11
+   },
+   {
+    "id": "dir-1928",
+    "page": 315
+   },
+   {
+    "id": "tel-1942",
+    "page": 76
+   },
+   {
+    "id": "tel-1948",
+    "page": 47
+   },
+   {
+    "id": "tel-1954",
+    "page": 40
+   },
+   {
+    "id": "dir-1960-61",
+    "page": 643
+   }
+  ],
+  "fix": [
+   {
+    "quote": "Martin Jas T, 38 New Gower",
+    "who": "James T. Martin",
+    "last": "Martin",
+    "work": "furniture dealer and cabinetmaker"
+   },
+   {
+    "quote": "Martin J T, 38 New Gower",
+    "who": "James T. Martin",
+    "last": "Martin",
+    "work": "undertaker"
+   },
+   {
+    "quote": "Martin Jas T, 38 New Gower",
+    "who": "James T. Martin",
+    "last": "Martin",
+    "work": "furniture dealer and cabinetmaker"
+   },
+   {
+    "quote": "38 Martin James P, undertaker",
+    "who": "James T. Martin",
+    "last": "Martin",
+    "work": "undertaker"
+   },
+   {
+    "quote": "Martin J T mortuary room 38 New Gower",
+    "who": "James T. Martin",
+    "last": "Martin",
+    "work": "mortuary room"
+   },
+   {
+    "quote": "38-40 Martin J T",
+    "who": "James T. Martin",
+    "last": "Martin"
+   },
+   {
+    "quote": "Martin J T 38 New Gower",
+    "who": "James T. Martin",
+    "last": "Martin",
+    "work": "undertaker"
+   },
+   {
+    "quote": "Martin's Mortuary Rooms J T Martin prop 38 New Gower",
+    "who": "Martin’s Mortuary Rooms",
+    "last": null,
+    "work": "J. T. Martin, proprietor"
+   },
+   {
+    "quote": "Night & Holiday SS Royle, Wm., r 40 New Gower W",
+    "who": "William Royle",
+    "last": "Royle"
+   },
+   {
+    "quote": "Royle, eager 40 New Gower...",
+    "who": "William Royle",
+    "last": "Royle"
+   },
+   {
+    "quote": "Royle William 40 New Gower .2...00..00.1:... A Ryall M 55 Brazil 2.0.00. BB",
+    "who": "William Royle",
+    "last": "Royle"
+   },
+   {
+    "quote": "Funeral Home: 38 New Gower Street.",
+    "who": "William J. Caul",
+    "last": "Caul",
+    "work": "funeral director and embalmer"
+   }
+  ],
+  "drop": [
+   "Walsh J H hairdresser 38 New Gower",
+   "McCarthy's Conf store 38 New Gower",
+   "O'Brien M J grocer h 38 New Gower"
+  ],
+  "signs": [
+   [
+    1894,
+    1907,
+    "JAMES T. MARTIN",
+    "Cabinet Maker & Undertaker"
+   ],
+   [
+    1908,
+    1947,
+    "J. T. MARTIN",
+    "Mortician"
+   ],
+   [
+    1948,
+    1956,
+    "W. J. CAUL",
+    "Funeral Home"
+   ],
+   [
+    1957,
+    1961,
+    "",
+    "Funeral Home"
+   ]
+  ],
+  "entries": [
+   {
+    "year": 1894,
+    "kind": "directory",
+    "text": "Martin advertises that he will cane chairs.",
+    "src": "dir-1894-97",
+    "basis": "printed",
+    "quote": "THE undersigned begs to inform the public that he is prepared to Cane Chairs, and all orders sent to him will be attended to with promptness and despatch.",
+    "page": 241,
+    "checked": true
+   },
+   {
+    "year": 1908,
+    "to": 1936,
+    "kind": "directory",
+    "text": "James T. Martin, mortician and undertaker.",
+    "quote": "MARTIN JAMES T, Mortician, Factory, 36 New Gower, h 38 do.",
+    "src": "dir-1908-09",
+    "page": 293,
+    "basis": "printed",
+    "who": "James T. Martin",
+    "work": "mortician and undertaker",
+    "tenure": "householder",
+    "seen": [
+     [
+      1908,
+      "dir-1908-09",
+      293,
+      "MARTIN JAMES T, Mortician, Factory, 36 New Gower, h 38 do.",
+      "mortician"
+     ],
+     [
+      1913,
+      "dir-1913",
+      247,
+      "Martin James T, undertaker, 36 New Gower, h 38 do",
+      "undertaker"
+     ],
+     [
+      1936,
+      "dir-1936",
+      428,
+      "Martin James T undertaker mortuary rms 38 New Gower h do",
+      "undertaker"
+     ]
+    ]
+   },
+   {
+    "year": 1915,
+    "kind": "directory",
+    "text": "Martin advertises caskets, “prices moderate”, and takes orders day or night at an hour’s notice.",
+    "src": "dir-1915",
+    "basis": "printed",
+    "quote": "A Large Assortment of CASKETS Always on Hand Orders Attended to Day or Night at One Hours Notice",
+    "page": 231,
+    "checked": true
+   },
+   {
+    "year": 1920,
+    "kind": "news",
+    "text": "A letter to the paper, signed “A Workingman”, tells how Martin rose from cabinetmaker to Deputy Mayor.",
+    "src": "news-evening-telegram-19200117",
+    "basis": "likely",
+    "quote": "Martin started out, served his time at the cabinet making business, and attended to his work so well, that in a few years he had a thriving business of his own",
+    "page": 7,
+    "why": "The paper does not give his address. In 1928 the directory names the undertaker at this address as a city councillor.",
+    "checked": true
+   },
+   {
+    "year": 1921,
+    "kind": "news",
+    "text": "Martin asks the voters to put him back on the council.",
+    "src": "news-evening-telegram-19211112",
+    "basis": "likely",
+    "quote": "As you are aware, I have had a seat before on the Municipal Board, having been honoured by you to election thereon at two different occasions and thereby serving in all a period of eight years.",
+    "page": 5,
+    "why": "The paper does not give his address. In 1928 the directory names the undertaker at this address as a city councillor.",
+    "checked": true
+   },
+   {
+    "year": 1922,
+    "kind": "news",
+    "text": "Martin wants a sewer who can line caskets.",
+    "src": "news-evening-telegram-19220204",
+    "basis": "printed",
+    "quote": "WANTED! A LADY SEWER, who is competent of making inside linings for caskets, as I feel that this work should be kept in the country. J. T. MARTIN, Mortician, 38 New Gower St.",
+    "page": 1,
+    "checked": true
+   },
+   {
+    "year": 1922,
+    "kind": "news",
+    "text": "Crowds come to look at the bodies of three murdered Chinese men, moved here from the morgue.",
+    "src": "news-evening-telegram-19220506",
+    "basis": "printed",
+    "quote": "Curiosity continues to attract a large number of citizens to J. T. Martin's mortuary rooms",
+    "page": 6,
+    "checked": true
+   },
+   {
+    "year": 1922,
+    "kind": "news",
+    "text": "So Ho Kai, Hong Lon and Hong Kam are buried from here. About 70 of their countrymen follow the coffins to the General Protestant Cemetery.",
+    "src": "news-evening-telegram-19220508",
+    "basis": "printed",
+    "quote": "The funeral of So Ho Kai, Hong Lon and Hong Kam, victims of Wednesday night's shooting took place yesterday afternoon from Martin's Mortuary Rooms, New Gower Street.",
+    "page": 11,
+    "checked": true
+   },
+   {
+    "year": 1924,
+    "kind": "directory",
+    "text": "James T. Martin, mortuary rooms.",
+    "quote": "Martin J T mortuary rooms h 32 New Gower St",
+    "src": "dir-1924",
+    "page": 244,
+    "basis": "likely",
+    "who": "James T. Martin",
+    "work": "mortuary rooms",
+    "tenure": "householder",
+    "why": "The 1924 street list numbers this side of the street in its own way. Its number 32 is the first house after Notre Dame Street begins, which is Martin’s."
+   },
+   {
+    "year": 1924,
+    "kind": "directory",
+    "text": "J. Hennessey, assistant dentist, Lehr’s Dentistry.",
+    "quote": "Hennessey J asst dentist Lehr's Dentistry h 32 New Gower",
+    "src": "dir-1924",
+    "page": 193,
+    "basis": "likely",
+    "who": "J. Hennessey",
+    "work": "assistant dentist, Lehr’s Dentistry",
+    "tenure": "householder",
+    "why": "The same book gives 32 New Gower Street to Martin’s mortuary rooms, and John J. Hennessey is at 40, the other door of this building, in 1936."
+   },
+   {
+    "year": 1928,
+    "kind": "directory",
+    "text": "J. T. Martin is a city councillor as well as an undertaker.",
+    "src": "dir-1928",
+    "basis": "printed",
+    "quote": "MARTIN J T City Councillor and Undertaker 38-40 New Gower St., h do",
+    "page": 315
+   },
+   {
+    "year": 1936,
+    "kind": "directory",
+    "text": "John J. Hennessey, dental mechanic, Dr. M. F. Hogan.",
+    "quote": "Hennessey John J dental mech Dr M F Hogan h 40 New Gower",
+    "src": "dir-1936",
+    "page": 337,
+    "basis": "printed",
+    "who": "John J. Hennessey",
+    "work": "dental mechanic, Dr. M. F. Hogan",
+    "tenure": "householder"
+   },
+   {
+    "year": 1942,
+    "kind": "telephone",
+    "text": "Caul Brothers now own “J. T. Martin’s, Morticians” and advertise caskets in bronze, mahogany, oak and metal.",
+    "src": "tel-1942",
+    "basis": "printed",
+    "quote": "Established 1890 38 New Gower St. FUNERAL HOME AND FUNERAL SERVICE",
+    "page": 76,
+    "checked": true
+   },
+   {
+    "year": 1944,
+    "to": 1946,
+    "kind": "telephone",
+    "text": "J. T. Martin’s, undertakers.",
+    "quote": "MARTIN’S, J. T.. UNDERTAKERS, 38 NEW GOWER",
+    "src": "tel-1944",
+    "page": 89,
+    "basis": "printed",
+    "who": "J. T. Martin’s",
+    "work": "undertakers",
+    "seen": [
+     [
+      1944,
+      "tel-1944",
+      89,
+      "MARTIN’S, J. T.. UNDERTAKERS, 38 NEW GOWER",
+      "undertakers"
+     ],
+     [
+      1946,
+      "tel-1946",
+      102,
+      "MARTIN’S, J. T., UNDERTAKERS, 38 NEW GOWER",
+      "undertakers"
+     ]
+    ]
+   },
+   {
+    "year": 1948,
+    "to": 1951,
+    "kind": "telephone",
+    "text": "William J. Caul, undertaker.",
+    "quote": "CAUL, WILLIAM J., UNDERTAKER, 38 NEW GOWER",
+    "src": "tel-1948",
+    "page": 47,
+    "basis": "printed",
+    "who": "William J. Caul",
+    "work": "undertaker",
+    "seen": [
+     [
+      1948,
+      "tel-1948",
+      47,
+      "CAUL, WILLIAM J., UNDERTAKER, 38 NEW GOWER",
+      "undertaker"
+     ],
+     [
+      1950,
+      "tel-1950",
+      55,
+      "CAUL, WILLIAM, UNDERTAKER, 38 NEW GOWER",
+      "undertaker"
+     ],
+     [
+      1951,
+      "tel-1951",
+      24,
+      "CAUL, WILLIAM, UNDERTAKER, 38 NEW GOWER",
+      "undertaker"
+     ]
+    ],
+    "checked": true
+   }
+  ]
+ },
+ "42-newgower-40": {
+  "title": "Rahal’s Dispensary",
+  "summary": "Two master mariners, John Driscoll and John Jenkins, lived here in 1864. In 1885 it was Martin Connors’s Excelsior Marble Works. John Scott and Edward Rahal made harness here in 1890, and the 1893 plan marks the building “Horse Collar Fac.” John P. Scott was still the harness maker in 1908. Mortimer G. Lash sold groceries, fruit and sweets from 1915. In December 1922 C. G. and J. J. Johnston opened the American Cafe in the old Lash shop, with quick lunches and fish and chips. Sparkes & Co. sold wallpaper here in 1926, and furniture and bedding by 1928. From 1932 to 1954 it was J. J. Rahal’s drug store.",
+  "summary_src": [
+   {
+    "id": "dir-1864-65",
+    "page": 92
+   },
+   {
+    "id": "dir-1864-65",
+    "page": 126
+   },
+   {
+    "id": "dir-1885-86",
+    "page": 226
+   },
+   {
+    "id": "dir-1890",
+    "page": 286
+   },
+   {
+    "id": "plan-1893",
+    "page": 7
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 379
+   },
+   {
+    "id": "dir-1915",
+    "page": 211
+   },
+   {
+    "id": "news-evening-telegram-19221209",
+    "page": 15
+   },
+   {
+    "id": "news-evening-telegram-19261009",
+    "page": 5
+   },
+   {
+    "id": "dir-1928",
+    "page": 428
+   },
+   {
+    "id": "dir-1932",
+    "page": 331
+   },
+   {
+    "id": "tel-1954",
+    "page": 170
+   }
+  ],
+  "fix": [
+   {
+    "quote": "Scott John (Scott & Rahal), h 40 New Gower.",
+    "work": "harnessmaker, Scott & Rahal"
+   },
+   {
+    "quote": "Scott & Whealan, 40 New Gower",
+    "who": "Scott & Whealan",
+    "last": null,
+    "work": "saddlery and harness makers"
+   },
+   {
+    "quote": "Scott John B, 40 New Gower",
+    "who": "John P. Scott",
+    "last": "Scott",
+    "work": "harness and saddle maker"
+   },
+   {
+    "quote": "Lash William, accountant A A Tel Co, h 40 New Gower",
+    "work": "accountant, Anglo-American Telegraph Co"
+   },
+   {
+    "quote": "Lash William acct A A Tel Co 40 New Gower",
+    "work": "accountant, Anglo-American Telegraph Co"
+   },
+   {
+    "quote": "Lash Mortimer G, 40 New Gower",
+    "work": "confectionery and fruit"
+   },
+   {
+    "quote": "40 Lush Mortimer G, grocer",
+    "who": "Mortimer G. Lash",
+    "last": "Lash",
+    "work": "grocer"
+   },
+   {
+    "quote": "Mortimer G Lash 40 New Gower",
+    "who": "Mortimer G. Lash",
+    "last": "Lash",
+    "work": "confectionery"
+   },
+   {
+    "quote": "Rabul John J 44 New Gower",
+    "who": "J. J. Rahal",
+    "last": "Rahal",
+    "work": "druggist"
+   },
+   {
+    "quote": "Rahal John J 44 New Gower",
+    "who": "J. J. Rahal",
+    "last": "Rahal"
+   },
+   {
+    "quote": "Queen's Road oe . Rahal, J. J., Druggist, 44 New Gower ",
+    "who": "J. J. Rahal",
+    "last": "Rahal",
+    "work": "druggist"
+   }
+  ],
+  "drop": [
+   "Bowman W 40 New Gower"
+  ],
+  "signs": [
+   [
+    1885,
+    1889,
+    "M. CONNORS",
+    "Excelsior Marble Works"
+   ],
+   [
+    1890,
+    1893,
+    "SCOTT & RAHAL",
+    "Harness Makers"
+   ],
+   [
+    1894,
+    1896,
+    "SCOTT & WHEALAN",
+    "Saddlers"
+   ],
+   [
+    1897,
+    1909,
+    "JOHN P. SCOTT",
+    "Harness Maker"
+   ],
+   [
+    1915,
+    1921,
+    "M. G. LASH",
+    "Groceries, Fruits & Confectionery"
+   ],
+   [
+    1922,
+    1925,
+    "AMERICAN CAFE",
+    ""
+   ],
+   [
+    1926,
+    1928,
+    "SPARKES & CO.",
+    "Furniture & Wall Paper"
+   ],
+   [
+    1932,
+    1956,
+    "J. J. RAHAL",
+    "Druggist"
+   ],
+   [
+    1957,
+    1959,
+    "",
+    "Druggist"
+   ]
+  ],
+  "entries": [
+   {
+    "year": 1885,
+    "kind": "directory",
+    "text": "Martin Connors, stonecutter, Excelsior Marble Works.",
+    "quote": "Connors, Martin, Excelsior Marble Works, 40 New Gower street.",
+    "src": "dir-1885-86",
+    "page": 226,
+    "basis": "printed",
+    "who": "Martin Connors",
+    "work": "stonecutter, Excelsior Marble Works"
+   },
+   {
+    "year": 1890,
+    "kind": "directory",
+    "text": "Scott & Rahal, harnessmakers.",
+    "quote": "(John Scott, Edward Rahal), harnessmakers, 40 New Gower.",
+    "src": "dir-1890",
+    "page": 286,
+    "basis": "printed",
+    "who": "Scott & Rahal",
+    "work": "harnessmakers"
+   },
+   {
+    "year": 1890,
+    "kind": "directory",
+    "text": "Samuel Goss, master mariner.",
+    "quote": "Samuel, master mariner, h 40½ New Gower.",
+    "src": "dir-1890",
+    "page": 182,
+    "basis": "likely",
+    "who": "Samuel Goss",
+    "work": "master mariner",
+    "tenure": "householder",
+    "why": "The directory prints 40½, the house over or behind the shop. Samuel Gosse, sea captain, is at 40 in 1894."
+   },
+   {
+    "year": 1897,
+    "to": 1908,
+    "kind": "directory",
+    "text": "John P. Scott, harness maker.",
+    "quote": "Scott John P., harness maker, 40 New Gower, r 89 Monkstown rd",
+    "src": "dir-1897",
+    "page": 268,
+    "basis": "printed",
+    "who": "John P. Scott",
+    "work": "harness maker",
+    "seen": [
+     [
+      1897,
+      "dir-1897",
+      268,
+      "Scott John P., harness maker, 40 New Gower, r 89 Monkstown rd",
+      "harness maker"
+     ],
+     [
+      1898,
+      "dir-1898",
+      342,
+      "Scott John, harness-maker, 40 New Gower, h 89 Monkstown Rd",
+      "harness maker"
+     ],
+     [
+      1908,
+      "dir-1908-09",
+      379,
+      "Scott John P, harnessmkr, 40 New Gower, h 89 Monkstown rd",
+      "harness maker"
+     ]
+    ]
+   },
+   {
+    "year": 1908,
+    "kind": "directory",
+    "text": "John Goss, carpenter.",
+    "quote": "Goss John, carpenter, h 40a New Gower",
+    "src": "dir-1908-09",
+    "page": 212,
+    "basis": "printed",
+    "who": "John Goss",
+    "work": "carpenter",
+    "tenure": "householder"
+   },
+   {
+    "year": 1921,
+    "kind": "news",
+    "text": "Mrs. Lash is one of the shops selling Good Friday buns.",
+    "src": "news-evening-telegram-19210319",
+    "basis": "likely",
+    "quote": "THE OLD STYLE GOOD FRIDAY BUNS, on sale at following stores: Mrs. Lash, New Gower Street.",
+    "page": 1,
+    "why": "The advertisement gives no number. In December 1922 Mrs. M. G. Lash’s old shop is named as 40.",
+    "checked": true
+   },
+   {
+    "year": 1922,
+    "kind": "news",
+    "text": "The American Cafe opens in Mrs. Lash’s old shop.",
+    "src": "news-evening-telegram-19221209",
+    "basis": "printed",
+    "quote": "Will Open Monday, December 10th. QUICK LUNCHES. FISH and CHIPS. REGULAR DINNERS. EVERY SATISFACTION GUARANTEED. C. G. & J. J. JOHNSTON, PROPRIETORS. 40 NEW GOWER ST. (Premises formerly occupied by Mrs. M. G. Lash).",
+    "page": 15,
+    "checked": true
+   },
+   {
+    "year": 1924,
+    "kind": "directory",
+    "text": "American Cafe, Charles Johnston, proprietor.",
+    "quote": "American Cafe 36 New Gower",
+    "src": "dir-1924",
+    "page": 74,
+    "basis": "likely",
+    "who": "American Cafe",
+    "work": "Charles Johnston, proprietor",
+    "why": "The 1924 street list numbers this side of the street in its own way. The cafe opened at 40 in December 1922, and the list has it next to Martin the undertaker."
+   },
+   {
+    "year": 1926,
+    "kind": "news",
+    "text": "Sparkes & Co. sell wallpaper, open every night.",
+    "src": "news-evening-telegram-19261009",
+    "basis": "printed",
+    "quote": "Which we are offering from 10c. to 50c. per Roll SPARKES & CO., 44 New Gower Street. OPEN EVERY NIGHT",
+    "page": 5,
+    "checked": true
+   },
+   {
+    "year": 1928,
+    "kind": "news",
+    "text": "The shop is to let, “suitable for Druggist or any business”. By 1932 there is a druggist in it.",
+    "src": "news-evening-telegram-19280609",
+    "basis": "printed",
+    "quote": "TO LET—Store No. 44, New Gower Street, suitable for Druggist or any business; apply GIBBS, BARRON AND GIBBS.",
+    "page": 1,
+    "checked": true
+   },
+   {
+    "year": 1928,
+    "to": 1936,
+    "kind": "directory",
+    "text": "William Royle, clerk in the Customs.",
+    "quote": "Royle Wm clk H M Customs h 42 New Gower",
+    "src": "dir-1928",
+    "page": 406,
+    "basis": "likely",
+    "who": "William Royle",
+    "work": "clerk in the Customs",
+    "tenure": "householder",
+    "why": "The plans print 42 for the first time in 1946, beside 44 on this building.",
+    "seen": [
+     [
+      1928,
+      "dir-1928",
+      406,
+      "Royle Wm clk H M Customs h 42 New Gower",
+      "clerk, H.M. Customs"
+     ],
+     [
+      1932,
+      "dir-1932",
+      344,
+      "Royle Wm clk Customs Dept res 42 New Gower",
+      "clerk, Customs Department"
+     ],
+     [
+      1936,
+      "dir-1936",
+      552,
+      "Royle William examiner outport in- voices HM Customs h 42 New Gower",
+      "examiner of outport invoices, H.M. Customs"
+     ]
+    ]
+   },
+   {
+    "year": 1936,
+    "to": 1954,
+    "kind": "directory",
+    "text": "J. J. Rahal, druggist.",
+    "quote": "Rahal John J drug store 44 New Gower h 36 Henry",
+    "src": "dir-1936",
+    "page": 530,
+    "basis": "printed",
+    "who": "J. J. Rahal",
+    "work": "druggist",
+    "seen": [
+     [
+      1936,
+      "dir-1936",
+      530,
+      "Rahal John J drug store 44 New Gower h 36 Henry",
+      "drug store"
+     ],
+     [
+      1942,
+      "tel-1942",
+      95,
+      "RAHAL, J. J., DRUGGIST. 44 NEW GOWER",
+      "druggist"
+     ],
+     [
+      1954,
+      "tel-1954",
+      170,
+      "RAHAL’S DISPENSARY 44 New Gower",
+      "dispensary"
+     ]
+    ]
+   }
+  ]
+ },
+ "42-newgower-42-b": {
+  "summary": "James Sutton, boot and shoemaker, had a shop here from 1870 to 1885. A. W. Martin, a tailor, was at the same number in 1885. In 1890 Catherine Sutton, James’s widow, was the householder. Patrick Kelly was the grocer here in the mid-1890s. William Bowman was a shoemaker here in 1904 and sold provisions and groceries in 1908. By 1914 a three-storey shop stood in place of this old one.",
+  "summary_src": [
+   {
+    "id": "dir-1870-71",
+    "page": 65
+   },
+   {
+    "id": "dir-1885-86",
+    "page": 195
+   },
+   {
+    "id": "dir-1885-86",
+    "page": 133
+   },
+   {
+    "id": "dir-1890",
+    "page": 302
+   },
+   {
+    "id": "dir-1894-97",
+    "page": 262
+   },
+   {
+    "id": "dir-1904",
+    "page": 93
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 104
+   },
+   {
+    "id": "plan-1914",
+    "page": 8
+   }
+  ],
+  "fix": [
+   {
+    "quote": "Kelly Patrick, 42 New Gower",
+    "work": "grocer"
+   }
+  ],
+  "signs": [
+   [
+    1870,
+    1889,
+    "J. SUTTON",
+    "Boot & Shoe Maker"
+   ],
+   [
+    1885,
+    1889,
+    "A. W. MARTIN",
+    "Tailor"
+   ],
+   [
+    1894,
+    1897,
+    "PATRICK KELLY",
+    "Grocer"
+   ],
+   [
+    1904,
+    1907,
+    "WM. BOWMAN",
+    "Shoemaker"
+   ],
+   [
+    1908,
+    1912,
+    "WM. BOWMAN",
+    "Provisions & Groceries"
+   ]
+  ],
+  "entries": [
+   {
+    "year": 1877,
+    "to": 1885,
+    "kind": "directory",
+    "text": "James Sutton, boot and shoemaker.",
+    "quote": "Sutton James, 42 New Gower st",
+    "src": "dir-1877",
+    "page": 9,
+    "basis": "printed",
+    "who": "James Sutton",
+    "work": "boot and shoemaker",
+    "seen": [
+     [
+      1877,
+      "dir-1877",
+      9,
+      "Sutton James, 42 New Gower st",
+      "boot and shoemaker"
+     ],
+     [
+      1885,
+      "dir-1885-86",
+      195,
+      "Sutton, James, boot and shoe maker, 42 New Gower street.",
+      "boot and shoemaker"
+     ]
+    ]
+   },
+   {
+    "year": 1885,
+    "kind": "directory",
+    "text": "A. W. Martin, tailor.",
+    "quote": "Martin, A. W., tailor, 42 New Gower street",
+    "src": "dir-1885-86",
+    "page": 133,
+    "basis": "printed",
+    "who": "A. W. Martin",
+    "work": "tailor"
+   },
+   {
+    "year": 1908,
+    "kind": "directory",
+    "text": "William Bowman, provision and grocery store.",
+    "quote": "Bowman Wm, prov and grocery str, 42a New Gower, h 42 do",
+    "src": "dir-1908-09",
+    "page": 104,
+    "basis": "printed",
+    "who": "William Bowman",
+    "work": "provision and grocery store",
+    "tenure": "householder"
+   },
+   {
+    "year": 1908,
+    "kind": "directory",
+    "text": "Michael Lane, fisherman.",
+    "quote": "Lane Michael, fishermn, bds 42 New Gower",
+    "src": "dir-1908-09",
+    "page": 266,
+    "basis": "printed",
+    "who": "Michael Lane",
+    "work": "fisherman",
+    "tenure": "boarder"
+   }
+  ]
+ },
+ "42-newgower-42": {
+  "title": "O’Brien’s Grocery",
+  "summary": "Michael J. O’Brien sold groceries and provisions in this three-storey shop from 1913 to 1956. The number was 42 at first and 46 from the mid-1920s. In January 1920 there was a shipment of turkeys, geese and chicken; in August 1922 hocks were 10 cents a pound. By 1925 there was a warehouse behind the shop that reached to Lion Square. In 1951 the advertisement said “Easy Save, Easy Park, Easy Shop”. By 1960 the grocery had changed hands, but it still had the same telephone number, 3323.",
+  "summary_src": [
+   {
+    "id": "dir-1913",
+    "page": 294
+   },
+   {
+    "id": "plan-1914",
+    "page": 8
+   },
+   {
+    "id": "news-evening-telegram-19200103",
+    "page": 14
+   },
+   {
+    "id": "news-evening-telegram-19220819",
+    "page": 4
+   },
+   {
+    "id": "plan-1925",
+    "page": 10
+   },
+   {
+    "id": "dir-1928",
+    "page": 357
+   },
+   {
+    "id": "tel-1951",
+    "page": 180
+   },
+   {
+    "id": "dir-1956",
+    "page": 125
+   },
+   {
+    "id": "dir-1960-61",
+    "page": 643
+   }
+  ],
+  "fix": [
+   {
+    "quote": "O'Brien Michael 42 New Gower",
+    "work": "grocer"
+   },
+   {
+    "quote": "O'Brien Michael J, 42 New Gower",
+    "work": "grocer"
+   },
+   {
+    "quote": "—(' Brien, M. J. & Co, Lid., Grocers, 46 New Gower St.",
+    "who": "M. J. O’Brien & Co., Ltd.",
+    "last": null,
+    "work": "grocers"
+   },
+   {
+    "quote": "M. J. O'Brien, 46 New Gower Street.",
+    "who": "M. J. O’Brien",
+    "last": "O’Brien",
+    "work": "grocer"
+   }
+  ],
+  "drop": [
+   "Lane Michael, fishermn, bds 42 New Gower"
+  ],
+  "signs": [
+   [
+    1913,
+    1956,
+    "M. J. O’BRIEN",
+    "Groceries & Provisions"
+   ],
+   [
+    1957,
+    1959,
+    "",
+    "Groceries & Provisions"
+   ],
+   [
+    1960,
+    1961,
+    "",
+    "Grocery"
+   ]
+  ],
+  "entries": [
+   {
+    "year": 1920,
+    "kind": "news",
+    "text": "O’Brien has poultry for sale after the New Year.",
+    "src": "news-evening-telegram-19200103",
+    "basis": "printed",
+    "quote": "JUST RECEIVED A shipment of Turkeys, Geese and Chicken. Retailing at our usual low prices. M. J. O'Brien, 42 New Gower St.",
+    "page": 14,
+    "checked": true
+   },
+   {
+    "year": 1922,
+    "kind": "news",
+    "text": "O’Brien sells six large oranges for 20 cents.",
+    "src": "news-evening-telegram-19220510",
+    "basis": "printed",
+    "quote": "6 Large, Sweet ORANGES FOR 20c. M. J. O'BRIEN, New Gower Street",
+    "page": 10,
+    "checked": true
+   },
+   {
+    "year": 1922,
+    "kind": "news",
+    "text": "Hocks are 10 cents a pound at O’Brien’s.",
+    "src": "news-evening-telegram-19220819",
+    "basis": "printed",
+    "quote": "HOCKS 10c. lb. M. J. O'Brien New Gower Street. Ring 1323.",
+    "page": 4,
+    "checked": true
+   },
+   {
+    "year": 1923,
+    "kind": "news",
+    "text": "O’Brien offers another shop on the street to let.",
+    "src": "news-evening-telegram-19231208",
+    "basis": "printed",
+    "quote": "TO LET—That Large Store and Premises, 104 New Gower Street, immediate possession may be had; apply to M. J. O'BRIEN, Grocer, 42 New Gower Street.",
+    "page": 1,
+    "checked": true
+   },
+   {
+    "year": 1924,
+    "kind": "directory",
+    "text": "M. J. O’Brien, grocer.",
+    "quote": "O'Brien M J grocer h 38 New Gower",
+    "src": "dir-1924",
+    "page": 274,
+    "basis": "likely",
+    "who": "M. J. O’Brien",
+    "work": "grocer",
+    "why": "The 1924 street list numbers this side of the street in its own way. It has O’Brien’s grocery between the American Cafe at 40 and Cuddihy’s Lane; the shop was at 42 in December 1923."
+   },
+   {
+    "year": 1951,
+    "kind": "telephone",
+    "text": "O’Brien’s advertise in the telephone book.",
+    "src": "tel-1951",
+    "basis": "printed",
+    "quote": "DIAL 3323 NEW GOWER ST. EASY SAVE EASY PARK EASY SHOP",
+    "page": 180,
+    "checked": true
+   }
+  ]
+ },
+ "42-newgower-44": {
+  "summary": "James Martin, a tailor, was here in 1870. John B. Martin had a grocery from 1890 to the mid-1890s, and in 1898 the householder was Lenora Martin, widow of James. Charles Power, a blacksmith, lived here from 1908 to 1919; in 1913 Power worked for the Reid Newfoundland Company. In 1932 it was the Montreal Cafe. Hong Hing was the proprietor, and Hong Bing and Jim Joe, who worked there, lived here too. By 1936 the cafe was Kim Lee’s Neweden Lunch Room. By 1946 the old wooden house was gone.",
+  "summary_src": [
+   {
+    "id": "dir-1870-71",
+    "page": 45
+   },
+   {
+    "id": "dir-1890",
+    "page": 241
+   },
+   {
+    "id": "dir-1894-97",
+    "page": 294
+   },
+   {
+    "id": "dir-1898",
+    "page": 260
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 349
+   },
+   {
+    "id": "dir-1913",
+    "page": 320
+   },
+   {
+    "id": "dir-1919",
+    "page": 97
+   },
+   {
+    "id": "dir-1932",
+    "page": 150
+   },
+   {
+    "id": "dir-1932",
+    "page": 269
+   },
+   {
+    "id": "dir-1936",
+    "page": 93
+   },
+   {
+    "id": "plan-1946",
+    "page": 9
+   }
+  ],
+  "fix": [
+   {
+    "quote": "Martin John B, 44 New Gower",
+    "work": "grocer"
+   },
+   {
+    "quote": "Hong Hing prop Montreal Cafe res 48 New Gower",
+    "who": "Hong Hing",
+    "last": "Hong",
+    "work": "proprietor, Montreal Cafe"
+   },
+   {
+    "quote": "Hong Bing emp Montreal Cafe res 48 New Gower",
+    "who": "Hong Bing",
+    "last": "Hong",
+    "work": "employee of Montreal Cafe"
+   }
+  ],
+  "drop": [
+   "St Clare Leo hair dresser h 44 New Gower",
+   "Joy W A 50 New Gower"
+  ],
+  "signs": [
+   [
+    1870,
+    1871,
+    "JAMES MARTIN",
+    "Tailor"
+   ],
+   [
+    1890,
+    1897,
+    "JOHN B. MARTIN",
+    "Grocer"
+   ],
+   [
+    1924,
+    1927,
+    "McCARTHY’S",
+    "Confectionery"
+   ],
+   [
+    1932,
+    1935,
+    "MONTREAL CAFE",
+    "Hong Hing, Prop."
+   ],
+   [
+    1936,
+    1936,
+    "NEWEDEN LUNCH ROOM",
+    "Kim Lee, Prop."
+   ]
+  ],
+  "entries": [
+   {
+    "year": 1890,
+    "kind": "directory",
+    "text": "John B. Martin, grocer.",
+    "quote": "John B, grocer 44 New Gower, h same.",
+    "src": "dir-1890",
+    "page": 241,
+    "basis": "printed",
+    "who": "John B. Martin",
+    "work": "grocer",
+    "tenure": "householder"
+   },
+   {
+    "year": 1924,
+    "kind": "directory",
+    "text": "McCarthy’s, confectionery store.",
+    "quote": "McCarthy's conf store",
+    "src": "dir-1924",
+    "page": 48,
+    "basis": "likely",
+    "who": "McCarthy’s",
+    "work": "confectionery store",
+    "why": "The 1924 street list numbers this side of the street in its own way. The shop comes straight after O’Brien’s grocery, which was next door at 42."
+   },
+   {
+    "year": 1924,
+    "kind": "directory",
+    "text": "William Royle, clerk, H.M. Customs.",
+    "quote": "Royle Wm clk H M Customs h 40 New Gower",
+    "src": "dir-1924",
+    "page": 309,
+    "basis": "likely",
+    "who": "William Royle",
+    "work": "clerk, H.M. Customs",
+    "tenure": "householder",
+    "why": "The 1924 street list numbers this side of the street in its own way. It has Royle two doors after O’Brien’s grocery and before the house at the corner of Cuddihy’s Lane."
+   },
+   {
+    "year": 1932,
+    "kind": "directory",
+    "text": "Jim Joe, employee of Montreal Cafe.",
+    "quote": "Jim Joe emp Montreal Cafe res 48 New Gower",
+    "src": "dir-1932",
+    "page": 150,
+    "basis": "printed",
+    "who": "Jim Joe",
+    "work": "employee of Montreal Cafe",
+    "tenure": "living here"
+   },
+   {
+    "year": 1936,
+    "kind": "directory",
+    "text": "Neweden Lunch Room, Kim Lee, proprietor.",
+    "quote": "48 Neweden Lunch Room Kim Lee prop",
+    "src": "dir-1936",
+    "page": 93,
+    "basis": "printed",
+    "who": "Neweden Lunch Room",
+    "work": "Kim Lee, proprietor",
+    "checked": true
+   },
+   {
+    "year": 1936,
+    "kind": "directory",
+    "text": "Tom Snow.",
+    "quote": "48 Snow Tom",
+    "src": "dir-1936",
+    "page": 93,
+    "basis": "printed",
+    "who": "Tom Snow"
+   }
+  ]
+ },
+ "42-newgower-46-b": {
+  "title": "Ayre’s bakery",
+  "summary": "Jane Ayre, a milliner, was here in 1864. George Ayre had a bakery here by 1870, and by 1885 it was John B. and George Ayre’s. The shop had two and a half storeys and a one-storey front built out into the street. A photograph taken before 1892 shows its corner, with the street’s name on a board above the window. In 1890 a baker, a cook and two saleswomen had this address besides John B. Ayre: William Bitt, Maria Guzzle, Emily Clarke and Hannah Savage. By 1914 a bigger, three-storey bakery stood in its place.",
+  "summary_src": [
+   {
+    "id": "dir-1864-65",
+    "page": 57
+   },
+   {
+    "id": "dir-1870-71",
+    "page": 71
+   },
+   {
+    "id": "dir-1885-86",
+    "page": 21
+   },
+   {
+    "id": "plan-1889",
+    "page": 7
+   },
+   {
+    "id": "photo-mun-2717"
+   },
+   {
+    "id": "dir-1890",
+    "page": 33
+   },
+   {
+    "id": "dir-1890",
+    "page": 49
+   },
+   {
+    "id": "dir-1890",
+    "page": 188
+   },
+   {
+    "id": "dir-1890",
+    "page": 89
+   },
+   {
+    "id": "dir-1890",
+    "page": 285
+   },
+   {
+    "id": "plan-1914",
+    "page": 8
+   }
+  ],
+  "fix": [
+   {
+    "quote": "PITTS J. & W. 261 Water (See Appendix.) Ayre G. 46 New Gower",
+    "who": "G. Ayre",
+    "last": "Ayre",
+    "work": "baker"
+   }
+  ],
+  "signs": [
+   [
+    1864,
+    1869,
+    "JANE AYRE",
+    "Milliner"
+   ],
+   [
+    1870,
+    1876,
+    "G. AYRE",
+    "Baker"
+   ],
+   [
+    1877,
+    1891,
+    "J. B. & G. AYRE",
+    "Bakers & Confectioners"
+   ],
+   [
+    1892,
+    1899,
+    "JOHN B. AYRE",
+    "Anglo-American Bakery"
+   ]
+  ],
+  "entries": [
+   {
+    "year": 1877,
+    "to": 1890,
+    "kind": "directory",
+    "text": "J. B. & G. Ayre, bakers and confectioners.",
+    "quote": "AYRE J. G. & B., 46 New Gower",
+    "src": "dir-1877",
+    "page": 9,
+    "basis": "printed",
+    "who": "J. B. & G. Ayre",
+    "work": "bakers and confectioners",
+    "seen": [
+     [
+      1877,
+      "dir-1877",
+      9,
+      "AYRE J. G. & B., 46 New Gower",
+      "confectioners"
+     ],
+     [
+      1885,
+      "dir-1885-86",
+      21,
+      "Ayre, John B. & G., bakers, 46 New Gower street.",
+      "bakers"
+     ],
+     [
+      1890,
+      "dir-1890",
+      33,
+      "Ayre John B & G, Bakers and Confectioners 46 New Gower",
+      "bakers and confectioners"
+     ]
+    ]
+   },
+   {
+    "year": 1885,
+    "kind": "photo",
+    "text": "The corner of the shop is at the right edge of a photograph taken before 1892. The front is built out to the street, and the board above the window says New Gower Street.",
+    "src": "photo-mun-2717",
+    "basis": "photo"
+   }
+  ]
+ },
+ "42-newgower-48-50": {
+  "signs": [
+   [
+    1960,
+    1961,
+    "McLOUGHLAN SUPPLIES LTD.",
+    "Electrical Equipment"
+   ]
+  ],
+  "entries": [
+   {
+    "year": 1960,
+    "kind": "directory",
+    "text": "McLoughlan Supplies Ltd., electrical equipment.",
+    "quote": "48 McLoughlan Supplies Ltd elec equip",
+    "src": "dir-1960-61",
+    "page": 643,
+    "basis": "likely",
+    "who": "McLoughlan Supplies Ltd.",
+    "work": "electrical equipment",
+    "why": "The 1946 plan prints 48 and 50 on a low building here. No plan shows what stood here in 1960.",
+    "checked": true
+   }
+  ]
+ },
+ "42-adelaide-ellis": {
+  "title": "McGuire’s Bakery",
+  "summary": "William J. Ellis, builder and contractor, had a store for building materials on Adelaide Street by 1897. By 1904 it was here, at number 21: three storeys on the street, four at the back. Ellis sold window sills and door steps of Newfoundland granite, cement, lime and crushed stone, and in 1910 he became mayor. In August 1926 his executors were selling three concrete mixers, two drills, a pile hammer and a motor boat. In 1929 the building was altered for the Royal Baking Company, whose bread was “Fit for a King”. By 1942 it was McGuire’s Bakery. The plan of 1946 shows a brick oven and a steel one, and the bakery was still here in 1960.",
+  "summary_src": [
+   {
+    "id": "dir-1897",
+    "page": 66
+   },
+   {
+    "id": "dir-1904",
+    "page": 150
+   },
+   {
+    "id": "plan-1914",
+    "page": 8
+   },
+   {
+    "id": "dir-1915",
+    "page": 143
+   },
+   {
+    "id": "quarterly-1909-11",
+    "page": 128
+   },
+   {
+    "id": "news-evening-telegram-19260814",
+    "page": 1
+   },
+   {
+    "id": "news-evening-telegram-19290427",
+    "page": 13
+   },
+   {
+    "id": "news-evening-telegram-19290914",
+    "page": 14
+   },
+   {
+    "id": "tel-1942",
+    "page": 74
+   },
+   {
+    "id": "plan-1946",
+    "page": 9
+   },
+   {
+    "id": "dir-1960-61",
+    "page": 544
+   }
+  ],
+  "fix": [
+   {
+    "quote": "Ellis Win J, 21 Adelaide",
+    "who": "William J. Ellis",
+    "last": "Ellis",
+    "work": "mason and plasterer"
+   },
+   {
+    "quote": "Ellis William J, 21 Adelaide",
+    "who": "William J. Ellis",
+    "last": "Ellis",
+    "work": "appraiser"
+   },
+   {
+    "quote": "Ellis Wm J 21 Adelaide",
+    "who": "William J. Ellis",
+    "last": "Ellis",
+    "work": "appraiser"
+   },
+   {
+    "quote": "Ellis Wm J 21 Adelaide",
+    "who": "William J. Ellis",
+    "last": "Ellis",
+    "work": "roofing material"
+   }
+  ],
+  "drop": [
+   "Bowden George R, master marine, h 21 Adelaide",
+   "Bowden Archibald, clerk, bds 21 Adelaide",
+   "Bowden G W Archibald, salesman, h 21 Adelaide",
+   "Bowden Martha, wid George, h 21 Adelaide",
+   "Bowden Wilfred G, carpenter, bds 21 Adelaide",
+   "Pippy Geo, clerk, bds 21 Adelaide",
+   "25 Wickers Mrs M wid",
+   "27 Vincent B",
+   "27 Barnes W H",
+   "27 James Mrs wid"
+  ],
+  "signs": [
+   [
+    1904,
+    1928,
+    "WM. J. ELLIS",
+    "Builders’ Supplies"
+   ],
+   [
+    1929,
+    1941,
+    "ROYAL BAKING CO.",
+    "Royal Bread"
+   ],
+   [
+    1942,
+    1961,
+    "McGUIRE’S BAKERY LTD.",
+    "Bread, Cakes & Pastry"
+   ]
+  ],
+  "entries": [
+   {
+    "year": 1897,
+    "kind": "directory",
+    "text": "Ellis advertises a store for building materials on Adelaide Street.",
+    "src": "dir-1897",
+    "basis": "likely",
+    "quote": "STORE: ADELAIDE STREET, Where a full assortment of all kinds of Build- ing Material is kept.",
+    "page": 66,
+    "why": "The advertisement gives no number. The store of the same man is at this address, 21 Adelaide Street, in 1904."
+   },
+   {
+    "year": 1904,
+    "to": 1919,
+    "kind": "directory",
+    "text": "William J. Ellis, contractor and builder.",
+    "quote": "ELLIS WILLIAM J., Contractor and Builder, 21 Adelaide, h 162 New Gower.",
+    "src": "dir-1904",
+    "page": 152,
+    "basis": "printed",
+    "who": "William J. Ellis",
+    "work": "contractor and builder",
+    "seen": [
+     [
+      1904,
+      "dir-1904",
+      152,
+      "ELLIS WILLIAM J., Contractor and Builder, 21 Adelaide, h 162 New Gower.",
+      "contractor and builder"
+     ],
+     [
+      1913,
+      "dir-1913",
+      507,
+      "ELLIS WM J, 21 Adelaide",
+      "contractor and builder"
+     ],
+     [
+      1915,
+      "dir-1915",
+      143,
+      "ELLIS WILLIAM J, Contractor, Builder and Appraiser, Builders Supplies, 21 Adelaide, h 209 New Gower",
+      "contractor, builder and appraiser; builders’ supplies"
+     ],
+     [
+      1919,
+      "dir-1919",
+      149,
+      "ELLIS W J contractor and builder 21a Adelaide h 20 New Gower",
+      "contractor and builder"
+     ]
+    ]
+   },
+   {
+    "year": 1904,
+    "kind": "directory",
+    "text": "Ellis advertises granite window sills and door steps, bricks, drain pipes and plate glass.",
+    "src": "dir-1904",
+    "basis": "printed",
+    "quote": "Is prepared to fill orders for Window Sills and Heads, Door and other, Steps, Quoins, Base Course, Curb Stone, Gutter Stone, Paving Blocks, Coping etc., etc., of Newfoundland Granite",
+    "page": 150
+   },
+   {
+    "year": 1910,
+    "kind": "book",
+    "text": "Ellis becomes mayor. Nobody stood against him.",
+    "src": "quarterly-1909-11",
+    "basis": "likely",
+    "quote": "Evidently he was so popular that no rival had the hardihood to face him, so that on June 17 he was elected Mayor by acclama tion",
+    "page": 128,
+    "why": "The magazine does not name this store. It describes the mayor, Mr. W. J. Ellis, as a contractor and builder, the trade the directories give at this address."
+   },
+   {
+    "year": 1913,
+    "kind": "directory",
+    "text": "Ellis has two stone crushers and sells crushed stone for concrete.",
+    "src": "dir-1913",
+    "basis": "printed",
+    "quote": "HAVING TWO POWERFUL CRUSHERS WE MAKE A SPECIALTY OF",
+    "page": 143
+   },
+   {
+    "year": 1924,
+    "kind": "directory",
+    "text": "William J. Ellis, contractor, member of the Legislative Council.",
+    "quote": "Ellis Wm J Hon M L C contractor Adelaide St h 92 Military Rd",
+    "src": "dir-1924",
+    "page": 162,
+    "basis": "printed",
+    "who": "William J. Ellis",
+    "work": "contractor, member of the Legislative Council",
+    "checked": true
+   },
+   {
+    "year": 1924,
+    "kind": "news",
+    "text": "Ellis sells the last of a stock of fibre board. The mill’s whole output is going to Britain.",
+    "src": "news-evening-telegram-19240119",
+    "basis": "printed",
+    "quote": "Having a considerable stock on hand we will be able to supply all our customers for some time. WM. J. ELLIS, ADELAIDE STREET.",
+    "page": 14,
+    "checked": true
+   },
+   {
+    "year": 1926,
+    "kind": "news",
+    "text": "Ellis has died and his executors sell his equipment, from concrete mixers to a motor boat.",
+    "src": "news-evening-telegram-19260814",
+    "basis": "printed",
+    "quote": "Equipment belonging to the Estate of the late Hon. W. J. Ellis. 1 Concrete Mixer, electric driven.",
+    "page": 1,
+    "checked": true
+   },
+   {
+    "year": 1929,
+    "kind": "news",
+    "text": "The council gives notice that Ellis’s building is to be altered for the Royal Baking Company.",
+    "src": "news-evening-telegram-19290427",
+    "basis": "printed",
+    "quote": "Alterations—Ellis' Building",
+    "page": 13,
+    "checked": true
+   },
+   {
+    "year": 1929,
+    "kind": "news",
+    "text": "The new bakery is lined with Celotex board, and the lumber firm that sold it advertises the fact.",
+    "src": "news-evening-telegram-19290824",
+    "basis": "printed",
+    "quote": "SEE CELOTEX as an interior finish at the Royal Baking Co., Adelaide Street.",
+    "page": 5,
+    "checked": true
+   },
+   {
+    "year": 1929,
+    "kind": "news",
+    "text": "Royal Bread is advertised as “Fit for a King”.",
+    "src": "news-evening-telegram-19290914",
+    "basis": "likely",
+    "quote": "THAT ROYAL BREAD has met with the marvellous reception it has is indicative of its quality.",
+    "page": 14,
+    "why": "The advertisement gives no address. The Royal Baking Company’s bakery was on Adelaide Street in August 1929.",
+    "checked": true
+   },
+   {
+    "year": 1931,
+    "to": 1937,
+    "kind": "directory",
+    "text": "Royal Baking Co., bakery.",
+    "quote": "3468—Royal Baking Co., “Office,” Adelaide Street.",
+    "src": "tel-1931",
+    "page": 186,
+    "basis": "printed",
+    "who": "Royal Baking Co.",
+    "work": "bakery",
+    "seen": [
+     [
+      1931,
+      "tel-1931",
+      186,
+      "3468—Royal Baking Co., “Office,” Adelaide Street.",
+      "bakery"
+     ],
+     [
+      1932,
+      "dir-1932",
+      410,
+      "Royal Baking Co Adelaide",
+      "bakery"
+     ],
+     [
+      1935,
+      "tel-1935",
+      176,
+      "3468—Royal Baking Co., “Office,” Adelaide Street.",
+      "bakery"
+     ],
+     [
+      1936,
+      "dir-1936",
+      552,
+      "Royal Baking Co 25-29 Adelaide",
+      "bakery"
+     ],
+     [
+      1937,
+      "tel-1937",
+      83,
+      "Royal Baking Co., office, Adelaide",
+      "bakery"
+     ]
+    ]
+   },
+   {
+    "year": 1942,
+    "to": 1960,
+    "kind": "directory",
+    "text": "McGuire’s Bakery, bakery.",
+    "quote": "McGuire’s Bakery, Adelaide",
+    "src": "tel-1942",
+    "page": 74,
+    "basis": "printed",
+    "who": "McGuire’s Bakery",
+    "work": "bakery",
+    "seen": [
+     [
+      1942,
+      "tel-1942",
+      74,
+      "McGuire’s Bakery, Adelaide",
+      "bakery"
+     ],
+     [
+      1944,
+      "tel-1944",
+      86,
+      "McGuire’s Bakery, Adelaide",
+      "bakery"
+     ],
+     [
+      1946,
+      "tel-1946",
+      97,
+      "McGuire’s Bakery, Adelaide",
+      "bakery"
+     ],
+     [
+      1948,
+      "dir-1948",
+      7,
+      "McGUIRE'S BAKERY, LTD.",
+      "bakery"
+     ],
+     [
+      1949,
+      "dir-1949-50",
+      20,
+      "McGUIRE'S BAKERY, LTD.",
+      "bakery"
+     ],
+     [
+      1950,
+      "tel-1950",
+      115,
+      "McGuire’s Bakery, Adelaide",
+      "bakery"
+     ],
+     [
+      1951,
+      "tel-1951",
+      71,
+      "McGuire’s Bakery, Adelaide",
+      "bakery"
+     ],
+     [
+      1954,
+      "tel-1954",
+      129,
+      "McGUIRE’S BAKERY Adelaide",
+      "bakery"
+     ],
+     [
+      1955,
+      "dir-1955",
+      22,
+      "McGuire's Bakery Ltd., Adelaide Street.",
+      "bakery"
+     ],
+     [
+      1956,
+      "dir-1956",
+      117,
+      "McGuire's Bakery Ltd., Adelaide Street.",
+      "bakery"
+     ],
+     [
+      1960,
+      "dir-1960-61",
+      544,
+      "31 McGuire's Bakery …",
+      "bakery"
+     ]
+    ],
+    "checked": true
+   },
+   {
+    "year": 1948,
+    "kind": "directory",
+    "text": "McGuire’s advertise O’Boy bread, cakes and pastry, “established 1911”.",
+    "src": "dir-1948",
+    "basis": "printed",
+    "quote": "O'Boy Bread, Cakes, Pastry Established 1911",
+    "page": 7
+   }
+  ]
+ },
+ "42-adelaide-19": {
+  "summary": "These were the back rooms of the building on the corner of New Gower Street. They got a number of their own, 19, in the mid-1920s. In 1928 two women who worked at the Purity Factories lived here: Ethel Tobin, and Mabel Waldron, the assistant forelady. In 1932 it was Charles Martin’s, with Alexander Martin, a plasterer, and Bride and Sadie Martin, who worked in Dicks’s bindery. Mrs. Rowena Bailey, a widow, was here in 1936, and people still lived here in 1960.",
+  "summary_src": [
+   {
+    "id": "plan-1914",
+    "page": 8
+   },
+   {
+    "id": "plan-1925",
+    "page": 10
+   },
+   {
+    "id": "dir-1928",
+    "page": 450
+   },
+   {
+    "id": "dir-1928",
+    "page": 460
+   },
+   {
+    "id": "dir-1932",
+    "page": 259
+   },
+   {
+    "id": "dir-1936",
+    "page": 134
+   },
+   {
+    "id": "dir-1960-61",
+    "page": 544
+   }
+  ],
+  "fix": [
+   {
+    "quote": "Andrews, Mrs. E. r 19 Adelaide... .... 764I Arena, The, Sheehan... ....",
+    "who": "Mrs. E. Andrews",
+    "last": "Andrews"
+   },
+   {
+    "quote": "Purchase Ralph lab A H Murray res 19 Adelaide",
+    "work": "labourer, A. H. Murray"
+   }
+  ],
+  "signs": []
+ },
+ "42-adelaide-21": {
+  "summary": "The Bowden family had this old wooden house of two and a half storeys. George R. Bowden, a master mariner, was here from 1885 to the mid-1890s. In 1898 the householder was Martha Bowden, widow of George. Wilfred G. Bowden, a carpenter, Archibald, a clerk, and G. W. Archibald, a salesman, lived here then, and George Pippy, a clerk, boarded with them. A house of four storeys later took its place.",
+  "summary_src": [
+   {
+    "id": "dir-1885-86",
+    "page": 33
+   },
+   {
+    "id": "plan-1889",
+    "page": 7
+   },
+   {
+    "id": "dir-1890",
+    "page": 51
+   },
+   {
+    "id": "dir-1894-97",
+    "page": 114
+   },
+   {
+    "id": "dir-1898",
+    "page": 112
+   },
+   {
+    "id": "dir-1898",
+    "page": 313
+   },
+   {
+    "id": "plan-1914",
+    "page": 8
+   }
+  ],
+  "fix": [
+   {
+    "quote": "Bowden Frederick W (Bowden & Sons), Prop Bowden Sewing Machine Depot Custom House Hill, h same. (See adv.). Machine George R, master mariner, h 21 Adelaide.",
+    "who": "George R. Bowden",
+    "last": "Bowden",
+    "work": "master mariner",
+    "tenure": "householder"
+   }
+  ],
+  "signs": [],
+  "entries": [
+   {
+    "year": 1885,
+    "to": 1894,
+    "kind": "directory",
+    "text": "George R. Bowden, master mariner.",
+    "quote": "Bowden, Geo. R., master mariner, 21 Adelaide street.",
+    "src": "dir-1885-86",
+    "page": 33,
+    "basis": "printed",
+    "who": "George R. Bowden",
+    "work": "master mariner",
+    "tenure": "householder",
+    "seen": [
+     [
+      1885,
+      "dir-1885-86",
+      33,
+      "Bowden, Geo. R., master mariner, 21 Adelaide street.",
+      "master mariner"
+     ],
+     [
+      1894,
+      "dir-1894-97",
+      114,
+      "Bowden George R, master marine, h 21 Adelaide",
+      "master mariner"
+     ]
+    ]
+   },
+   {
+    "year": 1898,
+    "kind": "directory",
+    "text": "Martha Bowden, widow of George.",
+    "quote": "Bowden Martha, wid George, h 21 Adelaide",
+    "src": "dir-1898",
+    "page": 112,
+    "basis": "printed",
+    "who": "Martha Bowden",
+    "work": "widow of George",
+    "tenure": "householder"
+   },
+   {
+    "year": 1898,
+    "kind": "directory",
+    "text": "G. W. Archibald Bowden, salesman.",
+    "quote": "Bowden G W Archibald, salesman, h 21 Adelaide",
+    "src": "dir-1898",
+    "page": 112,
+    "basis": "printed",
+    "who": "G. W. Archibald Bowden",
+    "work": "salesman",
+    "tenure": "householder"
+   },
+   {
+    "year": 1898,
+    "kind": "directory",
+    "text": "Archibald Bowden, clerk.",
+    "quote": "Bowden Archibald, clerk, bds 21 Adelaide",
+    "src": "dir-1898",
+    "page": 112,
+    "basis": "printed",
+    "who": "Archibald Bowden",
+    "work": "clerk",
+    "tenure": "boarder"
+   },
+   {
+    "year": 1898,
+    "kind": "directory",
+    "text": "Wilfred G. Bowden, carpenter.",
+    "quote": "Bowden Wilfred G, carpenter, bds 21 Adelaide",
+    "src": "dir-1898",
+    "page": 112,
+    "basis": "printed",
+    "who": "Wilfred G. Bowden",
+    "work": "carpenter",
+    "tenure": "boarder"
+   },
+   {
+    "year": 1898,
+    "kind": "directory",
+    "text": "George Pippy, clerk.",
+    "quote": "Pippy Geo, clerk, bds 21 Adelaide",
+    "src": "dir-1898",
+    "page": 313,
+    "basis": "printed",
+    "who": "George Pippy",
+    "work": "clerk",
+    "tenure": "boarder"
+   }
+  ]
+ },
+ "42-adelaide-23": {
+  "summary": "Henry Olsen, a sea captain, and Lena Martin, a school teacher, lived in this four-storey house in 1904, when Jemima English had a restaurant in it. In 1913 it was Miss Jennie English’s cafe. In 1915 it was John Ryan’s; John junior, a telegraph operator, was on active service. The Wickhams, also printed Wickens, had the house from 1928. In the 1940s cars for hire ran from this door under three names, Littlejohn’s, Garland’s and St. Mary’s Taxi, all with one telephone number, 740. Littlejohn’s Taxi was still here in 1954.",
+  "summary_src": [
+   {
+    "id": "dir-1904",
+    "page": 269
+   },
+   {
+    "id": "dir-1904",
+    "page": 231
+   },
+   {
+    "id": "dir-1904",
+    "page": 153
+   },
+   {
+    "id": "dir-1913",
+    "page": 144
+   },
+   {
+    "id": "plan-1914",
+    "page": 8
+   },
+   {
+    "id": "dir-1915",
+    "page": 298
+   },
+   {
+    "id": "dir-1928",
+    "page": 473
+   },
+   {
+    "id": "dir-1936",
+    "page": 652
+   },
+   {
+    "id": "tel-1942",
+    "page": 54
+   },
+   {
+    "id": "tel-1944",
+    "page": 84
+   },
+   {
+    "id": "tel-1944",
+    "page": 122
+   },
+   {
+    "id": "tel-1954",
+    "page": 124
+   }
+  ],
+  "fix": [
+   {
+    "quote": "English Miss Jennie, 23 Adelaide",
+    "who": "Miss Jennie English",
+    "last": "English",
+    "work": "cafe"
+   },
+   {
+    "quote": "Wickham Mrs Martin wid 33 Adelaide",
+    "who": "Mrs. Martin Wickens",
+    "last": "Wickens",
+    "work": "widow",
+    "tenure": "householder"
+   },
+   {
+    "quote": "Wickham Mrs M wid res 33 Adelaide",
+    "who": "Mrs. Martin Wickens",
+    "last": "Wickens",
+    "work": "widow"
+   },
+   {
+    "quote": "Wickham Miss Jennie res 33 Adelaide",
+    "who": "Miss Jennie Wickens",
+    "last": "Wickens"
+   },
+   {
+    "quote": "Littlejohn’s Coach, 33 Adelaide... ... 740",
+    "who": "Littlejohn’s Coach",
+    "last": null,
+    "work": "coach service"
+   },
+   {
+    "quote": "Lidstone, John, Freshwater............... L | Littlejohn’'s Taxi, 33 Adelaide .. .. ]",
+    "who": "Littlejohn’s Taxi",
+    "last": null,
+    "work": "taxis"
+   },
+   {
+    "quote": "Littlejohn’s Taxi, 33 Adelaide ",
+    "who": "Littlejohn’s Taxi",
+    "last": null,
+    "work": "taxis"
+   },
+   {
+    "quote": "Littlejohn’s Taxi 33 Adelaide ......................",
+    "who": "Littlejohn’s Taxi",
+    "last": null,
+    "work": "taxis"
+   }
+  ],
+  "drop": [
+   "Gould James, storekeeper, h 23 Adelaide",
+   "Gould Sarah, wid Thomas, h 23 Adelaide",
+   "Walsh Miss Mary Anne, h 23 Adelaide",
+   "Carey Elizabeth, wid John, bds 23 Adelaide",
+   "Cole George, tinsmith, h 23 Adelaide",
+   "Stapleton Michael, plasterer, h 23 Adelaide G. KNOWLING, for Paints, Oils and Varnishes. We have large demands for FLOUR, because we invariably give our customers satisfaction.",
+   "33 Tobin Thos"
+  ],
+  "signs": [
+   [
+    1904,
+    1914,
+    "MISS J. ENGLISH",
+    "Restaurant"
+   ],
+   [
+    1942,
+    1959,
+    "LITTLEJOHN’S",
+    "Coach & Taxi"
+   ],
+   [
+    1944,
+    1948,
+    "ST. MARY’S TAXI",
+    "S. Gibbons"
+   ]
+  ],
+  "entries": [
+   {
+    "year": 1904,
+    "to": 1908,
+    "kind": "directory",
+    "text": "Jemima English, restaurant.",
+    "quote": "English Jemima, restaurant, 23 Adelaide, h 363 Duckworth",
+    "src": "dir-1904",
+    "page": 153,
+    "basis": "printed",
+    "who": "Jemima English",
+    "work": "restaurant",
+    "seen": [
+     [
+      1904,
+      "dir-1904",
+      153,
+      "English Jemima, restaurant, 23 Adelaide, h 363 Duckworth",
+      "restaurant"
+     ],
+     [
+      1908,
+      "dir-1908-09",
+      183,
+      "English Jemima Miss, rstrnt, 23 Adelaide, bds 363 Duckworth",
+      "restaurant"
+     ]
+    ]
+   },
+   {
+    "year": 1913,
+    "kind": "directory",
+    "text": "Miss Jennie English, cafe.",
+    "quote": "English Miss Jennie, cafe, 23 Adelaide, bds 353 Duckworth",
+    "src": "dir-1913",
+    "page": 144,
+    "basis": "printed",
+    "who": "Miss Jennie English",
+    "work": "cafe"
+   },
+   {
+    "year": 1913,
+    "kind": "directory",
+    "text": "Maurice Malone, cooper.",
+    "quote": "Malone Maurice, cooper, h 23a Adelaide",
+    "src": "dir-1913",
+    "page": 243,
+    "basis": "likely",
+    "who": "Maurice Malone",
+    "work": "cooper",
+    "tenure": "householder",
+    "why": "The directory prints 23a. The older house next door was called 23½."
+   },
+   {
+    "year": 1915,
+    "kind": "directory",
+    "text": "John Ryan jr, telegraph operator; on active service.",
+    "quote": "Ryan John jr, telegraph operator (O A S), bds 23 Adelaide",
+    "src": "dir-1915",
+    "page": 298,
+    "basis": "printed",
+    "who": "John Ryan jr",
+    "work": "telegraph operator; on active service",
+    "tenure": "boarder"
+   },
+   {
+    "year": 1928,
+    "kind": "directory",
+    "text": "Miss Mary Wickens, clerk, Joe Ellis.",
+    "quote": "Wickham Miss Mary clk Joe Ellis h 33 Adelaide",
+    "src": "dir-1928",
+    "page": 473,
+    "basis": "printed",
+    "who": "Miss Mary Wickens",
+    "work": "clerk, Joe Ellis",
+    "tenure": "householder"
+   },
+   {
+    "year": 1942,
+    "kind": "telephone",
+    "text": "Littlejohn’s Coach, coach service.",
+    "quote": "Littlejohn’s Coach, Adelaide",
+    "src": "tel-1942",
+    "page": 71,
+    "basis": "likely",
+    "who": "Littlejohn’s Coach",
+    "work": "coach service",
+    "why": "The line gives no house number. The telephone number, 740, is that of Littlejohn’s Coach at 33 Adelaide Street in 1944."
+   },
+   {
+    "year": 1942,
+    "to": 1944,
+    "kind": "telephone",
+    "text": "Garland’s Coach Service, coach service.",
+    "quote": "Garland’s Coach Service, Adelaide Street",
+    "src": "tel-1942",
+    "page": 54,
+    "basis": "likely",
+    "who": "Garland’s Coach Service",
+    "work": "coach service",
+    "why": "The lines give no house number. The telephone number, 740, is that of Littlejohn’s Coach at 33 Adelaide Street.",
+    "seen": [
+     [
+      1942,
+      "tel-1942",
+      54,
+      "Garland’s Coach Service, Adelaide Street",
+      "coach service"
+     ],
+     [
+      1944,
+      "tel-1944",
+      64,
+      "Garland’s Coach Service, Adelaide Street",
+      "coach service"
+     ]
+    ],
+    "checked": true
+   },
+   {
+    "year": 1944,
+    "to": 1948,
+    "kind": "telephone",
+    "text": "St. Mary’s Taxi, S. Gibbons.",
+    "quote": "St. Mary’s Taxi (S. Gibbons) 33 Adelaide",
+    "src": "tel-1944",
+    "page": 122,
+    "basis": "printed",
+    "who": "St. Mary’s Taxi",
+    "work": "S. Gibbons",
+    "seen": [
+     [
+      1944,
+      "tel-1944",
+      122,
+      "St. Mary’s Taxi (S. Gibbons) 33 Adelaide",
+      "S. Gibbons"
+     ],
+     [
+      1948,
+      "tel-1948",
+      139,
+      "St. Mary’s Taxi, (S. Gibbons), 33 Adelaide",
+      "S. Gibbons"
+     ]
+    ],
+    "checked": true
+   }
+  ]
+ },
+ "42-adelaide-23h": {
+  "summary": "This house had three numbers: 23, then 23½ when the taller house was built beside it, then 35. William Murphy, a fisherman, was here from 1885 to 1890. The labourer Thomas Gould lived here in 1890, and Sarah Gould, widow of Thomas, had the house in 1894. George Cole was here from 1898 to 1908, listed as a tinsmith, a teamster and then a salesman for Singer sewing machines. In October 1928 Mrs. May Power’s house was a polling booth, for voters whose names began with V to Z. By 1946 the old house of two and a half storeys had been raised to three. Michael Tobin was here from 1944 to 1954.",
+  "summary_src": [
+   {
+    "id": "dir-1885-86",
+    "page": 146
+   },
+   {
+    "id": "dir-1890",
+    "page": 253
+   },
+   {
+    "id": "dir-1890",
+    "page": 182
+   },
+   {
+    "id": "dir-1894-97",
+    "page": 220
+   },
+   {
+    "id": "dir-1898",
+    "page": 141
+   },
+   {
+    "id": "dir-1904",
+    "page": 121
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 140
+   },
+   {
+    "id": "plan-1925",
+    "page": 10
+   },
+   {
+    "id": "news-evening-telegram-19281027",
+    "page": 13
+   },
+   {
+    "id": "plan-1946",
+    "page": 9
+   },
+   {
+    "id": "tel-1944",
+    "page": 126
+   },
+   {
+    "id": "tel-1954",
+    "page": 197
+   }
+  ],
+  "fix": [
+   {
+    "quote": "Tobin, Michael, r 35 Adelaide .. .... ... 764M a W. A., r 19 Howley ‘Ext. W",
+    "who": "Michael Tobin",
+    "last": "Tobin"
+   },
+   {
+    "quote": "Tobin Michael 35 Adelaide ...............0..0.. ",
+    "who": "Michael Tobin",
+    "last": "Tobin"
+   }
+  ],
+  "drop": [
+   "Finn Ellen, wid Patrick, 1 Adelaide.",
+   "Finn Ellen, groceries, 1 Adelaide",
+   "Fynn Mrs. Helen, wid Patrick, 1 Adelaide",
+   "Martin Lena, school teacher, bds 23 Adelaide",
+   "Olsen Henry, sea captain, h 23 Adelaide",
+   "English Miss Jennie, 23 Adelaide",
+   "Brien John, emp Meehan & Co, bds 23 Adelaide",
+   "Ryan John, emp Jas Baird Ltd, h 23 Adelaide",
+   "Phelan Edwd law student C J Fox A 1 Adelaide",
+   "Phelan John T Jr teacher h 1 Adelaide — | W. E. PERCIVAL, AUCTIONEER Household Furniture and Household Merchandise of Every Description turned into cash quickly."
+  ],
+  "signs": [],
+  "entries": [
+   {
+    "year": 1885,
+    "kind": "directory",
+    "text": "William Murphy, fisherman.",
+    "quote": "Murphy, William, fisherman, 23 Adelaide street.",
+    "src": "dir-1885-86",
+    "page": 146,
+    "basis": "printed",
+    "who": "William Murphy",
+    "work": "fisherman"
+   },
+   {
+    "year": 1904,
+    "to": 1908,
+    "kind": "directory",
+    "text": "George Cole, teamster, then salesman for Singer sewing machines.",
+    "quote": "Cole George, teamster (R. Templeman), h 23½ Adelaide",
+    "src": "dir-1904",
+    "page": 121,
+    "basis": "printed",
+    "who": "George Cole",
+    "work": "teamster, then salesman for Singer sewing machines",
+    "tenure": "householder",
+    "seen": [
+     [
+      1904,
+      "dir-1904",
+      121,
+      "Cole George, teamster (R. Templeman), h 23½ Adelaide",
+      "teamster, R. Templeman"
+     ],
+     [
+      1908,
+      "dir-1908-09",
+      140,
+      "Cole Geo J, sales agent Sngr Sewing Mchne, h 23½ Adelaide",
+      "sales agent, Singer Sewing Machine"
+     ]
+    ]
+   },
+   {
+    "year": 1904,
+    "kind": "directory",
+    "text": "Edward Pearce, carman, Ayre & Son.",
+    "quote": "Pearce Edward, carman (Ayre & Son), h 23½ Adelaide",
+    "src": "dir-1904",
+    "page": 277,
+    "basis": "printed",
+    "who": "Edward Pearce",
+    "work": "carman, Ayre & Son",
+    "tenure": "householder"
+   },
+   {
+    "year": 1908,
+    "to": 1915,
+    "kind": "directory",
+    "text": "James Ryan, carpenter.",
+    "quote": "Ryan James, carpenter Bishop & Monroe, h 23½ Adelaide",
+    "src": "dir-1908-09",
+    "page": 372,
+    "basis": "printed",
+    "who": "James Ryan",
+    "work": "carpenter",
+    "tenure": "householder",
+    "seen": [
+     [
+      1908,
+      "dir-1908-09",
+      372,
+      "Ryan James, carpenter Bishop & Monroe, h 23½ Adelaide",
+      "carpenter, Bishop & Monroe"
+     ],
+     [
+      1913,
+      "dir-1913",
+      345,
+      "Ryan James, carpenter Bishop & Sons Ltd, h 23½ Adelaide",
+      "carpenter, Bishop & Sons Ltd"
+     ],
+     [
+      1915,
+      "dir-1915",
+      298,
+      "Ryan James, carpenter, h 23½ Adelaide",
+      "carpenter"
+     ]
+    ]
+   },
+   {
+    "year": 1913,
+    "kind": "directory",
+    "text": "Mrs. George J. Cole.",
+    "quote": "Cole Mrs George J, h 23½ Adelaide",
+    "src": "dir-1913",
+    "page": 101,
+    "basis": "printed",
+    "who": "Mrs. George J. Cole",
+    "tenure": "householder"
+   },
+   {
+    "year": 1913,
+    "kind": "directory",
+    "text": "Samuel Cole, employee of G. H. Kampf.",
+    "quote": "Cole Samuel, emp G H Kampf, bds 23½ Adelaide",
+    "src": "dir-1913",
+    "page": 101,
+    "basis": "printed",
+    "who": "Samuel Cole",
+    "work": "employee of G. H. Kampf",
+    "tenure": "boarder"
+   },
+   {
+    "year": 1913,
+    "kind": "directory",
+    "text": "Thomas Green, car department, Reid Newfoundland Co..",
+    "quote": "Green Thomas, emp Ry Car Dept R N F Co, bds 23½ Adelaide",
+    "src": "dir-1913",
+    "page": 172,
+    "basis": "printed",
+    "who": "Thomas Green",
+    "work": "car department, Reid Newfoundland Co.",
+    "tenure": "boarder"
+   },
+   {
+    "year": 1915,
+    "kind": "directory",
+    "text": "Walter Moore, machinist, Reid Newfoundland Co..",
+    "quote": "Moore Walter, machinist R N Co, h 23½ Adelaide",
+    "src": "dir-1915",
+    "page": 240,
+    "basis": "printed",
+    "who": "Walter Moore",
+    "work": "machinist, Reid Newfoundland Co.",
+    "tenure": "householder"
+   },
+   {
+    "year": 1915,
+    "kind": "directory",
+    "text": "Stanley Moore, messenger, C. L. March Co. Ltd.",
+    "quote": "Moore Stanley, messenger C L March Co Ltd, bds 23½ Adelaide",
+    "src": "dir-1915",
+    "page": 240,
+    "basis": "printed",
+    "who": "Stanley Moore",
+    "work": "messenger, C. L. March Co. Ltd",
+    "tenure": "boarder"
+   },
+   {
+    "year": 1924,
+    "kind": "directory",
+    "text": "Michael O’Toole, cabman.",
+    "quote": "O'Toole Michael cabman h 23½ Adelaide",
+    "src": "dir-1924",
+    "page": 280,
+    "basis": "printed",
+    "who": "Michael O’Toole",
+    "work": "cabman",
+    "tenure": "householder",
+    "checked": true
+   },
+   {
+    "year": 1928,
+    "kind": "news",
+    "text": "On election day Mrs. May Power’s house is the polling booth for voters whose names begin with V, W, X, Y or Z.",
+    "src": "news-evening-telegram-19281027",
+    "basis": "printed",
+    "quote": "At the house of Mrs. May Power, 35 Adelaide Street, for electors only whose surnames begin with the letters V, W, X, Y, Z.",
+    "page": 13,
+    "checked": true
+   }
+  ]
+ },
+ "42-adelaide-25": {
+  "summary": "This was one half of a double house, and coopers lived in it from 1885 to 1924. Edward Blackler was here in 1885, Jeremiah Kidney in 1890, and Blackler again from 1897 to 1908, then a surveyor of lumber as well. Alexander Jamieson, who worked for Bishop, Sons & Co., followed by 1913, and William F. Jamieson was still a cooper here in 1924. Mrs. Louise Jamieson, a widow, stayed on until 1936. William H. Barnes, who lettered show cards, shared the house from 1928.",
+  "summary_src": [
+   {
+    "id": "dir-1885-86",
+    "page": 29
+   },
+   {
+    "id": "dir-1890",
+    "page": 220
+   },
+   {
+    "id": "dir-1897",
+    "page": 29
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 101
+   },
+   {
+    "id": "dir-1913",
+    "page": 206
+   },
+   {
+    "id": "plan-1914",
+    "page": 8
+   },
+   {
+    "id": "dir-1924",
+    "page": 209
+   },
+   {
+    "id": "dir-1928",
+    "page": 96
+   },
+   {
+    "id": "dir-1936",
+    "page": 364
+   },
+   {
+    "id": "dir-1936",
+    "page": 143
+   }
+  ],
+  "fix": [
+   {
+    "quote": "Blackler Edward, cooper and surveyor, h 25 Adelaide",
+    "who": "Edward J. Blackler",
+    "last": "Blackler",
+    "work": "cooper and surveyor"
+   },
+   {
+    "quote": "Blasker Alfred, cooper, h 25 Adelaide",
+    "who": "Alfred Blackler",
+    "last": "Blackler",
+    "work": "cooper"
+   },
+   {
+    "quote": "Blacker Edward, cooper and lumber surveyor, h 25 Adelaide",
+    "who": "Edward J. Blackler",
+    "last": "Blackler",
+    "work": "cooper and lumber surveyor"
+   },
+   {
+    "quote": "Blackler Edw J, cooper and lum surveyor, h 25 Adelaide",
+    "who": "Edward J. Blackler",
+    "last": "Blackler",
+    "work": "cooper and lumber surveyor"
+   },
+   {
+    "quote": "Jamieson Charles, acct R Templeton, bds 25 Adelaide",
+    "work": "accountant, R. Templeton"
+   },
+   {
+    "quote": "Jamieson Chas acct Franklin's Agencies h 25 Adelaide mepueson Alex comcl traveller 269 South ide",
+    "who": "Charles Jamieson",
+    "last": "Jamieson",
+    "work": "accountant, Franklin’s Agencies"
+   },
+   {
+    "quote": "Jamieson Wm _ F | cooper Agencies h 25 Adelaide",
+    "who": "William F. Jamieson",
+    "last": "Jamieson",
+    "work": "cooper, Franklin’s Agencies"
+   },
+   {
+    "quote": "Barnes Wm show card writer h 37 Adelaide",
+    "who": "William H. Barnes",
+    "last": "Barnes",
+    "work": "show-card writer"
+   },
+   {
+    "quote": "Barnes W H mgr 'Corner House' res 37 Adelaide",
+    "who": "William H. Barnes",
+    "last": "Barnes",
+    "work": "manager, “Corner House”"
+   },
+   {
+    "quote": "Barnes Wm H showcard writer h 37 Adelaide",
+    "who": "William H. Barnes",
+    "last": "Barnes",
+    "work": "show-card writer"
+   },
+   {
+    "quote": "Iarbin Mrs Martha wid h 37 Adelaide",
+    "who": "Mrs. Martha Harbin",
+    "last": "Harbin",
+    "work": "widow"
+   },
+   {
+    "quote": "Jamieson Miss Margaret slsldy S O Steele & Sons Ltd h 37 Adelaide",
+    "who": "Miss Margaret Jamieson",
+    "last": "Jamieson",
+    "work": "saleswoman, S. O. Steele & Sons Ltd"
+   }
+  ],
+  "signs": [],
+  "entries": [
+   {
+    "year": 1885,
+    "kind": "directory",
+    "text": "Edward J. Blackler, cooper.",
+    "quote": "Blackler, Edward, cooper, 25 Adelaide street.",
+    "src": "dir-1885-86",
+    "page": 29,
+    "basis": "printed",
+    "who": "Edward J. Blackler",
+    "work": "cooper"
+   },
+   {
+    "year": 1924,
+    "kind": "directory",
+    "text": "Mrs. Louise Jamieson, widow.",
+    "quote": "Jamieson Louise Mrs wid 25' Adelaide",
+    "src": "dir-1924",
+    "page": 209,
+    "basis": "printed",
+    "who": "Mrs. Louise Jamieson",
+    "work": "widow"
+   },
+   {
+    "year": 1924,
+    "kind": "directory",
+    "text": "Miss Margaret Jamieson, clerk, S. O. Steele.",
+    "quote": "Jamieson Margaret clk S Rd Steele bds 25 Adelaide",
+    "src": "dir-1924",
+    "page": 209,
+    "basis": "printed",
+    "who": "Miss Margaret Jamieson",
+    "work": "clerk, S. O. Steele",
+    "tenure": "boarder",
+    "checked": true
+   }
+  ]
+ },
+ "42-adelaide-27": {
+  "summary": "Henry J. Mabin was a grocer here in 1885. By 1890 Mabin kept the accounts of The Telegram, and still did in 1904; Mabin’s widow had the house in 1908. William Murphy, a fisherman and later a master mariner, lived here in the 1890s. In 1915 it was the house of Mary O’Brien, widow of James. James O’Brien, a street-car driver, was on active service, John was a doctor’s coachman and Leo was a clerk. Thomas Morrissey, watchman at the Newfoundland Hotel, lived here in 1932 and 1936.",
+  "summary_src": [
+   {
+    "id": "dir-1885-86",
+    "page": 129
+   },
+   {
+    "id": "dir-1890",
+    "page": 236
+   },
+   {
+    "id": "dir-1894-97",
+    "page": 323
+   },
+   {
+    "id": "dir-1897",
+    "page": 247
+   },
+   {
+    "id": "dir-1904",
+    "page": 224
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 277
+   },
+   {
+    "id": "dir-1915",
+    "page": 259
+   },
+   {
+    "id": "dir-1932",
+    "page": 274
+   },
+   {
+    "id": "dir-1936",
+    "page": 450
+   }
+  ],
+  "fix": [
+   {
+    "quote": "Maben Henry, accountant, bds 27 Adelaide",
+    "who": "Henry J. Mabin",
+    "last": "Mabin",
+    "work": "accountant"
+   },
+   {
+    "quote": "Murphy Wm, Poor Asylum, h 27 Adelaide",
+    "who": "William Murphy",
+    "last": "Murphy",
+    "work": "Poor Asylum"
+   },
+   {
+    "quote": "Mabin H. J., bookkeeper (Evening Telegram), h 27 Adelaide",
+    "who": "Henry J. Mabin",
+    "last": "Mabin",
+    "work": "bookkeeper, Evening Telegram"
+   },
+   {
+    "quote": "Madden Henry, accountant (Evening Telegram), bds 27 Adelaide",
+    "who": "Henry J. Mabin",
+    "last": "Mabin",
+    "work": "accountant, Evening Telegram"
+   },
+   {
+    "quote": "O'Brien James, motorman street railway (O A S), bds 27 Adelaide",
+    "who": "James O’Brien",
+    "last": "O’Brien",
+    "work": "street-car driver; on active service"
+   },
+   {
+    "quote": "O'Brien John, coachman Dr L E Keegan, bds 27 Adelaide",
+    "who": "John O’Brien",
+    "last": "O’Brien",
+    "work": "coachman, Dr. L. E. Keegan"
+   },
+   {
+    "quote": "Raynes James barber' Barnes' Shop h 24 Pleasant ge Herbert clk G P O bds 27 Adelaide.",
+    "who": "Herbert Raynes",
+    "last": "Raynes",
+    "work": "clerk, General Post Office"
+   },
+   {
+    "quote": "Morrissey Thomas night wtchmn Nfld Hotel h 39 Adelaide",
+    "who": "Thomas Morrissey",
+    "last": "Morrissey",
+    "work": "night watchman, Newfoundland Hotel"
+   }
+  ],
+  "signs": [],
+  "entries": [
+   {
+    "year": 1885,
+    "kind": "directory",
+    "text": "Henry J. Mabin, grocer.",
+    "quote": "Mabin, Henry, grocer, 27 Adelaide street.",
+    "src": "dir-1885-86",
+    "page": 129,
+    "basis": "printed",
+    "who": "Henry J. Mabin",
+    "work": "grocer"
+   }
+  ]
+ },
+ "42-adelaide-29": {
+  "summary": "The Malones had this house from 1908 to 1946. James Malone was a cooper and in 1913 ran a cooperage here. Michael Malone was a cooper too, in 1924 for C. F. Bennett. Mrs. Annie Malone was listed as a widow in 1928, and Mrs. A. Malone’s name was in the telephone book until 1946. Before them Peter Power, a cooper and stevedore, was here in the 1890s. In 1904 it was the house of Katie Moore, widow of Matthew, with Edward, a plumber, and Thomas, an engineer.",
+  "summary_src": [
+   {
+    "id": "dir-1894-97",
+    "page": 346
+   },
+   {
+    "id": "dir-1897",
+    "page": 260
+   },
+   {
+    "id": "dir-1904",
+    "page": 248
+   },
+   {
+    "id": "dir-1904",
+    "page": 247
+   },
+   {
+    "id": "dir-1904",
+    "page": 249
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 290
+   },
+   {
+    "id": "dir-1913",
+    "page": 243
+   },
+   {
+    "id": "dir-1924",
+    "page": 240
+   },
+   {
+    "id": "dir-1928",
+    "page": 310
+   },
+   {
+    "id": "tel-1946",
+    "page": 100
+   }
+  ],
+  "fix": [
+   {
+    "quote": "Malone Jas, 29 Adelaide",
+    "who": "James Malone",
+    "last": "Malone",
+    "work": "cooperage"
+   },
+   {
+    "quote": "Malone Miss Mary stenogr Nfld Publishers Ltd h 41 Adelaide",
+    "who": "Miss Mary Malone",
+    "last": "Malone",
+    "work": "stenographer, Newfoundland Publishers Ltd"
+   },
+   {
+    "quote": "Malone, Mrs, A., r 41 Adelaide... ... R",
+    "who": "Mrs. A. Malone",
+    "last": "Malone"
+   },
+   {
+    "quote": "Osborne John T 41 Adelaide ......................  F",
+    "who": "John T. Osborne",
+    "last": "Osborne"
+   },
+   {
+    "quote": "Osbourne, John, 41 Adelaide................ F",
+    "who": "John T. Osborne",
+    "last": "Osborne"
+   },
+   {
+    "quote": "Osbourne, John, 41 Adelaide ........ ..F | Park Inn, 643 LL eee ",
+    "who": "John T. Osborne",
+    "last": "Osborne"
+   }
+  ],
+  "signs": [
+   [
+    1913,
+    1914,
+    "JAMES MALONE",
+    "Cooperage"
+   ]
+  ],
+  "entries": [
+   {
+    "year": 1885,
+    "kind": "directory",
+    "text": "William Bartlett, seaman.",
+    "quote": "Bartlett, William, seaman, 29 Adelaide street.",
+    "src": "dir-1885-86",
+    "page": 25,
+    "basis": "printed",
+    "who": "William Bartlett",
+    "work": "seaman"
+   },
+   {
+    "year": 1885,
+    "kind": "directory",
+    "text": "Charles Moxham, carpenter.",
+    "quote": "Moxham, Charles, carpenter, 29 Adelaide street.",
+    "src": "dir-1885-86",
+    "page": 144,
+    "basis": "printed",
+    "who": "Charles Moxham",
+    "work": "carpenter"
+   },
+   {
+    "year": 1908,
+    "kind": "directory",
+    "text": "James R. K. Malone, cooper.",
+    "quote": "Malone James R K, cooper, bds 29 Adelaide",
+    "src": "dir-1908-09",
+    "page": 290,
+    "basis": "printed",
+    "who": "James R. K. Malone",
+    "work": "cooper",
+    "tenure": "boarder"
+   },
+   {
+    "year": 1913,
+    "kind": "directory",
+    "text": "James Malone, cooperage.",
+    "quote": "Malone James, cooperage 29 Adelaide, h do",
+    "src": "dir-1913",
+    "page": 243,
+    "basis": "printed",
+    "who": "James Malone",
+    "work": "cooperage",
+    "tenure": "householder"
+   }
+  ]
+ },
+ "42-adelaide-31": {
+  "summary": "In 1885 this half of a double house had three names against it: Thomas Butler, a seaman, and the labourers Thomas Gould and Samuel Taylor. Jeremiah Kidney, a cooper with Bowring Brothers, had it in 1904 and 1908. James Maher was here in 1913, then working at the Rennie River Tannery, and in 1915. Thomas Tobin stayed longest, from 1924 to 1951. Tobin was a clerk at the General Post Office, and a porter there in 1936.",
+  "summary_src": [
+   {
+    "id": "dir-1885-86",
+    "page": 40
+   },
+   {
+    "id": "dir-1885-86",
+    "page": 89
+   },
+   {
+    "id": "dir-1885-86",
+    "page": 195
+   },
+   {
+    "id": "dir-1904",
+    "page": 213
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 261
+   },
+   {
+    "id": "dir-1913",
+    "page": 241
+   },
+   {
+    "id": "plan-1914",
+    "page": 8
+   },
+   {
+    "id": "dir-1915",
+    "page": 227
+   },
+   {
+    "id": "dir-1924",
+    "page": 343
+   },
+   {
+    "id": "dir-1936",
+    "page": 619
+   },
+   {
+    "id": "tel-1951",
+    "page": 110
+   }
+  ],
+  "fix": [
+   {
+    "quote": "Kidney Jerry, cooper (Bowring Bros.), h 31 Adelaide",
+    "who": "Jeremiah Kidney",
+    "last": "Kidney",
+    "work": "cooper, Bowring Brothers"
+   },
+   {
+    "quote": "Kidney Jeramiah, cooper Bowring Bros, h 31 Adelaide W. A. SLATTERY, ST. JOHN'S logo. Flannelettes & Bonnets WHOLESALE ONLY.",
+    "who": "Jeremiah Kidney",
+    "last": "Kidney",
+    "work": "cooper, Bowring Brothers"
+   }
+  ],
+  "signs": [],
+  "entries": [
+   {
+    "year": 1885,
+    "kind": "directory",
+    "text": "Thomas Butler, seaman.",
+    "quote": "Butler, Thomas, seaman, 31 Adelaide street.",
+    "src": "dir-1885-86",
+    "page": 40,
+    "basis": "printed",
+    "who": "Thomas Butler",
+    "work": "seaman"
+   },
+   {
+    "year": 1885,
+    "kind": "directory",
+    "text": "Thomas Gould, labourer.",
+    "quote": "Gould, Thomas, laborer, 31 Adelaide street.",
+    "src": "dir-1885-86",
+    "page": 89,
+    "basis": "printed",
+    "who": "Thomas Gould",
+    "work": "labourer"
+   },
+   {
+    "year": 1885,
+    "kind": "directory",
+    "text": "Samuel Taylor, labourer.",
+    "quote": "Taylor, Samuel, laborer, 31 Adelaide street.",
+    "src": "dir-1885-86",
+    "page": 195,
+    "basis": "printed",
+    "who": "Samuel Taylor",
+    "work": "labourer"
+   }
+  ]
+ },
+ "42-adelaide-33": {
+  "summary": "John Bartlett, a fisherman, was here in 1885, and Louisa Bartlett, widow of John, had the house from 1890 to 1904. Joseph Baggs, a carpenter who was also listed as a fisherman, was the householder from 1908 to 1924. In 1908 five shop workers boarded here: Elmina and Joseph S. Baggs, William J. Chafe, Nellie Peddle and Francis Penny, three of them at Ayre & Sons. By 1932 it was Henry Shaw’s, a watchman at the dry dock, and in 1936 two boilermakers named Shaw lived here.",
+  "summary_src": [
+   {
+    "id": "dir-1885-86",
+    "page": 25
+   },
+   {
+    "id": "dir-1890",
+    "page": 43
+   },
+   {
+    "id": "dir-1904",
+    "page": 85
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 89
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 130
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 338
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 339
+   },
+   {
+    "id": "dir-1913",
+    "page": 45
+   },
+   {
+    "id": "dir-1924",
+    "page": 79
+   },
+   {
+    "id": "dir-1932",
+    "page": 353
+   },
+   {
+    "id": "dir-1936",
+    "page": 566
+   }
+  ],
+  "fix": [
+   {
+    "quote": "Bardlett Louisa (wid John), h 33 Adelaide.",
+    "who": "Louisa Bartlett",
+    "last": "Bartlett",
+    "work": "widow of John"
+   },
+   {
+    "quote": "Dawe Wm J, clerk Brown & Miiley, h 33 Adelaide.",
+    "who": "William J. Dawe",
+    "last": "Dawe",
+    "work": "clerk, Brown & Milley"
+   },
+   {
+    "quote": "Baggs Joseph, Jr, clerk Royal Stores Ltd, bds 33 Adelaide",
+    "who": "Joseph Baggs jr",
+    "last": "Baggs",
+    "work": "clerk, Royal Stores Ltd"
+   },
+   {
+    "quote": "Baggs Joseph sr, carpenter, h 33 Adelaide",
+    "who": "Joseph Baggs",
+    "last": "Baggs",
+    "work": "carpenter"
+   },
+   {
+    "quote": "Shaw Henry watchman dry dock res 45 Adelaide",
+    "who": "Henry Shaw",
+    "last": "Shaw",
+    "work": "watchman, dry dock"
+   },
+   {
+    "quote": "Hartley, Mrs. R., 45 Adelaide ......... H",
+    "who": "Mrs. R. Hartery",
+    "last": "Hartery"
+   }
+  ],
+  "signs": [],
+  "entries": [
+   {
+    "year": 1885,
+    "kind": "directory",
+    "text": "John Bartlett, fisherman.",
+    "quote": "Bartlett, John, fisherman, 33 Adelaide street.",
+    "src": "dir-1885-86",
+    "page": 25,
+    "basis": "printed",
+    "who": "John Bartlett",
+    "work": "fisherman"
+   },
+   {
+    "year": 1908,
+    "kind": "directory",
+    "text": "Joseph S. Baggs, draper, Ayre & Sons.",
+    "quote": "Baggs Joseph S, draper Ayre & Sons Ltd, bds 33 Adelaide",
+    "src": "dir-1908-09",
+    "page": 89,
+    "basis": "printed",
+    "who": "Joseph S. Baggs",
+    "work": "draper, Ayre & Sons",
+    "tenure": "boarder"
+   },
+   {
+    "year": 1913,
+    "kind": "directory",
+    "text": "Joseph Baggs, fisherman.",
+    "quote": "Baggs Joseph, Sr, fisherman, h 33 Adelaide",
+    "src": "dir-1913",
+    "page": 45,
+    "basis": "printed",
+    "who": "Joseph Baggs",
+    "work": "fisherman",
+    "tenure": "householder"
+   },
+   {
+    "year": 1915,
+    "kind": "directory",
+    "text": "Joseph Baggs jr, clerk, Royal Stores Ltd.",
+    "quote": "Baggs Joseph jr, clerk Royal Stores, Ltd, bds 33 Adelaide",
+    "src": "dir-1915",
+    "page": 70,
+    "basis": "printed",
+    "who": "Joseph Baggs jr",
+    "work": "clerk, Royal Stores Ltd",
+    "tenure": "boarder"
+   },
+   {
+    "year": 1935,
+    "kind": "telephone",
+    "text": "Miss Ella Shaw.",
+    "quote": "Shaw, Miss Ella, Residence, 45 Adelaide",
+    "src": "tel-1935",
+    "page": 179,
+    "basis": "printed",
+    "who": "Miss Ella Shaw"
+   },
+   {
+    "year": 1950,
+    "kind": "telephone",
+    "text": "Mrs. R. Hartery.",
+    "quote": "Hartery, Mrs. R., 45 Adelaide",
+    "src": "tel-1950",
+    "page": 96,
+    "basis": "printed",
+    "who": "Mrs. R. Hartery",
+    "checked": true
+   }
+  ]
+ },
+ "42-adelaide-35": {
+  "summary": "William Skeans was here from 1885 to 1904, listed as a fisherman, a labourer and a culler. Eliza Skeans, widow of William, was a boarder here in 1908. In June 1923 W. H. Baggs of this house asked for the return of a purse with money and letters, lost in Adelaide Street. Malachi Moores, a fisherman, had the house in 1915, and Clarence F. Moores, a clerk at the Royal Stores, in 1928. In 1936 it was the Aylwards’: James, William, a barber, and Florence, who packed biscuits for Browning-Harvey.",
+  "summary_src": [
+   {
+    "id": "dir-1885-86",
+    "page": 183
+   },
+   {
+    "id": "dir-1890",
+    "page": 290
+   },
+   {
+    "id": "dir-1894-97",
+    "page": 366
+   },
+   {
+    "id": "dir-1897",
+    "page": 271
+   },
+   {
+    "id": "dir-1904",
+    "page": 314
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 387
+   },
+   {
+    "id": "dir-1915",
+    "page": 240
+   },
+   {
+    "id": "news-evening-telegram-19230609",
+    "page": 1
+   },
+   {
+    "id": "dir-1928",
+    "page": 328
+   },
+   {
+    "id": "dir-1936",
+    "page": 131
+   }
+  ],
+  "fix": [
+   {
+    "quote": "Skeins William, laborer, h 35 Adelaide",
+    "who": "William Skeans",
+    "last": "Skeans",
+    "work": "labourer"
+   },
+   {
+    "quote": "Skaings William, laborer, h 35 Adelaide",
+    "who": "William Skeans",
+    "last": "Skeans",
+    "work": "labourer"
+   },
+   {
+    "quote": "Chastey William, 35 Adelaide",
+    "who": "William Chastey",
+    "last": "Chastey",
+    "work": "tinsmith"
+   },
+   {
+    "quote": "Moores Walter, emp R N F Co, h 35 Adelaide",
+    "who": "Walter Moores",
+    "last": "Moores",
+    "work": "employee of Reid Newfoundland Co."
+   },
+   {
+    "quote": "Aylward M emp G P O res 47 Adelaide",
+    "who": "Maurice Aylward",
+    "last": "Aylward",
+    "work": "employee of the General Post Office"
+   },
+   {
+    "quote": "47 Alyward Maurice",
+    "who": "Maurice Aylward",
+    "last": "Aylward"
+   },
+   {
+    "quote": "Aylward Miss Florence biscuit pckr Browning-Harvey Ltd h 47 Adelaide",
+    "who": "Miss Florence Aylward",
+    "last": "Aylward",
+    "work": "biscuit packer, Browning-Harvey Ltd"
+   }
+  ],
+  "signs": [],
+  "entries": [
+   {
+    "year": 1885,
+    "kind": "directory",
+    "text": "William Skeans, fisherman.",
+    "quote": "Skaines, William, fisherman, 35 Adelaide street.",
+    "src": "dir-1885-86",
+    "page": 183,
+    "basis": "printed",
+    "who": "William Skeans",
+    "work": "fisherman"
+   },
+   {
+    "year": 1923,
+    "kind": "news",
+    "text": "W. H. Baggs asks for the return of a purse of money and letters.",
+    "src": "news-evening-telegram-19230609",
+    "basis": "printed",
+    "quote": "LOST—In Vicinity of Adelaide Street, a Purse containing a sum of money and letters. Will the person who picked up same please return to W. H. BAGGS, 35 Adelaide Street",
+    "page": 1,
+    "checked": true
+   }
+  ]
+ },
+ "42-adelaide-53": {
+  "title": "Sewage disposal building",
+  "summary": "Between 1925 and 1946 this small fireproof building of one storey, with a concrete roof, went up on the open ground above number 47. The plan of 1946 marks it “Sewage Disposal”.",
+  "summary_src": [
+   {
+    "id": "plan-1925",
+    "page": 10
+   },
+   {
+    "id": "plan-1946",
+    "page": 9
+   }
+  ],
+  "signs": [],
+  "entries": [
+   {
+    "year": 1946,
+    "kind": "plan",
+    "text": "The plan marks a fireproof building of one storey, “Sewage Disposal”.",
+    "src": "plan-1946",
+    "basis": "printed",
+    "quote": "Sewage Disposal",
+    "page": 9,
+    "checked": true
+   }
+  ]
+ },
+ "42-adelaide-70": {
+  "title": "Sheffman’s second-hand store",
+  "summary": "This three-storey building with a flat roof stood behind the corner houses. It had no number on the plans until 1925, when it was given two, 21 and 23. Solomon Sheffman had a second-hand store across the street in 1924 and 1928. By 1932 it was here at 21, and in 1936 Sheffman lived next door at 23. The plan of 1946 still marks a second-hand shop. Arthur Lundrigan, foreman at Harvey’s Cold Storage, lived at 23 in 1932 and 1936, and Miss Laura Walsh from 1944 to 1951.",
+  "summary_src": [
+   {
+    "id": "plan-1914",
+    "page": 8
+   },
+   {
+    "id": "plan-1925",
+    "page": 10
+   },
+   {
+    "id": "dir-1924",
+    "page": 320
+   },
+   {
+    "id": "dir-1928",
+    "page": 419
+   },
+   {
+    "id": "dir-1932",
+    "page": 354
+   },
+   {
+    "id": "dir-1932",
+    "page": 250
+   },
+   {
+    "id": "dir-1936",
+    "page": 567
+   },
+   {
+    "id": "dir-1936",
+    "page": 407
+   },
+   {
+    "id": "tel-1944",
+    "page": 129
+   },
+   {
+    "id": "plan-1946",
+    "page": 9
+   },
+   {
+    "id": "tel-1951",
+    "page": 113
+   }
+  ],
+  "fix": [
+   {
+    "quote": "Sheffman Sol second hand store 21 Adelalde",
+    "who": "Solomon Sheffman",
+    "last": "Sheffman",
+    "work": "second-hand store"
+   },
+   {
+    "quote": "23 Londrigan Arthur",
+    "who": "Arthur M. Lundrigan",
+    "last": "Lundrigan"
+   },
+   {
+    "quote": "Lundrigan Arthur foreman Harvey's Cold Stg res 23 Adelaide",
+    "who": "Arthur M. Lundrigan",
+    "last": "Lundrigan",
+    "work": "foreman, Harvey’s Cold Storage"
+   },
+   {
+    "quote": "Shellman S 21 Adelaide",
+    "who": "Solomon Sheffman",
+    "last": "Sheffman",
+    "work": "second-hand dealer"
+   },
+   {
+    "quote": "21 Sheffman S second",
+    "who": "Solomon Sheffman",
+    "last": "Sheffman",
+    "work": "second-hand store"
+   }
+  ],
+  "signs": [
+   [
+    1932,
+    1946,
+    "S. SHEFFMAN",
+    "Second Hand Store"
+   ]
+  ],
+  "entries": [
+   {
+    "year": 1908,
+    "to": 1913,
+    "kind": "directory",
+    "text": "David J. Ryan, teamster for W. J. Ellis.",
+    "quote": "Ryan David, teamster W J Ellis, h 21a Adelaide",
+    "src": "dir-1908-09",
+    "page": 371,
+    "basis": "likely",
+    "who": "David J. Ryan",
+    "work": "teamster for W. J. Ellis",
+    "tenure": "householder",
+    "why": "The directories print 21a. The plan of 1914 has only this dwelling, without a number, next to Ellis’s store at 21.",
+    "seen": [
+     [
+      1908,
+      "dir-1908-09",
+      371,
+      "Ryan David, teamster W J Ellis, h 21a Adelaide",
+      "teamster, W. J. Ellis"
+     ],
+     [
+      1913,
+      "dir-1913",
+      344,
+      "Ryan David J, teamster W J Ellis, h 21a Adelaide",
+      "teamster, W. J. Ellis"
+     ]
+    ]
+   },
+   {
+    "year": 1929,
+    "kind": "news",
+    "text": "A house of four rooms is to let, “partly heated by steam, or without steam”. Apply at 23.",
+    "src": "news-evening-telegram-19291116",
+    "basis": "printed",
+    "quote": "TO LET—A House containing 4 rooms, 2 porches, pantry and coal room, partly heated by steam, or without steam; water, sewerage and bath; must be reliable; apply 23 Adelaide Street.",
+    "page": 1,
+    "checked": true
+   },
+   {
+    "year": 1936,
+    "kind": "directory",
+    "text": "Solomon Sheffman, second-hand goods.",
+    "quote": "Sheffman Solomon sec hd gds 21 Adelaide h 23 do",
+    "src": "dir-1936",
+    "page": 567,
+    "basis": "printed",
+    "who": "Solomon Sheffman",
+    "work": "second-hand goods",
+    "tenure": "householder"
+   }
+  ]
+ },
+ "42-adelaide-75": {
+  "summary": "On the plan of 1893, as corrected later, this was a stable of two storeys. In 1914 it was a shed. By 1925 it had three storeys, with an office on the second floor and a way through to Ellis’s store next door. In 1946 the ground floor was a shed again.",
+  "summary_src": [
+   {
+    "id": "plan-1893",
+    "page": 7
+   },
+   {
+    "id": "plan-1914",
+    "page": 8
+   },
+   {
+    "id": "plan-1925",
+    "page": 10
+   },
+   {
+    "id": "plan-1946",
+    "page": 9
+   }
+  ],
+  "signs": []
+ }
+}

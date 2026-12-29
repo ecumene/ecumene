@@ -1,0 +1,23 @@
+# Sheet 7, 1946, block 47 (New Gower south side 33-41, Adelaide west side 11-17, George 32, Holdsworth 12-16). Format: see scripts/plan_tool.py
+# All wooden buildings are yellow on the 1946 sheet, sheds and works too, so walls is wood throughout. D = dwelling, S = store as printed.
+# number: the number in use in 1946; all are those of 1925 and none is struck out. Arbitrary (map-maker's) numbers, printed at a right angle to the street, stand in the note.
+# "Gen'l Whse over" is lettered once across 37 and 35-33 New Gower: a general warehouse above both, with openings in the wall between them. The firm's name of 1925 (Soper & Moore) is no longer printed.
+block | 47 | 821.1,1342.3 890.1,1335.8 940.8,1330.8 1010,1325 1024.2,1450.6 1029.2,1499.8 1037.4,1575.2 973,1580.6 931,1584.5 850.6,1593.9 844.7,1536.4 835,1457.1 829.4,1406.6
+
+# --- New Gower St, south side
+47-newgower-33-35 | main | 41;39 | 3 | wood | P | New Gower | S+D | P. CL. ; S ; Dwgs 2 & 3 | P. CL. is composition siding by the key of the plan; store on the ground floor, dwellings on the second and third; also number 16 on Holdsworth St; one building with the former warehouse 47-holdsworth-35a behind it: the wall between them is no longer drawn, both now 3 storeys (2 1/2 and 1 in 1925); arbitrary 35 1/2 (35A in 1925) beside the back half | 821.1,1342.3 890.1,1335.8 902.2,1451.3 835.0,1457.1
+47-newgower-31 | main | 37 | 3 | wood | P | New Gower | S | 3 & Bt ; S ; Gen'l Whse over | store, warehouse above; 3 storeys and basement; the warehouse words run on into 35-33 | 890.1,1335.8 940.8,1330.8 955.1,1457.7 917.6,1461.7 916.4,1450.0 902.2,1451.3
+47-newgower-27-29 | main | 35;33 | 3 | wood | P | New Gower | S | Rest. 1st ; Gen'l Whse over | restaurant on the ground floor, warehouse above; "1st" is squeezed in against the Adelaide St wall, its small raised letters are like those at 12 Holdsworth; no partition drawn between 35 and 33; also number 17 on Adelaide St; opening in the back wall to 15 Adelaide; corner of Adelaide St | 940.8,1330.8 1010.0,1325.0 1024.2,1450.6 955.1,1457.7
+
+# --- Adelaide St, west side, and George St corner
+47-adelaide-15-whse | main | 15 | 4 | wood | P | Adelaide | warehouse | Whse |  | 936.8,1459.7 1024.2,1450.6 1029.2,1499.8 942.2,1507.9
+47-adelaide-11-13 | main | 13;11 | 3 | wood | P | Adelaide | S+D | Rest. ; Dw'g over | restaurant on the ground floor (vacant in 1925), dwelling above; 3 1/2 storeys with a peaked roof in 1925; no partition drawn between 13 and 11; corner of George St | 964.7,1505.8 1029.2,1499.8 1037.4,1575.2 973.0,1580.6
+
+# --- Holdsworth St, east side, and George St corner
+47-blockpump | main | 12 | 3 | wood | P | Holdsworth | warehouse | Who. Gro. 1st | wholesale grocery on the ground floor, block and pump works in 1925; small ladder-like sign in the north-west corner: stairs, board-enclosed or open by the key of the plan (clearer on the 1968 plan) | 835.0,1457.1 916.4,1450.0 924.8,1528.0 844.7,1536.4
+47-blacksmith | main | 32 | 2.5 | wood | P | George | S | Rest. | restaurant, shop in 1925; roof mark P where 1925 has x; corner of Holdsworth St | 844.7,1536.4 924.8,1528.0 931.0,1584.5 850.6,1593.9
+
+# --- lot lines and water supply
+fence | solid line on George St between 32 and 11 Adelaide | 932.6,1585.4 973.5,1581.1
+hydrant | 2 way, corner of New Gower and Holdsworth St | 803,1345
+# Water mains (thin lines): in Holdsworth St (766,1295)-(772,1358), 8 inch at (812,1575).

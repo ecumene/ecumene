@@ -1,0 +1,15 @@
+# Sheet 7, 1846, block 52 (the later Mahon's Lane, Beck's Cove Hill, Water St), traced from the map of the great fire of 9 June 1846 (printed for the House of Commons in 1851). The points that tie it to the 1914 frame are in data/plan/old-maps/1846.json; places are good to about 2 m. Format: see scripts/plan_tool.py
+# The map shows outlines only: hatched in the pink wash = burned on 9 June 1846, plain outside it = survived. It gives no storeys, walls, roofs, uses, house numbers or owners (so ? and 'other'), and a row of houses is one outline without partitions. It does not say whether sheds and other small buildings were left out.
+# Printed here: WATER STREET. Mahon's Lane and Beck's Cove Hill are drawn without names.
+# Inside the pink wash, so the whole block burned; one small outline is not hatched. No George Street: blocks 52A and 52 were one. The block line for both stands in this file.
+block | 52A-52 | 2342.8,1482.7 2327.0,1572.3 2323.2,1594.4 2314.8,1637.8 2304.0,1669.9 2288.6,1738.7 2274.5,1807.9 2252.1,1900.4 2234.2,1978.0 2470.3,1988.3 2529.9,2012.1 2575.5,1899.1 2583.2,1880.9 2614.1,1801.3 2626.8,1773.4 2646.9,1712.0 2667.8,1662.5 2609.1,1627.1 2477.1,1547.4
+
+52-mahonslane-a01 | out |  | ? | ? | ? | Mahon's Lane | other |  | burned 9 June 1846? plain outline inside the pink wash, not hatched like the others; the map does not explain it | 2297.3,1706.2 2331.2,1716.7 2322.1,1753.0 2288.6,1738.7
+52-beckscovehill-a01 | main |  | ? | ? | ? | Beck's Cove Hill | other |  | burned 9 June 1846 | 2553.7,1776.9 2614.1,1801.3 2583.2,1880.9 2523.7,1855.7
+52-water-a01 | main |  | ? | ? | ? | Water | other |  | burned 9 June 1846 | 2252.1,1900.4 2501.8,1910.9 2471.4,1985.7 2234.2,1978.0
+52-water-a01 | ext |  | ? | ? | ? | Water | other |  | burned 9 June 1846; attached part, drawn with a line between it and the main one | 2274.5,1807.9 2443.9,1824.5 2435.7,1879.3 2324.1,1873.9 2317.3,1903.4 2252.1,1900.4
+52-water-a02 | main |  | ? | ? | ? | Water | other |  | burned 9 June 1846; corner of Beck's Cove Hill | 2516.3,1874.9 2575.5,1899.1 2529.9,2012.1 2470.3,1988.3
+
+fence | plot line, open at its east end | 2303.9,1668.7 2488.2,1722.9
+fence | east side of the later Mahon's Lane | 2303.6,1669.9 2297.3,1706.2
+fence | east side of the later Mahon's Lane | 2288.6,1738.7 2274.5,1807.9

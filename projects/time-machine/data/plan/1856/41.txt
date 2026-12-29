@@ -1,0 +1,11 @@
+# Sheet 7, 1856, block 41 (Barter's Hill, New Gower St, the later Cuddihy's Lane), traced from F. R. Page's plan of St. John's, surveyed to 10 June 1856, 300 feet to the inch. The points that tie it to the 1914 frame are in data/plan/old-maps/1856.json; places are good to about 1.7 m, nine points in ten to 2.7 m. Format: see scripts/plan_tool.py
+# NO BUILDINGS ARE DRAWN HERE, and that means not shown, not empty: the words REAR PART OF THE TOWN run across all the ground north of New Gower Street. The map of 1846 shows houses here that the fire of that June spared.
+# Only street and plot lines are drawn, and they are sketched, not surveyed like the lower town. The map of 1846 and the plan of 1880 agree with each other; against them Barter's Hill stands 4 m too far east at its foot, the line of New Gower Street 6 m too far north and the later Cuddihy's Lane about 10 m too far east. So the lines stand here as 'fence' lines and not as 'block' lines: for the streets of 1856 take the block lines of 1846 or 1880.
+# Lettered: NEW GOWER STREET. Barter's Hill and the lanes have no name here. The plot is one with that of block 42 further up: only a single line, no lane, runs where Cuddihy's Lane is later, and nothing closes it to the north.
+# West of Barter's Hill, at the edge of the sheet (x under 80), a row of three units without colour is drawn, with a few more houses further west: that ground is not on sheet 7 and is not traced.
+# --- street and plot lines
+fence | street line of Barter's Hill, east side | 136.5,-7.3 141.1,242.3 146.8,408.5 155.0,579.5 159.0,715.4 165.0,800.9 167.6,967.1 171.3,1044.7 176.2,1141.6 177.0,1182.0
+fence | street line of New Gower Street, north side | 177.0,1182.0 238.6,1179.5 299.6,1174.5 399.8,1174.6 449.7,1170.1 546.5,1165.8 594.5,1162.6
+fence | west side of the later Cuddihy's Lane, lower part | 594.5,1162.6 580.8,1084.7 571.0,995.8 559.4,931.9
+fence | line with a step, about where the later Cuddihy's Lane runs aslant | 559.4,931.9 502.9,939.0 449.4,949.5 420.7,951.9
+fence | line about where the later Cuddihy's Lane runs, upper part: a single line, no lane | 420.7,951.9 411.5,887.3 404.5,813.0 399.0,762.8 398.5,712.4 392.3,654.2 388.4,620.3 384.6,575.0

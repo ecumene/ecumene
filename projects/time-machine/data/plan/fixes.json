@@ -1,0 +1,103 @@
+[
+ {
+  "plans": [
+   1846,
+   1856,
+   1880,
+   1889,
+   1893,
+   1907,
+   1914,
+   1925,
+   1946,
+   1968
+  ],
+  "places": [
+   "54-water-295-297",
+   "54-water-299-301",
+   "54-water-291",
+   "54-water-293"
+  ],
+  "set": {
+   "walls": "stone",
+   "storeys": 3.5,
+   "mark": "o",
+   "drawn": true
+  },
+  "why": "O’Dwyer Block, one row of 1846 to 1849",
+  "src": [
+   {
+    "id": "hp-2154"
+   }
+  ]
+ },
+ {
+  "plans": [
+   1846,
+   1856
+  ],
+  "places": [
+   "52-water-288"
+  ],
+  "set": {
+   "walls": "stone",
+   "storeys": 3.5,
+   "mark": "o",
+   "drawn": true
+  },
+  "why": "The present building went up after the fire of 1846",
+  "src": [
+   {
+    "id": "hp-5341"
+   }
+  ]
+ },
+ {
+  "plans": [
+   1846,
+   1856,
+   1880,
+   1889,
+   1893,
+   1907,
+   1914
+  ],
+  "places": [
+   "54-beckscove-43"
+  ],
+  "set": {
+   "walls": "stone",
+   "storeys": 2.5,
+   "mark": "o",
+   "drawn": true
+  },
+  "why": "5 Beck’s Cove, 1847 to 1849",
+  "src": [
+   {
+    "id": "hp-12929"
+   }
+  ]
+ },
+ {
+  "plans": [
+   1846,
+   1856
+  ],
+  "places": [
+   "54-yard-28",
+   "54-yard-34"
+  ],
+  "set": {
+   "walls": "stone",
+   "storeys": 2.5,
+   "mark": "o",
+   "drawn": true
+  },
+  "why": "Murray Premises, a group of 1846",
+  "src": [
+   {
+    "id": "hp-2232"
+   }
+  ]
+ }
+]

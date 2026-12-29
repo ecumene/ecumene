@@ -1,0 +1,90 @@
+# Sheet 7, 1914, block 44 (Lime St east side, Moore St, James St west side, Gower / New Gower north side). Format: see scripts/plan_tool.py
+# On the 1914 sheet a plain yellow house carries no letter: use D on those lines is inferred from that, not printed (label left empty).
+# 'arb' in a place_id = the map-maker's arbitrary number (printed at right angles to the street), never a real street number.
+# "small figures beside the wall" in the brick row = marks like 3/3 beside the party walls, meaning not given in the key as read.
+block | 44 | 1535,361 1605,470 1654,586 1692,622 1697,717 1727,816 1746,894 1728,1127 1823,1122 1959,1113 2123,1103 2141,1040 2151,1011 2278,609 2310,497 2332,411 2092,354 2069,365 1981,373 1860,366 1657,333 1553,342
+
+# --- Lime Street, houses at the top of the lot, north of the lane
+44-lime-40 | main | 40 | 2 | wood | ? | Lime | D |  | arbitrary 71; stands back from the street at the top of the lot | 1577.5,362 1657,357 1659.5,401 1580,407
+44-lime-40 | ext |  | 1 | wood | ? | Lime | D |  | strip along the north side, opening into the house | 1577,340 1657,333.5 1657,357 1577.5,362
+44-lime-40 | ext |  | 1 | wood | P | Lime | D |  | dashed line to the strip beside it; coloured only in part on the sheet | 1553,342 1577,340 1577.5,363 1555,365
+44-lime-40 | ext |  | 1 | wood | P | Lime | D |  | L-shaped porch on the south side | 1596.5,405 1623,403.5 1625,432 1612,433 1612,427 1598,428
+44-lime-40 | ext |  | 1 | wood | ? | Lime | D |  | porch at the south-east corner | 1641,402.5 1673,400 1674,418 1643,420
+44-lime-34-36 | main | 36;34 | 2 | wood | ? | Lime | D |  | dashed partition: 2 units; no arbitrary number read | 1680,419 1762,415 1765,462 1682,465
+
+# --- the lane off Lime Street (lots 22 to 32)
+44-lime-30-32 | main | 32;30 | 2.5 | wood | ? | Lime | D |  | faces the lane off Lime St; dashed partition: 2 units, 32 west, 30 east; arbitrary 64 beside 32 and 65 beside 30 | 1650,525 1752,520 1755,580 1654,586
+44-lime-28 | main | 28 | 3 | wood | P | Lime | D |  | faces the lane off Lime St; arbitrary 63 | 1765,520 1823.5,517 1826,565.5 1768,568.5
+44-lime-22-24 | main | 24;22 | 2.5 | wood | ? | Lime | D |  | faces the lane off Lime St; dashed partition: 2 units, 24 west, 22 east; arbitrary 66 beside 24 and 67 beside 22 (read with some doubt) | 1832,532 1955,526 1957.5,569 1834.5,576
+44-lime-22-24 | out |  | 1 | shed | P | Lime | shed |  | small shed on the south side of the lane | 1860,611 1877,610 1878,630 1861,632
+44-lime-20 | main | 20 | 2 | wood | ? | Lime | S | S | arbitrary 62; corner of the lane | 1693,622 1758,618 1760,666 1695.5,668.5
+44-lime-18 | main | 18 | 2 | wood | ? | Lime | D |  | arbitrary 61; set back from the street line | 1711,668 1786,665 1788,713 1713,715
+
+# --- Lime Street, lower part
+44-lime-14-16 | main | 16;14 | 2 | wood | ? | Lime | D |  | arbitrary 90; behind the street, no partition drawn | 1878,727 1926,744 1904,805 1856,790
+44-lime-10 | main | 10 | 2 | wood | P | Lime | D |  | arbitrary 59 | 1735,761 1794,773 1786,826 1727,816
+44-lime-10 | ext |  | 2 | wood | P | Lime | D |  | openings in the walls on both sides; roof mark only partly drawn, read as P because the 1925 and 1946 sheets have a clear P here | 1794,773 1856,790 1841,840 1786,826
+44-lime-10 | ext |  | 2 | wood | P | Lime | D |  | opening to the part beside it; no number printed here, a separate house no. 12 (arbitrary 91) on the 1893 sheet | 1856,790 1904,805 1887,853 1841,840
+44-lime-8 | main | 8 | 2.5 | wood | ? | Lime | D |  | arbitrary 58 | 1751,821 1807,833 1801,871 1749,866
+44-lime-6 | main | 6 | 2.5 | wood | ? | Lime | D |  | arbitrary 57. The lot below it, numbered 4 and 2 Lime, is vacant | 1749,866 1801,871 1796,898 1746,894
+
+# --- New Gower St corner
+44-newgower-2-4 | main | 4;2 | 2.5 | wood | P | New Gower | S | S ; Board'g | corner of Lime St; dashed partition: 2 units, S (store) at 4 and boarding house at 2; arbitrary 53 and 51 | 1740,1054 1845,1056 1823,1122 1728,1127
+44-newgower-2-4 | ext |  | 2 | wood | P | New Gower | ? |  | behind 4, on Lime St | 1749,998 1777,1006 1770,1054 1740,1054
+44-newgower-2-4 | ext |  | 1 | wood | ? | New Gower | ? |  | behind 4; colour very pale | 1777,1006 1793,1010 1802,1033 1795,1055 1770,1054
+44-newgower-2-4 | ext |  | 2 | wood | P | New Gower | D | Board'g | back part of the boarding house at 2 | 1829,997 1860,1006 1845,1056 1811,1055
+44-newgower-2-4 | ext |  | 2 | wood | P | New Gower | D |  | arbitrary 100; opening to the part in front | 1836,956 1871,967 1860,1006 1829,997 1824,996
+
+# --- Gower St (Queen's Road in 1925), brick row
+44-gower-278-282 | main | 282;280;278 | 2.5 | brick | o | Gower | D |  | dashed partition: 3 units, 282 west, 280, 278 east; set back a little behind the street line; small figures beside both end walls not read | 1857,1022 1985.5,1026.5 1958.5,1113.5 1827,1108
+44-gower-278-282 | ext |  | 1 | wood | P | Gower | D |  | behind 282; hardly coloured on the sheet | 1861,1008 1876,1009 1876,1022.5 1857,1022
+44-gower-278-282 | ext |  | 2 | wood | P | Gower | D |  | behind 280 and 278, opening to 278 | 1920,1001 1963,1003 1962,1025.5 1918.5,1023.5
+44-gower-276 | main | 276 | 2.5 | brick | o | Gower | S | D.G. | dry goods; the wall to 274 is drawn only at the front, so the two shops look open to each other at the back | 1985.5,1026.5 2059,1040.5 2038,1109 1958.5,1113.5
+44-gower-276 | ext |  | 1 | brick | o | Gower | S |  | wide opening to the shop | 1996,993 2066,1016 2059,1040.5 1985.5,1026.5
+44-gower-274 | main | 274 | 3.5 | brick | o | Gower | S | Drugs | corner of James St; a dashed strip along the James St side is probably an awning or gallery over the footpath | 2059,1040.5 2140.5,1041.5 2123.5,1103 2038,1109
+44-gower-274 | ext |  | 1 | wood | o | Gower | S |  | opening to the shop | 2066,1016 2108,1030 2103.5,1041 2059,1040.5
+44-gower-274 | ext |  | 1 | wood | ? | Gower | S |  | small triangle at the James St corner, cut off by a dashed line; the slanting stroke in it is read as 1 storey, the 1925 and 1946 sheets have the same stroke | 2108,1030 2140.5,1041.5 2103.5,1041
+
+# --- James Street, west side
+44-james-27-29 | main | 29;27 | 2.5 | wood | ? | James | D |  | corner of Moore St; two numbers, no partition drawn; numbers read with some doubt, sequence and the 1915 directory agree | 2291,403.5 2332,411.5 2309.5,497 2269,487.5
+44-james-27-29 | ext |  | 1 | wood | P | James | D |  | opening to the house | 2257.5,434.5 2280.5,440.5 2269,487.5 2246,481
+44-james-27-29 | ext |  | 1 | wood | ? | James | D |  | opening to the house; hardly coloured on the sheet | 2276.5,412.5 2289,415 2284,430 2272.5,427.5
+44-james-17-21 | main | 21;19;17 | 2.5 | wood | ? | James | S+D | S | dashed partition: 3 units, 21 north, 19 middle, 17 south with the S (store) | 2238,597 2278.5,609 2242,738 2201,724
+44-james-17-21 | ext |  | 2 | wood | ? | James | D |  | behind 21 | 2190.5,580 2238,597 2226,634 2178,617
+44-james-17-21 | ext |  | 1 | wood | ? | James | D |  | behind 19 | 2196,644 2222,653 2212,685 2185.5,676
+44-james-17-21 | ext |  | 1 | wood | ? | James | D |  | behind 17 | 2192,680 2212,685 2202,719 2180.5,713
+44-james-15 | main | 15 | 2 | wood | ? | James | D |  |  | 2201,724 2242,738 2229.5,779 2189,766
+44-james-15 | ext |  | 1 | wood | ? | James | D |  | opening to the house; hardly coloured on the sheet | 2183.5,732 2197,737 2193,754 2178,750
+44-james-11-13 | main | 13;11 | 2.5 | wood | ? | James | D |  | dashed partition: 2 units; arbitrary 38 and 39 | 2177,762 2229.5,779 2201,864 2150,846
+44-james-3-9 | main | 9;7;5;3 | 2.5 | wood | ? | James | S+D | S | dashed partition: 4 units, 9 north to 3 south, the S (store) at 3; arbitrary 40, 41, 42, 43 | 2150,846 2201,864 2151,1011 2098,993
+44-james-3-9 | ext |  | 1 | wood | ? | James | D |  | behind 3 | 2093,951 2111,957 2098,993 2080,987
+
+# --- yard buildings and Moore Street
+44-moore-arb36 | main |  | 2 | wood | P | Moore | S | S. | arbitrary 36 (read with some doubt); set back from the Moore St line | 2069,365 2126,383 2104,449 2048,432
+44-moore-arb36 | ext |  | 1 | shed | P | Moore | shed |  | writing in it is overwritten: storeys read as 1, could be 1 1/2 | 2027,432 2048,432 2040,458 2036,467 2019,463
+44-yard-arb118 | main |  | 2.5;3.5 | wood | ? | yard | D |  | arbitrary 118; no letter printed, D on the 1925 sheet; 2 1/2 storeys at the north end, 3 1/2 at the south end (the ground falls away) | 1981,373 2038.5,374 2037,431 1981,431
+44-yard-arb118 | ext |  | 1 | shed | ? | yard | ? |  | link between 118 and the store on Moore St | 2038.5,374 2069,365 2048,432 2037,431
+44-yard-arb119 | main |  | 2 | wood | mansard | yard | D |  | arbitrary 119; mansard, flat top P, slopes x | 1795,404 1861,402 1862.5,428 1840,430 1842,452 1797,453
+44-yard-arb121 | out |  | 1 | shed | P | yard | shed |  | arbitrary 121 | 1860,366 1895,365 1896,378 1861,379.5
+44-yard-longshed | out |  | 1 | shed | P | yard | shed |  | no number; north side drawn dashed, so probably open | 1879,431 2015,472 2009,507 1874,464
+44-yard-arb110 | main |  | 2 | shed | P | yard | factory | Cooper | arbitrary 110; cooperage; west wall faint | 2040,458 2096,476 2079,530 2022,513
+44-yard-arb110 | ext |  | 2 | shed | P | yard | factory |  | opening to the cooperage | 2048,432 2104,449 2096,476 2040,458
+44-yard-arb110 | ext |  | 1 | shed | ? | yard | factory |  |  | 2039,520 2089,535 2079.5,560 2032.5,546.5
+44-yard-arb110 | ext |  | 1 | shed | P | yard | factory |  |  | 2022,515 2039,520 2032.5,546.5 2015,540
+44-yard-arb107 | out |  | 1.5 | shed | ? | yard | shed |  | arbitrary 107; storeys overwritten, read as 1 1/2 | 2110,453 2151,465 2141,500 2100,488
+44-yard-arb111 | out |  | 2 | shed | ? | yard | stable | stable (X) | arbitrary 111 | 2032.5,546.5 2079.5,560 2066,609 2018,594
+44-yard-arb112 | out |  | 1 | shed | P | yard | shed |  | arbitrary 112 | 2018,594 2066,609 2049,664 2001,649
+44-yard-stable-east | out |  | 2 | shed | ? | yard | stable | stable (X) | no number; joined to 111, 112 and 114, opening to 112 | 2066,609 2118,626 2099,681 2062,669 2049,664
+44-yard-arb114 | out |  | 2 | shed | P | yard | stable | stable (X) | arbitrary 114 | 1980,642 2062,669 2037,721 1961,695
+44-yard-arb113 | main |  | 2 | shed | P | yard | factory | Carp | arbitrary 113; carpenter shop | 1999,708 2069,733 2042,803 1970,780
+44-yard-arb94 | main |  | 2 | shed | P | yard | factory |  | arbitrary 94; line to the carpenter shop faint; narrower than that shop, with an open strip of about 2.5 m on its west side | 1992,787 2042,803 2022,857 1971,841
+44-yard-arb115 | main |  | 2 | shed | P | yard | warehouse | Boxwood Storage | arbitrary 115 | 1951,834 2031,861 2009,925 1926,897
+44-yard-arb93 | out |  | 2 | shed | P | yard | stable | stable (X) | arbitrary 93 | 1921,765 1965,781 1932,870 1892,854
+
+# --- other features
+fence | dashed line from arb 121 to arb 118 | 1898,366 1980,373
+fence | dashed line between arb 121 and arb 119 | 1861,380 1861,402
+fence | dashed line along the back of the James St lots | 2178,617 2057,978 2081,987
+fence | dashed line behind the brick row, between 282 and 280 | 1918,967 1905,1018
+fence | solid lot line along the south side of the way later called Coefield Lane | 1860,1006 1878,953 1996,993 2141,1040
+hydrant | "2 WAY", James St near Gower | 2242,969

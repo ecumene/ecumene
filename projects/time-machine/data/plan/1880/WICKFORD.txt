@@ -1,0 +1,22 @@
+# Sheet 7, 1880 ("Surveyed November 1880. Revised to March 1884"), block WICKFORD (south side of "COURTING LANE", the later Wickford St: houses 25 to 51 and the open land behind them). Format: see scripts/plan_tool.py
+# Key of this sheet: "NUMBERS PARALLEL with direction of Streets are existing Street numbers. REFERENCE NUMBERS are arbitrary, each block numbered separately." The numbers 51 to 25 stand parallel to the lane and are street numbers. Beside most of them stands a small reference number at right angles to the lane, too blurred to read.
+# Roof: "WOODEN HOUSES, if not otherwise marked, have shingled roofs" (key), so ? on a yellow house means unmarked and, by the key, shingled.
+# A plain yellow house carries no letter: use D on those lines is inferred from that, not printed (label left empty).
+# The top 45 px of the sheet are a strip that was joined on about 3 px too far to the left (at y 80), which is why the side walls of the houses have a small step.
+# This is the north end of block 44. No line is printed between the two, so the south side of the outline follows the north side of the outline in 44.txt.
+block | WICKFORD | 1417.3,42.3 1527.7,42.3 1529.5,56.8 1611.8,56.8 1696.3,55.7 1842.3,53.8 2001,51.3 2055.2,59.8 2136,64 2156,61 2144,210 2066,199 2128,273 2105,284 2017,292 1895,285 1690,251 1585,260 1567,279 1490.2,160 1447.3,93
+WICKFORD-wickford-51 | main | 51 | 1.5 | wood | ? | Courting Lane | D |  | no west part yet; the corner lot west of it up to Williams' Lane is open | 1482.5,42.3 1528,42.3 1531,92.5 1484.5,92.7
+WICKFORD-wickford-47 | main | 47 | 1.5 | wood | ? | Courting Lane | D |  | stands about 1.7 m further back than 51 | 1571.3,56.8 1611.8,56.8 1615.7,103.8 1573.5,105.2
+WICKFORD-wickford-41 | main | 41 | 1.5 | wood | ? | Courting Lane | D |  | no S here (shop on the 1893 sheet) | 1696.5,55.7 1739.7,56 1742.7,100.2 1699,100.5
+WICKFORD-wickford-37-39 | main | 39;37 | 2 | wood | P | Courting Lane | D |  | dashed partition at x 1797: 2 units, 39 west, 37 east with the P; no S here (shop on the 1893 sheet) | 1749.3,55.2 1842.3,53.8 1843.5,119 1751.3,121.3
+WICKFORD-wickford-35 | main | 35 | 2.5 | wood | ? | Courting Lane | D |  |  | 1842.3,53.8 1881.3,53.2 1883,119 1843.5,119
+WICKFORD-wickford-31-33 | main | 33;31 | 2.5 | wood | ? | Courting Lane | D |  | dashed partition at x 1959: 2 units, 33 west, 31 east; 2 1/2 is printed across both | 1911,53 2001,51.3 2003.5,97.7 1913,98
+WICKFORD-wickford-31-33 | ext |  | 1 | wood | ? | Courting Lane | D |  | west side of 33, opening to the house | 1888.5,64 1911.3,64 1913,98 1891.5,98.8
+WICKFORD-wickford-25-27 | main | 27;25 | 2.5 | wood | ? | Courting Lane | D |  | one house with two numbers, 27 west and 25 east, no partition drawn; both numbers are in the directory of 1890 (Butler and Stubbridge at 25, Purcell at 27), neither in those of 1894 and 1898; 27 stands once more in 1897 (Thomas Brien, seaman, who was at 27 James in 1894, so perhaps a slip); gone on the 1893 sheet, nothing was built there again up to 1925 | 2055.2,59.8 2136,64 2133.5,112.7 2052.2,108.5
+WICKFORD-yard-arb80 | main |  | 2.5 | wood | ? | yard | D |  | reference number 80; west half of a pair on the open land behind the lane, solid line between the halves | 1894,181.2 1944.2,183.2 1943.2,230 1892.6,228.4
+WICKFORD-yard-arb81 | main |  | 2.5 | wood | ? | yard | D |  | reference number 81; east half of the pair | 1944.2,183.2 2000.2,184.8 2000.2,232.5 1943.2,230
+
+fence | street line of Courting Lane east of 25 | 2136,64 2151,63.8 2153,60 2200,59
+
+# street furniture and ground
+# No hydrant, fire alarm or water pipe is drawn in Courting Lane on this sheet. The large compass star stands on the open land at 1977,281.

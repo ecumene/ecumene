@@ -1,0 +1,11 @@
+# Sheet 7, 1846, block 43A (Dammerill's Lane, the later Lime St), traced from the map of the great fire of 9 June 1846 (printed for the House of Commons in 1851). The points that tie it to the 1914 frame are in data/plan/old-maps/1846.json; places are good to about 2 m. Format: see scripts/plan_tool.py
+# The map shows outlines only: hatched in the pink wash = burned on 9 June 1846, plain outside it = survived. It gives no storeys, walls, roofs, uses, house numbers or owners (so ? and 'other'), and a row of houses is one outline without partitions. It does not say whether sheds and other small buildings were left out.
+# No name stands here. Dammerill's Lane is only the gap of about 5 m between two rows of houses; the later Lime Street is drawn as a lane without a name.
+# All buildings here survived. On the west side no line is drawn: open ground, no Adelaide Street up here yet. The block line is closed there by straight lines.
+block | 43A | 1183.3,618.5 1181.1,671.4 1298.4,679.8 1642.8,663.6 1609.2,607.9 1558.7,539.3 1507.0,451.9 1446.0,326.2 1422.2,270.6 1398.9,202.1 1326.5,250.4 1265.3,229.6 1135.9,226.0 1136.2,278.3
+
+43A-dammerill-a01 | main |  | ? | ? | ? | Dammerill's Lane | other |  | survived; same as 1880? one outline here, there the row 43A-dammerill-18, 43A-dammerill-14-16, 43A-dammerill-6-10, 43A-dammerill-4, 43A-dammerill-2; the west end agrees, the corner at the later Lime Street is cut slantwise here and reaches 4 m further east | 1296.3,620.5 1609.2,607.9 1642.8,663.6 1298.4,679.8
+43A-dammerill-a02 | main |  | ? | ? | ? | Dammerill's Lane | other |  | survived; half the size of the houses that stand here in 1880 (43A-dammerill-24): another building by then | 1183.3,618.5 1227.1,618.2 1229.7,671.6 1181.1,671.4
+43A-yard-a01 | main |  | ? | ? | ? | yard | other |  | survived; alone in the open field, no street near it; its north half lies beyond the north line of the later block. A row of houses stands 6 m further north in 1880 (reference numbers 2 to 5): probably other buildings, so gone by then | 1135.9,226.0 1265.3,229.6 1266.7,281.6 1136.2,278.3
+
+fence | west side of the later Lime Street | 1398.9,202.1 1422.2,270.6 1446.0,326.2 1507.0,451.9 1558.7,539.3 1609.2,607.9

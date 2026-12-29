@@ -1,0 +1,48 @@
+# Sheet 7, 1946, block 45 (James St east side, Carter's Hill west side, Moore St, Wickford St top corner, Queen's Road late Gower St). Format: see scripts/plan_tool.py
+# number: the number in use in 1946, then after a slash the struck-out older one beside it, pair by pair (15/13;13/11 = now 15 and 13, before 13 and 11). All of James St and part of Carter's Hill have new numbers here; Moore St, Wickford St and Queen's Road keep those of 1925.
+# 'arb' = the map-maker's arbitrary number (printed at right angles to the street), never a real street number.
+block | 45-north | 2048,296 2071,156 2286,152 2448,149.3 2464.3,247.2 2479,342.6 2347,328.7 2214.5,314
+block | 45-south | 2347.3,421.8 2473,446.2 2472,535 2478.5,551 2476.3,609 2474,648 2470.7,701 2468,750 2464.5,808 2470,810 2467,851 2464.9,887.5 2473.5,911.4 2467.2,993.5 2446.5,1045.5 2404,1066 2300,1079 2207,1090.5 2217.5,1038 2231,976 2235,960 2253.4,870.5 2262.7,826.5 2272.2,777 2310.3,597 2316.7,562 2323.6,538.4 2341.4,454
+
+# --- north of Moore St (45-cartershill-31-33 is gone, 33 and 31 struck out on the open lot)
+45-wickford-5-11 | main | 11;9;7;5 | 2 | wood | P | Wickford | D | D ; D | dashed partition: 2 units, 11 and 9 west, 7 and 5 east | 2285.7,152.1 2389.2,149.6 2391.9,208.1 2287.6,209.4
+45-moore-2-18 | main | 16;14;12 | 2.5 | wood | P;x | Moore | D | D ; D ; D | west piece of the row of 1914 and 1925: 3 units, 16, 14 (P), 12 (x); the house 18 at the west end is gone, its number struck out | 2220,263 2350.5,277 2347,329 2214.5,314
+45-moore-2-18 | main | 4;2 | 2.5 | wood | P;x | Moore | D | D ; D | east piece of the same row: 2 units, 4 (P) and 2 (x & P, written one above the other); the double house 10;8 that stood between the pieces is gone with its back part, 10 and 8 struck out | 2391,286.5 2462.5,293 2460.5,341.5 2386.5,332.5
+45-moore-2-18 | ext |  | 1 | wood | P | Moore | shed |  | behind 12, opening to the house | 2306.3,239.1 2323.6,239.6 2321.5,273.5 2304,272
+
+# --- south of Moore St, Carter's Hill (45-cartershill-25 and 45-cartershill-21 are gone, 25 and 21 struck out)
+45-cartershill-19 | main | 19 | 2 | wood | P | Carter's Hill | D | D |  | 2412.7,548.8 2478.8,551.1 2476.2,608.4 2412.9,606.4
+45-cartershill-15 | main | 17/15 | 2 | wood | P | Carter's Hill | D | D | the struck-out 15 runs into the 17 | 2420.5,645.5 2473.4,648.1 2470.5,700.7 2416.5,698.4
+45-cartershill-13 | main | 15/13 | 2 | wood | P | Carter's Hill | D | D |  | 2416.5,698.4 2470.5,700.7 2467.9,749.1 2413.9,746.6
+45-cartershill-9-11 | main | 11/9 | 3 | wood | P | Carter's Hill | S | Vac S | store, still marked vacant; 11 stays, 9 is struck out | 2413.9,746.6 2467.9,749.1 2464.8,808.3 2411.3,804.6
+45-cartershill-9-11 | ext |  | 3 | wood | P | Carter's Hill | ? |  | opening to the store | 2369.5,753.4 2413.6,755.0 2411.3,804.6 2368.7,802.2
+45-cartershill-7 | main | 9/7½;7 | 3 | wood | P | Carter's Hill | D | D | 9 is new here and stands for the struck-out 7 1/2 | 2372.9,802.5 2411.3,804.6 2464.8,808.3 2469.9,810.3 2466.7,850.8 2392.6,845.6 2392.7,831.8 2372.1,830.3
+45-cartershill-5 | main | 5 | 3 | wood | P | Carter's Hill | D | 3 & Bt ; Boarding House | 3 storeys and basement, the words "3 & Bt" are cramped and read with some doubt | 2385.9,845.1 2466.7,850.8 2464.7,887.2 2385.1,881.6
+45-cartershill-5 | ext |  | 1 | wood | P | Carter's Hill | shed |  | opening to the house | 2370.2,844.3 2385.9,845.1 2385.1,881.6 2367.0,880.3
+45-cartershill-1-3 | main | 3;1 | 2.5;2 | wood | P | Carter's Hill | S+D | S ; D | dashed partition: 2 units, S (store) at 3 north, 1 south; a second dashed line cuts off a narrow strip at the north end marked 2 P; roof mark P where 1925 has x; the small back part at the end of the strip and the front porch of 1925 are gone; stands behind the street line | 2414.4,902.0 2464.2,910.0 2462.8,919.0 2450.2,1014.0 2400.8,1007.5
+45-cartershill-1-3 | ext |  | 2 | wood | P | Carter's Hill | ? |  | behind 3 and 1, the dashed partition runs through it; opening to the house | 2387.7,945.5 2408.6,947.5 2405.4,972.4 2384.4,969.7
+
+# --- James Street, east side
+45-james-28-30 | main | 36/30;34/28 | 2.5 | wood | P | James | D | D ; D | dashed partition: 2 units, 36 north, 34 south | 2341.0,454.3 2397.3,465.9 2380.8,550.0 2323.6,538.4
+45-james-24-26 | main | 32/26;30/24 | 2.5 | wood | P | James | D | D | two numbers, no partition drawn | 2321.2,549.1 2377.9,560.5 2369.4,608.2 2310.3,596.6
+45-james-24-26 | ext |  | 1 | wood | ? | James | D |  | tiny front porch; the stroke in it is read as 1 storey | 2312.3,547.3 2321.2,549.1 2318.3,561.6 2309.5,560.5
+45-james-20-22 | main | 28/22;26/20 | 2 | wood | P | James | D | D | two numbers, no partition drawn | 2310.3,596.6 2369.4,608.2 2359.5,653.9 2300.9,642.1
+45-james-14-18 | main | 24/18;22/16;20;18/14 | 2 | wood | P | James | D | D ; D | dashed partition: 2 units, 24 and 22 north (18 and 16 in 1925), 20 and 18 south (14 in 1925) | 2300.9,642.1 2354.0,652.8 2338.0,732.4 2283.7,722.2
+45-james-10-12 | main | 16/12;14/10 | 2.5 | wood | P | James | D | D ; D | dashed partition: 2 units, 16 north, 14 south | 2283.7,722.2 2338.0,732.4 2326.6,787.7 2272.4,777.6
+45-james-6-8 | main | 12/8;10/6 | 2.5 | wood | P | James | D | D | store in 1925; two numbers, no partition drawn | 2272.4,777.6 2326.6,787.7 2319.2,824.0 2264.9,814.5
+45-james-4 | main | 8;6/4 | 2.5 | wood | P | James | D | D | two numbers now, no partition drawn | 2262.6,826.7 2337.4,839.8 2328.7,883.8 2253.4,870.5
+45-james-4 | ext |  | 1 | wood | P | James | D |  | opening to the house | 2337.4,839.8 2358.8,843.4 2356.1,862.2 2333.4,859.6
+
+# --- Queen's Road (late Gower St)
+45-gower-270-272 | main | 168;166 | 2.5 | wood | x;P | Queen's Road | D | D ; D | corner of James St; dashed partition: 2 units, 168 west, 166 east; roof printed "x & P"; stands back about 5 m from the street line | 2230.9,975.9 2338.1,993.4 2325.8,1054.4 2217.9,1036.9
+45-gower-270-272 | ext |  | 1 | wood | P | Queen's Road | D |  | behind 168, on James St; opening to the house | 2248.8,940.9 2278.0,945.9 2270.4,982.4 2230.9,975.9 2234.2,960.2 2243.9,960.8
+45-gower-270-272 | ext |  | 1 | wood | P | Queen's Road | D |  | behind 166, opening to the house; the tiny porch that stood free beside it in 1925 is gone | 2323.3,965.5 2342.2,968.5 2338.1,993.4 2318.9,990.2
+
+# --- other features
+fence | solid lot line from the back of 6 James St to Carter's Hill | 2328.5,884 2328.5,889 2413,902 2474,911.5
+fence | dashed lot line from Wickford St to Moore St | 2071,165 2048,294
+fence | dashed line from Wickford St to Moore St, west of the row | 2185,161 2173.5,300
+hydrant | two plain connections drawn (a third short stroke below runs into the R of MOORE), Moore St in front of 12, on the 4-inch low service main (4" L S), new since 1925 | 2319.5,353
+hydrant | two plain connections drawn, Carter's Hill in front of 19, on the 6-inch low service main (6" L S) | 2525,584
+# Relative height of the ground printed in Carter's Hill: (151') at 2510,250 and (60') at the corner of Queen's Road, 2525,1050. Width of Carter's Hill printed as 30' at 2520,470.
+# Water mains (thin lines, all marked L S, low service): 10 inch in Queen's Road, 2100,1166 to 2218,1141 and 2424,1094 to 2544,1068; 6 inch in Carter's Hill, 2485,1081 to 2485,1018, then 2497,477 to 2497,301 and 2493,204 up; 4 inch in Moore St from it, 2498,399 to 2429,388 and 2133,341 to a dead end at 2072,330.

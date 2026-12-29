@@ -1,0 +1,541 @@
+{
+  "note": "What a click on a figure says, by entry of data/reference/dress.json. tools/people-manifest.mjs copies a card into the manifest when a figure of that entry is made. `where` is where most such people are met; `band` is how many of them walk together. A cite is the folder of a photograph or the first words of a text that stands in the evidence of the entry.",
+  "cards": {
+    "1850-labourer-blue-jacket": {
+      "title": "Fisherman or dock labourer",
+      "where": "wharves",
+      "cites": ["R. T. S. Lowell"],
+      "text": "He wears a blue jacket gone rusty at the seams, a thick wool shirt, patched trousers and a knitted cap. No photograph this early shows such a man clearly. The dress is taken from a novel of 1858 set in Conception Bay, and its cut is a guess."
+    },
+    "1850-woman-of-the-lanes": {
+      "title": "Woman of the lanes",
+      "where": "lanes",
+      "cites": ["R. T. S. Lowell", "Directory 1864-65, scan p. 347"],
+      "text": "A dark blue gown caught up over a pale petticoat, a printed kerchief, an apron and a shawl, after a novel of 1858 set in Conception Bay. A shop at 285 Water Street sold scarlet, white and fancy shawls in 1864-65. No photograph this early shows the women of these lanes."
+    },
+    "1850-shopkeepers-wife": {
+      "title": "Shopkeeper’s wife",
+      "where": "shops",
+      "cites": ["Directory 1864-65, scan p. 102", "Directory 1870-71, scan p. 29", "R. B. McCrea"],
+      "text": "Shops here advertised hoop skirts and crinolines from 1864 to 1871, and an officer of the garrison wrote of the crinolines he saw in the town. How she put them together with bonnet and shawl is a guess."
+    },
+    "1850-shopkeeper": {
+      "title": "Shopkeeper or clerk",
+      "where": "shops",
+      "cites": ["R. B. McCrea", "Directory 1870-71, scan p. 86"],
+      "text": "A dark coat, a high waistcoat, lighter trousers and a low broad-brimmed hat. An officer who served here from 1861 to 1864 wrote that even rich merchants went about in coarse homespun. The cut is that of the time in general."
+    },
+    "1850-girl": {
+      "title": "Girl of the lanes",
+      "where": "lanes",
+      "cites": ["R. T. S. Lowell", "R. B. McCrea"],
+      "text": "A novel of 1858 set in Conception Bay describes a small girl in a serge gown, a kerchief, a close white cap and yarn stockings. In the winter of 1863 an officer saw children barefoot in this town."
+    },
+    "1850-boy": {
+      "title": "Boy of the lanes",
+      "where": "lanes",
+      "cites": ["Bayard Taylor", "Directory 1864-65, scan p. 102"],
+      "text": "A traveller met boys driving carts here in 1855, but nobody wrote down what they wore. This jacket, cap and moleskin trousers are a guess from the cloth sold on Water Street in 1864-65."
+    },
+    "1850-garrison-soldier": {
+      "title": "Soldier or volunteer",
+      "where": "shops",
+      "band": [2, 2],
+      "cites": [
+        "Directory 1870-71, scan p. 185",
+        "Newfoundland Almanac 1868",
+        "Royal Newfoundland Constabulary monument"
+      ],
+      "text": "British troops were stationed here until 1870, and the town had its own volunteer riflemen, whose uniform was scarlet with blue facings. Cap, belt and cut follow the army practice of the time."
+    },
+    "1855-sealer-oiled-canvas": {
+      "title": "Sealer in town for the hunt",
+      "where": "wharves",
+      "band": [3, 4],
+      "cites": ["R. B. McCrea", "W. Wilson", "Directory 1885-86, scan p. 124"],
+      "text": "An officer who served here from 1861 to 1864 described a sealer in a tight suit of yellow canvas steeped in oil. Such suits and sou’westers were made in the city, as a directory of 1885-86 shows."
+    },
+    "1866-labourer-moleskin": {
+      "title": "Labourer or truckman",
+      "cites": [
+        "Directory 1864-65, scan p. 102",
+        "Directory 1870-71, scan p. 86",
+        "arch-geog-3656"
+      ],
+      "text": "A short jacket, drab moleskin trousers, a striped shirt and a low round hat. Shops on Water Street advertised the cloth from 1864 to 1871. The figure is put together from that, because no clear picture of a labourer here is known from before about 1878."
+    },
+    "1850-clergy": {
+      "title": "Priest, minister or nun",
+      "cites": ["arch-geog-2825", "city-03-04-124"],
+      "text": "Priests and ministers wore black with a white collar, and teaching sisters a black habit to the ground. Local pictures from 1926 to 1965 show both. For earlier years the dress is that of the time in general."
+    },
+    "1880-wharf-labourer-bowler": {
+      "title": "Wharf labourer",
+      "where": "wharves",
+      "cites": ["arch-geog-2940", "city-04-21-022", "city-04-21-020"],
+      "text": "In pictures of Water Street and Market Square from the 1880s most working men wear a bowler. The jacket of unbleached canvas is that of a man weighing dried fish in a harbour warehouse."
+    },
+    "1880-seaman-guernsey": {
+      "title": "Fisherman or schooner hand",
+      "where": "wharves",
+      "cites": ["mosesharvey-91", "m-job-2531", "city-01-41-136"],
+      "text": "Pictures from the 1890s to the 1910s show seamen, sealers and dock workers in thick dark guernseys, knitted caps and canvas or moleskin trousers."
+    },
+    "1880-clerk-bowler": {
+      "title": "Clerk or shopkeeper",
+      "where": "shops",
+      "cites": ["city-01-41-053", "m-job-2225", "Directory 1894-97, scan p. 92"],
+      "text": "Pictures of 1903, 1904 and 1910 show office and shop men in dark suits, stiff white collars and hard bowlers. In the 1890s a tailor on Water Street sold ready-made suits from $4.50 to $14.00."
+    },
+    "1880-housewife-apron": {
+      "title": "Housewife",
+      "where": "doors",
+      "cites": ["arch-geog-2717", "arch-geog-3123", "city-03-01-009"],
+      "text": "A dark bodice and skirt, a long white apron and a wool shawl. Pictures from before 1900 show women of the town at work in such aprons, and one of New Gower Street has a bareheaded woman standing in a doorway."
+    },
+    "1880-woman-walking-out": {
+      "title": "Woman walking out",
+      "where": "shops",
+      "cites": ["city-04-21-022", "arch-geog-3656", "Directory 1885-86, scan p. 90"],
+      "text": "A close dark bodice, a skirt to the ground and a small hat trimmed high, as in a picture of Market Square from the 1880s. Mantles and ulsters were in stock at 158 Water Street in 1885-86."
+    },
+    "1880-girl-pinafore": {
+      "title": "Girl in a pinafore",
+      "where": "lanes",
+      "cites": ["andrews-range-1915", "city-01-29-007", "Directory 1890, scan p. 40"],
+      "text": "A white pinafore over a dark frock, black stockings and ankle boots. Girls stand dressed like this before a row of houses in an old picture of New Gower Street, and a draper of the town made pinafores in 1890."
+    },
+    "1880-boy": {
+      "title": "Boy of the street",
+      "where": "lanes",
+      "cites": ["m-job-2562", "arch-geog-3687", "arch-geog-3876"],
+      "text": "A dark jacket, knee breeches, black stockings and a small peaked cap. Boys dressed like this watch men lay cobblestones on Water Street in a picture of about 1898."
+    },
+    "1880-bluejacket": {
+      "title": "Naval sailor ashore",
+      "where": "shops",
+      "band": [3, 4],
+      "cites": ["arch-geog-3151", "arch-geog-3174", "Maritime Museum"],
+      "text": "Sailors of visiting warships wore a navy jumper with a blue collar, and in summer a wide straw hat. Pictures show them here in December 1884 and on parade in the rain in October 1901."
+    },
+    "1871-constable": {
+      "title": "Constable",
+      "where": "shops",
+      "cites": ["hnl-police-1910", "city-01-21-012", "hnl-police-1890"],
+      "text": "Pictures of about 1890 and 1910 show constables of the Newfoundland Constabulary in a dark tunic buttoned to the neck, and later a peaked cap with a large pale badge. The cloth was very dark blue or green; the pictures cannot tell which."
+    },
+    "1880-cooper": {
+      "title": "Cooper",
+      "where": "wharves",
+      "cites": ["m-job-2255"],
+      "text": "Coopers made the casks that fish, oil and herring went overseas in. This is the dress of one photographed in March 1903: a dark jersey, a stained canvas apron and a low cap of curly pile."
+    },
+    "1898-labourer-cloth-cap": {
+      "title": "Labouring man",
+      "cites": ["m-job-2562", "m-job-2349", "Directory 1904, scan p. 99"],
+      "text": "A paving gang photographed on Water Street about 1898 works in cloth caps, shirtsleeves and waistcoats. In a crowd of sealers in 1902 more than nine men in ten wear such a cap."
+    },
+    "1898-woman-shirtwaist": {
+      "title": "Woman in a white blouse",
+      "where": "shops",
+      "cites": ["arch-geog-3160", "arch-geog-2703"],
+      "text": "Shop girls, teachers and young wives wore a white blouse, a long dark skirt and a wide straw hat. Pictures of a teachers’ meeting in 1898 and of a Labour Day parade some years later show it."
+    },
+    "1880-grocer-apron": {
+      "title": "Grocer or shop assistant",
+      "where": "doors",
+      "cites": ["city-01-76-008", "city-01-13-047", "arch-geog-2756"],
+      "text": "A white shirt, a tie, a dark waistcoat and a long white apron, stained with the day’s work. Pictures of a grocery and a bakery on New Gower Street in the 1910s show it."
+    },
+    "1889-salvation-army": {
+      "title": "Salvation Army officer",
+      "where": "shops",
+      "band": [2, 2],
+      "cites": ["arch-geog-3141", "Directory 1890, scan p. 285", "Salvation Army International"],
+      "text": "Navy serge and a dark straw bonnet or a cap with a red band; the colours come from the Army’s own archive. In 1890 one of its two barracks in this town stood at the foot of Livingstone Street."
+    },
+    "1860-maid": {
+      "title": "Housemaid",
+      "where": "doors",
+      "cites": ["Evening Telegram, 3 July 1920", "Evening Telegram, 19 May 1923", "R. B. McCrea"],
+      "text": "A black dress, a white apron and a small white cap. Shops of the town advertised black dresses for maids in 1920 and maids’ aprons in 1923. No picture of a maid in these streets is known."
+    },
+    "1900-lebanese-shopkeeper": {
+      "title": "Shopkeeper on New Gower Street",
+      "where": "doors",
+      "cites": ["noah-grocery-1910s", "Directory 1904, scan p. 47"],
+      "text": "Families from Lebanon kept shops along this street from about 1900, and Jewish families too. A picture of one Lebanese family at their grocery door in the 1910s shows this dark suit, bow tie and soft felt hat."
+    },
+    "1905-lebanese-shopkeepers-wife": {
+      "title": "Shopkeeper’s wife",
+      "where": "doors",
+      "cites": ["noah-grocery-1910s", "lebanesenl-5", "city-01-12-016"],
+      "text": "Pictures of the 1910s show women of the Lebanese shopkeeping families at their doors, in high-necked blouses, plain black or checked, and skirts to the ankle."
+    },
+    "1911-woman-ankle-skirt": {
+      "title": "Woman in blouse and ankle skirt",
+      "cites": ["city-01-76-008", "lebanesenl-5"],
+      "text": "Skirts rose from the floor to the ankle about 1910. A picture of a grocery on New Gower Street from the years after shows women in white high-necked blouses, dark ties and these shorter skirts."
+    },
+    "1911-girl": {
+      "title": "Girl of New Gower Street",
+      "where": "lanes",
+      "cites": ["noah-grocery-1910s", "city-01-76-008", "city-01-12-016"],
+      "text": "Pictures taken at shops on this street in the 1910s show girls in a belted frock or a white pinafore, dark stockings and a very wide white ribbon in the hair."
+    },
+    "1911-boy": {
+      "title": "Boy of New Gower Street",
+      "where": "lanes",
+      "cites": ["noah-grocery-1910s", "city-01-76-008", "city-01-11-023"],
+      "text": "A dark jersey or a belted jacket, breeches, dark stockings and a full tweed cap, as boys wear in pictures taken at shops on and beside this street in the 1910s."
+    },
+    "1914-regiment-soldier": {
+      "title": "Soldier of the Newfoundland Regiment",
+      "where": "shops",
+      "band": [2, 3],
+      "cites": ["city-01-89-021", "arch-geog-4040", "Legion Magazine"],
+      "text": "The first men of 1914 wore blue strips of cloth round their legs because khaki ran short; later ones had khaki. Pictures of 1915 and 1919 show the tunic and the stiff peaked cap."
+    },
+    "1900-chinese-laundryman": {
+      "title": "Chinese laundryman",
+      "where": "doors",
+      "cites": ["chinese-411", "chinese-415"],
+      "text": "Chinese laundries stood at 35, 124 and 238 New Gower Street. In the street their men wore Western suits, as a portrait of 1922 shows; the working dress is a guess."
+    },
+    "1920-labourer-truckman": {
+      "title": "Labourer or truckman",
+      "cites": ["chinese-413", "new-gower-looking-east-c1925", "Evening Telegram, 28 August 1920"],
+      "text": "A big soft cap, a crumpled jacket and baggy trousers, as in a street picture of May 1922. Blue working shirts were sold at 18 New Gower Street in August 1920."
+    },
+    "1920-constable-greatcoat": {
+      "title": "Constable on the beat",
+      "where": "shops",
+      "cites": ["city-01-12-020", "city-01-11-015", "chinese-417"],
+      "text": "Pictures from about 1920 to the 1950s show the Constabulary in dark belted coats and peaked caps. Two of them were taken where Adelaide Street meets New Gower Street."
+    },
+    "1920-clerk-raincoat": {
+      "title": "Man in a suit and raincoat",
+      "where": "shops",
+      "cites": ["arch-geog-4047", "Evening Telegram, 4 November 1922"],
+      "text": "The crowd on Water Street on the wet first of July 1924 wears raincoats below the knee, soft felt hats, flat caps and a few bowlers. Shops sold men’s waterproofs in black and fawn in 1922."
+    },
+    "1920-woman-cloche": {
+      "title": "Woman of the 1920s",
+      "cites": ["arch-geog-2774", "arch-geog-4047", "Evening Telegram, 20 August 1921"],
+      "text": "A straight coat, a hat pulled down to the eyebrows and strap shoes, as in pictures of 1924. The colours come from shop advertisements: a store on Duckworth Street had coats in wine, dark green, grey and navy in 1921."
+    },
+    "1920-housewife-bungalow-apron": {
+      "title": "Housewife",
+      "where": "doors",
+      "cites": ["city-01-13-021", "city-01-12-018", "Evening Telegram, 29 July 1922"],
+      "text": "A loose printed wrap over a dark dress, sold as a bungalow apron: an advertisement of July 1922 says how it was made. Two pictures of the time show it. The colour of the print is a guess."
+    },
+    "1920-schoolgirl": {
+      "title": "Schoolgirl",
+      "where": "lanes",
+      "cites": ["arch-geog-4044", "Evening Telegram, 28 August 1920"],
+      "text": "Schoolgirls who marched on 1 July 1924 wore dark belted dresses, broad white collars and soft round hats. Checked dresses and black stockings were sold at 18 New Gower Street in 1920."
+    },
+    "1920-boy-newsboy": {
+      "title": "Boy or newsboy",
+      "cites": ["arch-geog-4024", "arch-geog-2767", "Evening Telegram, 17 July 1920"],
+      "text": "About eighty newsboys were photographed in April 1929, most in flat caps and many in coats too large for them. Blue denim overalls for boys were sold at 18 New Gower Street in 1920."
+    },
+    "1931-man-white-cap": {
+      "title": "Man in a pale cap",
+      "cites": ["arch-geog-4036", "arch-geog-2710"],
+      "text": "In a crowd photographed in May 1935 most men wear a full flat cap, and two caps in three are white or very pale. Marchers of the mid 1930s wear dark jackets and very wide trousers."
+    },
+    "1930-man-bib-overalls": {
+      "title": "Wharf hand in overalls",
+      "where": "wharves",
+      "cites": ["city-01-66-001", "arch-geog-2949"],
+      "text": "Men stand dressed like this at Beck’s Cove in a picture of 1938: denim overalls with the legs turned up and pale shirts with rolled sleeves. Newfoundland colour film of the late 1940s shows the blue."
+    },
+    "1930-woman": {
+      "title": "Woman of the 1930s",
+      "cites": ["lebanesenl-20", "city-01-13-021", "city-01-12-018"],
+      "text": "A small print dress to below the knee, a coat with a fur collar and a small tilted hat. The shapes are in local pictures of the 1930s; the colours are guesses."
+    },
+    "1930-girl": {
+      "title": "Girl of the lanes",
+      "where": "lanes",
+      "cites": ["city-11-01-064", "city-01-13-021"],
+      "text": "A washed-out cotton frock and bare legs. Pictures of the 1930s show girls like this behind the houses off George Street and in a lane at the Battery. The colours are guesses."
+    },
+    "1930-boy": {
+      "title": "Boy of the lanes",
+      "where": "lanes",
+      "cites": ["city-11-01-064", "city-01-68-001", "lebanesenl-199"],
+      "text": "A jersey or shirt, short trousers and a cloth cap. Pictures from 1933 to 1945 show boys like this, one of them behind the houses off George Street."
+    },
+    "1940-soldier-khaki": {
+      "title": "Soldier on leave",
+      "where": "shops",
+      "band": [2, 2],
+      "cites": ["city-01-11-010"],
+      "text": "Canadian and British soldiers were stationed here in the war. A picture of Water Street shows one on a bicycle in this tunic and peaked cap; that the cloth was khaki is known from army dress in general."
+    },
+    "1940-naval-rating": {
+      "title": "Naval sailor ashore",
+      "where": "shops",
+      "band": [3, 3],
+      "cites": [
+        "commons-iwm-a13395",
+        "Maritime Museum",
+        "Wikipedia, \"Newfoundland Escort Force\""
+      ],
+      "text": "Ships that guarded the Atlantic convoys were based here from May 1941. A picture taken in the port in 1942 shows the round cap and the dark jumper with its taped collar."
+    },
+    "1941-american-soldier": {
+      "title": "American soldier",
+      "where": "shops",
+      "band": [2, 2],
+      "cites": ["city-01-45-010", "Wikipedia, \"Pepperrell"],
+      "text": "American troops came in January 1941 and had bases round the town. A local picture shows one on guard in a heavy knee-length coat. The dress for an evening out is that of the American army in general."
+    },
+    "1940-woman": {
+      "title": "Woman of the war years",
+      "cites": ["lebanesenl-88", "lebanesenl-36"],
+      "text": "Two women of shopkeeping families were photographed at their shops in the 1940s, one of them on New Gower Street: dresses to just below the knee, and a dark cardigan. The colours are guesses."
+    },
+    "1947-woman-new-look": {
+      "title": "Woman in a wide coat",
+      "where": "shops",
+      "cites": ["city-01-12-020", "city-01-11-015", "ich-avalon-6376"],
+      "text": "Skirts grew long and full after 1947. Pictures taken where Adelaide Street meets New Gower Street show women in wide loose coats about 1950, and colour slides of 1954 give a few real colours."
+    },
+    "1947-man-suit": {
+      "title": "Man in a wide suit",
+      "where": "shops",
+      "cites": ["city-01-22-001", "city-01-12-020", "ich-avalon-6386"],
+      "text": "Taxi drivers photographed on George Street in 1952 wear open suit jackets, white shirts and ties. Colour slides of 1954 show the very dark navy and brown of the cloth."
+    },
+    "1947-boy": {
+      "title": "Boy of Barter’s Hill",
+      "where": "lanes",
+      "cites": ["city-01-46-008", "arch-geog-2754"],
+      "text": "A colour slide of 1952-53 shows four boys on Barter’s Hill itself, in open shirts, T-shirts and long pleated trousers."
+    },
+    "1947-girl": {
+      "title": "Girl of the 1950s",
+      "where": "lanes",
+      "cites": ["city-01-12-020"],
+      "text": "A picture taken where Adelaide Street meets New Gower Street in the 1950s shows a girl in a dark cardigan, a short white skirt and ankle socks. Most of the colours are guesses."
+    },
+    "1947-older-woman-headscarf": {
+      "title": "Older woman in a headscarf",
+      "cites": ["lebanesenl-114", "ich-avalon-6376"],
+      "text": "A picture of New Gower Street in May 1964, with houses being torn down, has an older woman in a scarf tied under the chin, a loose dark coat and slip-on shoes."
+    },
+    "1950-portuguese-fisherman": {
+      "title": "Portuguese fisherman",
+      "where": "wharves",
+      "band": [2, 3],
+      "cites": ["cbc-portuguese-quay-1967", "nq-portuguese-harbour-side"],
+      "text": "Ships of the Portuguese fishing fleet put in here for bait, stores and rest. Colour film of 1967 shows their crews on the harbour side in dark jackets, open white shirts and small dark caps."
+    },
+    "1956-workman": {
+      "title": "Workman",
+      "cites": ["ich-avalon-6468", "ich-avalon-6444", "city-01-05-006"],
+      "text": "A dark jacket, a plain or checked shirt and a flat tweed cap. Colour slides of about 1960 show it on Water and Duckworth Streets, and a man at work tearing down a hotel on New Gower Street was photographed in 1975."
+    },
+    "1960-man-suit": {
+      "title": "Man of the 1960s",
+      "where": "shops",
+      "cites": ["ich-avalon-6468", "ich-avalon-6510"],
+      "text": "A narrow dark suit, or a white shirt and dark trousers in summer, and mostly no hat. Colour slides of about 1960 show both, one of them taken at the corner of Water and Queen Streets."
+    },
+    "1960-young-woman": {
+      "title": "Woman of the 1960s",
+      "where": "shops",
+      "cites": ["ich-avalon-6468", "lebanesenl-114"],
+      "text": "A colour slide of about 1960 shows women at the corner of Water and Queen Streets, one in a loose royal blue coat. A picture of New Gower Street in May 1964 has a young woman in a pale coat to the knee."
+    },
+    "1960-boy": {
+      "title": "Boy of the 1960s",
+      "where": "lanes",
+      "cites": ["ich-avalon-6468", "city-03-05-052"],
+      "text": "Colour pictures of about 1960 and of 1968 show a small boy in a white shirt and long dark trousers, and an older one in a denim jacket and a red baseball cap."
+    },
+    "1960-girl": {
+      "title": "Girl of the 1960s",
+      "where": "lanes",
+      "cites": ["ich-avalon-6468", "ich-avalon-6510"],
+      "text": "A colour slide of about 1960 shows a girl at the corner of Water and Queen Streets in a yellow pullover, a dark skirt and white ankle socks. Another shows a red dress with white edging."
+    },
+    "1972-young-woman": {
+      "title": "Young woman of the 1970s",
+      "cites": ["lebanesenl-86"],
+      "text": "A picture of the 1970s shows two young people from behind outside a shop on New Gower Street: long hair, a dark jacket to the hip and wide trousers. It is black and white, so the colours are guesses."
+    },
+    "1972-young-man": {
+      "title": "Young man of the 1970s",
+      "cites": ["lebanesenl-86"],
+      "text": "Long hair, a dark jacket to the hip and flared trousers, after a picture taken outside a shop on New Gower Street in the 1970s. It is black and white, so the colours are guesses."
+    },
+    "1972-children": {
+      "title": "Child of the 1970s",
+      "where": "lanes",
+      "cites": ["city-01-85-007", "city-01-85-008"],
+      "text": "Two pictures taken in Victoria Park show children in shiny hooded raincoats, sweatshirts, dark trousers and canvas shoes. They are black and white, so every colour is a guess."
+    },
+    "1966-constable": {
+      "title": "Constable",
+      "where": "shops",
+      "cites": ["commons-nl-1980-83-19832668023"],
+      "text": "A colour picture of 1980-83 shows this navy jacket with silver buttons and a peaked cap with a silver badge. For the years before about 1978 and after about 1990 the same uniform is assumed."
+    },
+    "1980-woman": {
+      "title": "Woman of the 1980s",
+      "where": "shops",
+      "cites": ["commons-nl-1980-83-20444888092", "city-03-08-084"],
+      "text": "A colour picture of 1980-83 shows a long bright red jumper over pale leggings and a beige trench coat. Others show the crowd outside City Hall on New Gower Street at Christmas 1990."
+    },
+    "1980-man": {
+      "title": "Man of the 1980s",
+      "where": "shops",
+      "cites": ["commons-nl-1980-83-20265517320", "city-03-08-084"],
+      "text": "A short dark jacket, jeans or plain trousers and no hat. Colour pictures of 1980-83 show it, and so does the crowd outside City Hall on New Gower Street at Christmas 1990."
+    },
+    "1980-boy": {
+      "title": "Boy of the 1980s",
+      "where": "lanes",
+      "cites": ["commons-nl-1980-83-20265494320", "city-03-08-114"],
+      "text": "A colour picture of 1980-83 shows two boys in melting snow, one in a beige sweatshirt and brown corduroys. By 1990 T-shirts were worn very loose."
+    },
+    "1980-girl": {
+      "title": "Girl of the 1980s",
+      "where": "lanes",
+      "cites": ["city-03-08-089", "city-01-18-047"],
+      "text": "Bright nylon jackets, jeans or track trousers and sports shoes. Colour pictures of the 1980s show them, one of them in the crowd outside City Hall on New Gower Street at Christmas 1990."
+    },
+    "1992-woman": {
+      "title": "Woman of the 1990s",
+      "where": "shops",
+      "cites": ["city-02-02-109", "city-03-08-048"],
+      "text": "A jacket or parka to the hip, blue jeans and flat shoes. Colour pictures of 1995 and of Water Street in the winter of 1998-99 show such clothes."
+    },
+    "1992-man": {
+      "title": "Man of the 1990s",
+      "where": "shops",
+      "cites": ["city-03-08-048", "city-03-08-062"],
+      "text": "Jeans, sports shoes and, in summer, a T-shirt; about one man in four wears a baseball cap. Colour pictures of 1993 and 1995 show the summer clothes. The winter jacket is that of the time in general."
+    },
+    "1992-children": {
+      "title": "Child of the 1990s",
+      "where": "lanes",
+      "cites": ["city-03-08-040", "city-03-08-039"],
+      "text": "Loose printed T-shirts, long shorts or jeans, and sports shoes with white socks. Colour pictures of August 1995 show them at a day out in the park."
+    }
+  },
+  "photographs": {
+    "andrews-range-1915": [
+      "Row of houses with children in front, New Gower Street, probably about 1890",
+      1890
+    ],
+    "arch-geog-2703": ["Labour Day parade on Duckworth Street, about 1900 to 1908", 1905],
+    "arch-geog-2710": ["Union of Municipal Workers on parade, Duckworth Street, mid 1930s", 1935],
+    "arch-geog-2717": [
+      "New Gower Street, view to Finn’s Lane by way of Cuddihy’s Lane, before 1892",
+      1885
+    ],
+    "arch-geog-2754": ["Grocery at Rawlins Cross, about 1948 to 1950", 1949],
+    "arch-geog-2756": ["Inside a grocery at Rawlins Cross, about 1905 to 1912", 1908],
+    "arch-geog-2767": ["193 to 197 Water Street, about 1915 to 1925", 1920],
+    "arch-geog-2774": ["Inside Bowring’s store, about 1924 to 1928", 1926],
+    "arch-geog-2825": [
+      "Laying of the corner stone of the Church of England Girls’ Orphanage, 22 June 1926",
+      1926
+    ],
+    "arch-geog-2940": ["Weighing fish in a harbour warehouse, about 1885 to 1895", 1890],
+    "arch-geog-2949": ["Men unloading cargo on the Southside, about 1935 to 1955", 1945],
+    "arch-geog-3123": ["Women and men drying fish at the Battery, before 1898", 1895],
+    "arch-geog-3141": ["Salvation Army officers in uniform, about 1910 to 1916", 1913],
+    "arch-geog-3151": ["Band of H.M.S. Tenedos on deck, December 1884", 1884],
+    "arch-geog-3160": ["First Teachers’ Convention, Colonial Building, 1898", 1898],
+    "arch-geog-3174": ["Visit of the Duke and Duchess of York, 24 October 1901", 1901],
+    "arch-geog-3656": ["Family in front of a store, about 1878 to 1885", 1882],
+    "arch-geog-3687": ["Children in front of a school, about 1885 to 1892", 1889],
+    "arch-geog-3876": ["Duckworth Street at Cochrane Street in snow, December 1904", 1904],
+    "arch-geog-4024": ["Newsboys of the Evening Telegram, 3 April 1929", 1929],
+    "arch-geog-4025": ["Crowd on the death of Edward VII, 9 May 1910", 1910],
+    "arch-geog-4036": ["Jubilee crowd in Bannerman Park, May 1935", 1935],
+    "arch-geog-4040": ["Peace parade on Job Street, 5 August 1919", 1919],
+    "arch-geog-4044": ["Schoolgirls on parade before the Royal Stores, 1 July 1924", 1924],
+    "arch-geog-4047": ["Parade in the rain before the Royal Stores, 1 July 1924", 1924],
+    "cbc-portuguese-quay-1967": ["Portuguese fishermen on the harbour apron, film of 1967", 1967],
+    "chinese-411": ["Portrait of a Chinese man of St. John’s, May 1922", 1922],
+    "chinese-413": ["Street outside a Chinese laundry, May 1922", 1922],
+    "chinese-415": ["A Chinese laundry, May 1922", 1922],
+    "chinese-417": ["Police outside a Chinese laundry, May 1922", 1922],
+    "city-01-05-006": ["The Belmont Hotel being torn down, New Gower Street, 1975", 1975],
+    "city-01-11-010": ["Soldier on a bicycle, Water Street, 1940s", 1942],
+    "city-01-11-015": ["Adelaide Street at New Gower Street, about 1950", 1950],
+    "city-01-11-023": ["Grocery at 71 Casey Street, 1910s", 1915],
+    "city-01-12-016": ["Bakery on New Gower Street at Christmas, 1910s", 1916],
+    "city-01-12-018": ["Women beside a grocer’s truck, about 1928 to 1935", 1930],
+    "city-01-12-020": ["Traffic constable at Adelaide and New Gower Streets, 1950s", 1953],
+    "city-01-13-021": ["Battery Road, 1930s", 1935],
+    "city-01-13-047": ["Bakery at 46 New Gower Street, 1910s", 1915],
+    "city-01-18-047": ["Children in Bowring Park, 1980s", 1985],
+    "city-01-21-012": ["Police wagon, about 1905 to 1915", 1910],
+    "city-01-22-001": ["Taxi stand on George Street, 1952", 1952],
+    "city-01-29-007": ["Water Street, 1880s", 1885],
+    "city-01-41-053": ["Men on the waterfront, November 1904", 1904],
+    "city-01-41-136": ["Dock workers beside piles of fish, 1910s", 1915],
+    "city-01-45-010": ["American soldier on guard, 1940 to 1945", 1942],
+    "city-01-46-008": ["Boys on Barter’s Hill, 1952-53", 1952],
+    "city-01-66-001": ["Truck and men at Beck’s Cove, 1938", 1938],
+    "city-01-68-001": ["Four children on a corner, July 1945", 1945],
+    "city-01-76-008": ["Grocery at 185 New Gower Street, about 1912 to 1917", 1915],
+    "city-01-85-007": ["New drinking fountain in Victoria Park, 1970s", 1975],
+    "city-01-85-008": ["Playground in Victoria Park, 1970s", 1975],
+    "city-01-89-021": ["Soldier with his family, 1915", 1915],
+    "city-02-02-109": ["Water Street in slush, winter of 1998-99", 1998],
+    "city-03-01-009": ["Relief for people burnt out by the fire, 1892", 1892],
+    "city-03-04-124": ["Presentation of the civic symbols, October 1965", 1965],
+    "city-03-05-052": ["Visit of the Governor General, June 1968", 1968],
+    "city-03-08-039": ["Peter Pan Day in Bowring Park, 20 August 1995", 1995],
+    "city-03-08-040": ["Children at Peter Pan Day in Bowring Park, 20 August 1995", 1995],
+    "city-03-08-048": ["Crowd at Peter Pan Day in Bowring Park, 20 August 1995", 1995],
+    "city-03-08-062": ["Children at Mundy Pond, 1993", 1993],
+    "city-03-08-084": ["Crowd outside City Hall, New Gower Street, Christmas 1990", 1990],
+    "city-03-08-089": ["Children outside City Hall, New Gower Street, Christmas 1990", 1990],
+    "city-03-08-114": ["Young people in Bowring Park, summer 1990", 1990],
+    "city-04-21-020": ["Men outside a shop on Water Street, 1880s", 1885],
+    "city-04-21-022": ["Truckmen at Market Square, 1880s", 1885],
+    "city-11-01-064": ["Children behind the houses off George Street, 1930s", 1935],
+    "commons-iwm-a13395": ["Canadian sailors in St. John’s, September to October 1942", 1942],
+    "commons-nl-1980-83-19832668023": ["Constable, 1980 to 1983", 1981],
+    "commons-nl-1980-83-20265494320": ["Two boys in melting snow, 1980 to 1983", 1981],
+    "commons-nl-1980-83-20265517320": ["Man and child, 1980 to 1983", 1981],
+    "commons-nl-1980-83-20444888092": ["Women in the street, 1980 to 1983", 1981],
+    "hnl-police-1890": ["Mounted force of the Newfoundland Constabulary, about 1890", 1890],
+    "hnl-police-1910": [
+      "Men of the East End Precinct, Newfoundland Constabulary, about 1910",
+      1910
+    ],
+    "ich-avalon-6376": ["Woman with a pram on a gravel road, colour slide, 1954", 1954],
+    "ich-avalon-6386": ["St. John’s War Memorial, colour slide, 1954", 1954],
+    "ich-avalon-6444": ["Duckworth Street, colour slide, about 1960", 1960],
+    "ich-avalon-6468": ["Corner of Water and Queen Streets, colour slide, about 1960", 1960],
+    "ich-avalon-6510": ["People at the St. John’s Regatta, colour slide, about 1960", 1960],
+    "lebanesenl-5": ["Outside a grocery on Gower Street, about 1915", 1915],
+    "lebanesenl-20": ["Couple on the roof of a building, about 1931 to 1934", 1932],
+    "lebanesenl-36": ["Woman in front of a shop on Water Street, about 1940", 1940],
+    "lebanesenl-86": ["Outside a shop on New Gower Street, 1970s", 1975],
+    "lebanesenl-88": ["Shopkeepers on New Gower Street, 1940s", 1945],
+    "lebanesenl-114": ["Houses being torn down on New Gower Street, May 1964", 1964],
+    "lebanesenl-199": ["School class of 1933", 1933],
+    "m-job-2225": ["Office and shop men of the Royal Stores, 1903", 1903],
+    "m-job-2255": ["Cooper with a herring barrel, March 1903", 1903],
+    "m-job-2349": ["Crowd of striking sealers, 1902", 1902],
+    "m-job-2531": ["Sealers getting ready for a voyage, about 1905", 1905],
+    "m-job-2562": ["Laying cobblestones on Water Street, about 1898", 1898],
+    "mosesharvey-91": ["Fishermen on the deck of their ship, 1890s", 1895],
+    "new-gower-looking-east-c1925": ["New Gower Street in snow, looking east, about 1925", 1925],
+    "noah-grocery-1910s": ["Family in the doorway of a grocery on New Gower Street, 1910s", 1915],
+    "nq-portuguese-harbour-side": ["Portuguese crew on the harbour side, early 1980s", 1982]
+  }
+}

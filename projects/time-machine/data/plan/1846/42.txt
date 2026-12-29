@@ -1,0 +1,20 @@
+# Sheet 7, 1846, block 42 (Lion Square, Simms St, New Gower St), traced from the map of the great fire of 9 June 1846 (printed for the House of Commons in 1851). The points that tie it to the 1914 frame are in data/plan/old-maps/1846.json; places are good to about 2 m. Format: see scripts/plan_tool.py
+# The map shows outlines only: hatched in the pink wash = burned on 9 June 1846, plain outside it = survived. It gives no storeys, walls, roofs, uses, house numbers or owners (so ? and 'other'), and a row of houses is one outline without partitions. It does not say whether sheds and other small buildings were left out.
+# Printed here: DUCKWORTH STREET (the later New Gower St). No name stands at Simms Street, Lion Square or on the narrow lane on the east side that Adelaide Street followed later; this lane is about 4 m wide at New Gower Street and 7 m at its upper end, and lies along the east side of the later street.
+# The dashed edge of the fire runs along the backs of the plots on New Gower Street. No line closes the block to the north and north-east: open ground up to the edge of the sheet. The block line runs there along the houses.
+block | 42 | 450.6,814.7 456.0,853.6 480.8,949.4 496.0,1003.3 512.1,1003.6 518.7,1045.4 532.4,1124.8 534.9,1199.1 800.0,1199.5 956.5,1204.8 1001.2,1204.3 1057.0,1207.5 1155.8,1204.9 1155.4,1118.8 1152.9,1019.2 1151.2,966.2 1142.3,922.4 1128.3,849.8 1125.0,754.6 1119.7,678.2 1078.4,678.7 760.1,667.7 617.4,682.8
+
+42-newgower-a01 | main |  | ? | ? | ? | New Gower | other |  | burned 9 June 1846; one outline from the later Cuddihy's Lane to a plot line, no partitions shown | 532.4,1124.8 800.7,1128.1 800.0,1199.5 534.9,1199.1
+42-newgower-a02 | main |  | ? | ? | ? | New Gower | other |  | burned 9 June 1846 | 957.6,1119.1 999.6,1118.7 1001.2,1204.3 956.5,1204.8
+42-newgower-a03 | main |  | ? | ? | ? | New Gower | other |  | burned 9 June 1846; corner of the lane that Adelaide Street followed later | 1056.0,1118.2 1155.4,1118.8 1155.8,1204.9 1057.0,1207.5
+42-lion-a01 | main |  | ? | ? | ? | Lion Square | other |  | survived; its south-west corner touches the edge of the burned ground. Perhaps the row 12 to 2 Lion Square of 1880 (42-lion-18, 42-lion-14-16, 42-lion-10-12, 42-lion-8, 42-lion-4-6, 42-lion-2), but 5 m shorter and drawn 7 degrees more slanted: not certain | 480.8,949.4 720.1,884.5 727.4,939.6 496.0,1003.3
+42-simms-a01 | main |  | ? | ? | ? | Simms | other |  | survived; same as 1880? one outline here, there the row 42-simms-21, 42-simms-19, 42-simms-15-17, 42-simms-11-13, 42-simms-9h, 42-simms-7-9; both ends agree | 450.6,814.7 702.7,785.2 708.1,819.4 456.0,853.6
+42-simms-a02 | main |  | ? | ? | ? | Simms | other |  | survived; perhaps 42-simms-14, 42-simms-12 and 42-simms-8-10 of 1880: the west end agrees with the partition between 16 and 14 there, but the east end is 3 m short: not certain | 617.4,682.8 760.1,667.7 764.3,713.7 617.6,729.9
+42-adelaide-a01 | main |  | ? | ? | ? | Adelaide | other |  | survived; stood in what is the roadway of Adelaide Street on the 1880 sheet: gone by then | 1078.4,678.7 1119.7,678.2 1122.1,732.7 1080.7,734.3
+42-adelaide-a02 | main |  | ? | ? | ? | Adelaide | other |  | survived; stood in what is the roadway of Adelaide Street on the 1880 sheet: gone by then | 1081.1,756.0 1125.0,754.6 1128.3,849.8 1085.6,851.5
+
+fence | east side of the later Cuddihy's Lane | 456.0,853.6 480.8,949.4
+fence | east side of the later Cuddihy's Lane, below the fire line | 512.1,1003.7 518.7,1045.4 532.4,1124.8
+fence | back line of the plots on New Gower Street | 519.5,1045.2 799.6,1039.9
+fence | plot line | 797.3,1035.9 800.7,1128.1
+fence | west side of the lane that Adelaide Street followed later | 1128.3,849.8 1142.5,922.3 1151.2,966.2 1152.9,1019.2 1155.4,1118.8

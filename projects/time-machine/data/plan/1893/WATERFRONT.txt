@@ -1,0 +1,32 @@
+# Sheet 7, 1893 (drawn after the fire of 8 July 1892, dated September 1893, later kept up to date with pasted slips), WATERFRONT: finger piers and harbour edge south of blocks 53 and 54. Format: see scripts/plan_tool.py
+# Printed heights: ground at the heads of Stewart's Cove, Codner's Cove and Beck's Cove, of pier 35 and on the quays (10'); high water H.W.=6'; low water L.W.=0'. So the quays stand about 4 feet above high water.
+# DATE. The lower parts of the piers are on the paper of 1893 (30, 32, 33, 35, 38, 39, 40, 42, 43, 46 and 47); the quay, the heads of the piers, the stub 36 and the whole of 37 are on pasted slips of about 1910 (see 53.txt and 54.txt).
+# TRUE PLACE. The slips are glued a few pixels out of place, the middle part of piers 44 and 46 20 px (2.3 m) too far north-west, 36 and 37 up to 30 px too far east. The lines here are moved back so that they meet the parts on the paper of 1893.
+# The 'block' lines are not street lines: they are the places that carry small buildings, only there so that the check command looks at the right places.
+# Piers 30, 32, 33 and 47 run to the bottom edge of the sheet or close to it; their lower ends are where the drawing stops. Numbers 31, 34 and 41 are not used on this sheet.
+# The hatched pile on pier 40 is on the paper of 1893. The sheds 45, 46 and 47 of block 54 stand on the heads of piers 44 and 46, see 54.txt. The two small wooden buildings east of Beck's Cove belong to the premises next door (Bowring Bros. on the 1880 sheet), which are drawn on the neighbouring sheet; they are entered here because this sheet shows them on the quay.
+block | WATERFRONT | 357.8,2850.5 423.7,2848.3 420.0,2925.0 411.0,3212.0 349.0,3208.0
+block | WATERFRONT | 2563.0,2790.0 2621.0,2815.0 2572.0,3200.0 2505.0,3200.0
+block | WATERFRONT | 2545.0,2639.0 2578.0,2650.0 2563.0,2690.0 2554.0,2690.0 2545.0,2724.0 2518.0,2715.0
+WATERFRONT-pier32-8 | out |  | 1 | shed | ? | pier 32 | other | Off. | paper of 1893; arbitrary 8; office at the head of pier 32, on its east side, grey; at the south end of the dashed shed 7 of block 53 | 401.0,2861.0 422.5,2862.5 420.5,2920.0 399.0,2918.0
+WATERFRONT-pier47-shed | out |  | ? | ? | ? | pier 47 | shed |  | paper of 1893; small dark box on pier 47, in the dark corner of the photograph; no number, figure or word to be seen; also on the 1880 sheet, gone by 1914 | 2549.0,2989.0 2577.0,2995.0 2572.0,3035.0 2545.0,3030.0
+WATERFRONT-beckscove-east | out |  | ? | wood | ? | Beck's Cove | shed |  | paper of 1893; yellow; no number, figure or word; one opening in the wall to the part south of it; also on the 1880 sheet, gone by 1914 | 2545.0,2641.0 2575.5,2650.5 2562.0,2688.0 2530.5,2679.0
+WATERFRONT-beckscove-east | ext |  | ? | wood | ? | Beck's Cove | shed |  | paper of 1893; yellow; south part, its west wall stands on the edge of the quay | 2530.5,2679.0 2553.5,2686.0 2545.0,2722.0 2520.0,2715.0
+wharf | 30 | 170.0,2842.0 231.0,2845.0 187.0,3197.0 128.0,3197.0
+wharf | 32 | 358.0,2855.0 423.0,2850.0 411.0,3212.0 349.0,3208.0
+wharf | 33 | 476.8,2851.1 529.4,2849.0 526.0,3215.0 478.0,3208.0
+wharf | 35 | 678.2,2676.1 744.1,2696.1 828.0,3151.0 770.0,3166.0
+wharf | 36 (a stub; a long pier on the 1880 sheet) | 819.7,2712.2 875.5,2700.4 884.7,2746.6 828.8,2756.5
+wharf | 37 | 987.7,2671.8 1028.1,2663.0 1060.7,2924.3 1018.0,2928.4
+wharf | 38 | 1156.0,2594.0 1205.0,2588.0 1217.5,2706.0 1247.0,3027.0 1197.0,3033.0 1168.0,2720.0
+wharf | 39 | 1325.0,2590.0 1378.0,2613.0 1377.0,2687.0 1372.0,2902.0 1318.0,2900.0 1326.0,2667.0
+wharf | 40 | 1532.0,2598.0 1638.0,2714.0 1634.0,3032.0 1528.0,3035.0
+wharf | 42 | 1773.0,2678.0 1854.5,2738.5 1884.0,2870.0 1933.0,3108.0 1873.0,3120.0 1816.0,2860.0
+wharf | 43 | 1985.0,2710.0 2016.0,2594.0 2035.0,2687.0 2066.0,2835.0 2132.0,3194.0 2083.0,3200.0
+wharf | 44 | 2136.0,2575.0 2222.7,2734.7 2248.3,2876.6 2246.5,2897.0 2200.0,2904.0 2160.0,2700.0
+wharf | 45 (no pier: the quay edge between piers 44 and 46, bold number on the shed beside it) | 2222.7,2734.7 2259.3,2728.2 2261.0,2666.0 2335.0,2663.0
+wharf | 46 | 2335.0,2663.0 2418.5,2630.0 2403.0,2714.0 2380.0,2875.0 2360.0,3110.0 2297.0,3105.0 2315.0,2885.0
+wharf | 47 | 2563.0,2790.0 2621.0,2815.0 2572.0,3200.0 2505.0,3200.0
+wharf | harbour edge | 84.8,2825.7 171.8,2838.0 234.9,2841.4 357.8,2850.5 423.7,2848.3 476.8,2851.1 529.4,2849.0 534.9,2712.7 678.2,2676.1 744.1,2696.1 807.3,2683.2 814.6,2712.6 875.5,2700.4 915.1,2692.2 987.7,2671.8 1028.1,2663.0 1045.0,2661.5 1034.0,2597.5 1096.0,2593.0 1156.0,2594.0 1205.0,2588.0 1325.0,2590.0 1378.0,2613.0 1428.0,2610.0 1428.0,2597.0 1532.0,2598.0 1638.0,2714.0 1708.0,2713.0 1701.0,2696.0 1773.0,2681.0 1854.5,2738.5 1985.0,2710.0 2016.0,2594.0 2136.0,2575.0 2222.7,2734.7 2259.3,2728.2 2261.0,2666.0 2335.0,2663.0 2418.5,2630.0 2420.0,2635.0 2491.0,2666.0 2530.0,2680.0 2508.0,2743.0 2568.0,2765.0 2563.0,2790.0 2621.0,2815.0
+pile | hatched pile on pier 40, dashed outline, no words (lumber on the 1880 sheet), paper of 1893 | 1547.0,2850.0 1612.0,2845.0 1615.0,3003.0 1550.0,3008.0
+fence | Flake over (at times): a fish-drying platform laid across the slip between pier 35 and pier 36 when needed | 744.1,2696.1 807.3,2683.2

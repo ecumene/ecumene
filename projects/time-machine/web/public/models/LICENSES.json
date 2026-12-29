@@ -1,0 +1,732 @@
+{
+ "about": "Where every part of the models in people/ and animals/ comes from. All outside material is from one library under the MIT licence, whose notice below has to stay with the models. Clothing packs that were tried and not used are not listed.",
+ "notice": {
+  "name": "Microsoft Rocketbox Avatar Library",
+  "author": "Microsoft",
+  "licence": "MIT",
+  "copyright": "Copyright (c) 2020 Microsoft",
+  "url": "https://github.com/microsoft/Microsoft-Rocketbox",
+  "licence_url": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+  "read": "2026-12-26",
+  "holds_for": [
+   "people/*.glb",
+   "animals/*.glb",
+   "vehicles/horse.glb, vehicles/carter.glb and their pictures, which scripts/blender/vehicles/herd.py makes from them"
+  ],
+  "text": "MIT License\n\nCopyright (c) 2020 Microsoft\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+ },
+ "made_by": "scripts/blender/people.py and scripts/blender/horse.py; the library is fetched by scripts/blender/fetch_rocketbox.py",
+ "models": {
+  "people/labourer_1890.glb": [
+   {
+    "part": "head and beard",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "Delivery_Male_01",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Professions/Delivery_Male_01",
+    "used": "mesh, skin weights, photographic texture",
+    "changed": "his knitted cap pressed onto the skull and painted as hair, lids lowered"
+   },
+   {
+    "part": "hair under the cap",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "Male_Child_01",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Children/Male_Child_01",
+    "used": "photographic texture of the hair",
+    "changed": "darkened to match the beard"
+   },
+   {
+    "part": "hands, boots",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "Delivery_Male_01",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Professions/Delivery_Male_01",
+    "used": "mesh, photographic texture",
+    "changed": "boots muddied"
+   },
+   {
+    "part": "trousers, shirt",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "Male_Adult_14",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Male_Adult_14",
+    "used": "mesh; wrinkles of the trousers from the photographic texture",
+    "changed": "cut anew, refitted, draped"
+   },
+   {
+    "part": "waistcoat",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "Male_Adult_13",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Male_Adult_13",
+    "used": "mesh of the trunk",
+    "changed": "cut as a waistcoat, draped"
+   },
+   {
+    "part": "jacket",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "Male_Adult_03",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Male_Adult_03",
+    "used": "mesh; wrinkles from the photographic texture",
+    "changed": "cut as an open sack coat, draped"
+   },
+   {
+    "part": "cap, neckerchief, buttons",
+    "source": "made for this project by script",
+    "author": "this project",
+    "licence": "no outside material",
+    "used": "scripts/blender/wardrobe.py"
+   },
+   {
+    "part": "cloth",
+    "source": "made for this project by script",
+    "author": "this project",
+    "licence": "no outside material",
+    "used": "weave, colour, dirt and creases of every garment: scripts/blender/fabric.py"
+   },
+   {
+    "part": "movement: walk",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "m_walk_neutral_02",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/Assets/Animations/all_animations_max_motextr_xy/m_walk_neutral_02.max.fbx",
+    "used": "motion capture",
+    "changed": "kept on the spot; its speed is in the file"
+   },
+   {
+    "part": "movement: idle",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "m_idle_neutral_01",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/Assets/Animations/all_animations_max_motextr_static/m_idle_neutral_01.max.fbx",
+    "used": "motion capture"
+   },
+   {
+    "part": "movement: talk",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "m_gestic_talk_neutral_01",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/Assets/Animations/all_animations_max_motextr_static/m_gestic_talk_neutral_01.max.fbx",
+    "used": "motion capture"
+   }
+  ],
+  "people/wharfman_1885.glb": [
+   {
+    "part": "head and beard, hands",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "Male_Adult_05",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Male_Adult_05",
+    "used": "mesh, skin weights, photographic texture",
+    "changed": "lips paler, street dirt, lids lowered"
+   },
+   {
+    "part": "jacket",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "Gardener_Male_01",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Professions/Gardener_Male_01",
+    "used": "mesh; wrinkles from the photographic texture",
+    "changed": "collar, zip, label and chest pockets left out, drawn over in front, draped"
+   },
+   {
+    "part": "trousers",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "Male_Adult_14",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Male_Adult_14",
+    "used": "mesh; wrinkles from the photographic texture",
+    "changed": "refitted, draped"
+   },
+   {
+    "part": "boots",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "Delivery_Male_01",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Professions/Delivery_Male_01",
+    "used": "mesh, photographic texture",
+    "changed": "dusted"
+   },
+   {
+    "part": "bowler, collar of the jacket, buttons, shirt and its neck band",
+    "source": "made for this project by script",
+    "author": "this project",
+    "licence": "no outside material",
+    "used": "scripts/blender/wardrobe.py"
+   },
+   {
+    "part": "cloth",
+    "source": "made for this project by script",
+    "author": "this project",
+    "licence": "no outside material",
+    "used": "weave, colour, dirt and creases of every garment: scripts/blender/fabric.py"
+   },
+   {
+    "part": "movement: walk",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "m_walk_slow_01",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/Assets/Animations/all_animations_max_motextr_xy/m_walk_slow_01.max.fbx",
+    "used": "motion capture",
+    "changed": "kept on the spot; its speed is in the file"
+   },
+   {
+    "part": "movement: idle",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "m_idle_neutral_03",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/Assets/Animations/all_animations_max_motextr_static/m_idle_neutral_03.max.fbx",
+    "used": "motion capture",
+    "changed": "first 15 seconds"
+   },
+   {
+    "part": "movement: talk",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "m_gestic_talk_relaxed_01",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/Assets/Animations/all_animations_max_motextr_static/m_gestic_talk_relaxed_01.max.fbx",
+    "used": "motion capture"
+   }
+  ],
+  "people/woman_1890.glb": [
+   {
+    "part": "head and hair, hands",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "Female_Adult_02",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_02",
+    "used": "mesh, skin weights, photographic texture",
+    "changed": "pony tail and jewellery left out, lids lowered"
+   },
+   {
+    "part": "bun",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "Female_Adult_02",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_02",
+    "used": "photographic texture of the pony tail",
+    "changed": "wound on a scripted coil"
+   },
+   {
+    "part": "bodice",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "Female_Adult_15",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_15",
+    "used": "mesh of the blouse; wrinkles from the photographic texture",
+    "changed": "closed to the throat, taken in, draped"
+   },
+   {
+    "part": "boots",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "Female_Adult_15",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_15",
+    "used": "mesh",
+    "changed": "modern heel widened; leather painted by script"
+   },
+   {
+    "part": "tailor's form (not in the file)",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "Female_Adult_17",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_17",
+    "used": "mesh",
+    "changed": "only what the clothes were hung on"
+   },
+   {
+    "part": "skirt and its bones, apron, shawl and fringe, neck, collar, buttons, brooch",
+    "source": "made for this project by script",
+    "author": "this project",
+    "licence": "no outside material",
+    "used": "scripts/blender/wardrobe.py"
+   },
+   {
+    "part": "cloth",
+    "source": "made for this project by script",
+    "author": "this project",
+    "licence": "no outside material",
+    "used": "weave, colour, dirt and creases of every garment: scripts/blender/fabric.py"
+   },
+   {
+    "part": "movement: walk",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "f_walk_slow_01",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/Assets/Animations/all_animations_max_motextr_xy/f_walk_slow_01.max.fbx",
+    "used": "motion capture",
+    "changed": "shorter steps, arms held off the skirt, swing of the skirt added; kept on the spot; its speed is in the file"
+   },
+   {
+    "part": "movement: idle",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "f_idle_neutral_01",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/Assets/Animations/all_animations_max_motextr_static/f_idle_neutral_01.max.fbx",
+    "used": "motion capture",
+    "changed": "arms held off the skirt"
+   },
+   {
+    "part": "movement: talk",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "f_gestic_talk_neutral_01",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/Assets/Animations/all_animations_max_motextr_static/f_gestic_talk_neutral_01.max.fbx",
+    "used": "motion capture",
+    "changed": "arms held off the skirt"
+   }
+  ],
+  "people/boy_1890.glb": [
+   {
+    "part": "head and hair, hands",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "Male_Child_01",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Children/Male_Child_01",
+    "used": "mesh, skin weights, photographic texture",
+    "changed": "lips paler, street dirt, lids lowered"
+   },
+   {
+    "part": "jersey",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "Male_Child_01",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Children/Male_Child_01",
+    "used": "mesh of the shirt",
+    "changed": "cut to the breast, knitted by script"
+   },
+   {
+    "part": "stockings",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "Male_Child_02",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Children/Male_Child_02",
+    "used": "mesh of the legs",
+    "changed": "knitted by script"
+   },
+   {
+    "part": "boots",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "Delivery_Male_01",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Professions/Delivery_Male_01",
+    "used": "mesh, photographic texture",
+    "changed": "refitted to a child, muddied"
+   },
+   {
+    "part": "knee trousers",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "Male_Adult_14",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Male_Adult_14",
+    "used": "mesh; wrinkles from the photographic texture",
+    "changed": "cut off below the knee, widened, refitted to a child, draped"
+   },
+   {
+    "part": "jacket",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "Male_Adult_03",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Male_Adult_03",
+    "used": "mesh; wrinkles from the photographic texture",
+    "changed": "cut as an open sack coat, refitted to a child, draped"
+   },
+   {
+    "part": "cap, white collar",
+    "source": "made for this project by script",
+    "author": "this project",
+    "licence": "no outside material",
+    "used": "scripts/blender/wardrobe.py"
+   },
+   {
+    "part": "cloth",
+    "source": "made for this project by script",
+    "author": "this project",
+    "licence": "no outside material",
+    "used": "weave, colour, dirt and creases of every garment: scripts/blender/fabric.py"
+   },
+   {
+    "part": "movement: walk",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "m_walk_neutral_01",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/Assets/Animations/all_animations_max_motextr_xy/m_walk_neutral_01.max.fbx",
+    "used": "motion capture",
+    "changed": "kept on the spot; its speed is in the file"
+   },
+   {
+    "part": "movement: idle",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "m_idle_neutral_02",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/Assets/Animations/all_animations_max_motextr_static/m_idle_neutral_02.max.fbx",
+    "used": "motion capture"
+   },
+   {
+    "part": "movement: talk",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "m_gestic_talk_neutral_02",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/Assets/Animations/all_animations_max_motextr_static/m_gestic_talk_neutral_02.max.fbx",
+    "used": "motion capture"
+   }
+  ],
+  "animals/horse.glb": [
+   {
+    "part": "body",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "Horse_Brown_01",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Animals/Horse_Brown_01",
+    "used": "mesh, skin weights, light and shade of the photographic texture, normal map",
+    "changed": "one half mirrored, reshaped as a heavy pony, coat dyed"
+   },
+   {
+    "part": "harness, mane, tail, feather on the legs",
+    "source": "made for this project by script",
+    "author": "this project",
+    "licence": "no outside material",
+    "used": "scripts/blender/tack.py and horse.py"
+   },
+   {
+    "part": "movement: walk, idle",
+    "source": "made for this project by script",
+    "author": "this project",
+    "licence": "no outside material",
+    "used": "scripts/blender/gait.py, by inverse kinematics"
+   }
+  ],
+  "animals/horse_bay.glb": [
+   {
+    "part": "body",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "Horse_Brown_01",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Animals/Horse_Brown_01",
+    "used": "mesh, skin weights, light and shade of the photographic texture, normal map",
+    "changed": "one half mirrored, reshaped as a heavy pony, coat dyed"
+   },
+   {
+    "part": "harness, mane, tail, feather on the legs",
+    "source": "made for this project by script",
+    "author": "this project",
+    "licence": "no outside material",
+    "used": "scripts/blender/tack.py and horse.py"
+   },
+   {
+    "part": "movement: walk, idle",
+    "source": "made for this project by script",
+    "author": "this project",
+    "licence": "no outside material",
+    "used": "scripts/blender/gait.py, by inverse kinematics"
+   }
+  ],
+  "people/man_1935.glb": [
+   {
+    "part": "head, hands, shoes",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "Male_Adult_07",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Male_Adult_07",
+    "used": "mesh, skin weights, photographic texture",
+    "changed": "shoes darkened"
+   },
+   {
+    "part": "shirt, trousers",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "Male_Adult_14",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Male_Adult_14",
+    "used": "cut of the garment",
+    "changed": "new cloth, draped again"
+   },
+   {
+    "part": "jacket",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "Male_Adult_03",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Male_Adult_03",
+    "used": "cut of the garment",
+    "changed": "new cloth, draped again"
+   }
+  ],
+  "people/man_1950.glb": [
+   {
+    "part": "head, hands, shoes",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "Male_Adult_07",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Male_Adult_07",
+    "used": "mesh, skin weights, photographic texture",
+    "changed": "shoes darkened"
+   },
+   {
+    "part": "shirt, trousers",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "Male_Adult_14",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Male_Adult_14",
+    "used": "cut of the garment",
+    "changed": "new cloth, draped again"
+   },
+   {
+    "part": "jacket",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "Male_Adult_03",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Male_Adult_03",
+    "used": "cut of the garment",
+    "changed": "new cloth, draped again"
+   }
+  ],
+  "people/woman_1935.glb": [
+   {
+    "part": "head and hair, hands, shoes",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "Female_Adult_09",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_09",
+    "used": "mesh, skin weights, photographic texture",
+    "changed": "shoes darkened"
+   },
+   {
+    "part": "bodice",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "Female_Adult_15",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_15",
+    "used": "cut of the garment",
+    "changed": "new cloth, draped again"
+   },
+   {
+    "part": "stockings",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "Female_Adult_02",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_02",
+    "used": "shape of the legs",
+    "changed": "new cloth"
+   },
+   {
+    "part": "form under the clothes",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "Female_Adult_17",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_17",
+    "used": "shape only",
+    "changed": ""
+   }
+  ],
+  "people/woman_1950.glb": [
+   {
+    "part": "head and hair, hands, shoes",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "Female_Adult_09",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_09",
+    "used": "mesh, skin weights, photographic texture",
+    "changed": "shoes darkened"
+   },
+   {
+    "part": "bodice",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "Female_Adult_15",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_15",
+    "used": "cut of the garment",
+    "changed": "new cloth, draped again"
+   },
+   {
+    "part": "stockings",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "Female_Adult_02",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_02",
+    "used": "shape of the legs",
+    "changed": "new cloth"
+   },
+   {
+    "part": "form under the clothes",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "Female_Adult_17",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_17",
+    "used": "shape only",
+    "changed": ""
+   }
+  ],
+  "people/girl_1890.glb": [
+   {
+    "part": "head and hair, hands",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "Female_Child_01",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Children/Female_Child_01",
+    "used": "mesh, skin weights, photographic texture",
+    "changed": ""
+   },
+   {
+    "part": "bodice, pinafore",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "Female_Child_01",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Children/Female_Child_01",
+    "used": "cut of the garment",
+    "changed": "new cloth, draped again"
+   },
+   {
+    "part": "stockings",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "Male_Child_02",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Children/Male_Child_02",
+    "used": "shape of the legs",
+    "changed": "new cloth"
+   },
+   {
+    "part": "boots",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "Delivery_Male_01",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Professions/Delivery_Male_01",
+    "used": "mesh, skin weights, photographic texture",
+    "changed": "darkened"
+   }
+  ],
+  "people/girl_1935.glb": [
+   {
+    "part": "head and hair, hands, shoes",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "Female_Child_01",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Children/Female_Child_01",
+    "used": "mesh, skin weights, photographic texture",
+    "changed": "shoes darkened"
+   },
+   {
+    "part": "bodice",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "Female_Child_01",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Children/Female_Child_01",
+    "used": "cut of the garment",
+    "changed": "new cloth, draped again"
+   },
+   {
+    "part": "stockings",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "Female_Adult_02",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_02",
+    "used": "shape of the legs",
+    "changed": "new cloth"
+   }
+  ],
+  "people/man_1985.glb": [
+   {
+    "part": "whole figure",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "Male_Adult_07",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Male_Adult_07",
+    "used": "mesh, skin weights, photographic textures",
+    "changed": "own clothes kept"
+   }
+  ],
+  "people/woman_1985.glb": [
+   {
+    "part": "whole figure",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "Female_Adult_09",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_09",
+    "used": "mesh, skin weights, photographic textures",
+    "changed": "own clothes kept"
+   }
+  ],
+  "people/boy_1985.glb": [
+   {
+    "part": "whole figure",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "Male_Child_01",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Children/Male_Child_01",
+    "used": "mesh, skin weights, photographic textures",
+    "changed": "own clothes kept"
+   }
+  ],
+  "people/girl_1985.glb": [
+   {
+    "part": "whole figure",
+    "source": "Microsoft Rocketbox",
+    "author": "Microsoft",
+    "licence": "MIT",
+    "asset": "Female_Child_01",
+    "url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Children/Female_Child_01",
+    "used": "mesh, skin weights, photographic textures",
+    "changed": "own clothes kept"
+   }
+  ]
+ }
+}

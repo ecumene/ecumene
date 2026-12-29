@@ -1,0 +1,746 @@
+{
+ "note": "boy_1890.glb stands in for every boy of 1850 to 1879 and 1911 to 1952; boy_1985.glb stands in for every boy of 1953 to 1979 and 1992 to 2026; girl_1890.glb stands in for every girl of 1850 to 1879 and 1911 to 1920; girl_1935.glb stands in for every girl of 1921 to 1929 and 1947 to 1969; girl_1985.glb stands in for every girl of 1970 to 1979 and 1992 to 2026; labourer_1890.glb stands in for every man of 1920 to 1925; man_1935.glb stands in for every man of 1926 to 1930; man_1950.glb stands in for every man of 1960 to 1969; man_1985.glb stands in for every man of 1970 to 1979 and 1992 to 2026; wharfman_1885.glb stands in for every man of 1850 to 1879; woman_1890.glb stands in for every woman of 1850 to 1879 and 1911 to 1920; woman_1935.glb stands in for every woman of 1921 to 1929 and 1940 to 1943 and 1955 to 1969; woman_1950.glb stands in for every woman of 1944 to 1946; woman_1985.glb stands in for every woman of 1970 to 1979 and 1992 to 2026. Their cards say so.",
+ "crowd": {
+  "1855": {"man": 0.465, "woman": 0.245, "girl": 0.14, "boy": 0.15},
+  "1870": {"man": 0.455, "woman": 0.265, "girl": 0.13, "boy": 0.15},
+  "1890": {"man": 0.495, "woman": 0.245, "girl": 0.13, "boy": 0.13},
+  "1905": {"man": 0.49, "woman": 0.25, "girl": 0.13, "boy": 0.13},
+  "1915": {"man": 0.48, "woman": 0.25, "girl": 0.135, "boy": 0.135},
+  "1925": {"man": 0.485, "woman": 0.275, "girl": 0.12, "boy": 0.12},
+  "1935": {"man": 0.435, "woman": 0.295, "girl": 0.13, "boy": 0.14},
+  "1943": {"man": 0.52, "woman": 0.25, "girl": 0.11, "boy": 0.12},
+  "1955": {"man": 0.345, "woman": 0.335, "girl": 0.16, "boy": 0.16},
+  "1965": {"man": 0.365, "woman": 0.305, "girl": 0.165, "boy": 0.165},
+  "1975": {"man": 0.4, "woman": 0.3, "girl": 0.15, "boy": 0.15},
+  "1985": {"man": 0.4, "woman": 0.26, "girl": 0.17, "boy": 0.17},
+  "1998": {"man": 0.31, "woman": 0.31, "girl": 0.19, "boy": 0.19}
+ },
+ "people": [
+  {
+   "file": "boy_1890.glb",
+   "dress": "1880-boy",
+   "set": {
+    "skin": [0.9, 1.06],
+    "colours": {
+     "jacket": ["#37363a", "#3a2f27", "#272a33", "#45403b"],
+     "jersey": ["#272a33", "#37363a", "#474649"],
+     "trousers": ["#443d37", "#3a2f27", "#474649"],
+     "stockings": ["#201e20"],
+     "cap": ["#45403b", "#37363a", "#3a2f27", "#55504a"]
+    }
+   },
+   "who": "Boy of the street",
+   "kind": "boy",
+   "from": 1880,
+   "to": 1911,
+   "share": {"1890": 0.13, "1905": 0.13},
+   "where": "lanes",
+   "carries": {"basket": 0.064},
+   "colours": {
+    "stockings": ["#201e20"],
+    "boots": ["#2e2723", "#252425", "#4d3d2f"],
+    "trousers": ["#443d37", "#3a2f27", "#474649"],
+    "jersey": ["#272a33", "#37363a", "#474649"],
+    "jacket": ["#37363a", "#3a2f27", "#272a33", "#45403b"],
+    "cap": ["#45403b", "#37363a", "#3a2f27", "#55504a"]
+   },
+   "skin": [0.9, 1.06],
+   "about": {
+    "title": "Boy of the street",
+    "text": "A dark jacket, knee breeches, black stockings and a small peaked cap. Boys dressed like this watch men lay cobblestones on Water Street in a picture of about 1898. Pictures of the time are black and white, so the colours are only likely.",
+    "basis": "photo",
+    "cites": [
+     {"id": "photo-m-job-2562"},
+     {"id": "photo-mun-3687"},
+     {"id": "photo-mun-3876"}
+    ]
+   },
+   "pieces": [
+    ["stockings", 0, 569],
+    ["boots", 569, 963],
+    ["trousers", 963, 1813],
+    ["jersey", 1813, 3082],
+    ["jacket", 3082, 6342],
+    ["collar", 6342, 8165],
+    ["cap", 8165, 9529],
+    ["hands", 9529, 10583]
+   ],
+   "stride": 0.882,
+   "height": 1.321,
+   "triangles": [16945, 5400, 1595, 422],
+   "clips": {"walk": 1.2, "idle": 15.5, "talk": 44.4},
+   "megabytes": 2.37,
+   "also": [
+    [1850, 1880],
+    [1911, 1953]
+   ]
+  },
+  {
+   "file": "boy_1985.glb",
+   "dress": "1980-boy",
+   "set": {
+    "stands": [
+     [1953, 1970]
+    ],
+    "bright": ["#23385c", "#7a2723", "#2f5a45", "#5a5c60", "#8a6a2c", "#2f6699", "#6b3b2a", "#3a3c44", "#a39a86"]
+   },
+   "who": "Boy of the 1980s",
+   "kind": "boy",
+   "from": 1980,
+   "to": 1992,
+   "share": {"1985": 0.17},
+   "where": "lanes",
+   "colours": {
+    "boots": ["#e4e2dc", "#d8d5cb"]
+   },
+   "bright": ["#23385c", "#7a2723", "#2f5a45", "#5a5c60", "#8a6a2c", "#2f6699", "#6b3b2a", "#3a3c44", "#a39a86"],
+   "skin": [0.86, 1.06],
+   "about": {
+    "title": "Boy of the 1980s",
+    "text": "A colour picture of 1980-83 shows two boys in melting snow, one in a beige sweatshirt and brown corduroys. By 1990 T-shirts were worn very loose.",
+    "basis": "photo",
+    "cites": [
+     {"id": "photo-commons-nl-1980-83-20265494320"},
+     {"id": "photo-city-03-08-114"}
+    ]
+   },
+   "pieces": [
+    ["clothes", 0, 998],
+    ["hands", 998, 2052],
+    ["boots", 2052, 2304]
+   ],
+   "stride": 0.882,
+   "height": 1.314,
+   "triangles": [6780, 4649, 1600, 478],
+   "clips": {"walk": 1.2, "idle": 15.5, "talk": 44.4},
+   "megabytes": 1.73,
+   "also": [
+    [1953, 1980],
+    [1992, 2028]
+   ]
+  },
+  {
+   "file": "girl_1890.glb",
+   "dress": "1880-girl-pinafore",
+   "set": {},
+   "who": "Girl in a pinafore",
+   "kind": "girl",
+   "from": 1880,
+   "to": 1911,
+   "share": {"1890": 0.13, "1905": 0.13},
+   "where": "lanes",
+   "colours": {
+    "stockings": ["#201e20", "#252425"],
+    "boots": ["#2a2624", "#252425", "#76746f"],
+    "bodice": ["#5f4a48", "#8b302c", "#43567a", "#4d3d2f", "#76746f"],
+    "skirt": ["#5f4a48", "#8b302c", "#43567a", "#4d3d2f", "#76746f"]
+   },
+   "skin": [0.86, 1.06],
+   "about": {
+    "title": "Girl in a pinafore",
+    "text": "A white pinafore over a dark frock, black stockings and ankle boots. Girls stand dressed like this before a row of houses in an old picture of New Gower Street, and a draper of the town made pinafores in 1890. Pictures of the time are black and white, so the colours are only likely.",
+    "basis": "photo",
+    "cites": [
+     {"id": "photo-andrews-range-1915"},
+     {"id": "photo-city-01-29-007"},
+     {"id": "dir-1890", "page": 40}
+    ]
+   },
+   "pieces": [
+    ["stockings", 0, 579],
+    ["boots", 579, 973],
+    ["bodice", 973, 3834],
+    ["skirt", 3834, 6304],
+    ["apron", 6304, 10688],
+    ["hands", 10688, 11774]
+   ],
+   "stride": 1.018,
+   "height": 1.313,
+   "triangles": [17770, 5399, 1593, 434],
+   "clips": {"walk": 1.2, "idle": 15.53, "talk": 27.67},
+   "megabytes": 2.54,
+   "also": [
+    [1850, 1880],
+    [1911, 1921]
+   ]
+  },
+  {
+   "file": "girl_1935.glb",
+   "dress": "1930-girl",
+   "set": {},
+   "who": "Girl of the lanes",
+   "kind": "girl",
+   "from": 1930,
+   "to": 1947,
+   "share": {"1935": 0.13, "1943": 0.11},
+   "where": "lanes",
+   "colours": {
+    "bodice": ["#cfc3c6", "#9caebd", "#c5929a", "#c4a74e", "#d8d5cb"],
+    "collar": "bodice",
+    "skirt": ["#cfc3c6", "#9caebd", "#c5929a", "#c4a74e", "#d8d5cb"],
+    "boots": ["#26211f", "#252425", "#d8d5cb"]
+   },
+   "skin": [0.86, 1.06],
+   "about": {
+    "title": "Girl of the lanes",
+    "text": "A washed-out cotton frock and bare legs. Pictures of the 1930s show girls like this behind the houses off George Street and in a lane at the Battery. The colours are guesses.",
+    "basis": "likely",
+    "cites": [
+     {"id": "photo-city-11-01-064"},
+     {"id": "photo-city-01-13-021"}
+    ]
+   },
+   "pieces": [
+    ["stockings", 0, 1303],
+    ["bodice", 1303, 4352],
+    ["collar", 4352, 6175],
+    ["skirt", 6175, 8948],
+    ["belt", 8948, 10226],
+    ["hands", 10226, 11312],
+    ["boots", 11312, 11570]
+   ],
+   "stride": 1.115,
+   "height": 1.315,
+   "triangles": [18773, 5400, 1596, 427],
+   "clips": {"walk": 1.23, "idle": 11.23, "talk": 27.33},
+   "megabytes": 2.55,
+   "also": [
+    [1921, 1930],
+    [1947, 1970]
+   ]
+  },
+  {
+   "file": "girl_1985.glb",
+   "dress": "1980-girl",
+   "set": {
+    "bright": ["#b0413a", "#2f7f86", "#c9a83a", "#6d4f8e", "#d8cfc0", "#3f6fa3", "#c46a8a", "#3f7a52", "#8c2f55"]
+   },
+   "who": "Girl of the 1980s",
+   "kind": "girl",
+   "from": 1980,
+   "to": 1992,
+   "share": {"1985": 0.17},
+   "where": "lanes",
+   "carries": {"bag": 0.064},
+   "colours": {
+    "boots": ["#e4e2dc", "#d8d5cb"]
+   },
+   "bright": ["#b0413a", "#2f7f86", "#c9a83a", "#6d4f8e", "#d8cfc0", "#3f6fa3", "#c46a8a", "#3f7a52", "#8c2f55"],
+   "skin": [0.86, 1.06],
+   "about": {
+    "title": "Girl of the 1980s",
+    "text": "Bright nylon jackets, jeans or track trousers and sports shoes. Colour pictures of the 1980s show them, one of them in the crowd outside City Hall on New Gower Street at Christmas 1990.",
+    "basis": "photo",
+    "cites": [
+     {"id": "photo-city-03-08-089"},
+     {"id": "photo-city-01-18-047"}
+    ]
+   },
+   "pieces": [
+    ["clothes", 0, 1120],
+    ["hands", 1120, 2206],
+    ["boots", 2206, 2464]
+   ],
+   "stride": 1.243,
+   "height": 1.315,
+   "triangles": [7222, 4875, 1599, 462],
+   "clips": {"walk": 1.23, "idle": 15.53, "talk": 27.67},
+   "megabytes": 1.56,
+   "also": [
+    [1970, 1980],
+    [1992, 2028]
+   ]
+  },
+  {
+   "file": "labourer_1890.glb",
+   "dress": "1898-labourer-cloth-cap",
+   "set": {
+    "skin": [0.84, 1.04],
+    "colours": {
+     "jacket": ["#302e2f", "#2e2823", "#37363a", "#272a33", "#3b352f"],
+     "waistcoat": ["#3a3633", "#3b3028", "#2c2a2b", "#4a4640"],
+     "shirt": ["#cfcbc1", "#b9b6ae", "#a9adb3", "#c4b9a2"],
+     "trousers": ["#7d715d", "#6d6353", "#3a2f27", "#3a3633", "#857a66"],
+     "cap": ["#47423d", "#3a352f", "#55504a", "#2e2c2c", "#4e4336"],
+     "neckerchief": ["#6b2c2a", "#4d2626", "#252425", "#2b2a2c"]
+    }
+   },
+   "who": "Labouring man",
+   "kind": "man",
+   "from": 1898,
+   "to": 1920,
+   "share": {"1905": 0.24, "1915": 0.22},
+   "colours": {
+    "trousers": ["#7d715d", "#6d6353", "#3a2f27", "#3a3633", "#857a66"],
+    "shirt": ["#cfcbc1", "#b9b6ae", "#a9adb3", "#c4b9a2"],
+    "waistcoat": ["#3a3633", "#3b3028", "#2c2a2b", "#4a4640"],
+    "neckerchief": ["#6b2c2a", "#4d2626", "#252425", "#2b2a2c"],
+    "jacket": ["#302e2f", "#2e2823", "#37363a", "#272a33", "#3b352f"],
+    "cap": ["#47423d", "#3a352f", "#55504a", "#2e2c2c", "#4e4336"],
+    "boots": ["#3a3029", "#4d3d2f", "#252425"]
+   },
+   "skin": [0.84, 1.04],
+   "about": {
+    "title": "Labouring man",
+    "text": "A paving gang photographed on Water Street about 1898 works in cloth caps, shirtsleeves and waistcoats. In a crowd of sealers in 1902 more than nine men in ten wear such a cap. Pictures of the time are black and white, so the colours are only likely.",
+    "basis": "photo",
+    "cites": [
+     {"id": "photo-m-job-2562"},
+     {"id": "photo-m-job-2349"},
+     {"id": "dir-1904", "page": 99}
+    ]
+   },
+   "pieces": [
+    ["trousers", 0, 1499],
+    ["shirt", 1499, 2026],
+    ["waistcoat", 2026, 3603],
+    ["buttons", 3603, 3849],
+    ["neckerchief", 3849, 4764],
+    ["jacket", 4764, 8079],
+    ["cap", 8079, 9443],
+    ["hands", 9443, 10497],
+    ["boots", 10497, 10851]
+   ],
+   "stride": 1.351,
+   "height": 1.691,
+   "triangles": [18177, 5398, 1599, 404],
+   "clips": {"walk": 1.07, "idle": 11.67, "talk": 35.57},
+   "megabytes": 2.41,
+   "also": [
+    [1920, 1926]
+   ]
+  },
+  {
+   "file": "man_1935.glb",
+   "dress": "1931-man-white-cap",
+   "set": {},
+   "who": "Man in a pale cap",
+   "kind": "man",
+   "from": 1931,
+   "to": 1947,
+   "share": {"1935": 0.27, "1943": 0.2},
+   "carries": {"parcel": 0.12},
+   "colours": {
+    "shirt": ["#e9e6de", "#d8d5cb"],
+    "collar": "shirt",
+    "trousers": ["#55565a", "#76746f"],
+    "jacket": ["#2f3038", "#272a33", "#37363a", "#4d3d2f"],
+    "cap": ["#e3ddcf", "#d8d5cb"],
+    "boots": ["#2a211d", "#252425", "#4d3d2f"]
+   },
+   "skin": [0.86, 1.06],
+   "about": {
+    "title": "Man in a pale cap",
+    "text": "In a crowd photographed in May 1935 most men wear a full flat cap, and two caps in three are white or very pale. Marchers of the mid 1930s wear dark jackets and very wide trousers. Pictures of the time are black and white, so the colours are only likely.",
+    "basis": "photo",
+    "cites": [
+     {"id": "photo-mun-4036"},
+     {"id": "photo-mun-2710"}
+    ]
+   },
+   "pieces": [
+    ["shirt", 0, 685],
+    ["collar", 685, 2324],
+    ["trousers", 2324, 3868],
+    ["jacket", 3868, 7117],
+    ["cap", 7117, 8481],
+    ["hands", 8481, 9484],
+    ["boots", 9484, 9767]
+   ],
+   "stride": 1.153,
+   "height": 1.725,
+   "triangles": [16509, 5396, 1599, 418],
+   "clips": {"walk": 1.2, "idle": 15.5, "talk": 44.4},
+   "megabytes": 2.36,
+   "also": [
+    [1926, 1931]
+   ]
+  },
+  {
+   "file": "man_1950.glb",
+   "dress": "1947-man-suit",
+   "set": {
+    "colours": {
+     "jacket": ["#2a2b35", "#272a33", "#37363a", "#4d3d2f", "#6b6860", "#6f6350"]
+    }
+   },
+   "who": "Man in a wide suit",
+   "kind": "man",
+   "from": 1947,
+   "to": 1960,
+   "share": {"1955": 0.18},
+   "where": "shops",
+   "colours": {
+    "shirt": ["#eceae3", "#d8d5cb", "#5d2a2a"],
+    "collar": "shirt",
+    "trousers": "jacket",
+    "tie": ["#6e2a26", "#5d2a2a", "#55262e", "#43567a", "#d9d0bb"],
+    "jacket": ["#2a2b35", "#272a33", "#37363a", "#4d3d2f", "#6b6860", "#6f6350"],
+    "trilby_brim": "trilby",
+    "boots": ["#2b1f1a", "#252425", "#4d3d2f"]
+   },
+   "skin": [0.86, 1.06],
+   "about": {
+    "title": "Man in a wide suit",
+    "text": "Taxi drivers photographed on George Street in 1952 wear open suit jackets, white shirts and ties. Colour slides of 1954 show the very dark navy and brown of the cloth.",
+    "basis": "photo",
+    "cites": [
+     {"id": "photo-city-01-22-001"},
+     {"id": "photo-city-01-12-020"},
+     {"id": "photo-ich-avalon-6386"}
+    ]
+   },
+   "pieces": [
+    ["shirt", 0, 748],
+    ["collar", 748, 2366],
+    ["trousers", 2366, 3953],
+    ["tie", 3953, 4479],
+    ["jacket", 4479, 7784],
+    ["trilby", 7784, 8559],
+    ["trilby_brim", 8559, 9343],
+    ["trilby_band", 9343, 9588],
+    ["hands", 9588, 10588],
+    ["boots", 10588, 10871]
+   ],
+   "stride": 1.428,
+   "height": 1.777,
+   "triangles": [18095, 5399, 1599, 421],
+   "clips": {"walk": 1.07, "idle": 37, "talk": 35.57},
+   "megabytes": 2.5,
+   "also": [
+    [1960, 1970]
+   ]
+  },
+  {
+   "file": "man_1985.glb",
+   "dress": "1980-man",
+   "set": {
+    "tints": [
+     [1, 1, 1],
+     [1.9, 1.75, 1.55],
+     [1.15, 1.35, 1.75],
+     [2.1, 1.6, 1.15],
+     [1.5, 1.5, 1.5],
+     [1.35, 1.6, 1.3]
+    ]
+   },
+   "who": "Man of the 1980s",
+   "kind": "man",
+   "from": 1980,
+   "to": 1992,
+   "share": {"1985": 0.25},
+   "where": "shops",
+   "carries": {"bag": 0.16},
+   "colours": {
+    "boots": ["#c9c7c2", "#d8d5cb", "#76746f", "#4d3d2f"]
+   },
+   "tints": [
+    [1, 1, 1],
+    [1.9, 1.75, 1.55],
+    [1.15, 1.35, 1.75],
+    [2.1, 1.6, 1.15],
+    [1.5, 1.5, 1.5],
+    [1.35, 1.6, 1.3]
+   ],
+   "skin": [0.86, 1.06],
+   "about": {
+    "title": "Man of the 1980s",
+    "text": "A short dark jacket, jeans or plain trousers and no hat. Colour pictures of 1980-83 show it, and so does the crowd outside City Hall on New Gower Street at Christmas 1990.",
+    "basis": "photo",
+    "cites": [
+     {"id": "photo-commons-nl-1980-83-20265517320"},
+     {"id": "photo-city-03-08-084"}
+    ]
+   },
+   "pieces": [
+    ["clothes", 0, 1524],
+    ["hands", 1524, 2571],
+    ["boots", 2571, 2854]
+   ],
+   "stride": 1.38,
+   "height": 1.732,
+   "triangles": [7466, 5233, 1599, 453],
+   "clips": {"walk": 1.07, "idle": 15.5, "talk": 35.57},
+   "megabytes": 1.7,
+   "also": [
+    [1970, 1980],
+    [1992, 2028]
+   ]
+  },
+  {
+   "file": "wharfman_1885.glb",
+   "dress": "1880-wharf-labourer-bowler",
+   "set": {
+    "skin": [0.86, 1.05],
+    "colours": {
+     "jacket": ["#b5a98c", "#a99d83", "#2f2c2c", "#3b352f", "#37363a", "#2b2a2c", "#3a2f27", "#45403b", "#2a2b31"],
+     "trousers": ["#8b7f69", "#7d715d", "#2f2d2c", "#3a2f27", "#3a3633"],
+     "bowler": ["#2a2524", "#252425", "#33291f"],
+     "shirt": ["#dcd8cf", "#cfcbc1", "#b9b6ae"]
+    }
+   },
+   "who": "Wharf labourer",
+   "kind": "man",
+   "from": 1880,
+   "to": 1898,
+   "share": {"1890": 0.27},
+   "where": "wharves",
+   "colours": {
+    "boots": ["#4a4038", "#4d3d2f", "#252425", "#76746f"],
+    "trousers": ["#8b7f69", "#7d715d", "#2f2d2c", "#3a2f27", "#3a3633"],
+    "shirt": ["#dcd8cf", "#cfcbc1", "#b9b6ae"],
+    "collar": "shirt",
+    "jacket": ["#b5a98c", "#a99d83", "#2f2c2c", "#3b352f", "#37363a", "#2b2a2c", "#3a2f27", "#45403b", "#2a2b31"],
+    "bowler": ["#2a2524", "#252425", "#33291f"]
+   },
+   "skin": [0.86, 1.05],
+   "about": {
+    "title": "Wharf labourer",
+    "text": "In pictures of Water Street and Market Square from the 1880s most working men wear a bowler. The jacket of unbleached canvas is that of a man weighing dried fish in a harbour warehouse. Pictures of the time are black and white, so the colours are only likely.",
+    "basis": "photo",
+    "cites": [
+     {"id": "photo-mun-2940"},
+     {"id": "photo-city-04-21-022"},
+     {"id": "photo-city-04-21-020"}
+    ]
+   },
+   "pieces": [
+    ["boots", 0, 383],
+    ["trousers", 383, 2167],
+    ["shirt", 2167, 2874],
+    ["collar", 2874, 3717],
+    ["jacket", 3717, 7607],
+    ["buttons", 7607, 7771],
+    ["bowler", 7771, 9330],
+    ["bowler_band", 9330, 9575],
+    ["hands", 9575, 10607]
+   ],
+   "stride": 1.144,
+   "height": 1.754,
+   "triangles": [18730, 5398, 1597, 427],
+   "clips": {"walk": 1.47, "idle": 15, "talk": 32.33},
+   "megabytes": 2.3,
+   "also": [
+    [1850, 1880]
+   ]
+  },
+  {
+   "file": "woman_1890.glb",
+   "dress": "1880-housewife-apron",
+   "set": {
+    "skin": [0.92, 1.06],
+    "colours": {
+     "bodice": ["#33302f", "#3a2f27", "#272a33", "#252425"],
+     "skirt": ["#2d2b2f", "#252425", "#3a2f27", "#2b2f3a"],
+     "apron": ["#d9d3c5", "#cfc7b4", "#c2b9a6", "skirt", "skirt"],
+     "shawl": ["#5a524c", "#4d3d2f", "#2f2d2d", "#252425", "#6b6353", "#45403b"]
+    }
+   },
+   "who": "Housewife",
+   "kind": "woman",
+   "from": 1880,
+   "to": 1911,
+   "share": {"1890": 0.12, "1905": 0.11},
+   "where": "doors",
+   "carries": {"pail": 0.1, "basket": 0.16, "umbrella": 0.45},
+   "colours": {
+    "boots": ["#231f1d", "#252425"],
+    "bodice": ["#33302f", "#3a2f27", "#272a33", "#252425"],
+    "collar": "bodice",
+    "skirt": ["#2d2b2f", "#252425", "#3a2f27", "#2b2f3a"],
+    "apron": ["#d9d3c5", "#cfc7b4", "#c2b9a6", "skirt", "skirt"],
+    "shawl": ["#5a524c", "#4d3d2f", "#2f2d2d", "#252425", "#6b6353", "#45403b"]
+   },
+   "skin": [0.92, 1.06],
+   "about": {
+    "title": "Housewife",
+    "text": "A dark bodice and skirt, a long white apron and a wool shawl. Pictures from before 1900 show women of the town at work in such aprons, and one of New Gower Street has a bareheaded woman standing in a doorway. Pictures of the time are black and white, so the colours are only likely.",
+    "basis": "photo",
+    "cites": [
+     {"id": "photo-mun-2717"},
+     {"id": "photo-mun-3123"},
+     {"id": "photo-city-03-01-009"}
+    ]
+   },
+   "pieces": [
+    ["boots", 0, 402],
+    ["bodice", 402, 3910],
+    ["buttons", 3910, 4402],
+    ["collar", 4402, 5245],
+    ["skirt", 5245, 7923],
+    ["apron", 7923, 9879],
+    ["shawl", 9879, 12593],
+    ["brooch", 12593, 12634],
+    ["bun", 12634, 13027],
+    ["hands", 13027, 14154]
+   ],
+   "stride": 0.963,
+   "height": 1.598,
+   "triangles": [19557, 5399, 1600, 430],
+   "clips": {"walk": 1.5, "idle": 15.53, "talk": 27.33},
+   "megabytes": 2.66,
+   "also": [
+    [1850, 1880],
+    [1911, 1921]
+   ]
+  },
+  {
+   "file": "woman_1935.glb",
+   "dress": "1930-woman",
+   "set": {
+    "stands": [
+     [1955, 1970]
+    ]
+   },
+   "who": "Woman of the 1930s",
+   "kind": "woman",
+   "from": 1930,
+   "to": 1940,
+   "share": {"1935": 0.16},
+   "carries": {"handbag": 0.5, "parcel": 0.12},
+   "colours": {
+    "stockings": ["#c49f7e", "#c2b59d"],
+    "bodice": ["#34344a", "#272a33", "#4d3d2f", "#55262e", "#26382e"],
+    "collar": "bodice",
+    "skirt": ["#34344a", "#272a33", "#4d3d2f", "#55262e", "#26382e"],
+    "felt_brim": "felt",
+    "boots": ["#2a201c", "#252425", "#4d3d2f"]
+   },
+   "skin": [0.86, 1.06],
+   "about": {
+    "title": "Woman of the 1930s",
+    "text": "A small print dress to below the knee, a coat with a fur collar and a small tilted hat. The shapes are in local pictures of the 1930s; the colours are guesses.",
+    "basis": "likely",
+    "cites": [
+     {"id": "photo-lebanesenl-20"},
+     {"id": "photo-city-01-13-021"},
+     {"id": "photo-city-01-12-018"}
+    ]
+   },
+   "pieces": [
+    ["stockings", 0, 1306],
+    ["bodice", 1306, 5485],
+    ["collar", 5485, 7320],
+    ["skirt", 7320, 10121],
+    ["belt", 10121, 11423],
+    ["felt", 11423, 12198],
+    ["felt_brim", 12198, 12982],
+    ["hands", 12982, 14186],
+    ["boots", 14186, 14588]
+   ],
+   "stride": 1.249,
+   "height": 1.623,
+   "triangles": [22996, 5399, 1598, 410],
+   "clips": {"walk": 1.2, "idle": 11.23, "talk": 27.67},
+   "megabytes": 2.73,
+   "also": [
+    [1921, 1930],
+    [1940, 1944],
+    [1955, 1970]
+   ]
+  },
+  {
+   "file": "woman_1950.glb",
+   "dress": "1947-woman-new-look",
+   "set": {"to": 1955},
+   "who": "Woman in a wide coat",
+   "kind": "woman",
+   "from": 1947,
+   "to": 1955,
+   "share": {"1955": 0.2},
+   "where": "shops",
+   "carries": {"handbag": 0.5},
+   "colours": {
+    "bodice": ["#2b4529", "#48604a", "#43567a", "#76746f"],
+    "collar": "bodice",
+    "skirt": ["#23262f", "#252425", "#2d4a8f"],
+    "boots": ["#e6e2da", "#d8d5cb", "#252425"]
+   },
+   "skin": [0.86, 1.06],
+   "about": {
+    "title": "Woman in a wide coat",
+    "text": "Skirts grew long and full after 1947. Pictures taken where Adelaide Street meets New Gower Street show women in wide loose coats about 1950, and colour slides of 1954 give a few real colours.",
+    "basis": "photo",
+    "cites": [
+     {"id": "photo-city-01-12-020"},
+     {"id": "photo-city-01-11-015"},
+     {"id": "photo-ich-avalon-6376"}
+    ]
+   },
+   "pieces": [
+    ["stockings", 0, 1324],
+    ["bodice", 1324, 4753],
+    ["buttons", 4753, 5040],
+    ["collar", 5040, 6875],
+    ["skirt", 6875, 9636],
+    ["belt", 9636, 10914],
+    ["hands", 10914, 12118],
+    ["boots", 12118, 12520]
+   ],
+   "stride": 1.402,
+   "height": 1.609,
+   "triangles": [19506, 5399, 1590, 390],
+   "clips": {"walk": 1.23, "idle": 16.67, "talk": 27.5},
+   "megabytes": 2.5,
+   "also": [
+    [1944, 1947]
+   ]
+  },
+  {
+   "file": "woman_1985.glb",
+   "dress": "1980-woman",
+   "set": {
+    "tints": [
+     [1, 1, 1],
+     [1.8, 0.95, 0.9],
+     [0.85, 1.05, 1.45],
+     [1.7, 1.65, 1.5],
+     [1.1, 1.4, 1.15],
+     [1.6, 1.25, 1.35]
+    ]
+   },
+   "who": "Woman of the 1980s",
+   "kind": "woman",
+   "from": 1980,
+   "to": 1992,
+   "share": {"1985": 0.26},
+   "where": "shops",
+   "carries": {"handbag": 0.5, "bag": 0.16, "umbrella": 0.3},
+   "colours": {
+    "boots": ["#1d1b1b", "#252425", "#c2b59d"]
+   },
+   "tints": [
+    [1, 1, 1],
+    [1.8, 0.95, 0.9],
+    [0.85, 1.05, 1.45],
+    [1.7, 1.65, 1.5],
+    [1.1, 1.4, 1.15],
+    [1.6, 1.25, 1.35]
+   ],
+   "skin": [0.86, 1.06],
+   "about": {
+    "title": "Woman of the 1980s",
+    "text": "A colour picture of 1980-83 shows a long bright red jumper over pale leggings and a beige trench coat. Others show the crowd outside City Hall on New Gower Street at Christmas 1990.",
+    "basis": "photo",
+    "cites": [
+     {"id": "photo-commons-nl-1980-83-20444888092"},
+     {"id": "photo-city-03-08-084"}
+    ]
+   },
+   "pieces": [
+    ["clothes", 0, 1820],
+    ["hands", 1820, 3024],
+    ["boots", 3024, 3468]
+   ],
+   "stride": 1.564,
+   "height": 1.609,
+   "triangles": [8612, 5399, 1600, 386],
+   "clips": {"walk": 1.23, "idle": 11.23, "talk": 27.33},
+   "megabytes": 1.61,
+   "also": [
+    [1970, 1980],
+    [1992, 2028]
+   ]
+  }
+ ]
+}

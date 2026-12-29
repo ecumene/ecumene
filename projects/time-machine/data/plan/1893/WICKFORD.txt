@@ -1,0 +1,25 @@
+# Sheet 7, 1893 (drawn after the fire of 8 July 1892, dated September 1893, later corrected with pasted slips), block WICKFORD (south side of Wickford St, "WICKFORD ST. (FORMERLY COURTING LANE)": houses 31 to 51 and the open land behind them). Format: see scripts/plan_tool.py
+# On the 1893 sheet a plain yellow house carries no letter: use D on those lines is inferred from that, not printed (label left empty).
+# "patch" in a note = drawn on a pasted slip of paler paper. The title of the volume says "REVISED & SHEET No 28 ADDED AUGUST 1902", but slips went on being pasted until about July 1911 (data/reference/maps.json), so a slip shows the ground in some year between September 1893 and about 1911, most likely after August 1902. The note says more where the directories do.
+# On the brown paper of the first drawing (September 1893) stand 51 with its west part, 39-37 (with the S), 35, 33-31 and the pair behind the street. One slip (x 1522-1796) holds 49, 47, 45 and 41 and just touches the corners of 51 and 39; another one, for block 44, covers the pair from the east.
+# This is the north end of block 44. No line is printed between the two, so the south side of the outline follows the north side of the outline in 44.txt.
+# Beside 51, 37, 35, 33 and 31 stands a small reference number of the map-maker at right angles to the street, too blurred to read, as on the 1880 sheet.
+block | WICKFORD | 1423,45.5 1532,45.5 1532.5,60 1743,62 1848,57.5 2006,57 2006,71 2050,75.5 2075,78 2100,79.5 2160,80 2148,210 2070,199 2132,273 2109,284 2021,292 1899,285 1694,251 1589,260 1571,279
+WICKFORD-wickford-51 | main | 51 | 1.5 | wood | ? | Wickford | D |  | first drawing | 1490,46 1532,46 1533,93 1490,92.5
+WICKFORD-wickford-51 | ext |  | 1 | wood | ? | Wickford | D |  | first drawing; one-storey west part on the street line, solid line to the house; not on the 1880 and 1889 sheets, so built between 1884 and September 1893 | 1469.5,45.5 1490,46 1490,92.5 1470,92.5
+WICKFORD-wickford-49 | main | 49 | 2 | wood | P | Wickford | D |  | patch; not on the 1889 sheet, built between the directories of 1894 and 1898; stands about 15 px back from the front of 51 | 1532.5,60.5 1576,61.5 1576.5,99 1534,97
+WICKFORD-wickford-47 | main | 47 | 1.5 | wood | ? | Wickford | D |  | patch, but the same house as on the 1880 and 1889 sheets | 1576,61.5 1616,62.5 1617,107.5 1576.5,107
+WICKFORD-wickford-45 | main | 45 | 2;3 | wood | P | Wickford | D |  | patch; 2 storeys on the street, 3 at the back (the ground falls to the south); not on the 1889 sheet, built between the directories of 1894 and 1898 | 1637,63 1684.5,62.5 1685,122 1637,122.5
+WICKFORD-wickford-41 | main | 41 | 1.5 | wood | ? | Wickford | S | S | patch, but the same house as on the 1880 and 1889 sheets; no S on those | 1700,62.5 1743.5,62 1743,105 1700,106
+WICKFORD-wickford-37-39 | main | 39;37 | 2 | wood | P | Wickford | S+D | S | first drawing; dashed partition at x 1800: 2 units, 39 west, 37 east with the S and the P (Thomas Rossiter, grocer, at 37 in the directories of 1890 and 1894); no letter in 1914 | 1754,62 1848.5,58 1849,121 1754.5,124
+WICKFORD-wickford-35 | main | 35 | 2.5 | wood | ? | Wickford | D |  | first drawing | 1848.5,58 1887,56.5 1888,120.5 1849,121
+WICKFORD-wickford-31-33 | main | 33;31 | 2.5 | wood | ? | Wickford | D |  | first drawing; dashed partition at x 1965: 2 units, 33 west, 31 east; 2 1/2 is printed across both; no P and no part behind 31 here | 1918.5,56.5 2005.5,57.5 2006,101 1918.5,99.5
+WICKFORD-wickford-31-33 | ext |  | 1 | wood | ? | Wickford | D |  | first drawing; west side of 33, opening to the house; gone by 1914 | 1895.5,67 1918.5,66.5 1918.5,99.5 1896,99.5
+WICKFORD-yard-arb80 | main |  | 2.5 | wood | ? | yard | D |  | first drawing; reference number 80 (with 82 below it on the slip); west half of a pair on the open land behind Wickford St, solid line between the halves; same house as on the 1880 and 1889 sheets, gone by 1914 (80, 81, 79 and 82 struck out there). The south-east corner is hidden under a slip | 1896.5,182 1946.5,183.5 1946.5,206.5 1946.5,210.3 1946.6,214.1 1946.7,217.9 1946.8,221.7 1946.9,225.5 1947,229.3 1895,228
+WICKFORD-yard-arb81 | main |  | 2.5 | wood | ? | yard | D |  | first drawing; reference number 81 (and 79); east half of the pair, almost wholly hidden under the slip for block 44. That slip was pasted about 42 degrees askew, but it repeats the south wall of the pair (the line 1863,291 to 1943,218, 108 px long, with 80, 82, 81 and 79 along it), so the pair still stood when the slip was drawn. Size taken from the 1880 sheet | 1946.5,183.5 2004,185.5 2004,232 1947,229.3 1946.9,225.5 1946.8,221.7 1946.7,217.9 1946.6,214.1 1946.5,210.3 1946.5,206.5
+
+fence | street line east of 31 on to Moore St; it lies about 1.5 m further south than in front of 31 and than the front of the house 27/25 of the 1880 and 1889 sheets, which is gone here | 2006,71 2050,75.5 2075,78 2100,79.5 2160,80
+
+# street furniture and ground
+alarm | number not readable, cut by the edge of the sheet; 227 in 1914 (Lime St and Wickford St) | 1430,4
+# The corner of the sheet shows no hydrant at the west end of Wickford St.

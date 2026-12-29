@@ -1,0 +1,96 @@
+# Sheet 7, 1880 ("Surveyed November 1880. Revised to March 1884"), block 41 (Barter's Hill, Cuddihy's Lane, Finn's Lane, New Gower St). Format: see scripts/plan_tool.py
+# Key of this sheet: "NUMBERS PARALLEL with direction of Streets are existing Street numbers. REFERENCE NUMBERS are arbitrary, each block numbered separately." So the number field holds only the parallel ones (New Gower St, Cuddihy's Lane 3 to 13). Houses that show only a number at right angles to the street have an empty number field; that number is in the note as "reference number". They are not addresses.
+# Roof: "WOODEN HOUSES, if not otherwise marked, have shingled roofs" (key), so ? on a yellow house means unmarked and, by the key, shingled.
+# A plain yellow house carries no letter: use D on those lines is inferred from that, not printed (label left empty).
+# "slip" in a note = drawn on the paler paper pasted over New Gower St between Barter's Hill and Cuddihy's Lane (everything south of y 994, with NEW GOWER lettered again): state of the revision between November 1880 and March 1884.
+# A green H (specially hazardous) stands in the yard between the coopers and the stable, at 275,815.
+block | 41-north | 285,91.5 340,84.4 346.5,146 350,160 350,181 355,218.7 357.3,236 374.4,362.3 387,454 392.7,493.5 392.7,503.5 400,547 401,562.3 409.7,606.8 406.8,624.3 197.3,660.7 198,645 202.7,596 215,450 216.5,434.5 233.7,232.3 276,231 271,192.3 268,172.3 266.6,98.7
+block | 41-south | 193.7,676 247.7,670.7 350.2,661.8 351.3,672.7 369.7,671.3 373.7,714 382.7,734.7 396,792.7 406,840.7 418.5,845.7 441,915.2 463,971 479.3,1017.7 491.8,1061.8 498.5,1086.8 505.2,1103.5 526.5,1154 226,1169 224.8,1131.3 165.5,1132.3 164.5,1069 163,1003 152,1003 152,995 154.5,992 149.5,900 146,832 174.3,834.7 181,787 190.7,697.2
+
+# --- north part: Barter's Hill, Cuddihy's Lane 2-12, Finn's Lane 14-17 (all reference numbers)
+41-cuddihy-47-49 | main |  | 2.5 | wood | ? | Cuddihy's Lane | D |  | dashed partition: 2 units, reference number 2 north, 3 south | 284.9,91.6 340.1,84.4 346.6,146.3 291.1,153.4
+41-cuddihy-47-49 | ext |  | 1 | wood | ? | Cuddihy's Lane | D |  | porch of 2, not coloured on the sheet | 340.1,84.4 353.7,83 354.7,95.9 342,98
+41-cuddihy-47-49 | ext |  | 1 | wood | ? | Cuddihy's Lane | D |  | porch of 3, not coloured on the sheet | 345.5,133.2 358.7,131.6 361.1,143.7 346.6,146.3
+41-cuddihy-arb71 | main |  | 2.5 | wood | ? | Cuddihy's Lane | D |  | dashed partition: 2 units, reference number 5 west, 4 east, both printed below the south wall; the only house of the row that stands across the lane | 270.9,192.3 350.1,180.9 355.1,218.7 275.9,230.9
+41-cuddihy-arb71 | ext |  | 1 | wood | ? | Cuddihy's Lane | D |  | back part of 5 at the north-west corner, not coloured | 268,172.3 283.7,170.9 285.1,190.1 270.9,192.3
+41-cuddihy-arb71 | ext |  | 1 | wood | ? | Cuddihy's Lane | D |  | back part of 4 at the north-east corner, not coloured, opening to the house | 329.9,163.4 350.1,160.1 350.1,180.9 331.1,183.4
+41-cuddihy-33-43 | main |  | 2.5 | wood | ? | Cuddihy's Lane | D |  | dashed partitions: 3 units, reference numbers 6 north, 7 middle, 8 south | 306.6,243 357.3,235.9 374.4,362.3 325.1,369.7
+41-cuddihy-33-43 | ext |  | 1 | wood | ? | Cuddihy's Lane | D |  | front porch of 6, not coloured; its figure is only a dot | 360.9,260.9 372.3,259.4 373.4,272.3 363,274
+41-cuddihy-33-43 | ext |  | 1 | wood | ? | Cuddihy's Lane | D |  | front porch of 7, not coloured; its figure is only a dot | 364.2,284 375.9,282.5 376.3,295.9 366,297.7
+41-cuddihy-33-43 | ext |  | 1 | wood | ? | Cuddihy's Lane | D |  | front porch of 8, not coloured | 372.4,347 382.3,345.9 383,360.5 374.4,362.3
+41-cuddihy-29 | main |  | 2.5 | wood | ? | Cuddihy's Lane | D |  | reference number 9 | 325.1,369.7 374.4,362.3 380.9,411.6 331.6,418.7
+41-cuddihy-29 | ext |  | 1 | wood | ? | Cuddihy's Lane | D |  | front porch, not coloured | 374.4,362.3 388.3,360 390.1,371.6 376.3,373
+41-cuddihy-27 | main |  | 2.5 | wood | ? | Cuddihy's Lane | D |  | reference number 10 | 331.6,418.7 380.9,411.6 387.3,453.7 338,460.5
+41-cuddihy-27 | ext |  | ? | wood | ? | Cuddihy's Lane | D |  | front porch, not coloured, no storeys printed | 380.9,411.4 390.1,410 391,425.4 383,426.5
+41-cuddihy-23-25 | main |  | 2.5 | wood | ? | Cuddihy's Lane | D |  | reference number 11 | 338,460.5 387.3,453.7 392.7,493.5 344.3,501
+41-cuddihy-23-25 | ext |  | ? | wood | ? | Cuddihy's Lane | D |  | front porch, not coloured, no storeys printed; the passage between this house and 12 is open to the lane | 391,481.2 399.3,480.4 400.7,493.2 392.7,494
+41-cuddihy-21 | main |  | 2.5 | wood | ? | Cuddihy's Lane | D |  | reference number 12 | 349.3,511 393,503.5 399.8,546.8 355.2,553.2
+41-cuddihy-21 | ext |  | ? | wood | ? | Cuddihy's Lane | D |  | front porch, not coloured, no storeys printed | 395.3,518.3 404.3,517 405.8,531.5 397.5,532.5
+41-bartershill-arb55 | main |  | 2 | wood | ? | Barter's Hill | D |  | reference number 55; the only house on Barter's Hill above Finn's Lane; it stands about 1.5 m behind the street line. Red number 24 on the 1889 sheet, and 24 Barter's Hill in the directories of 1885-86 (James Doyle) and 1890 (James O'Neill, cooper); gone on the first drawing of September 1893, where 22-26 stands on its south edge; the rest of its ground went to 28-30 | 229.7,396.5 285.2,390 287.7,427 231.5,433.5
+41-bartershill-arb55 | ext |  | 1 | wood | ? | Barter's Hill | D |  | back part, not coloured; the 1 is only a faint stroke here, clear on the 1889 sheet | 285.8,405.7 296,405.2 298.5,427 287.7,427.3
+41-bartershill-arb55 | ext |  | ? | wood | ? | Barter's Hill | D |  | small porch on the south side, not coloured, no storeys printed | 261.8,430.4 276.3,428.6 276.3,438 263.5,439.3
+41-finn-20-24 | main |  | 2.5 | wood | ? | Finn's Lane | D |  | dashed partition: 2 units, reference number 17 west, 16 east | 202.7,596.5 296,578 306.3,624.3 200.2,645
+41-finn-14-18 | main |  | 2.5 | wood | ? | Finn's Lane | D |  | dashed partition: 2 units, reference number 15 west, 14 east; stands about 3 px further back than the west pair | 297.7,581 401,562.3 409.7,606.8 306.3,624.3
+
+# --- south part: Barter's Hill 40-45, Finn's Lane 18, Cuddihy's Lane 3-13, New Gower St 48-62
+41-bartershill-12-16 | main |  | 2.5 | wood | mansard | Barter's Hill | D |  | reference number 45, no partition; mansard, flat top P, no letters on the slopes. Brighter yellow and browner ink than the rest: put in at the revision to March 1884 (on the 1889 copy this house stands on a pasted patch), so built or rebuilt between November 1880 and March 1884. An uncoloured strip 20 px wide lies between it and Finn's Lane, enclosed by lines | 190.7,697.2 248.2,695.5 249,721 243.5,792.5 181,787
+41-bartershill-10 | main |  | 2 | wood | ? | Barter's Hill | D |  | reference number 43 | 181,787 221,790.5 218,816 214.3,837.7 174.3,834.7
+41-bartershill-10 | ext |  | 1 | wood | ? | Barter's Hill | D |  | back part, coloured only near the house, opening to it | 219.2,805.3 232.7,806.8 228.5,827.3 216.5,826
+41-bartershill-10 | ext |  | ? | wood | ? | Barter's Hill | D |  | small front porch or bay, not coloured, no storeys printed | 169.3,801.8 178.7,802.7 177,815.4 167.7,813.8
+41-finn-arb18 | main |  | 1.5 | shed | ? | Finn's Lane | factory | Cooper | reference number 18; cooper's shop, dashed partition to the dwelling 20 east of it; gone on the 1893 sheet (open yard) | 249,670.2 314,665 315.2,716.3 251,720.7
+41-cuddihy-arb20 | main |  | 1.5 | wood | ? | Cuddihy's Lane | D |  | reference number 20; dwelling at the corner of Finn's Lane, under one roof with the cooper's shop 18, dashed partition; gone on the 1893 sheet (open yard) | 314,665 350.2,661.8 351.3,672.7 369.7,671.3 373.7,714 315.2,716.3
+41-cuddihy-17 | main | 13 | 2.5 | wood | ? | Cuddihy's Lane | D |  | street number 13, reference number 22 | 343,743.5 382.7,734.7 396,792.7 353.5,799.2
+41-cuddihy-17 | ext |  | 1 | wood | ? | Cuddihy's Lane | D |  | small back porch, not coloured | 338,767.7 348.2,766 351.5,780.5 341.8,784
+41-cuddihy-15 | main | 11 | 2.5 | wood | ? | Cuddihy's Lane | S | S. | street number 11, reference number 23; shop | 353.5,799.2 396,792.7 406,840.7 361,847.8
+41-cuddihy-15 | ext |  | 1 | wood | ? | Cuddihy's Lane | S |  | back part, opening to the shop | 334,818.5 356.8,814.5 361,847.8 338,851.8
+41-cuddihy-15 | ext |  | 1 | shed | ? | Cuddihy's Lane | S |  | grey shed at the end of the back part, solid line between | 312.7,821.3 334,818.5 338,851.8 316.8,856
+41-cuddihy-7-13 | main | 9;7 | 2.5 | wood | ? | Cuddihy's Lane | D |  | dashed partition: 2 units, 9 north (reference number 24), 7 south (reference number 25) | 360.2,859.7 418.5,845.7 441,915.2 379.7,928.5
+41-cuddihy-7-13 | ext |  | 1 | wood | ? | Cuddihy's Lane | D |  | back part of 9, opening to the house | 328.2,879.7 365.3,878 370.7,897 327.2,898.3
+41-cuddihy-5 | main | 5 | 2 | wood | ? | Cuddihy's Lane | S | S | street number 5, reference number 26; shop; 3 storeys with composition roof and a passage under on the 1893 sheet | 387.3,927.7 441,915.2 463,971 403.5,984.7
+41-cuddihy-5 | ext |  | 1 | wood | ? | Cuddihy's Lane | S |  | back part, only along the south half of the house | 367.2,962.7 396.5,957 403.5,984.7 392,989.5 374.8,991
+41-cuddihy-3-b | main | 3 | 2.5 | wood | ? | Cuddihy's Lane | D |  | street number 3, reference number 27; the first figure of the storeys is damaged; upper half on the first drawing, lower half on the slip. A dashed line divides it from the store 28 under the same roof line. Gone on the 1893 sheet: the iron clad bakery 41-cuddihy-3 covers its ground | 417.7,982.7 463,970.5 479.3,1017.7 431.8,1025.5
+41-cuddihy-3-b | ext |  | 1 | wood | ? | Cuddihy's Lane | D |  | back part, opening to the house | 392,989.5 417.7,982.7 423,1003.5 400.2,1011.3
+41-cuddihy-arb28 | main |  | 2.5 | shed | ? | Cuddihy's Lane | warehouse |  | slip; reference number 28, no street number; front part of the bakery buildings, grey; no word inside; opening in the south wall to the yard of New Gower St. Gone on the 1893 sheet (new bakery 41-cuddihy-3) | 431.8,1025.5 479.3,1017.7 491.8,1061.8 445.7,1069.3
+41-cuddihy-arb28 | ext |  | 3.5 | shed | ? | Cuddihy's Lane | warehouse |  | slip; grey, behind 28, opening between them | 380.5,1037.7 431.8,1025.5 445.7,1069.3 390.2,1078.8
+41-cuddihy-arb28 | ext |  | 1 | shed | ? | Cuddihy's Lane | warehouse |  | slip; grey link between the bakery 38 and the building behind 28 | 364.5,1037.7 380.5,1037.7 390.2,1078.8 366,1086
+41-yard-arb38 | main |  | 4 | ironclad | P | yard | factory | 7 CLAD; Bakery | slip; bakery, reference number 38 (in the yard beside it); coloured grey (wood); the sign before CLAD is the key's sign for tin or metal (an angle like a 7, its stem at the right end of the bar), so clad in tin or metal and entered as ironclad (the sheet spells it out on another building: "Tin Clad all Sides", 30 Holdsworth St); 4 storeys: the figure is open at the top and easily taken for an H, it is clearer on the 1889 sheet. The 1893 sheet has an iron clad bakery of 3 storeys (41-cuddihy-3) with ovens on this ground | 282.7,1001.3 363,1001 365.5,1086 284,1087.7
+41-yard-arb101 | out |  | 1 | shed | ? | yard | shed |  | reference number 39 | 282.3,967.2 348,969.3 348,990.2 282.7,989.3
+41-bartershill-arb42 | main |  | 2 | shed | ? | Barter's Hill | warehouse |  | reference number 42; shed or store behind a yard 8 m deep on Barter's Hill, no word inside; gone on the 1893 sheet (stable and storage, slip) | 219,849 259,848 260.7,910 219.7,910.5
+41-bartershill-arb41 | main |  | 2 | shed | ? | Barter's Hill | stable |  | reference number 41; stable (X); gone on the 1893 sheet, a larger stable stands further north | 228.2,910.5 260.7,910 266,909.7 266.5,948 229.3,949
+41-bartershill-arb40 | main |  | 2 | shed | ? | Barter's Hill | warehouse |  | reference number 40; shed or store, no word inside; gone on the 1893 sheet | 223,949.5 229.3,949 266.5,948 267.5,980 266,1013 221.8,1014.7
+41-yard-cooper | main |  | 1 | shed | P | yard | factory | Cooper | cooper's shop without a number, against the east side of the stable 41; gone on the 1893 sheet | 261,900 317,899.5 317.3,948 266.5,948 266,909.7 260.7,910
+41-bartershill-4 | main |  | 3 | wood | P | Barter's Hill | D |  | slip; no number printed; opening in the wall to the shop at 62 New Gower | 163,1003 220.5,999.5 223,1068 164.5,1069
+41-newgower-62 | main | 62 | 2.5 | wood | mansard | New Gower | S | GRO | slip; street number 62, reference number 37; grocer; corner of Barter's Hill, front about 4 m behind that of 60; mansard on the New Gower St side only, flat top P, front slope x | 164.5,1069 223,1068 224.8,1131.3 165.5,1132.3
+41-newgower-60 | main | 60 | 2.5 | wood | mansard | New Gower | D |  | slip; street number 60, reference number 36; no word (sail loft on the 1893 sheet); mansard, flat top P, slopes x front and back | 223.8,1099.3 276.8,1098.8 277.7,1165.7 226,1169
+41-newgower-60 | ext |  | 2.5 | wood | ? | New Gower | D | open under | slip; open at ground level | 223.4,1064.7 276.3,1064 276.8,1098.8 223.8,1099.3
+41-newgower-60 | ext |  | 1 | wood | ? | New Gower | D |  | slip; opening to the part south of it | 222.5,1041.3 244.3,1040.7 244.3,1064.3 223.4,1064.7
+41-newgower-58 | main | 58 | 2.5 | wood | mansard | New Gower | D |  | slip; street number 58, reference number 35; mansard, flat top P, slopes x front and back | 277.2,1107 342.5,1105.7 344,1163 277.7,1165.7
+41-newgower-58 | ext |  | 1 | wood | ? | New Gower | D |  | slip | 326,1087.5 341,1087 342.5,1105.7 326.3,1106
+41-newgower-54 | main | 56 | 2.5 | wood | ? | New Gower | D |  | slip; street number 56, reference number 34 | 342.5,1105.7 393.7,1105.2 395.5,1161 344,1163
+41-newgower-54 | ext |  | 1 | wood | ? | New Gower | D |  | slip; opening to the house | 341,1087 357.7,1086.3 358.5,1105.5 342.5,1105.7
+41-newgower-54 | ext |  | 1 | wood | ? | New Gower | D |  | slip; small back porch, not coloured | 377.3,1096.3 393.5,1096 393.7,1105.2 377.3,1105.4
+41-newgower-50-52 | main | 54;52;50 | 2.5 | wood | ? | New Gower | S | S; S. | slip; dashed partition: 2 units, 54 west (reference number 33), 52 and 50 east (reference number 32) | 394,1110.5 463.5,1106.8 478.5,1157.7 395.5,1161
+41-newgower-50-52 | ext |  | 1 | wood | ? | New Gower | S |  | slip; back part of 54, solid line to the other one | 392.7,1078.5 409.7,1076.3 419.7,1109.5 394,1110.5
+41-newgower-50-52 | ext |  | 1 | wood | ? | New Gower | S |  | slip; back part of 52-50; its thin north wall stands just clear (about 0.3 m) of the bakery buildings |  411.4,1079.6 414.7,1079.2 417.9,1078.7 421.2,1078.3 424.5,1077.9 427.7,1077.4 431.0,1077.0 441.3,1107.8 419.7,1109.5
+41-newgower-48 | main | 48 | 2.5 | wood | ? | New Gower | S | GRO | slip; street number 48, reference number 31; grocer; corner of Cuddihy's Lane | 463.5,1111.8 505.2,1103.5 526.5,1154 478.5,1157.7
+41-newgower-48 | ext |  | 1 | wood | ? | New Gower | S |  | slip; opening to the shop | 458,1094 498.5,1086.8 505.2,1103.5 463.5,1111.8
+
+fence | yard line on Barter's Hill, from the house 5 to the street line | 233.7,232.3 276,231
+fence | dashed line, north side of the yards on Barter's Hill | 235,255 299,244
+fence | dashed line between the yards of Barter's Hill and Cuddihy's Lane, north of the house 55 | 279,250 284,373
+fence | solid yard line south of the house 55 | 215,450 288,445
+fence | dashed line between the yards of Barter's Hill and Cuddihy's Lane, south of the house 55 | 287.5,433 289,480 291.5,527 294,560 296.5,578
+fence | dashed line behind the houses 4 and 5 | 285,169.5 329.9,163.4
+fence | yard line west of the houses 2 and 3 | 266.6,98.7 268,172.3
+fence | dashed line dividing the yard behind 5 and 4 | 307.7,168 308.7,187.5
+fence | street line of the forecourt of Finn's Lane 14-17, about 1.9 m in front of the houses | 197.3,660.7 406.8,624.3
+fence | front of the yard before the stores 40, 41 and 42 on Barter's Hill | 174.3,834.7 146,832 149.5,900 154.5,992 152,995 152,1003 163,1003
+fence | solid line from the cooper's shop to the back part of 9 Cuddihy's Lane | 317,899.5 327.2,898.5
+fence | dashed line around the yard of 7 Cuddihy's Lane | 345.5,900 350.5,934 379.7,928.5
+fence | dashed line between the yards of 39 and 38 | 268,1003 300,999 345,994 374.8,991
+fence | dashed line in the yard strip behind 58 New Gower | 280,1097.3 326,1097
+
+# street furniture and ground
+hydrant | circle, coloured green, Barter's Hill, at the north end of a 4 inch main ("4\" Pipe") | 92,500
+# The other green circle, 193,1275, stands on the south side of New Gower St at the 10 inch main and belongs to block 46.
+# Printed: width of Barter's Hill 39' (at 83-145,838) and 55' (at 85-135,1085); "(35')" = ground height at the foot of the hill (120,1217). No fire alarm is drawn here.

@@ -1,0 +1,27 @@
+# Sheet 7, 1914, block 47 (New Gower south side 27-35, Adelaide west side 11-17, George, Holdsworth). Format: see scripts/plan_tool.py
+# 1914 letters shops and works; all the buildings here are lettered. Roof ? = no roof mark is printed.
+# Numbers at right angles to the street are the map-maker's own and stand in the note as "arbitrary N".
+block | 47 | 888,1317 956,1312 1007,1309 1075,1305 1084,1431 1088,1481 1094,1558 1029,1561 994,1565 907,1570 904,1512 899,1443 898,1432 894,1377
+
+# --- New Gower St, south side
+47-newgower-33-35 | main | 35;33 | 2.5 | wood | ? | New Gower | S | Chinese Laundry | first letters blurred; no partition drawn between 35 and 33; corner of Holdsworth St, the west wall runs under the hydrant circle | 888,1317 956,1312 960,1373 894,1377
+47-newgower-33-35 | ext |  | 1 | wood | ? | New Gower | S |  | narrow back part of the laundry | 894,1377 943,1375 945,1386 894,1389
+47-newgower-33-35 | ext |  | 1 | shed | P | New Gower | shed | (S.P.)? | small letters in brackets, not certain, probably S.P. = stove pipe; arbitrary 15 with a stroke through it | 894,1389 945,1386 949,1428 898,1432
+47-newgower-31 | main | 31 | 3 | wood | P | New Gower | S | Gro |  | 956,1312 1007,1309 1015,1411 963,1415
+47-newgower-31 | ext |  | 3 | wood | ? | New Gower | S |  | no roof mark seen | 978,1414 1015,1411 1016,1436 979,1439
+47-newgower-31 | ext |  | ? | ? | ? | New Gower | ? |  | small box behind the shop, outlined but not coloured, partly under the block number; perhaps an open yard | 963,1415 978,1414 979,1427 965,1427
+47-newgower-27-29 | main | 29;27 | 3 | wood | P | New Gower | S | D.G. ; Sail Loft over | dry goods below, sail loft above; the east front also has number 17 Adelaide St; corner of Adelaide St | 1007,1309 1075,1305 1084,1431 1016,1436
+
+# --- Adelaide St, west side, and George St corner
+47-adelaide-15 | main | 15 | 3.5 | wood | ? | Adelaide | S | Rest. | restaurant; gone by 1925 (a 4-storey warehouse in its place) | 1023,1436 1084,1431 1088,1481 1027,1485
+47-adelaide-15 | ext |  | 2 | wood | P | Adelaide | S |  |  | 1002,1437 1023,1436 1025,1467 1004,1469
+47-adelaide-15 | ext |  | 1 | wood | P | Adelaide | S |  |  | 1004,1469 1025,1467 1028,1485 1005,1487
+47-adelaide-11-13 | main | 13;11 | 3.5 | wood | ? | Adelaide | S | Gro. | grocery; no partition drawn between 13 and 11; corner of George St | 1024,1486 1088,1481 1094,1558 1029,1561
+
+# --- Holdsworth St, east side, and George St corner
+47-blockpump | main |  | 3 | shed | mansard | Holdsworth | factory | Block & Pump Mfg. ; (Gas Eng) | gas engine; arbitrary 14; mansard on the Holdsworth St side only, as the drawn profile shows: flat top P, the mark on the slope is blotted (x on the 1893 sheet) | 899,1443 966,1439 970,1507 904,1512
+47-blacksmith | main |  | 2.5 | shed | ? | George | S+D | B. Sm. ; (Dwg Over) | smithy below, dwelling above; corner of Holdsworth St; arbitrary 12 | 904,1512 990,1506 994,1565 907,1570
+
+# --- lot lines and water supply
+fence | solid line on Holdsworth St between the laundry shed and the block and pump works | 898,1432 899,1443
+fence | solid line on George St between the smithy and 11 Adelaide | 994,1565 1029,1561

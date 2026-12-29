@@ -1,0 +1,63 @@
+# Sheet 7, 1925, block 43B (New Gower, Adelaide, Dammerill's Lane, Lime). Format: see scripts/plan_tool.py
+# All wooden buildings are yellow on the 1925 sheet, sheds and stables too, so walls is wood throughout unless noted. D = dwelling, S = store as printed.
+# number: the number in use in 1925, then after a slash the struck-out older one. Arbitrary (map-maker's) numbers stand in the note, struck out or new (26A, 26B, 16A).
+# "CONTRACTORS YARD" is lettered across the yard between Adelaide St and Lime St.
+# Struck out on empty ground: Lime 7, 5 and 3 (with arbitrary 32 and 31) and arbitrary 63: the houses and the shed of 1914 are gone.
+# The rough back wall of 43B-newgower-16 (main and brick nogged part) is given about 5 px too far north on purpose: the words "Bk Nogged" run along that wall and would otherwise catch the snapping.
+block | 43B | 1156,741 1431.7,722 1483,719 1532,716 1588,712 1643,708 1647,757 1650,790 1656,870 1661,915 1659,945 1653,996 1648,1035 1641,1114 1599,1118 1539,1123 1500,1126 1442,1132 1381,1137 1339,1140 1310,1143 1272,1145 1190,1151 1180,1140 1171,1032 1167,948 1162,867
+
+# --- Dammerill's Lane, south side
+43B-dammerill-7-9 | main | 11/9;9/7 | 2 | wood | P | Dammerill's Lane | D | D | dashed partition to 7/5 (one building), where the roof mark is printed; none is drawn between 11 and 9 | 1431.7,722.3 1483.3,719.0 1485.7,763.3 1435.0,766.0
+43B-dammerill-5 | main | 7/5 | 2 | wood | P | Dammerill's Lane | D | D | dashed partition to 11-9, where 2 is printed | 1483.3,719.0 1532.3,715.7 1535.7,759.0 1485.7,763.3
+43B-dammerill-3 | main | 5;3 | 2.5 | wood | P | Dammerill's Lane | D | D | 5 stands where 3 stood in 1914 and a new 3 beside it, no struck-out figure is visible; dashed partition to 1 (one building), where the roof mark is printed | 1532.3,715.7 1588.3,712.3 1591.7,762.3 1536.7,765.7
+43B-dammerill-1 | main | 1 | 2.5 | wood | P | Dammerill's Lane | D | D | dashed partition to 5-3, where 2 1/2 is printed; corner of Lime St | 1588.3,712.3 1642.7,708.3 1647.3,757.3 1591.7,762.3
+
+# --- Adelaide St, east side, and the contractor's yard behind
+43B-yard-stable | out |  | 2 | wood | P | yard | stable |  | stable (X); arbitrary 26B (518 struck out); drawn slightly larger and about 1 m further south-west than in 1914 | 1235.0,789.0 1284.0,785.7 1286.7,820.0 1237.3,823.3
+43B-yard-26A | out |  | 1 | wood | P | yard | warehouse | Storage | new since 1914; arbitrary 26A | 1371.7,811.7 1437.3,807.7 1440.7,847.7 1375.0,851.7
+43B-adelaide-26 | main |  | 1 | wood | P | Adelaide | shed | OH | new since 1914; 26 is printed at a right angle to the street, so it is taken as an arbitrary number | 1162.3,866.7 1288.3,857.7 1290.7,890.0 1164.3,897.3
+43B-adelaide-24 | main | 24 | 3 | wood | P | Adelaide | S+D | Carriage Shop ; Dwg over | carriage shop on the ground floor, dwelling above; arbitrary 53 struck out | 1164.3,897.3 1290.7,890.0 1293.3,939.0 1167.3,948.3
+43B-adelaide-24 | ext |  | 2 | wood | P | Adelaide | factory |  | back part of the carriage shop | 1290.7,890.0 1366.0,886.0 1369.0,935.7 1293.3,939.0
+43B-adelaide-24 | ext |  | 1 | wood | P | Adelaide | factory |  | end of the carriage shop | 1366.0,886.0 1396.7,885.7 1399.3,935.0 1369.0,935.7
+43B-adelaide-24 | ext |  | ? | wood | ? | Adelaide | factory | Forge | new since 1914, south-east side cut off slantwise; no storeys or roof mark printed | 1396.7,885.7 1430.7,884.3 1430.0,902.3 1399.3,935.0
+43B-adelaide-20 | main | 20 | 3 | wood | P | Adelaide | S | Second Hand S | arbitrary 51 struck out | 1165.7,963.3 1227.7,959.0 1231.0,1026.7 1169.3,1030.0
+43B-adelaide-20 | ext |  | 1 | wood | P | Adelaide | S |  |  | 1230.0,991.7 1251.7,990.0 1254.0,1023.3 1231.0,1026.0
+
+# --- New Gower St, north side, 30 to 10
+43B-newgower-halley | main | 30/28;26 | 3 | concrete | P | New Gower | warehouse | Halley & Co Who. D.G. (conc) | wholesale dry goods; new concrete building on the site of the brick shops 28 and 26 of 1914; elevator (E) in the north-west corner; "NONE" lettered along the east wall = no windows there (also on the 1946 sheet); the corner of New Gower and Adelaide is cut off, but a thin line completes the square corner, so the upper floors probably project over it; the wall to 26 runs on about 8 px past the front to a short cross line (fire wall); arbitrary 46 and 45 struck out | 1170.7,1032.3 1262.7,1025.7 1272.3,1145.0 1190.0,1150.7 1180.0,1140.0
+43B-newgower-24 | main | 26/24 | 3 | wood | P | New Gower | S | S | raised from 2 1/2 to 3 storeys since 1914 and nearly 3 m deeper (takes in the link and the light well behind it); arbitrary 44 struck out | 1267.7,1073.3 1306.0,1071.0 1310.0,1143.3 1272.3,1145.0
+43B-newgower-24 | ext |  | 1 | wood | P | New Gower | S |  |  | 1262.7,1025.7 1299.3,1022.3 1305.0,1071.0 1267.7,1073.3
+43B-newgower-22 | main | 24/22 | 3 | wood | P | New Gower | S | Cleaning & Pressing | the words run across both parts | 1305,1071 1333.3,1067.7 1339.3,1140.0 1310.0,1143.3
+43B-newgower-22 | ext |  | 2 | wood | ? | New Gower | S | Cleaning & Pressing | 1 storey in 1914; no roof mark seen | 1302.7,1034.3 1331.0,1030.7 1333.3,1067.7 1305,1071
+43B-newgower-20 | main | 22/20 | 2.5 | wood | x;P | New Gower | S | S | solid wall to 20/18 (dashed in 1914); peaked roof drawn in profile, sideways: x (shingle) on the front slope, P on the back slope and on the flat behind it; arbitrary 42 struck out | 1333.3,1067.7 1374.3,1064.3 1380.7,1136.7 1339.3,1140.0
+43B-newgower-20 | ext |  | 2 | wood | P | New Gower | S | CONC? 1? | small blurred word, probably CONC 1st: concrete ground floor (so on the 1946 plan) | 1331.0,1030.7 1368.3,1027.7 1374.3,1064.3 1333.3,1067.7
+43B-newgower-18 | main | 20/18 | 2.5 | wood | o | New Gower | S | S ; R.C. | "R. C." lettered along the front = rough cast (plastered) front (also on the 1914 and 1946 sheets); the arbitrary 41 of 1914 is no longer printed | 1374.3,1064.3 1435.7,1059.3 1441.7,1131.7 1380.7,1136.7
+43B-newgower-18 | ext |  | 1 | wood | P | New Gower | S |  |  | 1369.0,1004.0 1404.0,1001.0 1409.3,1061.7 1374.3,1064.3
+43B-newgower-18 | ext |  | 2 | wood | P | New Gower | S |  | L-shaped back building | 1385.0,973.3 1427.7,970.0 1435.7,1059.3 1409.3,1061.7 1404.0,1001.0 1386.0,1001.7
+43B-newgower-16 | main | 16;18 | 3 | wood | o | New Gower | S | S | dashed partitions: passage bay, shop, and 14; passage or driveway under the west end (lines with curved ends); red strip along the back wall: brick nogged; roof mark printed in 14; 18 is new, 16 is unchanged | 1435.7,1047 1511.7,1043.5 1500.0,1126.0 1441.7,1131.7
+43B-newgower-16 | ext |  | 1 | wood | x | New Gower | shed | OH | shed beside the passage | 1432.3,1011.7 1452.7,1010.7 1455.0,1051.7 1435.7,1053.3
+43B-newgower-16 | ext |  | 1 | bricknogged | x | New Gower | S | Brick Nogged | red: wooden frame filled with brick | 1480,1017 1517,1018 1511.7,1043.5 1476.0,1045
+43B-newgower-16 | ext |  | 1 | wood | x | New Gower | shed | OH | small shed behind the brick nogged part | 1482.3,1001.7 1519.3,1002.3 1517,1018 1480,1017
+43B-newgower-14 | main | 14 | 3 | wood | o | New Gower | S | Who. Produce | wholesale produce; dashed partition to 16, where 3 is printed; back wall brick nogged (red strip) | 1511.7,1048.3 1548.3,1046.7 1539.3,1123.3 1500.0,1126.0
+43B-newgower-14 | ext |  | 2 | wood | P | New Gower | S |  | longer and higher than in 1914 | 1526.7,957.7 1564.3,962.3 1548.3,1046.7 1511.7,1048.3
+43B-newgower-10-12 | main | 12/10 | 2.5 | wood | P | New Gower | S | Boots & Shoes 1st ; Furn'e over | one shop with 10/8, the words run across both and there is an opening in the wall; 12 kept, 10 struck out | 1548.3,1056.7 1605.7,1055.7 1599.3,1118.3 1539.3,1123.3
+43B-newgower-10-12 | ext |  | 1 | wood | P | New Gower | S |  | replaces the two small grey sheds of 1914 | 1569.3,1037.7 1606.7,1036.7 1605.7,1055.7 1566.7,1056.7
+43B-newgower-8 | main | 10/8 | 2.5 | wood | P | New Gower | S | Boots & Shoes 1st ; Furn'e over | one shop with 12/10, where 2 1/2 is printed; corner of Lime St | 1606.7,1036.7 1647.7,1035.0 1640.7,1114.0 1599.3,1118.3
+
+# --- Lime St, west side, and the yard
+43B-lime-workshop | main |  | 2 | wood | P | Lime | factory | Work Shop | new since 1914, on the site of 5 and 3 Lime St; no number | 1600.0,992.3 1652.7,995.7 1647.7,1035.0 1595.7,1036.7
+43B-yard-oh | out |  | 1 | wood | P | yard | shed | OH | new since 1914, between the cooperage and the back building of 14 New Gower; south-east corner cut off | 1569.3,916.7 1602.3,919.0 1593,993 1587,998 1557.7,994.3
+43B-cooperage | main |  | 2 | wood | x | yard | factory | Cooper | east part, cooper's shop; arbitrary 64 (not struck out on this sheet) | 1544,857 1610.0,864.3 1602.3,918.3 1534,911
+43B-cooperage | ext |  | 2 | wood | P | yard | stable |  | west part, turned into a stable (X) since 1914; arbitrary 16A | 1488.3,851.0 1544,857 1534,911 1483.3,905.7
+43B-cooperage | ext |  | 1 | wood | ? | yard | shed |  | small part on the west side, new since 1914; the open shed on the east side is gone | 1474.3,849.0 1488.3,851.0 1485.0,882.3 1472.3,881.0
+
+# --- lot lines and water supply
+fence | solid line on Dammerill's Lane from the corner of Adelaide St to 11 | 1156,741 1431.7,722
+fence | solid line on Adelaide St from the corner of Dammerill's Lane to the outhouse | 1156,741 1162,867
+fence | dashed line in the yard, from the back of 11 Dammerill's Lane to the storage shed | 1435,766 1438,807
+fence | dashed line in the yard, from the storage shed to the forge | 1440,848 1435,884
+fence | dashed line in the yard, from the forge to the back building of 20 New Gower | 1423,915 1428,970
+fence | dashed line in the yard, from the stable to the back building of 14 New Gower | 1533,911 1527,957
+fence | dashed line along Lime St | 1647,757 1650,790 1656,870 1661,915 1659,945 1653,995
+hydrant | 3 way (two plain connections and one for a steamer), Adelaide St near the corner of Dammerill's Lane | 1131,760
+hydrant | 2 way, New Gower St at the corner of Lime St | 1649,1133

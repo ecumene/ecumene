@@ -1,0 +1,15 @@
+# Sheet 7, 1925, block 43A (Adelaide St, Dammerill's Lane, Lime St). Format: see scripts/plan_tool.py
+# Peak roof marks: the letter on the back slope is given first, then the letter on the front (street) slope.
+block | 43A | 1131,265 1317,240 1365,303 1428,385 1441,401 1512,500 1551,550 1591,602 1596,647.5 1153,685
+43A-adelaide-36 | main | 36 | 3 | wood | P | Adelaide | D | D | double line between 36 and 34, about 3 px apart | 1139,399.5 1206,396 1207.5,447.5 1141.5,451
+43A-adelaide-34 | main | 34 | 2 | wood | P | Adelaide | D | D |  | 1142,455 1208,451.5 1209,500.5 1144,504
+43A-adelaide-32 | main | 32 | 2 | wood | P | Adelaide | D | D |  | 1144,504 1195,501 1196.5,545.5 1147.5,549
+43A-adelaide-32 | ext |  | 2 | wood | P | Adelaide | D |  |  | 1195,501 1235,499.5 1236,528 1196,530
+43A-adelaide-30 | main | 30 | 1 | wood | ? | Adelaide | public | 1 & Conc Bast Salvation Army Citadel | new since 1914, stands on the site of 24 Dammerill's Lane (24 struck out, arbitrary 20); one storey and concrete basement (the 1946 sheet has 1=2, one storey as high as two); corner of Dammerill's Lane; Salvation Army No. 2 in the 1924 directory | 1148,563.5 1313.5,554 1321,670.5 1153,685
+43A-lime-37 | main | 37 | 2.5 | wood | P;x | Lime | D | D | peaked roof drawn in profile (peak roof in the key), P on the back slope, x on the front slope (blotted here, clear on the 1946 sheet); stands back from the street line | 1352,438 1398,407.5 1428.5,450 1383,480
+43A-lime-33-35 | main | 35;33 | 2.5 | wood | P;x | Lime | D | D | peaked roof drawn in profile (peak roof in the key), P on the back slope, x on the front slope (blotted here, clear on the 1946 sheet); no partition drawn between 35 and 33; stands back from the street line | 1383,480 1428.5,450 1461,496 1414,524.5
+43A-lime-31 | main | 31 | 2.5 | wood | P | Lime | D | D | 2 storeys in 1914; stands back from the street line | 1414,524.5 1461,496 1492,537 1444,567.5
+43A-lime-31 | ext |  | 2 | wood | P | Lime | D |  | back part, open to the house in the middle | 1399,535.5 1414,524.5 1444,567.5 1424,570.5
+# The hydrant that stood in Adelaide St in front of 32 in 1914 is gone; the 1925 one is at the corner of Dammerill's Lane and is recorded in 43B.txt.
+# Relative height of the ground printed in Lime St: (147) at 1360,195
+# Later numbers: 36, 34 and 32 Adelaide St are struck out for 38, 36 and 34 on the 1946 sheet; the 1928 directory still has 36, 34 and 32.

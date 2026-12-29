@@ -1,0 +1,26 @@
+# Sheet 7, 1914, WATERFRONT: finger piers and harbour edge south of blocks 53 and 54. Format: see scripts/plan_tool.py
+# Printed heights: ground at the heads of Stewart's Cove, pier 35, Codner's Cove and Beck's Cove (10'); high water 6'; low water 0'. So the quays stand about 4 feet above high water.
+# The 'block' lines are not street lines: they are the three piers that carry sheds, only there so that the check command looks at the right places.
+# Piers 30, 32, 33 and 35 run on past the bottom edge of the sheet; their lower ends here are where the drawing stops. Numbers 31, 34 and 41 are not used on this sheet.
+block | WATERFRONT | 358,2904 424.5,2900 414,3251.5 353,3248
+block | WATERFRONT | 679.5,2722.5 745.5,2741 836,3240 778,3245
+block | WATERFRONT | 1523.5,2636 1632.5,2746 1630.5,3067 1521.5,3069.5
+WATERFRONT-pier35-65 | main |  | 1 | ironclad | m | pier 35 | warehouse | (Steel Constn) | arbitrary 65. Long shed on pier 35, all iron: slate tint, steel construction, corrugated iron sides (chain line) | 701.5,2832 760.5,2820.5 810.5,3099.5 753,3113
+WATERFRONT-pier32-8 | out |  | 1 | shed | ? | pier 32 | other | Off. | arbitrary 8. Office at the head of pier 32, on its east side | 400,2909 422.5,2910.5 422,2967 398.5,2966.5
+WATERFRONT-pier40-shed | out |  | 1 | shed | P | pier 40 | shed |  | small shed near the head of pier 40, no number and no words | 1605,2748.5 1622.5,2748.5 1623.5,2781.5 1605,2781.5
+wharf | 30 | 169.5,2897 233.5,2898.5 188.5,3243.5 126.5,3244
+wharf | 32 | 358,2904 424.5,2900 414,3251.5 353,3248
+wharf | 33 | 478,2901.5 531,2898 527,3252.5 478.5,3250
+wharf | 35 | 679.5,2722.5 745.5,2741 836,3240 778,3245
+wharf | 36 | 816,2756 916,2734 924.5,2779.5 824.5,2803.5
+wharf | 37 | 986.5,2716.5 1040.5,2762 1066.5,2972 1026,2978.5
+wharf | 38 | 1166,2734.5 1208.5,2641 1248.5,3063.5 1199.5,3071
+wharf | 39 | 1321,2631.5 1363.5,2652.5 1359.5,2938.5 1322,2938.5
+wharf | 40 | 1523.5,2636 1632.5,2746 1630.5,3067 1521.5,3069.5
+wharf | 42 | 1764.5,2708 1846.5,2770.5 1927,3152 1867,3164.5
+wharf | 43 | 1974.5,2742 2007.5,2631 2124,3222 2076,3232.5
+wharf | 44 | 2123,2606 2209,2764 2236,2904.5 2233.5,2927.5 2190.5,2936
+wharf | 45 (no pier: the quay edge between piers 44 and 46) | 2209,2764 2245,2757.5 2247,2695 2319,2693
+wharf | 46 | 2319,2693 2400,2659 2347,3137.5 2285.5,3133.5
+wharf | 47 | 2530,2885 2606,2884 2544,3208 2482,3200.5
+wharf | harbour edge | 56,2817.5 86.5,2818 81,2887.5 169.5,2897 233.5,2898.5 358,2904 424.5,2900 478,2901.5 531,2898 536,2762 679.5,2722.5 745.5,2741 808.5,2727 816,2756 916,2734 986.5,2716.5 1040.5,2762 1166,2734.5 1208.5,2641 1321,2631.5 1363.5,2652.5 1419.5,2650.5 1419.5,2639.5 1523.5,2636 1632.5,2746 1764.5,2708 1846.5,2770.5 1974.5,2742 2007.5,2631 2123,2606 2209,2764 2245,2757.5 2247,2695 2319,2693 2400,2659 2504,2717 2458,2863.5 2530,2885 2606,2884 2635,2891.5

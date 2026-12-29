@@ -1,0 +1,16 @@
+# Sheet 7, 1893, block 51. Carried over from 1914 by plan_tool.py carry. Every line needs a look: 'same' fits the ink here, 'CHECK' does not.
+51-george-a34 | main |  | 3 | brickfront | P | George | D | (R.C.) ; Boarding House | CHECK walls on ink 64% | 1803.5,1582.0 1861.1,1587.8 1865.1,1665.8 1799.0,1657.6
+51-williamslane-a35 | main |  | 2 | brick | P | Williams Lane | S | Sal | CHECK walls on ink 72%, corners moved | 1793.5,1657.0 1865.1,1665.8 1862.7,1756.2 1797.0,1748.9
+51-water-314 | main | 314 | 2 | stone | o | Water | S | Gro & Liquors | CHECK walls on ink 52% | 1797.0,1748.9 1862.7,1756.2 1858.0,1856.0 1802.9,1859.1
+51-water-312 | main | 312 | 2 | brick | o | Water | S | Barber 2D ; S 1st | same | 1862.4,1763.5 1919.0,1768.6 1915.1,1855.5 1858.0,1856.0
+51-water-312 | ext |  | 2 | wood | P | Water | ? | 2 & Bk Bt ; (Ir. Cl.) | same | 1864.2,1701.5 1924.0,1702.9 1919.0,1768.6 1862.4,1763.5
+51-water-310 | main | 310 | 2.5 | brick | o | Water | S | Tin Sm ; Photos 3D ; 9" Brick Nogged | same | 1919.0,1768.6 1984.5,1773.3 1979.9,1861.7 1915.1,1855.5
+51-water-a20 | main |  | 2 | shed | m | Water | factory | Tin Sm. | CHECK corners moved | 1941.2,1641.6 1988.4,1641.8 1984.5,1773.3 1930.1,1769.4
+51-water-308 | main | 308 | 2.5 | brick | o | Water | S | Confec. | same | 1984.5,1773.3 2046.3,1779.1 2039.8,1865.9 1979.9,1861.7
+51-water-308 | ext |  | 1 | wood | P | Water | ? |  | same | 1985.9,1724.6 2046.1,1727.5 2046.3,1779.1 1984.5,1773.3
+51-water-304-306 | main | 306;304 | 2 | brick | P | Water | S | Boots & Shoes | same | 2046.3,1779.1 2128.0,1784.7 2122.9,1873.2 2039.8,1865.9
+51-water-300a-302 | main | 302;300A | 2.5 | brick | P | Water | S | Tailor ; S. | same | 2128.0,1784.7 2215.8,1792.0 2200.3,1879.3 2122.9,1873.2
+51-water-300a-302 | ext |  | 2 | brick | P | Water | ? |  | same | 2143.0,1753.3 2171.8,1755.5 2169.3,1788.1 2141.0,1785.8
+51-george-a32 | main |  | 2 | shed | P | George | shed | R.C. | CHECK walls on ink 37% | 1896.1,1591.6 1930.8,1597.0 1928.0,1671.8 1893.0,1667.7
+51-george-a102-a104 | main |  | 2.5 | brickfront | mansard;P;m | George | S+D | Board'g Hse ; (Ir. Cl.) ; S. | CHECK walls on ink 70% | 2054.3,1636.9 2112.3,1642.5 2174.7,1647.1 2245.4,1653.0 2228.4,1707.1 2171.6,1702.1 2110.6,1697.5 2051.2,1687.8
+block | 51 | 1794.0,1577.5 1863.3,1579.3 1899.4,1588.2 1930.7,1595.5 1985.3,1608.6 2058.6,1627.4 2116.8,1633.7 2179.0,1640.1 2255.4,1650.1 2240.4,1706.0 2225.7,1743.0 2218.4,1786.6 2202.9,1877.4 2125.8,1873.3 2044.3,1866.6 1983.9,1862.8 1919.1,1856.3 1863.5,1859.1 1801.8,1860.4 1799.9,1755.6 1798.3,1665.8

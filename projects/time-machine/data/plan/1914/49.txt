@@ -1,0 +1,41 @@
+# Sheet 7, 1914, block 49 (New Gower / Adelaide / George / Williams Lane). Format: see scripts/plan_tool.py
+# place_ids use the 1914 number. 'a' before a number = the map-maker's arbitrary number (printed at right angles to the street or inside it).
+# Where one outline holds several numbers they are listed in the order they stand, west to east or north to south, and the partition lines are given in the note.
+block | 49 | 1232,1286 1340,1283 1400,1281 1492,1279.5 1592,1274.5 1692,1271 1739,1282 1783.5,1290 1774,1348 1767,1399 1751,1502 1676.5,1508 1599,1511 1490,1518 1424.4,1523 1376,1527.5 1354,1529.5 1246.6,1540 1243,1486 1240.6,1434 1237,1387 1235,1343
+# New Gower St, south side, west to east
+49-newgower-25 | main | 25 | 3 | wood | P | New Gower | warehouse | Furn'e Storage | furniture storage. Corner of Adelaide St, where 18 is printed. Arbitrary 127 | 1232,1286 1340,1283 1345,1335 1292,1339 1235,1343
+49-newgower-21-23 | main | 23;21 | 2.5 | wood | ? | New Gower | ? |  | dashed partition: 2 units (23 west, 21 east), partition 1369,1284 to 1374,1335; small gap in the front line beside 25 | 1340,1283 1400,1281 1405,1335 1345,1335
+49-newgower-21-23 | ext |  | 1 | wood | P | New Gower | shed |  | small shed behind 21, left uncoloured; the roof mark is tiny (P or o) | 1389,1336 1405,1335 1405.5,1348 1389,1349
+49-newgower-17 | main | 17 | 3 | wood | ? | New Gower | S | S. |  | 1400,1281.5 1455,1281 1461,1339 1433,1341 1406,1343
+49-newgower-17 | ext |  | 2 | wood | P | New Gower | other |  | openings to the shop and to arbitrary 40 behind | 1406,1343 1433,1341 1436,1379 1411,1381
+49-newgower-17 | ext |  | 1 | shed | ? | New Gower | shed |  |  | 1433,1341 1461,1339 1462.6,1360 1434.5,1363
+49-newgower-15 | main | 15 | 3 | wood | ? | New Gower | ? |  |  | 1455,1281 1492,1279.5 1497,1339 1462,1342.5
+49-newgower-13 | main | 13 | 3;4 | wood | P | New Gower | S+D | Feed & Produce 1st ; Board'g over | arbitrary 50. Feed and produce store with boarding house over. 3 storeys at the front, 4 printed at the south-east back corner. Passage or driveway under the west end (curved mark at the front, x 1494-1517); dashed partition 1521,1281 to 1528,1368. The lettering runs on into the back part | 1492,1279.5 1592,1274.5 1596,1334.5 1588,1367 1499.5,1369.5 1497,1339
+49-newgower-13 | ext |  | 2 | wood | m | New Gower | S | (Feed & Produce 1st ; Board'g over) | arbitrary 42 | 1499.5,1369.5 1588,1367 1592,1452.5 1506,1457
+49-newgower-7-11 | main | 11;9;7 | 2.5 | wood | ? | New Gower | S | S. ; S. | arbitrary 52. Dashed partition: 2 units (11-9 west, 7 east), partition 1641,1273 to 1642,1334. The line to 5 is dashed too; split there because the storeys are printed twice, the front bends, and only the east half is still standing in 1925 | 1592,1274.5 1692,1271 1686,1335 1596,1334
+49-newgower-1-5 | main | 5;3;1 | 2.5 | wood | ? | New Gower | S | S. ; S. | corner of Williams Lane. Dashed partition: 2 units (5 west, 3-1 east), partition 1739,1282 to 1730,1342 | 1692,1271 1739,1282 1783.5,1290 1774,1348 1730,1342 1686,1335
+49-newgower-1-5 | ext |  | 1 | wood | ? | New Gower | other |  | behind 5 | 1686,1335 1711,1339 1708,1356 1684.6,1352.7
+# Adelaide St, east side, north to south
+49-adelaide-14-16 | main | 16;14 | 2.5 | wood | m;? | Adelaide | S | Tin Sm ; S. | dashed partition: 2 units (16 north, tinsmith, metal roof, arbitrary 125; 14 south, shop, arbitrary 123), partition 1237,1387 to 1294,1382 | 1235,1343 1292,1339 1295,1382 1298,1431 1240.6,1434 1237,1387
+49-adelaide-14-16 | ext |  | 1 | ironclad | ? | Adelaide | other | (IR.CL.) | behind 16, with a slanting north wall | 1293,1350 1340,1364 1342,1378 1295,1382
+49-adelaide-14-16 | ext |  | 1 | shed | P | Adelaide | shed |  | behind 14 | 1295.5,1396 1343,1392 1346,1427 1298,1431
+49-adelaide-10-12 | main | 12;10 | 3 | wood | ? | Adelaide | ? |  | arbitrary 121 | 1240.6,1434 1298,1431 1302,1481 1243,1486
+49-yard-stable | out |  | 2 | shed | ? | yard | stable |  | stable (diagonal cross) behind 12 Adelaide | 1298,1431 1346,1427 1349,1468 1301,1469
+# George St, north side, west to east
+49-george-26-28 | main | 28;26 | 3 | shed | ? | George | ? |  | corner of Adelaide St, coloured grey. The second figure looks like 25; the 1893 and 1925 sheets print 26 in this place | 1243,1486 1302,1481 1301,1469 1349,1468 1354,1529.5 1246.6,1540
+49-yard-driveshed | out |  | 1 | shed | P | George | shed | DRIVE SHED |  | 1364.5,1385 1411,1382 1417.6,1438.7 1370,1441.5
+49-george-24 | main | 24 | 2 | shed | ? | George | factory | B.Sm. | blacksmith | 1373.7,1480.6 1420,1478.5 1424.4,1523 1376,1527.5
+49-george-24 | ext |  | 1.5 | shed | P | George | stable |  | stable (diagonal cross), dashed line to the smithy | 1370,1441.5 1417.6,1438.7 1420,1478.5 1373.7,1480.6
+49-yard-a40 | out |  | 2.5 | shed | P | yard | ? | (BRICK LINED 1ST) | arbitrary 40. Wooden building lined with brick on the first floor; the 1ST is small, but fits. No use lettered. Arc on the east wall, y 1407-1418 = iron or "standard" (fire) door | 1411,1381.5 1465,1378 1473,1458 1419,1461
+49-george-22 | main | 22 | 2 | shed | P | George | factory | B.Sm. | blacksmith. Window marks (strokes and dots) along the wall to 20 | 1419,1461 1473,1458 1486,1458.5 1490,1518 1424.4,1523
+49-george-18-20 | main | 20;18 | 3 | wood | mansard | George | ? |  | dashed partition: 2 units (20 west, 18 east), partition 1541,1456.6 to 1545,1516. Arbitrary 21. Mansard, flat top P, slopes x | 1486,1458.5 1506,1457 1592,1452.5 1596,1461 1598.7,1511 1490,1518
+49-george-12-16 | main | 16;14;12 | 3.5 | wood | ? | George | S | S. | corner of Williams Lane. Dashed partitions: 3 units: 16-14 George (west, arbitrary 18, faint), 12 George with 11 on the lane side (arbitrary 100), 13 Williams Lane (north, S., arbitrary 16); partitions 1672.6,1456.6 to 1676,1508 and 1691.6,1434 to 1760.6,1447 | 1591.6,1443.7 1671,1439.4 1672.3,1450.6 1689,1449.4 1698.7,1387.3 1767.3,1398.7 1751,1502.3 1676.6,1508 1598.7,1511 1596,1461
+49-george-12-16 | ext |  | 2 | wood | P | George | other |  | behind 14, left uncoloured | 1670.6,1419.3 1682.6,1418.7 1685,1450 1672.3,1450.6
+49-george-12-16 | ext |  | 1 | shed | ? | George | shed |  | behind 14, pale grey wash | 1657.3,1420 1670.6,1419.4 1671.6,1439.4 1659,1440
+49-george-12-16 | ext |  | 1 | shed | ? | George | shed |  | behind 16, pale grey wash | 1591,1431 1606,1431 1607,1443 1591.6,1443.7
+49-george-12-16 | ext |  | 1 | wood | ? | George | other |  | porch standing out into George St between 14 and 12, left uncoloured | 1676,1508 1691.6,1507 1692,1526 1678,1527.7
+# Yard lines and hydrants
+fence | rear lot line behind 11 to 1 New Gower | 1588,1367 1699.4,1386.6
+fence | dashed, between the yards of 23 and 21 New Gower | 1359,1336 1364,1378
+gate | gap between 26 and 24 George St, closed by a line at the street | 1354,1529.5 1376,1527.5
+hydrant | "1 WAY", New Gower St in front of 5-7 | 1694,1246

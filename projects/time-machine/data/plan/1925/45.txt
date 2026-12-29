@@ -1,0 +1,53 @@
+# Sheet 7, 1925, block 45 (James St east side, Carter's Hill west side, Moore St, Wickford St top corner, Queen's Road late Gower St). Format: see scripts/plan_tool.py
+# number: the number in use in 1925, then after a slash the struck-out older one. On James St, Moore St, Wickford St and Carter's Hill the 1914 numbers are still printed and nothing is struck out.
+# Wickford St and Moore St kept them. On James St and Carter's Hill the directories from 1928 on already use the new numbers of the 1946 sheet (James St east side: Boland 4a to 8, Buckley 6 to 10, Skeans 14 to 18, Murray 28 to 34; Carter's Hill: Colford 11 to 13, Brennan 13 to 15), so for these two streets those years must be read against the 1946 numbers.
+# 'arb' = the map-maker's arbitrary number (printed at right angles to the street), never a real street number.
+# Blotted figures were cross-checked against the 1893 and 1946 editions and the street directories; the note says where that mattered.
+block | 45-north | 2095,275 2118.7,136.5 2332.5,128.8 2494,127 2494.7,135.4 2505.3,202.6 2515.6,261.5 2523.4,319.5 2505.2,317.6 2346.8,300.7 2220.3,287.7
+block | 45-south | 2392.4,400.5 2460.6,413 2516.3,422 2516.3,503.7 2523,528 2521.6,585.9 2520.1,624.2 2517.1,676.4 2512.9,784.1 2517.5,784.6 2513.7,863.7 2523,886.9 2515.1,956.6 2510.9,978 2489.4,1023.7 2455.9,1039.4 2253.9,1069.5 2277.6,955.8 2301.7,849.9 2311.2,804.1 2358.2,575.7
+
+# --- north of Moore St (the cooperage of 1914, arbitrary 35, is gone)
+45-wickford-5-11 | main | 11;9;7;5 | 2 | wood | P | Wickford | D | D ; D | dashed partition: 2 units, 11 and 9 west, 7 and 5 east; four arbitrary numbers above the house numbers, too blurred to be sure of (24, 23, 22, 21?) | 2332.5,128.8 2435.4,127.6 2437.7,185.7 2334,186.2
+45-cartershill-31-33 | main | 33;31 | 2.5 | wood | P | Carter's Hill | D | D ; D | dashed partition: 2 units, 33 north, 31 south; the faint mark at the south-east corner of 31 is read as the roof mark P (same place and shape as the P of 21 and 13) | 2442.5,142.8 2494.7,135.4 2505.3,202.6 2450.6,210.3
+45-moore-2-18 | main | 18;16;14;12;10;8;4;2 | 2.5 | wood | P;x | Moore | D | D ; D ; D ; D ; D ; D ; D | dashed partition: 7 units, west to east 18, 16, 14, 12, 10 and 8 together, 4, 2; roof mark P in 14, 10-8 and 4, x in 12, and "x & P" written downwards at the south-east corner of 2 (blurred here, clear on the 1946 sheet); arbitrary numbers of the 26 to 34 run | 2224.3,237.3 2350.1,247.3 2396.7,254.5 2436.8,257 2436.5,264.4 2507.5,269.5 2505.2,317.6 2433.5,308.5 2346.8,300.7 2220.3,287.7
+45-moore-2-18 | ext |  | 1 | wood | P | Moore | shed |  | behind 12; storey figure blurred, 1 as in 1914 and 1946 | 2352.8,214.9 2370.3,215.6 2367.8,249.7 2350.6,248.2
+45-moore-2-18 | ext |  | 2 | wood | P | Moore | D |  | behind 10-8, opening to the house | 2399,237.2 2437.6,240.6 2436.8,257 2396.7,254.5
+
+# --- south of Moore St, Carter's Hill
+45-cartershill-25 | main |  | 2.5 | wood | P | Carter's Hill | other | Vacant | shop in 1914, now marked vacant; corner of Moore St; the roof mark runs into the end of the word Vacant and is read as P with the help of the 1914 sheet; front drawn about 1.3 m nearer the street than in 1914, as at 21; arbitrary 25, printed upright as in 1914; the directories have a shoemaker at 25 or 27 Carter's Hill (Sullivan 1924 and 1928, Chafe 1932), probably here | 2460.6,413 2516.3,422 2515.1,459.7 2459.4,452.3
+45-cartershill-21 | main | 21 | 2.5 | wood | P | Carter's Hill | D | D | first figure faint, 21 also on the 1893 and 1946 sheets; front drawn about 1.5 m nearer the street than in 1914 | 2447.3,451.3 2515.1,459.7 2516.3,503.7 2447.7,492.7
+45-cartershill-19 | main | 19 | 2 | wood | P | Carter's Hill | D | D | new since 1914, when the lot was vacant; second figure blurred, clear as 19 on the 1946 sheet and in the 1928 directory | 2458,526.6 2523,528 2521.6,585.9 2458.4,583.3
+45-cartershill-15 | main | 15 | 2 | wood | P | Carter's Hill | D | D | number partly hidden under the street lettering | 2465.9,622.5 2520.1,624.2 2517.1,676.4 2463.9,674.5
+45-cartershill-13 | main | 13 | 2 | wood | P | Carter's Hill | D | D |  | 2463.9,674.5 2517.1,676.4 2515.3,725.8 2462,722.8
+45-cartershill-9-11 | main | 11;9 | 3 | wood | P | Carter's Hill | S | Vac. S | store, marked vacant; two numbers, no partition drawn | 2462,722.8 2515.3,725.8 2512.9,784.1 2459.9,781.4
+45-cartershill-9-11 | ext |  | 3 | wood | P | Carter's Hill | ? |  | opening to the store | 2417.5,729.7 2461.6,731.7 2459.9,781.4 2416.8,779.1
+45-cartershill-7 | main | 7½;7 | 3 | wood | P | Carter's Hill | D | D | printed 7 1/2 and 7 | 2421.4,779.1 2459.9,781.4 2512.9,784.1 2517.5,784.6 2514.9,826.7 2440.5,822.8 2441.2,808 2420.1,806.7
+45-cartershill-5 | main | 5 | 3 | wood | P | Carter's Hill | D | Boarding House | lettering crowded and read with doubt, clear on the 1946 sheet, where the storeys read "3 & Bt" (3 and basement), probably the same here but too blurred to be sure; the 1924 directory calls no. 5 the White House | 2434.4,823 2515.1,826.6 2513.7,863.7 2433.7,858
+45-cartershill-5 | ext |  | 1 | wood | P | Carter's Hill | shed |  | opening to the house; a short line across the middle | 2418.7,820.9 2434.4,823 2433.7,858 2416.6,857.3
+45-cartershill-1-3 | main | 3;1 | 2.5;2 | wood | x | Carter's Hill | S+D | S ; D | dashed partition: 2 units, S (store) at 3 north, 1 south; a second dashed line cuts off a narrow strip at the north end marked 2 storeys; stands behind the street line | 2460.9,878.7 2510.9,885.1 2510.1,896.6 2496.6,993 2446.6,985.9
+45-cartershill-1-3 | ext |  | 1 | wood | ? | Carter's Hill | ? |  | behind 3, at the end of the narrow strip | 2442.3,876.6 2460.9,878.7 2460.1,889.4 2439.4,886.9
+45-cartershill-1-3 | ext |  | 2 | wood | ? | Carter's Hill | ? |  | behind 3 and 1, the dashed partition runs through it; opening to the house; roof mark blotted (P on the 1946 sheet) | 2435.1,922.3 2455.1,924.4 2452.3,950.9 2431.6,948
+45-cartershill-1-3 | ext |  | 1 | wood | ? | Carter's Hill | ? |  | front porch reaching the street line | 2510.9,885.1 2523,886.9 2520.1,904.4 2509.4,903.7
+
+# --- James Street, east side
+45-james-28-30 | main | 30;28 | 2.5 | wood | P | James | D | D ; D | dashed partition: 2 units, 30 north, 28 south | 2386.2,432.4 2442.8,444.2 2426.3,527.1 2370.4,517.2
+45-james-24-26 | main | 26;24 | 2.5 | wood | P | James | D | D | two numbers side by side, no partition drawn | 2368.2,527.1 2425.4,537.6 2416.7,585.6 2358.2,575.7
+45-james-24-26 | ext |  | 1 | wood | ? | James | D |  | tiny front porch, colour very pale, no marks here; 1 storey from the 1914 and 1946 sheets | 2358.6,525.1 2368.2,527.1 2365.5,539.6 2355.9,538.3
+45-james-20-22 | main | 22;20 | 2 | wood | P | James | D | D | two numbers side by side, no partition drawn | 2358.2,575.7 2416.7,585.6 2406.9,630.1 2349.9,621.4
+45-james-14-18 | main | 18;16;14 | 2 | wood | P | James | D | D ; D | dashed partition: 2 units, 18 and 16 north, 14 south | 2349.9,621.4 2401.2,630.1 2385.7,710.3 2331.9,700.7
+45-james-10-12 | main | 12;10 | 2.5 | wood | P | James | D | D ; D | dashed partition: 2 units, 12 north, 10 south | 2331.9,700.7 2385.7,710.3 2373.5,764.5 2321.6,755.2
+45-james-6-8 | main | 8;6 | 2.5 | wood | P | James | S | S | now lettered S (store), plain house in 1914; two numbers, no partition drawn | 2321.6,755.2 2373.5,764.5 2366.4,802.5 2313.8,792.7
+45-james-4 | main | 4 | 2.5 | wood | P | James | D | D |  | 2311.2,804.1 2386.4,817 2377.5,861 2301.7,849.9
+45-james-4 | ext |  | 1 | wood | x | James | D |  | opening to the house | 2386.4,817 2408,820.3 2405.1,840.1 2382.7,835.9
+
+# --- Queen's Road (late Gower St)
+45-gower-270-272 | main | 168/272;166/270 | 2.5 | wood | x;P | Queen's Road | D | D ; D | 272 and 270 Gower St struck out, 168 and 166 Queen's Road now; corner of James St; dashed partition: 2 units, 168 west, 166 east; roof printed "x & P"; stands back about 5 m from the street line | 2277.6,955.8 2385.8,972 2372.6,1034.5 2265.1,1016.4
+45-gower-270-272 | ext |  | 1 | wood | x | Queen's Road | D |  | behind 168, on James St; opening to the house | 2296,919.5 2326.8,925.1 2319.3,960.8 2277.6,955.8 2283.3,938.9 2292.6,939.5
+45-gower-270-272 | ext |  | 1 | wood | ? | Queen's Road | D |  | behind 166 | 2371.4,943.9 2389.5,947 2385.8,972 2367,968.9
+45-gower-270-272 | ext |  | 1 | wood | P | Queen's Road | D |  | tiny porch behind 166, colour very pale; storey figure too faint here, 1 from the 1914 sheet | 2392.6,933.9 2408.9,937.3 2404.5,953.3 2388.9,950.8
+
+# --- other features
+fence | solid lot line from the back of 4 James St to Carter's Hill | 2377.5,861 2376.4,866.9 2420,873.3 2460.9,878.7 2523,886.9
+fence | dashed lot line from Wickford St to Moore St | 2118.7,138 2102.3,231 2095,275
+fence | dashed line from Wickford St to the Moore St row | 2232.7,136.6 2225.9,221.6 2224.3,237.3
+hydrant | three connections drawn, in Carter's Hill in front of 19; the 1914 one at the corner of Moore St is gone | 2559,558

@@ -1,0 +1,184 @@
+<!doctype html><meta charset="utf-8" /><title>model check</title>
+<!-- Serve the repo root, then open scripts/blender/check.html?m=people/labourer_1890.glb&d=2&a=idle&t=1.0&yaw=0
+     m: models (comma list, model@x@yaw), d: camera distance, eye: camera height, a: animation, t: time in seconds, fov, sun: 0 for overcast, w, h: canvas size -->
+<style>
+  html,
+  body {
+    margin: 0;
+    height: 100%;
+    overflow: hidden;
+    background: #999;
+  }
+  canvas {
+    display: block;
+  }
+  #i {
+    position: fixed;
+    left: 8px;
+    top: 6px;
+    font: 12px monospace;
+    color: #fff;
+    text-shadow: 0 0 3px #000;
+  }
+</style>
+<div id="i"></div>
+<script type="importmap">
+  {
+    "imports": {
+      "three": "/web/node_modules/three/build/three.module.js",
+      "three/addons/": "/web/node_modules/three/examples/jsm/"
+    }
+  }
+</script>
+<script type="module">
+  import * as THREE from "three";
+  import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+  import { clone } from "three/addons/utils/SkeletonUtils.js";
+  const q = new URLSearchParams(location.search),
+    num = (k, d) => (q.has(k) ? +q.get(k) : d),
+    dist = num("d", 2),
+    eye = num("eye", 1.6),
+    sun = num("sun", 1),
+    look = num("look", NaN);
+  const r = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+  r.setPixelRatio(num("dpr", 1));
+  const W = num("w", 1600),
+    H = num("h", 900);
+  r.setSize(W, H);
+  r.shadowMap.enabled = true;
+  r.shadowMap.type = THREE.PCFShadowMap;
+  r.toneMapping = THREE.AgXToneMapping;
+  r.toneMappingExposure = num("ev", 1);
+  document.body.append(r.domElement);
+  const s = new THREE.Scene(),
+    cam = new THREE.PerspectiveCamera(num("fov", 50), W / H, 0.05, 300);
+  // sky light: a plain gradient dome with an even, slightly blue top and warm ground, baked into an environment map
+  const env = new THREE.Scene(),
+    dome = new THREE.Mesh(
+      new THREE.SphereGeometry(50, 48, 24),
+      new THREE.ShaderMaterial({
+        side: THREE.BackSide,
+        vertexShader:
+          "varying vec3 p;void main(){p=normalize(position);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}",
+        fragmentShader: `varying vec3 p;void main(){float y=normalize(p).y;vec3 top=vec3(.62,.74,.92),hor=vec3(.95,.97,1.),g=vec3(.20,.18,.155);vec3 c=y>0.?mix(hor,top,pow(y,.6)):g;gl_FragColor=vec4(c*${sun ? "1.0" : "1.6"},1.);}`,
+      }),
+    );
+  env.add(dome);
+  const pm = new THREE.PMREMGenerator(r);
+  s.environment = pm.fromScene(env, 0.02).texture;
+  s.environmentIntensity = num("env", 0.85);
+  s.background = new THREE.Color(sun ? 0xaebccb : 0xb9bec4);
+  const L = new THREE.DirectionalLight(0xfff0dc, sun ? num("sunk", 3.2) : 0.25);
+  L.position.set(-3.2, 5.2, 4.4).multiplyScalar(2.2);
+  L.castShadow = true;
+  L.shadow.mapSize.set(4096, 4096);
+  Object.assign(L.shadow.camera, { left: -6, right: 6, top: 6, bottom: -6, near: 1, far: 40 });
+  L.shadow.bias = -0.0002;
+  L.shadow.normalBias = 0.012;
+  L.shadow.radius = 3;
+  s.add(L);
+  // packed gravel ground and a clapboard wall behind, for scale
+  const cv = (n, f) => {
+    const c = document.createElement("canvas");
+    c.width = c.height = n;
+    f(c.getContext("2d"), n);
+    const t = new THREE.CanvasTexture(c);
+    t.wrapS = t.wrapT = THREE.RepeatWrapping;
+    t.colorSpace = THREE.SRGBColorSpace;
+    t.anisotropy = 8;
+    return t;
+  };
+  let sd = 7;
+  const rnd = () => (sd = (sd * 16807) % 2147483647) / 2147483647;
+  const gt = cv(1024, (c, n) => {
+    c.fillStyle = "#6f675b";
+    c.fillRect(0, 0, n, n);
+    for (let i = 0; i < 26000; i++) {
+      const g = 70 + rnd() * 90;
+      c.fillStyle = `rgba(${g + 8},${g},${g - 12},.5)`;
+      const a = 1 + rnd() * 4;
+      c.beginPath();
+      c.ellipse(rnd() * n, rnd() * n, a, a * 0.7, rnd() * 3, 0, 7);
+      c.fill();
+    }
+  });
+  gt.repeat.set(20, 20);
+  const gr = new THREE.Mesh(
+    new THREE.PlaneGeometry(40, 40),
+    new THREE.MeshStandardMaterial({ map: gt, roughness: 0.95 }),
+  );
+  gr.rotation.x = -Math.PI / 2;
+  gr.receiveShadow = true;
+  s.add(gr);
+  const wt = cv(512, (c, n) => {
+    for (let i = 0; i < 8; i++) {
+      const y = i * 64;
+      c.fillStyle = `hsl(38,14%,${60 + rnd() * 5}%)`;
+      c.fillRect(0, y, n, 64);
+      c.fillStyle = "rgba(0,0,0,.35)";
+      c.fillRect(0, y + 60, n, 4);
+    }
+  });
+  wt.repeat.set(10, 5);
+  if (num("wall", 1)) {
+    const wl = new THREE.Mesh(
+      new THREE.PlaneGeometry(24, 5),
+      new THREE.MeshStandardMaterial({ map: wt, roughness: 0.8 }),
+    );
+    wl.position.set(0, 2.5, num("wallz", -2.2));
+    wl.receiveShadow = true;
+    s.add(wl);
+  }
+  const T = num("t", 1),
+    anim = q.get("a") || "idle",
+    items = (q.get("m") || "").split(",").filter(Boolean),
+    log = [],
+    G = new GLTFLoader(),
+    seen = {};
+  for (const it of items) {
+    const [f, x = 0, yaw = 0, z = 0, an = anim, tt = T] = it.split("@"),
+      g = (seen[f] ??= await G.loadAsync(f.startsWith("/") ? f : "/web/public/models/" + f));
+    const o = clone(g.scene);
+    o.position.set(+x, 0, +z);
+    o.rotation.y = (+yaw * Math.PI) / 180;
+    let tri = 0;
+    o.traverse((m) => {
+      if (m.isMesh) {
+        m.castShadow = m.receiveShadow = true;
+        m.frustumCulled = false;
+        tri += m.geometry.index.count / 3;
+        for (const t of ["map", "normalMap"]) if (m.material[t]) m.material[t].anisotropy = 8;
+        if (q.has("flat")) {
+          m.material.map = null;
+          m.material.color.set(0xbbbbbb);
+        }
+        if (q.has("nonormal")) m.material.normalMap = null;
+      }
+    });
+    const mx = new THREE.AnimationMixer(o),
+      c = g.animations.find((c) => c.name === an) || g.animations[0];
+    if (c) {
+      mx.clipAction(c).play();
+      mx.setTime(+tt % c.duration);
+    }
+    s.add(o);
+    log.push(
+      `${f} ${Math.round(tri)} tris [${g.animations.map((c) => c.name + " " + c.duration.toFixed(1) + "s").join(", ")}]`,
+    );
+  }
+  const cx = num("cx", 0),
+    ty = Number.isNaN(look) ? (dist < 3.5 ? 1.0 + (dist - 2) * -0.05 : 0.95) : look;
+  const ca = (num("ca", 0) * Math.PI) / 180;
+  cam.position.set(cx + Math.sin(ca) * dist, eye, Math.cos(ca) * dist);
+  cam.lookAt(cx, ty, 0);
+  r.render(s, cam);
+  r.render(s, cam);
+  document.getElementById("i").textContent = q.has("info")
+    ? log.join(" | ") + ` | ${r.info.render.triangles} tris drawn, ${r.info.render.calls} calls`
+    : "";
+  document.title = "ready " + log.join(" | ");
+  if (q.has("live")) {
+    const k = new THREE.Clock(),
+      mix = [];
+  }
+</script>

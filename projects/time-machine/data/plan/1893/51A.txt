@@ -1,0 +1,11 @@
+# Sheet 7, 1893, block 51A. Carried over from 1914 by plan_tool.py carry. Every line needs a look: 'same' fits the ink here, 'CHECK' does not.
+51a-duckworth-367 | main | 367 | 3 | brickfront | mansard;P;m | Duckworth | S | D.G. ; (Ir. Cl.) | same | 1906.0,1261.3 1966.1,1280.7 1947.8,1342.3 1934.3,1389.0 1876.6,1371.5 1882.0,1330.2 1893.8,1291.9
+51a-george-stonecutter | main |  | 3 | ironclad | P | George | S | D.G. ; Stone Cutter ; (Ir. Cl.) | same | 1876.6,1371.5 1934.3,1389.0 1973.2,1400.6 1959.5,1476.7 1863.6,1458.6
+51a-duckworth-363-365 | main | 365;363 | 2.5 | brick | P | Duckworth | D |  | same | 1966.1,1280.7 2056.6,1311.6 2038.6,1370.5 1947.8,1342.3
+51a-duckworth-361 | main | 361 | 2.5 | roughcast | mansard;P;m | Duckworth | factory | Marble Works ; Ir. Cl. ; R C ? | same | 2056.6,1311.6 2128.4,1335.3 2122.3,1412.2 2034.5,1383.8
+51a-cityhall | main | 357;355 | 3.5;4.5 | brick | mansard;o;P | Duckworth | public | City Hall | same | 2218.2,1366.2 2341.0,1407.6 2308.2,1517.8 2185.7,1481.3
+51a-cityhall | ext |  | 5 | concrete | ? | Duckworth | public | Conc Vault | same | 2273.4,1507.4 2296.0,1514.2 2290.3,1536.9 2267.2,1528.2
+51a-george-a102 | main |  | 3 | brickfront | P | George | factory | Carriage Shop ; (Ir. Cl.) | same | 1971.4,1410.7 2052.2,1426.8 2043.9,1492.1 1959.5,1476.7
+51a-george-a102 | ext |  | 1 | shed | ? | George | shed |  | same | 1975.2,1389.8 2055.6,1405.4 2052.2,1426.8 1971.4,1410.7
+51a-george-a103 | main |  | 2 | brickfront | P | George | factory | B Sm ; (Ir. Cl.) | same | 2052.2,1426.8 2120.4,1439.5 2114.5,1506.4 2043.9,1492.1
+block | 51A | 1903.3,1259.3 1965.4,1281.1 2056.2,1310.6 2128.8,1335.0 2219.6,1364.0 2342.5,1405.5 2309.7,1518.7 2291.8,1573.6 2116.5,1507.8 2044.2,1492.7 1959.2,1478.0 1860.6,1459.6 1875.0,1371.9 1880.1,1334.0 1893.3,1291.0
