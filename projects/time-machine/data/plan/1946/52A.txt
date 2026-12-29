@@ -1,0 +1,12 @@
+# Sheet 7, 1946, block 52A. Carried over from 1925 by plan_tool.py carry. Every line needs a look: 'same' fits the ink here, 'CHECK' does not.
+52a-duckworth-351 | main | 383/351 | 3?;4? | brickfront | mansard;m | Duckworth | factory | ? | same | 2315.3,1466.9 2366.9,1488.6 2340.0,1561.7 2287.7,1542.4
+52a-george-a20 | main |  | 2 | wood | P | George | warehouse | 2 & Bt ; N. Worsley Ltd Whse | same | 2287.7,1542.4 2340.0,1561.7 2347.0,1565.0 2340.4,1642.3 2302.6,1639.7 2256.9,1625.3
+52a-duckworth-347-349 | main | 381/349;379/347 | 3 | brickfront | P | Duckworth | public | Who S 1st ; C of E Institute over | same | 2366.9,1488.6 2461.2,1526.8 2434.0,1588.4 2409.3,1646.8 2340.4,1642.3 2347.0,1565.0 2340.0,1561.7
+52a-duckworth-343-345 | main | 377/345/343 | 3 | brickfront | mansard;P;m | Duckworth | S | (RC) ; Who DG ; Brick Nogged ? | same | 2461.2,1526.8 2528.6,1554.3 2500.0,1622.6 2431.3,1594.7
+52a-george-a24 | main |  | 2 | wood | ? | George | warehouse | D.G. Whse | same | 2431.3,1594.7 2500.0,1622.6 2477.0,1675.9 2409.3,1646.8
+52a-duckworth-341 | main | 375/341 | 3 | brickfront | mansard;P;m | Duckworth | D | D | same | 2528.6,1554.3 2578.9,1574.8 2557.2,1627.9 2506.3,1607.6
+52a-george-341rear | main |  | 1 | wood | ? | George | warehouse | Who. Gro | same | 2506.3,1607.6 2557.2,1627.9 2528.9,1697.5 2477.0,1675.9 2500.0,1622.6
+52a-duckworth-339 | main | 373;371/339 | 3 | brick | mansard;m | Duckworth | S+D | 3 & Bt ; Mfg. Agent ; Dwg over ; Who. Prov ? ; ? | same | 2578.9,1574.8 2654.3,1605.5 2628.2,1674.0 2550.8,1643.5
+52a-duckworth-339 | ext |  | 3? | brick | P? | Duckworth | warehouse | Prov & Whse ? | same | 2550.8,1643.5 2628.2,1674.0 2607.9,1729.5 2528.9,1697.5
+block | 52A | 2312.2,1465.9 2364.1,1488.4 2456.9,1525.4 2530.4,1554.5 2579.9,1574.9 2658.2,1604.3 2633.4,1675.0 2612.0,1731.6 2532.4,1698.7 2480.6,1677.8 2409.2,1647.9 2340.1,1643.6 2300.6,1640.7 2255.9,1626.6 2285.0,1545.0
+hydrant | circle with two spurs in George Street west of the lane corner, no lettering | 2280.0,1708.8

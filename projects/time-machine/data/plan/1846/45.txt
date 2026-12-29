@@ -1,0 +1,22 @@
+# Sheet 7, 1846, block 45 (James St, Moore St, Carter's Hill, Gower St), traced from the map of the great fire of 9 June 1846 (printed for the House of Commons in 1851). The points that tie it to the 1914 frame are in data/plan/old-maps/1846.json; places are good to about 2 m. Format: see scripts/plan_tool.py
+# The map shows outlines only: hatched in the pink wash = burned on 9 June 1846, plain outside it = survived. It gives no storeys, walls, roofs, uses, house numbers or owners (so ? and 'other'), and a row of houses is one outline without partitions. It does not say whether sheds and other small buildings were left out.
+# Printed here: JAMES STREET, GOWER. Moore Street is not drawn (a row of houses closes James Street at the top) and Carter's Hill has no name.
+# Everything here survived; the edge of the fire passes the south corner. The ground north of the row up to the later Wickford Street is empty.
+block | 45 | 2321.4,139.6 2511.7,140.9 2523.2,277.5 2532.9,442.2 2532.9,617.5 2527.2,710.0 2517.9,790.3 2505.5,896.7 2488.4,1014.3 2415.2,1002.5 2400.1,1063.9 2367.2,1062.7 2266.6,1090.5 2240.9,1038.4 2257.3,975.4 2284.7,872.4 2323.9,717.3 2369.3,539.3 2406.9,398.7 2424.0,333.7 2297.8,310.5 2310.7,252.9
+
+45-moore-a01 | main |  | ? | ? | ? | Moore | other |  | survived; same as 1880? one outline here, there the houses with the reference numbers 26 to 30 (east part of 45-moore-2-18); both ends agree, 31 and 32 were probably built on later at the west end. It closes James Street at the top | 2310.7,252.9 2509.8,288.4 2494.1,345.7 2297.8,310.5
+45-james-a01 | main |  | ? | ? | ? | James | other |  | survived; the houses with the reference numbers 33 and 34 stand on its south part in 1880, but it is 8 m longer to the north and 3 m deeper: altered or replaced by then | 2406.9,398.7 2483.3,414.7 2448.5,553.1 2369.3,539.3
+45-james-a02 | main |  | ? | ? | ? | James | other |  | survived; perhaps the houses with the reference numbers 29 to 32 of 1880 (45-james-24-26, 45-james-20-22, 45-james-14-18), which are 2 m less deep and reach 2 m further north: not certain | 2361.1,569.3 2433.4,583.6 2395.7,729.6 2323.9,717.3
+45-james-4 | main |  | ? | ? | ? | James | other |  | survived; same as 1880? the house with the reference number 25; outline and place agree | 2297.6,821.6 2368.1,833.1 2357.0,886.1 2284.7,872.4
+45-newgower-a01 | main |  | ? | ? | ? | New Gower | other |  | survived; perhaps the pair of houses with the reference numbers 20 and 21 of 1880 (45-gower-270-272): same line, same depth and same west end, but 6 m longer to the east here: not certain. A three-cornered court lies in front of it | 2240.9,1038.4 2400.1,1063.9 2415.2,1002.5 2257.3,975.4
+45-yard-a01 | out |  | ? | ? | ? | yard | other |  | survived; perhaps the small building behind the house with the reference number 20 of 1880, which stands 3 m further west: not certain | 2292.4,949.0 2338.2,954.8 2330.9,988.4 2287.6,980.9
+45-cartershill-a01 | main |  | ? | ? | ? | Carter's Hill | other |  | survived; other houses stand here in 1880 (reference numbers 11 and 12, 2 m deeper and 3 m shorter): altered or replaced by then | 2476.6,783.4 2517.9,790.3 2505.5,896.7 2459.6,893.3
+
+fence | street line of James Street, east side | 2424.0,333.7 2406.9,398.7
+fence | street line of James Street, east side | 2369.3,539.3 2361.1,569.3
+fence | street line of James Street, east side | 2323.9,717.3 2297.6,821.6
+fence | street line of James Street, east side | 2284.7,872.4 2257.3,975.4
+fence | triangular court in front of the corner house | 2240.9,1038.4 2266.6,1090.5 2367.2,1062.7
+fence | plot line from the corner house to Carter's Hill | 2415.2,1002.5 2489.5,1014.5
+fence | street line of Carter's Hill, west side | 2511.7,140.9 2523.2,277.5 2532.9,442.2 2532.9,617.5 2527.2,710.0 2517.9,790.3
+fence | street line of Carter's Hill, west side | 2505.5,896.7 2488.3,1014.5

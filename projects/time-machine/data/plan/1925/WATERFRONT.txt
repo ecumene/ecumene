@@ -1,0 +1,27 @@
+# Sheet 7, 1925, WATERFRONT: finger piers and harbour edge south of blocks 53 and 54. Format: see scripts/plan_tool.py
+# Printed heights: ground at the heads of Stewart's Cove, pier 35, Codner's Cove and Beck's Cove (10'); high water "H.W. 6'"; low water "L.W. 0'". So the quays stand about 4 feet above high water.
+# The 'block' lines are not street lines: they go round pier 35 and round the small building on posts, only there so that the check command looks at the right places.
+# Piers 30, 32, 33 and 35 run on past the bottom edge of the sheet; their lower ends here are where the drawing stops. Numbers 31, 34, 41 and 45 are not used on this sheet as pier numbers.
+# "Wooden Trestle 10' High" is printed on pier 33, "Wooden Trestle" on pier 43. The other piers carry only their number.
+# Gone since 1914: the office on pier 32 (its arbitrary number 8 is struck out) and the small shed on pier 40.
+# Changed since 1914 (both sheets laid over each other): piers 37, 38 and 39 are about 8, 5 and 13 m longer, the quay between 37 and 38 is set back about 3 m, pier 40 is narrower (8 m, was 13 m) and about 17 m longer, pier 42 is about 27 m shorter, pier 44 is narrower. Piers 30, 32, 33, 35, 36, 43, 46 and 47 stand as they did.
+# The crossed lines on the water between piers 40 and 44 are the north arrow of the sheet, not a structure.
+block | WATERFRONT | 690,2712 757.5,2729 860.5,3227.5 800,3222.5
+block | WATERFRONT | 1274,2612 1306,2609 1306,2648 1275,2649.5
+WATERFRONT-pier35-65 | main |  | 1 | ironclad | m | pier 35 | warehouse | Freight Shed | arbitrary 65. Long shed on pier 35, all iron: grey tint, corrugated iron sides (chain line). Same shed as in 1914, where it is lettered (Steel Constn) | 713.5,2819 772.5,2806 832.5,3082.5 771.5,3096
+WATERFRONT-oh-posts | out |  | 1 | wood | m | harbour edge | shed | OH ; (on Posts) | new since 1914. Small outhouse built over the water on posts, against the quay between piers 38 and 39. No number. The roof mark is faint, read as metal | 1277,2614 1303,2612 1303,2646 1278,2646.5
+wharf | 30 | 174,2896 139.5,3236.5 203.5,3236.5 237,2911
+wharf | 32 | 367.5,2914 368.5,3237 432.5,3239 434.5,2894
+wharf | 33 (Wooden Trestle 10' High) | 489,2894.5 499,3232 546.5,3236.5 544.5,2890
+wharf | 35 | 690,2712 800,3222.5 860.5,3227.5 757.5,2729
+wharf | 36 | 831,2743.5 841.5,2790.5 940.5,2764.5 931,2719
+wharf | 37 | 1003.5,2699.5 1058.5,3032.5 1100,3025 1054.5,2717
+wharf | 38 | 1185,2696.5 1236,3092.5 1285.5,3084.5 1230,2619
+wharf | 39 | 1342.5,2607 1353,3027 1392.5,3024.5 1388.5,2697.5 1444.5,2695 1442.5,2632.5
+wharf | 40 | 1590,2627.5 1605.5,3192 1674,3188.5 1663.5,2716.5
+wharf | 42 | 1797.5,2678.5 1853,2897 1916.5,2882 1877.5,2717.5
+wharf | 43 (Wooden Trestle) | 2008,2689 2129,3189 2177.5,3177.5 2049,2607.5
+wharf | 44 | 2202.5,2680 2258.5,2888.5 2282.5,2885 2291,2741
+wharf | 46 | 2366.5,2661.5 2341,3084.5 2403.5,3091 2444,2665
+wharf | 47 | 2587.5,2836 2545,3152 2608.5,3159 2664.5,2833.5
+wharf | harbour edge | 82.5,2891.5 174,2896 237,2911 367.5,2914 434.5,2894 489,2894.5 544,2756 690,2712 757.5,2729 824.5,2713.5 831,2743.5 931,2719 1003.5,2699.5 1054.5,2717 1185,2696.5 1230,2619 1270,2614 1342.5,2607 1388.5,2697.5 1444.5,2695 1442.5,2632.5 1590,2627.5 1663.5,2716.5 1728,2698 1797.5,2678.5 1877.5,2717.5 2008,2689 2049,2607.5 2055.5,2591 2144.5,2571.5 2202.5,2680 2291,2741 2297.5,2738 2367.5,2651 2444,2665 2451,2612.5 2556,2668.5 2514,2816.5 2587.5,2836 2664.5,2833.5 2703.5,2842

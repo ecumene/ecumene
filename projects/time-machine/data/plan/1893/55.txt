@@ -1,0 +1,17 @@
+# Sheet 7, 1893, block 55. Carried over from 1914 by plan_tool.py carry. Every line needs a look: 'same' fits the ink here, 'CHECK' does not.
+55-duckworth-354 | main | 354 | 4;3 | shed | P | Duckworth | warehouse | Furniture Whse & Showrooms ; Callahan, Glass & Co. ; Office 1st ; Upholstering 3d | same | 2213.9,1155.0 2509.2,1090.4 2525.4,1192.2 2483.0,1287.1 2212.0,1189.0
+55-gower-267-271 | main | 271;269;267 | 3 | wood | mansard;P;x | Gower | D |  | same | 2526.0,1081.3 2698.1,1054.6 2697.4,1122.0 2533.4,1147.4
+55-gower-267-271 | ext |  | 1 | wood | P | Gower | D |  | CHECK walls on ink 44%, colour looks like no colour | 2536.8,1146.9 2574.5,1141.0 2579.2,1172.1 2560.8,1174.5 2563.0,1189.3 2543.3,1193.3
+55-gower-267-271 | ext |  | 2 | wood | ? | Gower | D |  | same | 2585.6,1139.3 2608.3,1135.8 2608.6,1159.9 2586.9,1162.9
+55-gower-267-271 | ext |  | 2 | wood | ? | Gower | D |  | same | 2678.0,1125.0 2697.4,1122.0 2696.6,1148.0 2677.5,1150.5
+55-gower-261-265 | main | 265;263;261 | 2.5 | wood | mansard;P;o | Gower | D |  | CHECK walls on ink 30%, colour looks like brick | 2698.1,1054.6 2802.9,1039.1 2801.2,1110.1 2697.4,1122.0
+55-bateshill-13 | main | 13 | 2 | wood | ? | Bates Hill | D |  | CHECK walls on ink 5%, colour looks like brick | 2712.1,1233.6 2796.5,1235.1 2793.1,1295.4 2713.2,1292.7
+55-bateshill-13 | ext |  | 1 | wood | x | Bates Hill | D |  | CHECK walls on ink 60%, colour looks like brick, size changed | 2690.8,1239.0 2701.6,1240.0 2700.9,1271.1 2684.8,1272.5
+55-duckworth-342-348 | main | 348;348½;346;344;342 | 2.5 | wood | ? | Duckworth | S+D | S. | CHECK corners moved | 2527.0,1222.7 2673.3,1299.2 2674.7,1294.0 2715.7,1314.4 2685.8,1387.0 2492.6,1291.1
+55-duckworth-342-348 | ext |  | 2 | wood | ? | Duckworth | D |  | same | 2582.1,1251.5 2590.3,1232.4 2612.6,1236.1 2603.7,1262.8
+55-duckworth-342-348 | ext |  | 1 | wood | P | Duckworth | D |  | CHECK walls on ink 48%, colour looks like brick, size changed | 2646.7,1285.2 2658.7,1264.7 2700.0,1277.1 2690.0,1301.6 2668.8,1291.2 2665.4,1295.0
+55-duckworth-340 | main | 340 | 2.5 | wood | mansard;P;x | Duckworth | D |  | CHECK walls on ink 13%, colour looks like brick | 2719.8,1305.1 2786.9,1335.5 2754.3,1414.6 2687.7,1382.3
+block | 55 | 2213.3,1157.0 2512.0,1087.5 2527.1,1084.0 2801.9,1041.6 2801.1,1112.5 2797.9,1158.0 2795.0,1235.6 2793.0,1296.0 2790.7,1340.0 2759.9,1418.8 2493.2,1288.5 2487.2,1284.3 2211.4,1189.2
+pile | Conc Foundn: a concrete foundation only, dashed outline, no colour, no house on it yet; arbitrary 117. The house 55-bateshill-a117 of the 1925 sheet stands on it | 2709.1,1154.6 2797.9,1158.0 2796.0,1235.6 2706.6,1233.8
+hydrant | "3 WAY", at the junction of Gower and Duckworth Streets | 2180.0,1200.4
+alarm | 26 (Gower St corner Duckworth St) | 2245.9,1233.4

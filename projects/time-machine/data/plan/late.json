@@ -1,0 +1,1380 @@
+{
+ "about": "What is known of the town after the last directories: shops photographed in 1984, and buildings put up after 1968.",
+ "survey": {
+  "year": 1984,
+  "signs": [
+   1980,
+   2000
+  ],
+  "shops": [
+   [
+    "54-water-bank-b",
+    7416,
+    "291-293",
+    "Scotia Bank",
+    "bank"
+   ],
+   [
+    "54-water-295-297",
+    7416,
+    "295",
+    "House of Spectacles",
+    "optician"
+   ],
+   [
+    "54-water-295-297",
+    7416,
+    "297",
+    "Harley Tavern",
+    "tavern"
+   ],
+   [
+    "54-water-299-301",
+    7416,
+    "299",
+    "The Roxy",
+    "club"
+   ],
+   [
+    "54-water-299-301",
+    7416,
+    "301",
+    "PJ’s",
+    ""
+   ],
+   [
+    "54-water-303",
+    7416,
+    "303",
+    "Thompson’s Jewellers",
+    "jeweller"
+   ],
+   [
+    "54-water-305",
+    7416,
+    "305",
+    "Beneficial Loans",
+    "loans office"
+   ],
+   [
+    "54-water-307-309",
+    7416,
+    "307-309",
+    "Tooton’s Ltd.",
+    "photo shop"
+   ],
+   [
+    "54-water-315",
+    7416,
+    "Murray Premises",
+    "Newfoundland Liquor Store",
+    "liquor store"
+   ],
+   [
+    "54-water-317",
+    7417,
+    "317",
+    "The Popular",
+    ""
+   ],
+   [
+    "54-water-319",
+    7417,
+    "319",
+    "Spring Garden Restaurant",
+    "restaurant"
+   ],
+   [
+    "54-water-321-323",
+    7417,
+    "325",
+    "Sally’s",
+    ""
+   ],
+   [
+    "54-water-325",
+    7417,
+    "325",
+    "Sally’s",
+    ""
+   ],
+   [
+    "54-water-327",
+    7417,
+    "329",
+    "Lee’s",
+    ""
+   ],
+   [
+    "54-water-331",
+    7417,
+    "331",
+    "Montreal Trust",
+    "trust office"
+   ],
+   [
+    "now-522103094",
+    7417,
+    "341",
+    "Jeans ’n Things",
+    "clothes"
+   ],
+   [
+    "now-522103094",
+    7417,
+    "343",
+    "Templeton’s Ltd.",
+    ""
+   ],
+   [
+    "53-water-349",
+    7418,
+    "349",
+    "The Arcade",
+    ""
+   ],
+   [
+    "53-water-353",
+    7418,
+    "351-355",
+    "Woolworths",
+    "department store"
+   ],
+   [
+    "late-parker-monroe",
+    7418,
+    "361-363",
+    "Parker & Monroe",
+    "shoes"
+   ],
+   [
+    "52-water-288",
+    7430,
+    "288",
+    "Johnson Insurance",
+    "insurance office"
+   ],
+   [
+    "52-water-290",
+    7431,
+    "290",
+    "Diamond Jewellery",
+    "jeweller"
+   ],
+   [
+    "52-water-292-300",
+    7431,
+    "292",
+    "Bartlett’s Store",
+    ""
+   ],
+   [
+    "52-water-292-300",
+    7431,
+    "294",
+    "Atlantic Optical",
+    "optician"
+   ],
+   [
+    "52-water-292-300",
+    7431,
+    "296-300",
+    "Footwear Supplies Ltd.",
+    "shoes"
+   ],
+   [
+    "51-water-300a-302",
+    7432,
+    "302",
+    "Continental Cafe",
+    "cafe"
+   ],
+   [
+    "51-water-300a-302",
+    7432,
+    "302",
+    "Capitol Lounge",
+    "lounge"
+   ],
+   [
+    "51-water-304-306",
+    7432,
+    "304",
+    "Melendy’s",
+    ""
+   ],
+   [
+    "51-water-308",
+    7432,
+    "306-308",
+    "Hudson’s Bay Company",
+    ""
+   ],
+   [
+    "51-water-310",
+    7433,
+    "310",
+    "A & W Restaurant",
+    "restaurant"
+   ],
+   [
+    "51-water-312",
+    7433,
+    "312-314",
+    "Wilansky & Sons Ltd.",
+    "clothes"
+   ],
+   [
+    "51-water-314",
+    7433,
+    "316",
+    "Avalon Jewellers",
+    "jeweller"
+   ],
+   [
+    "50-noahbldg",
+    7433,
+    "320",
+    "Dicks & Co. Ltd.",
+    "office supplies"
+   ],
+   [
+    "50-water-326-328",
+    7434,
+    "322",
+    "Laracy’s Gift Shop",
+    "gifts"
+   ],
+   [
+    "50-water-326-328",
+    7434,
+    "324",
+    "Sports Craft Ltd.",
+    ""
+   ],
+   [
+    "50-water-330",
+    7434,
+    "328-330",
+    "Wm. L. Chafe & Son",
+    "tailors"
+   ],
+   [
+    "50-water-332",
+    7434,
+    "332",
+    "Trans Canada Loans",
+    "loans office"
+   ],
+   [
+    "50-water-332",
+    7434,
+    "332",
+    "Mario Hairstylists",
+    "hairdresser"
+   ],
+   [
+    "50-water-334",
+    7435,
+    "334",
+    "Mantrap",
+    ""
+   ],
+   [
+    "50-water-336",
+    7435,
+    "336",
+    "Household Finance",
+    "loans office"
+   ],
+   [
+    "48-water-340",
+    7435,
+    "338",
+    "Target Discount",
+    ""
+   ],
+   [
+    "48-water-342-346",
+    7435,
+    "340-342",
+    "Silver’s Jewellery",
+    "jeweller"
+   ],
+   [
+    "46-water-350",
+    7436,
+    "350",
+    "Topcuts",
+    "hairdresser"
+   ],
+   [
+    "46-water-354",
+    7436,
+    "354",
+    "Canada Post",
+    "post office"
+   ],
+   [
+    "48-adelaide-1",
+    7645,
+    "1",
+    "Downtown Take Out",
+    "restaurant"
+   ],
+   [
+    "48-adelaide-7-9",
+    7645,
+    "3-9",
+    "Dave Gulliver’s Cabs",
+    "taxi office"
+   ],
+   [
+    "47-adelaide-15-whse",
+    7646,
+    "15",
+    "Osmond’s Furniture",
+    "furniture"
+   ],
+   [
+    "51-george-a102-a104",
+    8091,
+    "3",
+    "Le Bistro Restaurant",
+    "restaurant"
+   ],
+   [
+    "51a-george-a103",
+    8093,
+    "4",
+    "Back of Mary Jane’s",
+    ""
+   ],
+   [
+    "51a-george-a102",
+    8093,
+    "6",
+    "The Rob Roy",
+    ""
+   ],
+   [
+    "51a-george-stonecutter",
+    8093,
+    "8",
+    "Just Valerie’s",
+    ""
+   ],
+   [
+    "50-george-a5",
+    8092,
+    "17-21",
+    "Side Street",
+    ""
+   ],
+   [
+    "50-george-a104",
+    8092,
+    "23",
+    "Christian’s",
+    ""
+   ],
+   [
+    "52a-duckworth-339",
+    7818,
+    "373",
+    "Adam’s Apple",
+    ""
+   ],
+   [
+    "52a-duckworth-343-345",
+    7818,
+    "377",
+    "Mary Jane’s Ltd.",
+    ""
+   ],
+   [
+    "52a-duckworth-347-349",
+    7818,
+    "379",
+    "Brand E Saloon",
+    "saloon"
+   ],
+   [
+    "52a-duckworth-351",
+    7819,
+    "383",
+    "Newfoundland Saddlery",
+    "saddler"
+   ],
+   [
+    "51a-duckworth-363-365",
+    7819,
+    "393",
+    "Factory Footwear Outlet",
+    "shoes"
+   ],
+   [
+    "51a-duckworth-367",
+    7819,
+    "395",
+    "C. & S. Television",
+    "television"
+   ],
+   [
+    "55-duckworth-342-348",
+    7837,
+    "382",
+    "Oxfam Canada",
+    ""
+   ],
+   [
+    "55-duckworth-342-348",
+    7837,
+    "384",
+    "Wooden Furniture Ltd.",
+    "furniture"
+   ],
+   [
+    "55-duckworth-354",
+    7837,
+    "390",
+    "Majestico Ltd.",
+    ""
+   ],
+   [
+    "late-sears",
+    7418,
+    "365-371",
+    "Piper’s",
+    "department store"
+   ],
+   [
+    "6-37-27",
+    7913,
+    "1",
+    "Fiddler’s Green Lounge",
+    "lounge"
+   ],
+   [
+    "morris-building",
+    7913,
+    "3",
+    "H. F. Fanning & Sons",
+    "stationers"
+   ],
+   [
+    "48-holdsworth-10",
+    8125,
+    null,
+    "H. F. Fanning & Sons",
+    "stationers"
+   ],
+   [
+    "late-corner-d",
+    7914,
+    "7-9",
+    "Greg’s Diner",
+    "diner"
+   ],
+   [
+    "6-32b-12",
+    7914,
+    "15-17",
+    "Hamelmann Jewellers",
+    "jewellers"
+   ],
+   [
+    "50-salvationarmy",
+    8092,
+    "13",
+    "O’Keefe’s",
+    ""
+   ]
+  ]
+ },
+ "places": {
+  "city-hall": {
+   "name": "St. John’s City Hall",
+   "summary": "The city bought out or expropriated the owners of the old houses here in 1964 and 1965, and cleared the ground. City Hall opened in 1970 at a cost of $3.5 million: four floors of raw concrete that step back as they rise, over a car deck. The drawings are among the papers of the architect John C. Parkin. In that year it was the only building on the cleared land.",
+   "summary_src": [
+    {
+     "id": "look-phyne"
+    },
+    {
+     "id": "cca-parkin"
+    },
+    {
+     "id": "look-hf613"
+    }
+   ]
+  },
+  "now-118768548": {
+   "name": "Radisson Hotel, later the Delta",
+   "address": "120 New Gower Street",
+   "summary": "In October 1974 a Montreal company bought ground here for three towers that were never built, and sold it back to the city in 1979. In 1980 a local developer bought 130 houses to the west and north; all were gone by 1982. The hotel, built in 1987, was the first tower of the Cabot Place development that followed. A garage was dug into the hill beneath it.",
+   "summary_src": [
+    {
+     "id": "look-phyne"
+    }
+   ],
+   "signs": [
+    [
+     1987,
+     1999,
+     "Radisson Plaza Hotel",
+     ""
+    ],
+    [
+     2001,
+     2026,
+     "Delta Hotel",
+     ""
+    ]
+   ]
+  },
+  "now-118768547": {
+   "name": "Cabot Place",
+   "address": "100 New Gower Street",
+   "summary": "In October 1974 a Montreal company bought ground here for three towers that were never built, and sold it back to the city in 1979. In 1980 a local developer bought 130 houses to the west and north; all were gone by 1982. The Cabot Place development followed: a hotel in 1987, and offices in 1988.",
+   "summary_src": [
+    {
+     "id": "look-phyne"
+    }
+   ]
+  },
+  "now-327341734": {
+   "name": "John Cabot Building",
+   "address": "10 Barter’s Hill",
+   "summary": "Probably the second tower of the Cabot Place development: twelve storeys of offices behind red-brown mirror glass, built in 1988. It had trouble finding tenants until the federal government bought it in 1995. Wikipedia’s list of tall buildings gives 1996 as its year.",
+   "summary_src": [
+    {
+     "id": "look-phyne"
+    },
+    {
+     "id": "tall-list"
+    }
+   ]
+  },
+  "now-118342556": {
+   "name": "Atlantic Place",
+   "address": "215 Water Street",
+   "summary": "One of two large blocks on Water Street, with TD Place, that people who wanted to save the old street fought over in the 1970s. It was finished in 1975.",
+   "summary_src": [
+    {
+     "id": "look-phyne"
+    },
+    {
+     "id": "tall-list"
+    }
+   ]
+  },
+  "now-1415830191": {
+   "name": "Scotia Centre",
+   "address": "235 Water Street",
+   "summary": "An office tower of eleven floors, finished in 1987.",
+   "summary_src": [
+    {
+     "id": "tall-list"
+    }
+   ]
+  },
+  "now-522103094": {
+   "address": "341 and 343 Water Street",
+   "summary": "Put up in 1979 and 1980, where a row of old shops and the warehouses behind them had stood.",
+   "summary_src": [
+    {
+     "id": "survey-7417"
+    }
+   ],
+   "signs": [
+    [
+     2001,
+     2012,
+     "Templeton’s",
+     ""
+    ]
+   ]
+  },
+  "now-655620637": {
+   "name": "Probably Sebastian Court",
+   "summary": "The city put up 29 homes at modest rents just east of City Hall in 1986 and called them Sebastian Court. These four stepped rows are in the right place and very nearly the right number. The ground had been cleared of older houses in the mid-1960s.",
+   "summary_src": [
+    {
+     "id": "look-phyne"
+    }
+   ]
+  },
+  "now-655620636": {
+   "name": "Probably Sebastian Court",
+   "summary": "The city put up 29 homes at modest rents just east of City Hall in 1986 and called them Sebastian Court. These four stepped rows are in the right place and very nearly the right number. The ground had been cleared of older houses in the mid-1960s.",
+   "summary_src": [
+    {
+     "id": "look-phyne"
+    }
+   ]
+  },
+  "now-655688743": {
+   "name": "Probably Sebastian Court",
+   "summary": "The city put up 29 homes at modest rents just east of City Hall in 1986 and called them Sebastian Court. These four stepped rows are in the right place and very nearly the right number. The ground had been cleared of older houses in the mid-1960s.",
+   "summary_src": [
+    {
+     "id": "look-phyne"
+    }
+   ]
+  },
+  "now-655688744": {
+   "name": "Probably Sebastian Court",
+   "summary": "The city put up 29 homes at modest rents just east of City Hall in 1986 and called them Sebastian Court. These four stepped rows are in the right place and very nearly the right number. The ground had been cleared of older houses in the mid-1960s.",
+   "summary_src": [
+    {
+     "id": "look-phyne"
+    }
+   ]
+  },
+  "now-326906726": {
+   "name": "Bank of Montreal",
+   "summary": "Plans for this bank are dated June 1960. In 2022 a new building for the bank was finished at 331 Water Street.",
+   "summary_src": [
+    {
+     "id": "city-drawings"
+    },
+    {
+     "id": "renx-331"
+    }
+   ],
+   "signs": [
+    [
+     1961,
+     2021,
+     "Bank of Montreal",
+     ""
+    ]
+   ]
+  },
+  "now-326906727": {
+   "name": "Royal Bank",
+   "summary": "Plans for this bank are dated 1970. It is still a bank today.",
+   "summary_src": [
+    {
+     "id": "city-drawings"
+    },
+    {
+     "id": "plan-2000"
+    }
+   ],
+   "signs": [
+    [
+     1971,
+     2026,
+     "Royal Bank",
+     ""
+    ]
+   ]
+  },
+  "now-1112199047": {
+   "name": "Offices of 1972",
+   "summary": "Built as offices for the Canada Permanent company: the plans are dated 1972. An insurance company was here in 1990, and plans of 2006 turned the building over to the Newfoundland and Labrador Credit Union.",
+   "summary_src": [
+    {
+     "id": "city-drawings"
+    }
+   ],
+   "signs": [
+    [
+     1972,
+     1989,
+     "Canada Permanent",
+     ""
+    ],
+    [
+     1990,
+     2005,
+     "Imperial Life",
+     ""
+    ],
+    [
+     2006,
+     2026,
+     "NL Credit Union",
+     ""
+    ]
+   ]
+  },
+  "now-1112199046": {
+   "name": "Telephone Building, now Mix",
+   "summary": "The Avalon Telephone Company put up its offices here between 1946 and 1948, only three floors high. After 1968 the company, now called Newfoundland Telephone, took over the house next door too and raised the two to five and seven floors; 1970 is a guess for the year. Later they stood empty. Between 2015 and 2018 they were made higher again and became the flats called Mix.",
+   "summary_src": [
+    {
+     "id": "plan-1946"
+    },
+    {
+     "id": "plan-1968"
+    },
+    {
+     "id": "survey-7817"
+    },
+    {
+     "id": "dir-1970",
+     "page": 107
+    },
+    {
+     "id": "cbc-duckworth-2016"
+    },
+    {
+     "id": "hardman-mix"
+    }
+   ],
+   "address": "343 to 347 Duckworth Street",
+   "signs": [
+    [
+     1948,
+     1969,
+     "Avalon Telephone Company",
+     ""
+    ],
+    [
+     1970,
+     1999,
+     "Newfoundland Telephone Co.",
+     ""
+    ],
+    [
+     2018,
+     2026,
+     "Mix",
+     ""
+    ]
+   ]
+  },
+  "now-326995012": {
+   "name": "Bowring Brothers",
+   "summary": "Bowring’s, one of the two great shops of Water Street, built this store between 1965 and 1967 in place of its old one. Eight signal flags on the front spelled BOWRINGS, and cars parked on the roof. The shop closed in 1993. The building still stands.",
+   "summary_src": [
+    {
+     "id": "survey-7415"
+    },
+    {
+     "id": "plan-1968"
+    },
+    {
+     "id": "abm-bowring-2023"
+    },
+    {
+     "id": "plan-2000"
+    }
+   ]
+  },
+  "queen-hall": {
+   "name": "Queen Theatre, later the York",
+   "summary": "The Queen Theatre opened this hall behind its shop on 20 December 1926. People still went in from Water Street. It was the York Theatre from about 1942 to 1957, and the plan of 1968 calls it a store. The plans give its concrete walls and its size. No picture of it has been found, so its look is a guess.",
+   "summary_src": [
+    {
+     "id": "telegram-1926-12-18"
+    },
+    {
+     "id": "cinema-69758"
+    },
+    {
+     "id": "plan-1946"
+    },
+    {
+     "id": "dir-1956",
+     "page": 132
+    },
+    {
+     "id": "plan-1968"
+    }
+   ]
+  },
+  "late-liquor-board": {
+   "name": "Board of Liquor Control",
+   "summary": "The government’s Board of Liquor Control had these four floors in the 1960s. On the plan of July 1946 only the walls stand; the year it was finished, 1950, is a guess. The telephone company next door had it by 1970.",
+   "summary_src": [
+    {
+     "id": "plan-1946"
+    },
+    {
+     "id": "plan-1968"
+    },
+    {
+     "id": "dir-1966",
+     "page": 652
+    },
+    {
+     "id": "dir-1970",
+     "page": 107
+    }
+   ],
+   "signs": [
+    [
+     1950,
+     1969,
+     "Board of Liquor Control",
+     ""
+    ]
+   ]
+  },
+  "late-sears": {
+   "name": "Department store, later Piper’s",
+   "summary": "A department store with a long front of pale panels and glass, put up between 1955 and 1960. Simpsons-Sears was here by 1966, with offices upstairs. In 1984 it was Piper’s. The building still stands: pictures of April 2026 show a grey and turquoise front and a pizza restaurant. The year of that front, 2016, is a guess.",
+   "summary_src": [
+    {
+     "id": "dir-1960-61",
+     "page": 689
+    },
+    {
+     "id": "dir-1966",
+     "page": 761
+    },
+    {
+     "id": "survey-7418"
+    },
+    {
+     "id": "city-air"
+    },
+    {
+     "id": "listing-3-queen-2026"
+    }
+   ],
+   "signs": [
+    [
+     1966,
+     1973,
+     "Simpsons-Sears",
+     ""
+    ],
+    [
+     2016,
+     2026,
+     "Boston Pizza",
+     ""
+    ]
+   ]
+  },
+  "late-parker-monroe": {
+   "name": "Parker & Monroe",
+   "summary": "A shoe shop in dark brick. A photograph of 1984 shows its name in huge handwriting right across the front. The survey of that year dates the building between 1950 and 1960; 1955 is a guess. It still stands. In April 2026 it was painted dark red, with a restaurant on the street floor.",
+   "summary_src": [
+    {
+     "id": "survey-7418"
+    },
+    {
+     "id": "dir-1960-61",
+     "page": 121
+    },
+    {
+     "id": "city-air"
+    },
+    {
+     "id": "listing-3-queen-2026"
+    }
+   ],
+   "signs": [
+    [
+     1955,
+     1979,
+     "Parker & Monroe",
+     ""
+    ],
+    [
+     2026,
+     2026,
+     "Hong Kong Restaurant",
+     ""
+    ]
+   ]
+  },
+  "morris-building": {
+   "name": "Morris Building",
+   "summary": "Four floors of concrete, on the plans from October 1925 on. The directory of 1932 lists the sailmaker J. C. Morris here with several agents, and the plan marks a sail loft at the top. In 1984 the stationers H. F. Fanning & Sons had it. Its walls were red-brown about 1989 and still in 2010; the white metal and the blue uprights are there by 2013.",
+   "summary_src": [
+    {
+     "id": "plan-1925"
+    },
+    {
+     "id": "plan-1946"
+    },
+    {
+     "id": "dir-1932",
+     "page": 61
+    },
+    {
+     "id": "dir-1949-50",
+     "page": 17
+    },
+    {
+     "id": "survey-7913"
+    },
+    {
+     "id": "look-air-1989"
+    },
+    {
+     "id": "city-air"
+    },
+    {
+     "id": "listing-3-queen-2026"
+    }
+   ],
+   "signs": [
+    [
+     1925,
+     1955,
+     "Morris Building",
+     ""
+    ],
+    [
+     2019,
+     2019,
+     "NLC Liquor Store",
+     ""
+    ]
+   ]
+  },
+  "now-1112199050": {
+   "name": "Building on Henry Street",
+   "summary": "It stands where the Holloway Studio was. The laser survey of 2020 shows it twice as high as that house, so it is a later one. When it was built has not been found; 1985 is a guess.",
+   "summary_src": [
+    {
+     "id": "plan-1968"
+    },
+    {
+     "id": "plan-2000"
+    }
+   ]
+  },
+  "now-351115079": {
+   "name": "Telephone Exchange",
+   "summary": "The telephone exchange, two floors of concrete, is on the plans of 1925, 1946 and 1968. The building still stands.",
+   "summary_src": [
+    {
+     "id": "plan-1925"
+    },
+    {
+     "id": "plan-1946"
+    },
+    {
+     "id": "plan-1968"
+    },
+    {
+     "id": "dir-1936",
+     "page": 50
+    },
+    {
+     "id": "plan-2000"
+    }
+   ],
+   "signs": [
+    [
+     1925,
+     1968,
+     "Telephone Exchange",
+     ""
+    ]
+   ]
+  },
+  "now-1112199049": {
+   "name": "Offices of 1929",
+   "summary": "The year 1929 is on the little gable at the top. In 1984 a law firm was here.",
+   "summary_src": [
+    {
+     "id": "survey-7817"
+    },
+    {
+     "id": "plan-1946"
+    }
+   ]
+  },
+  "late-351-water": {
+   "name": "351 Water Street",
+   "summary": "Shops, a garage for 445 cars and, above them, six floors of offices, finished in 2013. Woolworth’s had been here. It is about 47 metres tall.",
+   "summary_src": [
+    {
+     "id": "wiki-351"
+    },
+    {
+     "id": "eastport-351"
+    },
+    {
+     "id": "eastport-woolworth"
+    }
+   ]
+  },
+  "late-331-water": {
+   "name": "331 Water Street",
+   "summary": "Offices and a bank, finished in 2022 on ground that had been a car park. The bank is the Bank of Montreal.",
+   "summary_src": [
+    {
+     "id": "renx-331"
+    },
+    {
+     "id": "city-air"
+    }
+   ],
+   "signs": [
+    [
+     2022,
+     2026,
+     "BMO",
+     ""
+    ]
+   ]
+  },
+  "now-330339795": {
+   "name": "Restaurant of 2005",
+   "summary": "Built in 2005 as The Keg. After that it was the Bier Markt, the Mill Street Brew Pub and Gahan House. In September 2025 it stood empty and a law firm was about to move in.",
+   "summary_src": [
+    {
+     "id": "vocm-135"
+    }
+   ]
+  },
+  "now-1198432763": {
+   "name": "Restaurants on the quay",
+   "summary": "Put up in 2013 and 2014. Drawings of 2013 name Jack Astor’s at number 125. The Keg moved into the other end later.",
+   "summary_src": [
+    {
+     "id": "city-drawings"
+    },
+    {
+     "id": "city-air"
+    },
+    {
+     "id": "plan-2000"
+    }
+   ],
+   "signs": [
+    [
+     2014,
+     2026,
+     "Jack Astor’s",
+     ""
+    ]
+   ]
+  },
+  "now-1112199058": {
+   "name": "Star of the Sea Residences",
+   "summary": "Flats finished about 2018, painted yellow, blue, red and teal like a row of old wooden houses. The hall of the Star of the Sea Association stood here until about 2011. The order of the colours is partly a guess.",
+   "summary_src": [
+    {
+     "id": "city-drawings"
+    },
+    {
+     "id": "city-air"
+    },
+    {
+     "id": "star-residences"
+    },
+    {
+     "id": "listing-3-queen-2026"
+    }
+   ]
+  },
+  "now-330341477": {
+   "name": "City Hall Annex, the John J. Murphy Building",
+   "summary": "City offices of 1988, joined to City Hall by a covered walkway over New Gower Street. The brick was red-brown until the outside and the walkway were redone after plans of 2015; now it is light tan. The side with the entrance is a guess.",
+   "summary_src": [
+    {
+     "id": "lat49-annex"
+    },
+    {
+     "id": "city-drawings"
+    },
+    {
+     "id": "city-air"
+    },
+    {
+     "id": "listing-3-queen-2026"
+    }
+   ]
+  },
+  "late-corner-a": {
+   "name": "Corner café",
+   "summary": "Three old houses under one flat roof. An air photograph of about 1989 still shows them white and as they were; by 2003 they had been rebuilt, and 1990 is a guess. In 2017 the corner was brown over an orange street floor. In 2026 the back was pale blue.",
+   "summary_src": [
+    {
+     "id": "look-air-1989"
+    },
+    {
+     "id": "city-air"
+    },
+    {
+     "id": "photo-kartaview-new-gower-2017"
+    },
+    {
+     "id": "listing-3-queen-2026"
+    }
+   ]
+  },
+  "late-corner-b": {
+   "name": "Small shop",
+   "summary": "A tall old house stood here until about 1989. By 2003 there was only this low shop; 1990 is a guess. Its colours are those of a street photograph of 2017.",
+   "summary_src": [
+    {
+     "id": "look-air-1989"
+    },
+    {
+     "id": "city-air"
+    },
+    {
+     "id": "photo-kartaview-new-gower-2017"
+    }
+   ]
+  },
+  "late-corner-d": {
+   "name": "Old houses, raised",
+   "summary": "The plan of 1914 has two and a half floors here. The survey of 1984 shows three under a flat roof, so the houses were raised between; 1970 is a guess. In 1984 there was a diner in them. They were white about 1989. A picture of April 2026 shows them pink, with white trim; when they were painted has not been found.",
+   "summary_src": [
+    {
+     "id": "survey-7914"
+    },
+    {
+     "id": "plan-1914"
+    },
+    {
+     "id": "look-air-1989"
+    },
+    {
+     "id": "listing-3-queen-2026"
+    }
+   ],
+   "signs": [
+    [
+     2026,
+     2026,
+     "Rannaghar",
+     ""
+    ]
+   ]
+  },
+  "city-hall-garage": {
+   "name": "City Hall’s car park",
+   "summary": "Cars have parked under and behind City Hall since 1970. A photograph of about 1980 shows a second deck, with long dark openings, behind the low one at the street. Plans of June 1998 make it larger, and the air photograph of 2003 shows the higher garage of today; that it was finished in 1999 is an estimate.",
+   "summary_src": [
+    {
+     "id": "cca-parkin"
+    },
+    {
+     "id": "look-hf613"
+    },
+    {
+     "id": "city-drawings"
+    },
+    {
+     "id": "city-air"
+    },
+    {
+     "id": "listing-3-queen-2026"
+    }
+   ]
+  },
+  "late-side-street": {
+   "name": "Side Street",
+   "summary": "The survey of 1984 dates this long clapboard building to 1981 and 1982. It was called Side Street then. An ironclad store of about 1900 had stood here. Its colours are a guess, and its later names have not been found.",
+   "summary_src": [
+    {
+     "id": "survey-8092"
+    },
+    {
+     "id": "plan-2000"
+    }
+   ],
+   "signs": [
+    [
+     1982,
+     1984,
+     "Side Street",
+     ""
+    ]
+   ]
+  },
+  "late-george-yellow": {
+   "name": "Large yellow building",
+   "summary": "In 1984 a small white house with its gable to the street stood here, empty. An air photograph of about 1989 shows this broad building in its place, pale green under a cream roof; 1987 is a guess. In April 2026 it was golden yellow with red-brown trim. What it was built for has not been found.",
+   "summary_src": [
+    {
+     "id": "survey-8095"
+    },
+    {
+     "id": "look-air-1989"
+    },
+    {
+     "id": "city-air"
+    },
+    {
+     "id": "listing-3-queen-2026"
+    }
+   ]
+  },
+  "late-newgower-blue": {
+   "name": "Dark blue building",
+   "summary": "Trees stood here on an air photograph of about 1989, and this flat roof on the one of 2003; 1996 is a guess. It leans on the old house at 23 Holdsworth Street, and dark blue boards cover both. What it was built for has not been found, and the side on New Gower Street is a guess.",
+   "summary_src": [
+    {
+     "id": "look-air-1989"
+    },
+    {
+     "id": "city-air"
+    },
+    {
+     "id": "listing-3-queen-2026"
+    }
+   ]
+  },
+  "now-230879528": {
+   "name": "Visitor centre",
+   "summary": "The old corner shops, with the round corner that the survey of 1984 shows. Between 2003 and 2006 they were mended and joined, or built again in their old form: the air photograph of 2003 shows walls without a roof. The city’s visitor centre is here.",
+   "summary_src": [
+    {
+     "id": "survey-7435"
+    },
+    {
+     "id": "city-air"
+    },
+    {
+     "id": "plan-2000"
+    }
+   ],
+   "signs": [
+    [
+     2005,
+     2026,
+     "Visitor Information",
+     ""
+    ]
+   ]
+  },
+  "late-becks-cove-quay": {
+   "name": "Small building on the quay",
+   "summary": "It went up between 2010 and 2013 where a pump house had been. What it is used for has not been found.",
+   "summary_src": [
+    {
+     "id": "city-air"
+    }
+   ]
+  },
+  "now-549156176": {
+   "name": "House of about 2005",
+   "summary": "It is on the air photograph of 2006 but not on the one of 2003. What it is used for has not been found.",
+   "summary_src": [
+    {
+     "id": "city-air"
+    }
+   ]
+  },
+  "now-351115074": {
+   "name": "CBC Radio building",
+   "summary": "CBC Radio had its studios here, at 344 Duckworth Street, when plans were drawn in 1989 to alter them.",
+   "summary_src": [
+    {
+     "id": "city-drawings"
+    }
+   ],
+   "signs": [
+    [
+     1974,
+     2000,
+     "CBC Radio",
+     ""
+    ]
+   ]
+  },
+  "now-1234760933": {
+   "name": "Oceanex",
+   "address": "385 Water Street",
+   "summary": "Offices of the shipping company Oceanex, on plans of 2007. The building is on an air photograph of 2003; when it was built has not been found.",
+   "summary_src": [
+    {
+     "id": "city-drawings"
+    },
+    {
+     "id": "city-air"
+    }
+   ],
+   "signs": [
+    [
+     2007,
+     2026,
+     "Oceanex",
+     ""
+    ]
+   ]
+  },
+  "now-1841665": {
+   "name": "Mary Brown’s Centre, first called Mile One",
+   "summary": "The city’s hockey and concert arena. Ground was broken in October 1998 and it opened on 24 May 2001. The hill was dug out to make room for it, so from Livingstone Street above you look across its roof. The first sign read “mile one STADIUM” and a later one “mile one CENTRE”; the year of that change, 2006, is an estimate. Since 5 November 2021 it has been Mary Brown’s Centre. The big letters beside it were put up in August 2026.",
+   "summary_src": [
+    {
+     "id": "wiki-arena"
+    },
+    {
+     "id": "hansard-1998"
+    },
+    {
+     "id": "herald-arena-2021"
+    },
+    {
+     "id": "photo-commons-mile-one-2004"
+    },
+    {
+     "id": "city-letters-2026"
+    }
+   ],
+   "address": "50 New Gower Street"
+  },
+  "now-1841670": {
+   "name": "St. John’s Convention Centre",
+   "summary": "It opened with the arena across the street in May 2001, in red brick with a great arch towards the harbour. Between 2013 and 2016 it was enlarged to the corner of Waldegrave Street and given new walls. Three old wooden buildings made way for that. The larger centre opened in May 2016.",
+   "summary_src": [
+    {
+     "id": "centre-report-2009"
+    },
+    {
+     "id": "centre-forum"
+    },
+    {
+     "id": "cbc-centre-2016"
+    },
+    {
+     "id": "wiki-centre"
+    }
+   ],
+   "address": "New Gower Street"
+  },
+  "late-old-corner": {
+   "name": "Old corner building",
+   "summary": "One of the last wooden buildings on this side of New Gower Street. It was pulled down by January 2013 to enlarge the Convention Centre. Its place and roof are known from air photographs; its look and the year it was built are guesses.",
+   "summary_src": [
+    {
+     "id": "centre-forum"
+    },
+    {
+     "id": "centre-report-2009"
+    }
+   ]
+  },
+  "late-old-house": {
+   "name": "Old house",
+   "summary": "One of the last wooden buildings on this side of New Gower Street. It was pulled down by January 2013 to enlarge the Convention Centre. Its place and roof are known from air photographs; its look and the year it was built are guesses.",
+   "summary_src": [
+    {
+     "id": "centre-forum"
+    },
+    {
+     "id": "centre-report-2009"
+    }
+   ]
+  },
+  "late-old-flat": {
+   "name": "Old flat-roofed building",
+   "summary": "One of the last wooden buildings on this side of New Gower Street. It was pulled down by January 2013 to enlarge the Convention Centre. Its place and roof are known from air photographs; its look and the year it was built are guesses.",
+   "summary_src": [
+    {
+     "id": "centre-forum"
+    },
+    {
+     "id": "centre-report-2009"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,10 @@
+# Sheet 7, 1856, block 43A (Adelaide St and the later Dammerill's Lane), traced from F. R. Page's plan of St. John's, surveyed to 10 June 1856, 300 feet to the inch. The points that tie it to the 1914 frame are in data/plan/old-maps/1856.json; places are good to about 1.7 m, nine points in ten to 2.7 m. Format: see scripts/plan_tool.py
+# NO BUILDINGS ARE DRAWN HERE, and that means not shown, not empty: the words REAR PART OF THE TOWN run across all the ground north of New Gower Street. The map of 1846 shows houses here that the fire of that June spared.
+# Only street and plot lines are drawn, and they are sketched, not surveyed like the lower town. The map of 1846 and the plan of 1880 agree with each other; against them Adelaide Street stands 11 to 18 m too far west here and the later Dammerill's Lane 6 to 13 m too far north. So the lines stand here as 'fence' lines and not as 'block' lines: for the streets of 1856 take the block lines of 1846 or 1880.
+# Lettered: ADELAIDE STREET. The short line at the top edge of the sheet is not explained.
+# --- street and plot lines
+fence | street line of Adelaide Street, east side | 930.1,-15.6 938.4,26.6 946.2,91.2 955.5,143.2 966.8,207.8
+fence | street line of Adelaide Street, east side | 966.8,207.8 972.4,255.8 982.8,311.8 989.6,372.3 999.1,432.7 1008.0,488.7 1017.3,549.0 1026.3,600.8 1027.9,636.7
+fence | north side of the later Dammerill's Lane, no name on the map | 1027.9,636.7 1087.0,624.4 1165.8,609.5 1244.9,594.5 1282.0,589.5 1322.6,581.1 1416.6,563.0 1498.4,547.2 1549.3,538.2 1659.8,519.7
+fence | plot line east of Adelaide Street, no name | 966.8,207.8 1027.4,194.5 1102.2,175.7 1177.5,146.9 1210.4,124.2 1214.3,106.0 1211.6,64.0 1206.1,-18.6
+fence | short line at the top edge of the sheet, not explained | 1247.7,-18.9 1255.0,19.8 1257.9,71.6

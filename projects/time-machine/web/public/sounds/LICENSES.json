@@ -1,0 +1,593 @@
+{
+ "about": "Short cuts made by web/src/world/modules/sound/cut.py: trimmed, cleaned of hiss, brought to one loudness, turned into loops. Voices are syllables of public-domain readings put together in another order, so that nothing is said. The church bells, the ship's bell and the electric fog horn in far.m4a, the tyre noise and the later horn in motor.m4a and most of the sleigh runner in horse.m4a are synthesised for this site.",
+ "files": [
+  {
+   "file": "steps.m4a",
+   "from": [
+    {
+     "title": "R27-45-Footsteps on Hard Surface",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/Red_Library_Footsteps_4/R27-45-Footsteps%20on%20Hard%20Surface.flac",
+     "page": "https://archive.org/details/Red_Library_Footsteps_4"
+    },
+    {
+     "title": "R10-23-Steady Leather Shoe",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/Red_Library_Footsteps_1/R10-23-Steady%20Leather%20Shoe.flac",
+     "page": "https://archive.org/details/Red_Library_Footsteps_1"
+    },
+    {
+     "title": "R25-21-Muddy Footsteps with Bridle Rattles",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/Red_Library_Footsteps_4/R25-21-Muddy%20Footsteps%20with%20Bridle%20Rattles.flac",
+     "page": "https://archive.org/details/Red_Library_Footsteps_4"
+    },
+    {
+     "title": "R10-35-Footsteps in Deep Snow",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/Red_Library_Footsteps_2/R10-35-Footsteps%20in%20Deep%20Snow.flac",
+     "page": "https://archive.org/details/Red_Library_Footsteps_2"
+    },
+    {
+     "title": "R11-06-Walking Slowly Outside",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/Red_Library_Footsteps_3/R11-06-Walking%20Slowly%20Outside.flac",
+     "page": "https://archive.org/details/Red_Library_Footsteps_3"
+    },
+    {
+     "title": "R10-31-Walking in Water",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/Red_Library_Footsteps_2/R10-31-Walking%20in%20Water.flac",
+     "page": "https://archive.org/details/Red_Library_Footsteps_2"
+    },
+    {
+     "title": "R10-09-Heavy Boots on Wooden Floor",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/Red_Library_Footsteps_1/R10-09-Heavy%20Boots%20on%20Wooden%20Floor.flac",
+     "page": "https://archive.org/details/Red_Library_Footsteps_1"
+    }
+   ]
+  },
+  {
+   "file": "horse.m4a",
+   "from": [
+    {
+     "title": "R13-13-Horse Steady on Dirt",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/Red_Library_Animals_Horses_1/R13-13-Horse%20Steady%20on%20Dirt.flac",
+     "page": "https://archive.org/details/Red_Library_Animals_Horses_1"
+    },
+    {
+     "title": "G38-16-Four Horse Snorts",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/GOLD_TAPE_38_Horses/G38-16-Four%20Horse%20Snorts.flac",
+     "page": "https://archive.org/details/GOLD_TAPE_38_Horses"
+    },
+    {
+     "title": "R13-64-Horses Through Snow or Brush",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/Red_Library_Animals_Horses_2/R13-64-Horses%20Through%20Snow%20or%20Brush.flac",
+     "page": "https://archive.org/details/Red_Library_Animals_Horses_2"
+    },
+    {
+     "title": "R13-17-Horse on Stone",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/Red_Library_Animals_Horses_1/R13-17-Horse%20on%20Stone.flac",
+     "page": "https://archive.org/details/Red_Library_Animals_Horses_1"
+    },
+    {
+     "title": "R13-53-Horse Trotting on Stone",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/Red_Library_Animals_Horses_2/R13-53-Horse%20Trotting%20on%20Stone.flac",
+     "page": "https://archive.org/details/Red_Library_Animals_Horses_2"
+    },
+    {
+     "title": "G38-15-Perfect Horse Whinny",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/GOLD_TAPE_38_Horses/G38-15-Perfect%20Horse%20Whinny.flac",
+     "page": "https://archive.org/details/GOLD_TAPE_38_Horses"
+    },
+    {
+     "title": "Sleigh bells",
+     "author": "The Midnite Wolf, Wikimedia Commons",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Sleigh_bells.wav",
+     "page": "https://commons.wikimedia.org/wiki/File:Sleigh_bells.wav"
+    },
+    {
+     "title": "R21-59-Wagon on Hard Surface",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/Red_Library_Wagons/R21-59-Wagon%20on%20Hard%20Surface.flac",
+     "page": "https://archive.org/details/Red_Library_Wagons"
+    },
+    {
+     "title": "R21-58-Wagon Rolls on hard Ground",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/Red_Library_Wagons/R21-58-Wagon%20Rolls%20on%20hard%20Ground.flac",
+     "page": "https://archive.org/details/Red_Library_Wagons"
+    }
+   ]
+  },
+  {
+   "file": "tram.m4a",
+   "from": [
+    {
+     "title": "R04-39-Trolley Bell",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/Red_Library_Bells_Horns_Whistles/R04-39-Trolley%20Bell.flac",
+     "page": "https://archive.org/details/Red_Library_Bells_Horns_Whistles"
+    },
+    {
+     "title": "G50-02-Trolley Rumbling with Clangs",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/GOLD_TAPE_50_Trolley/G50-02-Trolley%20Rumbling%20with%20Clangs.flac",
+     "page": "https://archive.org/details/GOLD_TAPE_50_Trolley"
+    },
+    {
+     "title": "G50-04-Trolley Low Motor Idling",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/GOLD_TAPE_50_Trolley/G50-04-Trolley%20Low%20Motor%20Idling.flac",
+     "page": "https://archive.org/details/GOLD_TAPE_50_Trolley"
+    },
+    {
+     "title": "G50-03-Trolley Squeak and Rumbling",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/GOLD_TAPE_50_Trolley/G50-03-Trolley%20Squeak%20and%20Rumbling.flac",
+     "page": "https://archive.org/details/GOLD_TAPE_50_Trolley"
+    }
+   ]
+  },
+  {
+   "file": "motor.m4a",
+   "from": [
+    {
+     "title": "G13-19-Car Steady 30 MPH",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/GOLD_TAPE_13_13.1_Cars/G13-19-Car%20Steady%2030%20MPH.flac",
+     "page": "https://archive.org/details/GOLD_TAPE_13_13.1_Cars"
+    },
+    {
+     "title": "G13.1-02-Ford Model A",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/GOLD_TAPE_13_13.1_Cars/G13.1-02-Ford%20Model%20A.flac",
+     "page": "https://archive.org/details/GOLD_TAPE_13_13.1_Cars"
+    },
+    {
+     "title": "G13.1-16-Hillman Minx",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/GOLD_TAPE_13_13.1_Cars/G13.1-16-Hillman%20Minx.flac",
+     "page": "https://archive.org/details/GOLD_TAPE_13_13.1_Cars"
+    },
+    {
+     "title": "G13-31-Model T",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/GOLD_TAPE_13_13.1_Cars/G13-31-Model%20T.flac",
+     "page": "https://archive.org/details/GOLD_TAPE_13_13.1_Cars"
+    },
+    {
+     "title": "VEHAntq_Model T Ford Car steady idle",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/SSE_Library_VEHICLES/ANTIQUE/VEHAntq_Model%20T%20Ford%20Car%20steady%20idle_CS_USC.flac",
+     "page": "https://archive.org/details/SSE_Library_VEHICLES"
+    },
+    {
+     "title": "G14-15-Model A Truck",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/GOLD_TAPE_14_Trucks/G14-15-Model%20A%20Truck.flac",
+     "page": "https://archive.org/details/GOLD_TAPE_14_Trucks"
+    }
+   ]
+  },
+  {
+   "file": "harbour.m4a",
+   "from": [
+    {
+     "title": "G22-06-Engine Chugging at Medium Speed",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/GOLD_TAPE_22_Boats/G22-06-Engine%20Chugging%20at%20Medium%20Speed.flac",
+     "page": "https://archive.org/details/GOLD_TAPE_22_Boats"
+    },
+    {
+     "title": "BOATMisc-CREAKS_Boat creaking",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/SSE_Library_BOATS/MISC/BOATMisc-CREAKS_Boat%20creaking_CS_USC.flac",
+     "page": "https://archive.org/details/SSE_Library_BOATS"
+    },
+    {
+     "title": "BOATMisc-CREAKS_Boat creaking; moving against dock",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/SSE_Library_BOATS/MISC/BOATMisc-CREAKS_Boat%20creaking%3B%20moving%20against%20dock_CS_USC.flac",
+     "page": "https://archive.org/details/SSE_Library_BOATS"
+    },
+    {
+     "title": "BOATMisc-CREAKS_Creak and roll of old sailing boat; closer;",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/SSE_Library_BOATS/MISC/BOATMisc-CREAKS_Creak%20and%20roll%20of%20old%20sailing%20boat%3B%20closer%3B_CS_USC.flac",
+     "page": "https://archive.org/details/SSE_Library_BOATS"
+    },
+    {
+     "title": "American herring gull, St. John's, 2 August 2025",
+     "author": "kalvinchan, iNaturalist",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://static.inaturalist.org/sounds/1595660.wav",
+     "page": "https://www.inaturalist.org/observations/304325761"
+    },
+    {
+     "title": "G22-24-Steam Boat or Barge",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/GOLD_TAPE_22_Boats/G22-24-Steam%20Boat%20or%20Barge.flac",
+     "page": "https://archive.org/details/GOLD_TAPE_22_Boats"
+    },
+    {
+     "title": "G54-04-Pier Lap",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/GOLD_TAPE_53_54_Water/G54-04-Pier%20Lap.flac",
+     "page": "https://archive.org/details/GOLD_TAPE_53_54_Water"
+    },
+    {
+     "title": "R23-43-Water Against Wood",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/Red_Library_Water_2/R23-43-Water%20Against%20Wood.flac",
+     "page": "https://archive.org/details/Red_Library_Water_2"
+    }
+   ]
+  },
+  {
+   "file": "whistles.m4a",
+   "from": [
+    {
+     "title": "R20-36-Boat Steam Whistle",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/Red_Library_Bells_Horns_Whistles/R20-36-Boat%20Steam%20Whistle.flac",
+     "page": "https://archive.org/details/Red_Library_Bells_Horns_Whistles"
+    },
+    {
+     "title": "R21-49-High Train Whistle",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/Red_Library_Bells_Horns_Whistles/R21-49-High%20Train%20Whistle.flac",
+     "page": "https://archive.org/details/Red_Library_Bells_Horns_Whistles"
+    },
+    {
+     "title": "R21-50-Long Train Whistles",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/Red_Library_Bells_Horns_Whistles/R21-50-Long%20Train%20Whistles.flac",
+     "page": "https://archive.org/details/Red_Library_Bells_Horns_Whistles"
+    }
+   ]
+  },
+  {
+   "file": "horns.m4a",
+   "from": [
+    {
+     "title": "G17-11-Horns at Dock",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/GOLD_TAPE_16_17_18_Ambience/G17-11-Horns%20at%20Dock.flac",
+     "page": "https://archive.org/details/GOLD_TAPE_16_17_18_Ambience"
+    },
+    {
+     "title": "G37-08-Ship Horn",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/GOLD_TAPE_37_Horns/G37-08-Ship%20Horn.flac",
+     "page": "https://archive.org/details/GOLD_TAPE_37_Horns"
+    },
+    {
+     "title": "R20-39-Diesel Train Whistles",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/Red_Library_Bells_Horns_Whistles/R20-39-Diesel%20Train%20Whistles.flac",
+     "page": "https://archive.org/details/Red_Library_Bells_Horns_Whistles"
+    }
+   ]
+  },
+  {
+   "file": "town.m4a",
+   "from": [
+    {
+     "title": "R24-15-Dog Barking",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/Red_Library_Animals_Dogs/R24-15-Dog%20Barking.flac",
+     "page": "https://archive.org/details/Red_Library_Animals_Dogs"
+    },
+    {
+     "title": "R29-56-Large Dog Barks Outdoors",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/Red_Library_Animals_Dogs/R29-56-Large%20Dog%20Barks%20Outdoors.flac",
+     "page": "https://archive.org/details/Red_Library_Animals_Dogs"
+    },
+    {
+     "title": "METLImpt_Blacksmith hitting anvil with hammer; two",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/SSE_Library_METAL/IMPACT/METLImpt_Blacksmith%20hitting%20anvil%20with%20hammer%3B%20two_CS_USC.flac",
+     "page": "https://archive.org/details/SSE_Library_METAL"
+    },
+    {
+     "title": "METLImpt_Metal barrel being hit with wooden hammer;",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/SSE_Library_METAL/IMPACT/METLImpt_Metal%20barrel%20being%20hit%20with%20wooden%20hammer%3B_CS_USC.flac",
+     "page": "https://archive.org/details/SSE_Library_METAL"
+    },
+    {
+     "title": "TOOLHand_Chiseling; Striking chisel with wooden hammer",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/SSE_Library_TOOLS/HAND/TOOLHand_Chiseling%3B%20Striking%20chisel%20with%20wooden%20hammer_CS_USC.flac",
+     "page": "https://archive.org/details/SSE_Library_TOOLS"
+    },
+    {
+     "title": "R08-12-Kids Playing Outside",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/Red_Library_Crowds_Children/R08-12-Kids%20Playing%20Outside.flac",
+     "page": "https://archive.org/details/Red_Library_Crowds_Children"
+    },
+    {
+     "title": "Short Nonfiction Collection 81, part 3",
+     "author": "read by BettyB for LibriVox",
+     "licence": "Public domain",
+     "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "address": "https://archive.org/download/snf081_2104_librivox/snf081_coffeeteacocoa_parloa_bbs_128kb.mp3",
+     "page": "https://archive.org/details/snf081_2104_librivox"
+    },
+    {
+     "title": "Short Nonfiction Collection 81, part 15",
+     "author": "read by David Wales for LibriVox",
+     "licence": "Public domain",
+     "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "address": "https://archive.org/download/snf081_2104_librivox/snf081_someoldtime_koch_dw_128kb.mp3",
+     "page": "https://archive.org/details/snf081_2104_librivox"
+    },
+    {
+     "title": "Short Nonfiction Collection 81, part 7",
+     "author": "read by Scott McKinley for LibriVox",
+     "licence": "Public domain",
+     "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "address": "https://archive.org/download/snf081_2104_librivox/snf081_hmelvilleswhale_anon_sm_128kb.mp3",
+     "page": "https://archive.org/details/snf081_2104_librivox"
+    },
+    {
+     "title": "Short Nonfiction Collection 81, part 6",
+     "author": "read by Sue Anderson for LibriVox",
+     "licence": "Public domain",
+     "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "address": "https://archive.org/download/snf081_2104_librivox/snf081_gulls_usda_sa_128kb.mp3",
+     "page": "https://archive.org/details/snf081_2104_librivox"
+    },
+    {
+     "title": "G16-19-Medium Perspective City Traffic",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/GOLD_TAPE_16_17_18_Ambience/G16-19-Medium%20Perspective%20City%20Traffic.flac",
+     "page": "https://archive.org/details/GOLD_TAPE_16_17_18_Ambience"
+    },
+    {
+     "title": "AMBHist_Western town murmuring; wagons; movement",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/SSE_Library_AMBIENCE/HISTORICAL/AMBHist_Western%20town%20murmuring%3B%20wagons%3B%20movement_CS_USC.flac",
+     "page": "https://archive.org/details/SSE_Library_AMBIENCE"
+    }
+   ]
+  },
+  {
+   "file": "yard.m4a",
+   "from": [
+    {
+     "title": "R01-73-Rooster Crowing",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/Red_Library_Animals_Birds/R01-73-Rooster%20Crowing.flac",
+     "page": "https://archive.org/details/Red_Library_Animals_Birds"
+    },
+    {
+     "title": "G12-24-Rooster Crow",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/GOLD_TAPE_12_Animals/G12-24-Rooster%20Crow.flac",
+     "page": "https://archive.org/details/GOLD_TAPE_12_Animals"
+    },
+    {
+     "title": "ANMLFarm_Goat calls",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/SSE_Library_ANIMALS/FARM/ANMLFarm_Goat%20calls_CS_USC.flac",
+     "page": "https://archive.org/details/SSE_Library_ANIMALS"
+    },
+    {
+     "title": "R05-05-Chickens Clucking",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/Red_Library_Animals_Birds/R05-05-Chickens%20Clucking.flac",
+     "page": "https://archive.org/details/Red_Library_Animals_Birds"
+    }
+   ]
+  },
+  {
+   "file": "birds.m4a",
+   "from": [
+    {
+     "title": "R01-28-Pigeon Coos",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/Red_Library_Animals_Birds/R01-28-Pigeon%20Coos.flac",
+     "page": "https://archive.org/details/Red_Library_Animals_Birds"
+    },
+    {
+     "title": "American robin, Portugal Cove-St. Philip's, 30 June 2023",
+     "author": "Drew Hillier (soggywizard), iNaturalist",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://static.inaturalist.org/sounds/756293.wav",
+     "page": "https://www.inaturalist.org/observations/170338508"
+    },
+    {
+     "title": "American robin, Ottawa, 13 April 2021",
+     "author": "Andrew Macumber (amacumber), iNaturalist",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://static.inaturalist.org/sounds/187373.wav",
+     "page": "https://www.inaturalist.org/observations/73896756"
+    },
+    {
+     "title": "House sparrow, Edinburgh, 2 May 2023",
+     "author": "Sarah Adamson (sauciepepper), iNaturalist",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://static.inaturalist.org/sounds/677176.wav",
+     "page": "https://www.inaturalist.org/observations/159169559"
+    },
+    {
+     "title": "House sparrow, York, 26 April 2024",
+     "author": "freyagreaves, iNaturalist",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://static.inaturalist.org/sounds/983773.wav",
+     "page": "https://www.inaturalist.org/observations/209465296"
+    }
+   ]
+  },
+  {
+   "file": "rain.m4a",
+   "from": [
+    {
+     "title": "R22-16-Rain on Hard Surface",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/Red_Library_Nature_Rain/R22-16-Rain%20on%20Hard%20Surface.flac",
+     "page": "https://archive.org/details/Red_Library_Nature_Rain"
+    },
+    {
+     "title": "R30-24-Rain on Roof and Concrete",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/Red_Library_Nature_Rain/R30-24-Rain%20on%20Roof%20and%20Concrete.flac",
+     "page": "https://archive.org/details/Red_Library_Nature_Rain"
+    },
+    {
+     "title": "G53-17-Water Trickle",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/GOLD_TAPE_53_54_Water/G53-17-Water%20Trickle.flac",
+     "page": "https://archive.org/details/GOLD_TAPE_53_54_Water"
+    }
+   ]
+  },
+  {
+   "file": "far.m4a",
+   "from": [
+    {
+     "title": "HORNAir_Fog horn with echo",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/SSE_Library_HORNS/AIR%20POWERED/HORNAir_Fog%20horn%20with%20echo_CS_USC.flac",
+     "page": "https://archive.org/details/SSE_Library_HORNS"
+    },
+    {
+     "title": "R12-28-Cannon Shot and Whistling",
+     "author": "USC School of Cinematic Arts and Sunset Editorial sound effects collection, digitised by Craig Smith",
+     "licence": "CC0 1.0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "address": "https://archive.org/download/Red_Library_Guns_Artillery/R12-28-Cannon%20Shot%20and%20Whistling.flac",
+     "page": "https://archive.org/details/Red_Library_Guns_Artillery"
+    }
+   ]
+  }
+ ]
+}

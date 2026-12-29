@@ -1,0 +1,7 @@
+# Sheet 7, 1846, block 96 (north of block 43A, west of the later Lime St; the number is from later plans, the ground is at the top edge of sheet 7), traced from the map of the great fire of 9 June 1846 (printed for the House of Commons in 1851). The points that tie it to the 1914 frame are in data/plan/old-maps/1846.json; places are good to about 2 m. Format: see scripts/plan_tool.py
+# The map shows outlines only: hatched in the pink wash = burned on 9 June 1846, plain outside it = survived. It gives no storeys, walls, roofs, uses, house numbers or owners (so ? and 'other'), and a row of houses is one outline without partitions. It does not say whether sheds and other small buildings were left out.
+# No name stands here. The line in this file has no name on the map: a lane, a wall or a plot line.
+
+96-lime-a01 | main |  | ? | ? | ? | Lime | other |  | survived; stands slantwise beside the unnamed line that runs off to the north-west. The house of 1880 near it is another one | 1226.1,108.8 1298.0,68.8 1322.2,108.4 1253.8,150.0
+
+fence | line without a name, going on to the north-west | 1038.3,-5.7 1326.5,250.4 1398.9,202.1

@@ -1,0 +1,75 @@
+# Sheet 7, 1946, block 41 (Barter's Hill, Cuddihy's Lane, Finn's Lane, New Gower St; printed here BARTERS HILL, CUDDIHY, FINN, NEW GOWER). Format: see scripts/plan_tool.py
+# Mansard marks: the letter on the flat top is given first, then the letters at the ends (slopes).
+# number: the number in use in 1946, then after a slash the struck-out older ones.
+# Gone since 1925: the double house 49;47 Cuddihy's Lane, the double house 42 Barter's Hill / 45 Cuddihy's Lane behind it, 29 Cuddihy's Lane, and 12 Barter's Hill (a larger building stands on its lot).
+# On the open lots 49 (240,215), 47 (250,262) and 45 (262,311) Cuddihy's Lane and 29 (285,485) are struck out. 42 (143,318) is printed above 40 Barter's Hill and not struck out, but no house is left for it; sheet 18 does not print it and the street index of the plan ends Barter's Hill on this sheet at 40.
+block | 41-north | 152.5,206 227,194.5 249,342 255,386 267.5,468 275,518 282,559 288.5,610 295.5,650 297.5,666 304,709 302,726 87,767.5 88.5,750 93,700 97,650 100,600 103.5,550 105,530 109,485 110,450 114,400 117.5,361 119,337 158.5,331.5 160.5,328.5 153.5,287
+block | 41-south | 82.5,804.5 74,897 73.5,950 75.5,1009 77.5,1083 65,1083.4 65,1106 66.5,1170 69,1235 69.5,1273.5 130.5,1271 182,1269 249,1266.5 301.3,1264.5 386,1260.5 433,1259.5 396.2,1160.5 362.3,1071 341.8,1014 319,949.3 304,944.1 293,896.1 280.1,839.4 230.9,850.1 215,853 139.9,801
+
+# --- north part: Barter's Hill 20-40, Cuddihy's Lane 19-37, Finn's Lane 18-30
+41-bartershill-36 | main | 40 | 2 | wood | P | Barter's Hill | D | D | the mansard lines of 1925 are not drawn here; stands a little back from the street line | 119,337 158.5,331.5 167,381.5 123,382 117.5,361
+41-bartershill-34 | main | 38 | 2 | wood | P | Barter's Hill | D | D | the mansard lines of 1925 are not drawn here | 123,382 167,381.5 166.5,423.5 120,422.5
+41-bartershill-34 | ext |  | 1 | wood | P | Barter's Hill | D |  |  | 167,381.5 182,380.5 182,408.5 166.8,408.5
+41-bartershill-34 | ext |  | ? | wood | P | Barter's Hill | D |  | storey figure not clear, 1 in 1925 | 166.8,408.5 182,408.5 181.5,424 166.5,423.5
+41-bartershill-32 | main | 36;34;32 | 3 | wood | P | Barter's Hill | D | D | three numbers beside one house: 36, small, is written above 34 and is new on this sheet; none is struck out | 119.8,422.6 181.5,424 180.5,485 109.4,485
+41-bartershill-28-30 | main | 30;28 | 3 | wood | P | Barter's Hill | D | D |  | 108.5,485.2 188.7,485 189.3,531 104.3,531
+41-bartershill-22-26 | main | 26;24 | 2.5 | wood | mansard | Barter's Hill | S+D | S; D | dashed partition: 2 units, 26 north is S, 24 south is D; mansard, flat top P, slopes P front and back | 103.8,530.7 176.5,531.2 179.8,627 108.4,629.6
+41-bartershill-22-26 | ext |  | 1 | wood | P | Barter's Hill | S |  | behind the north unit, opening to it | 176.9,539 196.2,537 198.3,568 178.2,570.2
+41-bartershill-22-26 | ext |  | 1 | wood | P | Barter's Hill | D |  | behind the south unit, opening to it | 178.6,576.9 199.6,574 205.8,632.6 180.4,634.2 179.8,627
+41-bartershill-22-26 | ext |  | 1 | wood | ? | Barter's Hill | D |  | behind the south unit | 201.3,589.4 218.2,587.4 224.1,632.2 205.7,632.7
+41-bartershill-22-26 | ext |  | 1 | wood | P | Barter's Hill | D |  | behind the south unit, reaches the backs of 19 and 21 Cuddihy's Lane | 220.2,602.3 235.4,600.6 236,604.9 243.6,604.1 244.2,630.5 224.1,632.2
+41-bartershill-20 | main | 22;20 | 2.5 | wood | P | Barter's Hill | D | D | both numbers printed beside this house, neither struck out; the mansard lines of 1925 are not drawn here | 108,641.4 177.2,639.3 177.8,679.8 108.2,681.4
+41-bartershill-20 | ext |  | 3 | wood | P | Barter's Hill | D |  | strip along the north side; storey figure blotted, reads 3; opening in the wall to the house | 108.4,629.6 178,627.2 177.4,639.3 108,641.4
+41-cuddihy-33-43 | main | 37/41/43;35/37/39;33/35 | 2.5 | wood | x;P | Cuddihy's Lane | D | D; D; D | dashed partition: 3 units, 37 north, 35 middle roof x, 33 south roof P; 41 and 43 are struck out beside 37, blurred here but clear on sheet 18 of the same plan, which repeats this corner | 196.1,349.9 248.5,341.6 267.2,468.3 215.6,475.3
+41-cuddihy-27 | main | 25;23/27/27½ | 2.5 | wood | x | Cuddihy's Lane | D | D | two new numbers beside one house, their second figures are blurred, read 25 and 23; 27 and 27 1/2 are struck out | 223.3,525.1 274.7,517.5 281,558.4 230.5,566.3
+41-cuddihy-23-25 | main | 21/23/25 | 2.5 | wood | P | Cuddihy's Lane | S | S |  | 230.5,566.3 281,558.4 286.9,599.5 236,604.9
+41-cuddihy-23-25 | ext |  | 1 | wood | ? | Cuddihy's Lane | S |  | one-storey strip between 21 and 19, openings to both houses | 243.6,604.1 286.9,599.5 288.6,610.1 243.8,615.7
+41-cuddihy-21 | main | 19/21 | 2.5 | wood | x | Cuddihy's Lane | D | D |  | 243.8,615.9 288.6,610.1 295.3,650.6 247.4,656.7
+41-finn-20-24 | main | 30/24;26/22;24/20 | 2.5 | wood | P | Finn's Lane | S+D | S; D | dashed partition: 2 units, 30 west is S, 26 and 24 east is D; roof x and both units D in 1925 | 92.2,701 186,681.7 195.3,729.8 88.3,752.3
+41-finn-14-18 | main | 22/18 | 3 | wood | P | Finn's Lane | D | D | west house of a row of two or three, 3 storeys (2.5 in 1925), roof P; the joint with 20 is where photograph 10279 shows it | 187,687.1 244.1,675.8 251.2,718.6 195.3,729.8
+41-finn-14-18 | main | 20;18/14 | 2.5 | wood | x | Finn's Lane | D | D | 20 and 18, 2.5 storeys, roof x | 244.1,675.8 296.9,665.4 302.8,708.2 251.2,718.6
+
+# --- south part: Barter's Hill 2-18, New Gower St 56-76, Cuddihy's Lane 3-17
+41-bartershill-12-16 | main | 18;16;14 | 3 | wood | P | Barter's Hill | D | D; D; D | dashed partition: 3 units; the mansard lines of 1925 are not drawn here | 82.3,804.9 139.7,801 134.5,898.9 74,896.1
+41-bartershill-12 | main | 12 | 2 | wood | P | Barter's Hill | warehouse | Bottle Stge G. BROWNRIGG & SON | new since 1925, in place of the house 41-bartershill-10 and its one-storey back: twice as deep, two storeys throughout (that house may have been enlarged, the plan does not say); the words run across this and the former stable, openings between the two; Stge = storage (key) | 74,897 170.5,900 171,951 73.5,950
+41-bartershill-stable | main |  | 2 | wood | P | Barter's Hill | warehouse | Bottle Stge G. BROWNRIGG & SON | stable and warehouse in 1925, the X is no longer drawn; the words run across this and 12; opening to the factory, open stairway at the south wall | 73.5,950 171,951 171.3,1008.5 75.5,1008.7
+41-bartershill-garage | main | 10;8 | 2 | wood | P | Barter's Hill | factory | G. BROWNRIGG & SON Aerated Water Fac. Bottling 1st Off & Syrup Rm 2d ELEC | carried about 4 m further east since 1925; open stairway at the north wall; the 1936 directory has the Royal Aerated Water Company, G. Brownrigg, here, the one of 1949-50 G. Brownrigg & Son at 10 Barter's Hill; along the street wall of 12 to 8 stands ? CLAD in wide letters, the first letter not readable: some kind of cladding on the front (the walls are coloured as plain wood) | 75.5,1008.7 192,1009 194.5,1082.3 185.7,1083.4 185.7,1105 77.9,1106.2
+41-bartershill-garage | ext |  | ? | wood | ? | Barter's Hill | factory |  | small piece in front of the factory, new since 1925, opening to it; no storeys printed | 65,1083.4 77.8,1083.4 77.9,1106.2 65,1106.2
+41-bartershill-4 | main | 6;4 | 3 | wood | P | Barter's Hill | D | D |  | 65,1106.2 127.3,1105 127.5,1168.5 66.7,1170
+41-newgower-62 | main | 76 | 3 | wood | mansard | New Gower | S | Auction Rm | corner of Barter's Hill, where it is no. 2; mansard on the New Gower St side only, flat top P, front slope x | 66.7,1170 127.5,1169 129.3,1234 69,1235.5
+41-newgower-62 | ext |  | 1 | wood | P | New Gower | S | PLAST ON WIRE MESH ? | one-storey front, opening to the main building; the third line of the words is blurred, R.C. on the 1925 sheet | 69,1235.5 129.3,1234 130.5,1271 69.5,1273.5
+41-newgower-60 | main | 74;72 | 3 | wood | mansard | New Gower | S | S | mansard, flat top P, slopes x front and back; BOARDING HOUSE is no longer printed | 128.5,1204 180.5,1202.8 182,1269 130.5,1271
+41-newgower-60 | ext |  | 2.5 | wood | x | New Gower | S |  | back part | 127.5,1169 180.5,1167.5 180.5,1202.8 128.5,1204
+41-newgower-60 | ext |  | 1 | wood | ? | New Gower | S |  | open to the back part | 127.5,1145.5 148,1145 148.5,1168 127.5,1169
+41-newgower-58 | main | 70;68 | 3 | wood | mansard | New Gower | S | S | mansard, flat top P, slopes x front and back (the front mark is blotted) | 181.5,1213.5 247,1212 249,1266.5 182,1269
+41-newgower-58 | ext |  | ? | wood | ? | New Gower | S |  | no storeys printed | 230,1194 247,1193.5 247,1212 231,1213
+41-newgower-54 | main | 66;64 | 3 | wood | mansard | New Gower | S | S | mansard, flat top P, back slope P, the mark on the front slope touches the roof line and looks like P; BOARDING HOUSE OVER is no longer printed | 247,1212 299,1212 301.3,1264.5 249,1266.5
+41-newgower-54 | ext |  | ? | wood | ? | New Gower | S |  | no storeys printed | 247,1193.5 263.5,1193 264.5,1212 247,1212
+41-newgower-54 | ext |  | 1 | wood | ? | New Gower | S |  | small back porch | 283,1201 298.5,1200.5 299,1212 283,1212
+41-newgower-50-52 | main | 62;60;58 | 2.5;3 | wood | P | New Gower | S | S; S | dashed partition: 2 units, 62 west 2.5 storeys, 60 and 58 east 3 storeys (2.5 and roof x in 1925) | 299,1212.5 367,1212 386,1260.5 301.3,1264.5
+41-newgower-50-52 | ext |  | 1 | wood | ? | New Gower | S |  | behind 62 | 299,1189 317,1186 327,1212 299,1212.5
+41-newgower-50-52 | ext |  | ? | wood | P | New Gower | S |  | behind 60 and 58, no storeys printed | 317,1186 337.5,1184 346,1212 327,1212
+41-newgower-48 | main | 56 | 2 | wood | P | New Gower | other | Office ARTHUR T WOOD LIMITED | corner of Cuddihy's Lane, corner cut off at the ground floor; the firm's name runs across this and the factory; the last letters of Office are blotted | 364,1198 405,1185.5 432.5,1259 386,1260.5
+41-newgower-48 | ext |  | 1 | wood | P | New Gower | other |  | openings to the office and to the factory | 354.6,1170.7 396.2,1160.5 405,1185.5 364,1198
+41-cuddihy-3 | main | 3 | 3 | ironclad | ? | Cuddihy's Lane | factory | Confectionery Factory ARTHUR T WOOD LIMITED Whse 1 & 3rd Fac 2nd ELEC [E] | wood, iron clad on the north, west and south walls; storeys taken from the floors named, no figure found; electric power, elevator | 190.3,1098.4 281.2,1097 362.3,1071 396.2,1160.5 355.3,1170.5 299,1186 264.5,1193.8 190.5,1194.6
+41-cuddihy-5 | main | 5 | 3 | wood | P | Cuddihy's Lane | factory | WHSE 1 FAC 3rd | part of the confectionery factory; nothing is printed for the second floor | 262.6,1039.2 341.5,1014.2 362.3,1071 281.2,1097
+41-cuddihy-7-13 | main | 13;11;9;7 | 2.5 | wood | P | Cuddihy's Lane | D | D; D | dashed partition: 2 units, 13-11 north, 9-7 south; roof x in 1925 | 263,966.5 319,949.3 341.8,1014.5 283.5,1032.3
+41-cuddihy-15 | main | 15 | 2.5 | wood | P | Cuddihy's Lane | D | D |  | 256.3,904.5 293,896.1 304,944 267,950
+41-cuddihy-17 | main | 17 | 2.5 | wood | P | Cuddihy's Lane | D | D |  | 241.5,847.5 280.1,839.4 293,896.1 256.3,904.5 251,886.6 240.6,889.4 236.3,871.7 247.3,870.3
+41-cuddihy-17 | ext |  | 2 | wood | ? | Cuddihy's Lane | D |  | open to the house | 230.9,850.1 241.5,847.5 247.3,870.3 236.3,871.7
+
+fence | dashed | 138.5,833 214.5,834.5 214,899
+fence | dashed | 137.5,864.5 213,868
+fence | dashed | 215,853 231,850
+fence | dashed | 171,900 255.5,904.5
+fence | dashed line behind 70-68 New Gower | 190,1202 228,1201.5
+
+# street furniture and ground
+alarm | 2114 (Barter's Hill centre), the first figure is faint here and clear on sheet 18 of the same plan; 314 before | 143,166
+alarm | 1342 (New Gower St corner Queen St); 32 before | 67,1312
+hydrant | 2 way with steamer connection (two plain and one forked connection drawn) | 52,114
+hydrant | 2 way with steamer connection (two plain and one forked connection drawn) | 38,582
+bank | hachures from the top of Cuddihy's Lane along the south side of Codner's Lane to Adelaide St, ground falls to the south, strokes 20 to 30 px long; carried on in 43A.txt to Lime St | 303,376 309,399 313,418 331,425 344,430 366,439 379,443 399,451 429,454 446,461 484,463 509,462 549,464 584,461 604,466 621,461 646,459 691,454 721,450 764,438 776,434 811,419 846,405 861,399 884,389 901,372 921,365 939,354 964,346 994,332 1026,331 1039,325 1061,319 1076,316
+# North side of Codner's Lane (that land and its houses are on sheet 18): 370,111 390,301 408,313 408,360 517,359.5 517,406.5 606,405 606,319.5 680,310 900,283 1100,260 1187,251 1183,204.5 1250,200.5 1244.5,140
+# Street width printed in Barter's Hill at the corner of New Gower St: 55' at 55,1250
+# Water mains (thin lines): 6 inch in Barter's Hill, marked L S (low service), 72,215 to 64,345 and 55,725 to 48,880. The hydrant and the 4 inch main in Codner's Lane are in 42.txt.

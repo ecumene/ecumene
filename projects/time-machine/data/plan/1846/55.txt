@@ -1,0 +1,15 @@
+# Sheet 7, 1846, block 55 (New Gower St, Gower St, Duckworth St), traced from the map of the great fire of 9 June 1846 (printed for the House of Commons in 1851). The points that tie it to the 1914 frame are in data/plan/old-maps/1846.json; places are good to about 2 m. Format: see scripts/plan_tool.py
+# The map shows outlines only: hatched in the pink wash = burned on 9 June 1846, plain outside it = survived. It gives no storeys, walls, roofs, uses, house numbers or owners (so ? and 'other'), and a row of houses is one outline without partitions. It does not say whether sheds and other small buildings were left out.
+# Printed here: GOWER, DUCKWORTH STREET.
+# The dashed edge of the fire runs through the block: the houses on Duckworth Street burned, those on Gower Street survived. The block runs on to the east beyond the sheet; the block line is cut there by a straight line.
+block | 55 | 2189.8,1192.6 2343.5,1157.5 2395.4,1169.4 2476.9,1151.4 2524.2,1141.9 2546.2,1136.6 2817.7,1093.5 2831.2,1147.6 2775.4,1551.2 2760.0,1627.2 2624.6,1536.3 2579.1,1503.3 2504.0,1453.6 2486.7,1430.6 2362.3,1348.9 2344.5,1338.3 2159.6,1297.4
+
+55-newgower-a01 | main |  | ? | ? | ? | New Gower | other |  | burned 9 June 1846; large corner building where New Gower Street meets Gower Street, with a three-cornered court behind it | 2189.8,1192.6 2371.2,1232.7 2344.5,1338.3 2159.6,1297.4
+55-duckworth-a01 | main |  | ? | ? | ? | Duckworth | other |  | burned 9 June 1846 | 2378.4,1276.2 2520.5,1372.5 2486.7,1430.6 2362.3,1348.9
+55-duckworth-a02 | main |  | ? | ? | ? | Duckworth | other |  | burned 9 June 1846 | 2542.7,1384.7 2775.4,1551.2 2760.0,1627.2 2624.6,1536.3 2640.4,1509.7 2591.3,1477.3 2579.1,1503.3 2504.0,1453.6
+55-gower-a01 | main |  | ? | ? | ? | Gower | other |  | survived; same as 1880? the first house on the south side of Gower Street; outline and place agree | 2476.9,1151.4 2524.2,1141.9 2532.8,1203.4 2486.2,1211.2
+55-gower-a02 | main |  | ? | ? | ? | Gower | other |  | survived; a long row, its east end lies off the sheet. In 1880 the row here is made up of other houses: altered or replaced by then | 2546.2,1136.6 2817.7,1093.5 2831.2,1147.6 2558.0,1199.5
+
+fence | triangular court behind the corner building | 2189.8,1192.6 2343.5,1157.5 2392.0,1168.6 2371.2,1232.7
+fence | line across the court | 2342.1,1161.9 2325.8,1222.5
+fence | street line of Gower Street, south side | 2392.2,1170.2 2476.9,1151.4

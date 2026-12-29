@@ -1,0 +1,30 @@
+# Sheet 7, 1880 ("Surveyed November 1880. Revised to March 1884"), block 43A (Adelaide St, Dammerill's Lane, Williams' Lane, the later Lime St). Format: see scripts/plan_tool.py
+# Key of this sheet: "NUMBERS PARALLEL with direction of Streets are existing Street numbers. REFERENCE NUMBERS are arbitrary, each block numbered separately." So the number field holds only the parallel ones (Dammerill's Lane and 35 Williams' Lane). Houses that show only a number at right angles to the street have an empty number field; that number is in the note as "reference number". They are not addresses.
+# Roof: "WOODEN HOUSES, if not otherwise marked, have shingled roofs" (key), so ? on a yellow house means unmarked and, by the key, shingled.
+# A plain yellow house carries no letter: use D on those lines is inferred from that, not printed (label left empty).
+# All houses of this block stand on a pasted slip of paler paper (its north edge runs from 1184,359 to about 1480,300): state of the revision between November 1880 and March 1884. The open land north of it is on the first drawing.
+block | 43A | 1175.7,198 1247.7,188.5 1301,180.5 1378.5,172.3 1420,231.8 1488.5,330 1536,394.3 1579.3,457.7 1644.3,546.3 1649,588 1537.3,597.3 1435.2,604.7 1286.3,617.7 1204,624.7 1192.3,617.7 1191.8,596.8 1188.2,488.8 1186.3,443.7 1184.7,394.3 1184,359.7 1181.8,358.5 1179,280
+
+# --- Adelaide St, east side
+43A-adelaide-34 | main |  | 2 | shed | P | Adelaide | warehouse |  | slip; reference number 33; grey wooden store or shed, no word inside; same outline as the house 34 of the 1893 sheet, which is yellow there | 1184.7,394.3 1251.8,391 1254,440.7 1186.3,443.7
+43A-adelaide-32 | main |  | 2 | wood | P | Adelaide | D |  | slip; reference number 32, the same figure as the later street number, but printed at right angles to the street | 1186.3,443.7 1240.2,441.3 1242.2,486.3 1188.2,488.8
+
+# --- Williams' Lane, west side
+43A-lime-37 | main | 35 | 2.5 | wood | ? | Williams' Lane | D |  | slip; the 35 stands parallel to the lane (small and faint, a dot after it), so it is a street number; the Stamp family lives there in the directory of 1890 (35 Limekiln Hill, the same lane); 37 Lime in 1914. The only house on this side of the lane, about 6 m back from the street line | 1409.7,376.8 1454.3,344 1484.8,387.3 1438.5,418.8
+
+# --- Dammerill's Lane, north side, west to east
+43A-dammerill-24 | main | 24;22 | 2.5 | wood | ? | Dammerill's Lane | D |  | slip; dashed partition at x 1243: 2 units, 24 west (reference number 29), 22 east (reference number 28); corner of Adelaide St; no back part yet | 1201.3,563.8 1282.2,558.5 1286.3,617.7 1204,624.7
+43A-dammerill-20 | main | 20 | 2.5 | wood | ? | Dammerill's Lane | D |  | slip; reference number 27 | 1282.2,558.5 1318.5,556.3 1322.3,614.3 1286.3,617.7
+43A-dammerill-18 | main | 18 | 2.5 | wood | ? | Dammerill's Lane | D |  | slip; reference number 25 (second figure not clear, 3 or 5) | 1319.7,562.7 1354.3,561 1358.5,611.8 1322.3,614.3
+43A-dammerill-18 | ext |  | 1 | wood | ? | Dammerill's Lane | D |  | slip; back part, open to the house in the middle | 1319,547.7 1353,546 1354.3,561 1319.7,562.7
+43A-dammerill-14-16 | main | 16;14 | 2.5 | wood | ? | Dammerill's Lane | D |  | slip; one house with two numbers, 16 west and 14 east (reference number 22 between them), no partition drawn | 1354.3,561 1431,558.5 1435.2,604.7 1358.5,611.8
+43A-dammerill-14-16 | ext |  | 1 | wood | ? | Dammerill's Lane | D |  | slip; back part at the west end, open to the house | 1353,546 1379,545.2 1379.3,559.7 1354.3,561
+43A-dammerill-14-16 | ext |  | 1 | wood | ? | Dammerill's Lane | D |  | slip; small back part at the east end | 1416.8,539.8 1431,539.3 1431,558.5 1417.3,558.8
+43A-dammerill-6-10 | main | 10;8;6 | 3 | wood | ? | Dammerill's Lane | D |  | slip; one house with three numbers, west to east (reference number 19 beside the 8; the one beside the 6 is blotted, probably 18); two short dashed lines at x 1480 and 1489 run in from the street, probably a passage; 2 1/2 storeys on the 1893 sheet | 1431,550.2 1534.3,546.8 1537.3,597.3 1435.2,604.7
+43A-dammerill-6-10 | ext |  | 1 | wood | ? | Dammerill's Lane | D |  | slip; small back part at the west end; its figure is only a dot here, 1 on the 1893 sheet | 1431,539.3 1451,539 1451.8,549.7 1431,550.2
+43A-dammerill-4 | main | 4 | 2.5 | wood | ? | Dammerill's Lane | D |  | slip; reference number 17 | 1534.6,550.2 1588.5,551.3 1591.3,592.7 1537.3,597.3
+43A-dammerill-2 | main | 2 | 2.5 | wood | ? | Dammerill's Lane | S | S. | slip; reference number 15; shop at the corner of Williams' Lane | 1588.5,551.3 1645.2,546.3 1649,588 1591.3,592.7
+
+# street furniture and ground
+# No hydrant and no fire alarm is drawn beside this block on this sheet.
+# A very faint line runs across the yard from 1432,473 to 1419,538. It is not on the 1889 sheet: a scratch or pencil line, not entered as a fence.

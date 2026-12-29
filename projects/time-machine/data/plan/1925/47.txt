@@ -1,0 +1,23 @@
+# Sheet 7, 1925, block 47 (New Gower south side 33-41, Adelaide west side 11-17, George 32, Holdsworth 12-16). Format: see scripts/plan_tool.py
+# All wooden buildings are yellow on the 1925 sheet, sheds and works too, so walls is wood throughout. D = dwelling, S = store as printed.
+# number: the number in use in 1925, then after a slash the struck-out older one. Arbitrary (map-maker's) numbers stand in the note.
+# "SOPER & MOORE / Who. Gro. 1st / Whse over" is lettered once across the three New Gower St buildings: one firm, openings in the walls between them.
+block | 47 | 876,1312 944,1306 994,1301 1064,1296 1077,1421 1082,1470 1090,1546 1025,1551 984,1555 902,1563 896.6,1505 888,1426 882,1370
+
+# --- New Gower St, south side
+47-newgower-33-35 | main | 41;39/35;33 | 2.5 | wood | P | New Gower | warehouse | SOPER & MOORE ; Who. Gro. 1st ; Whse over ; Whse | wholesale grocers on the ground floor, warehouse above, one firm with 37 and 35-33; Chinese laundry in 1914; also number 16 on Holdsworth St | 876,1312 944,1306 949,1365 882,1370
+47-holdsworth-35a | main |  | 1 | wood | P | Holdsworth | warehouse | Whse to be 3 Stry | new since 1914, in place of the laundry's sheds; "to be 3 storeys", so it was being built; arbitrary 35A | 882,1370 949,1365 954,1421 888,1426
+47-newgower-31 | main | 37/31 | 3 | wood | P | New Gower | warehouse | SOPER & MOORE ; Who. Gro. 1st ; Whse over | openings to the buildings on both sides; a door mark with a small floor figure (not legible) on the back wall towards the yard; the back part of 1914 is now one with the shop | 944,1306 994,1301 1003,1427 972,1430 970,1419.5 954,1421
+47-newgower-27-29 | main | 35;33/29;27 | 3 | wood | P | New Gower | warehouse | SOPER & MOORE ; Who. Gro. 1st ; Whse over | dry goods and sail loft in 1914; also number 17 on Adelaide St; corner of Adelaide St | 994,1301 1064,1296 1077,1421 1003,1427
+
+# --- Adelaide St, west side, and George St corner
+47-adelaide-15-whse | main | 15 | 4 | wood | P | Adelaide | warehouse | Whse | new since 1914: replaces the 3 1/2-storey restaurant (47-adelaide-15) and its back parts, and reaches further west | 991,1429 1077,1421 1082,1470 995.5,1478.5
+47-adelaide-11-13 | main | 13;11 | 3.5 | wood | P | Adelaide | S+D | Vac 1st ; Dwg over | shop vacant, dwelling above; peaked roof drawn in profile with P on both slopes; corner of George St | 1018,1476.5 1082,1470 1090,1546 1025,1551
+
+# --- Holdsworth St, east side, and George St corner
+47-blockpump | main | 12 | 3 | wood | mansard | Holdsworth | factory | Block & Pump Mfg ; (Gas Eng not used) ; (Elec) | electric power, the gas engine no longer used; street number 12 is new (arbitrary 14 struck out); mansard on the Holdsworth St side only, as the drawn profile shows: flat top P, slope P; about 1 m longer to the north and east than in 1914 | 888,1426 969.5,1419.5 978,1497 896.6,1505
+47-blacksmith | main | 32 | 2.5 | wood | x | George | S | S | shop, smithy in 1914; street number 32 is new (arbitrary 12 struck out); corner of Holdsworth St | 896.6,1505 978,1497 984,1555 902,1563
+
+# --- lot lines and water supply
+fence | solid line on George St between 32 and 11 Adelaide | 984,1555 1025,1551
+hydrant | 2 way, corner of New Gower and Holdsworth St | 854,1312

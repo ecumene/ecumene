@@ -1,0 +1,23 @@
+# Sheet 7, 1968, block 47 (New Gower south side 33-41, Adelaide west side 11-17, George 32, Holdsworth 12-16). Format: see scripts/plan_tool.py
+# The only one of the three pilot blocks (42, 43B, 47) that is still built on. All its buildings are yellow (wood by the key of the plan). S = store, Dw = dwelling, Off = office as printed.
+# number: the number in use in 1968, then after a slash the struck-out older one.
+# The sheet is drawn at half the scale of the older ones and enlarged by the tool, so corners are good to about half a metre.
+block | 47 | 892.1,1316.4 958.9,1311.6 1078.5,1303.8 1087.7,1429.5 1092.5,1480 1097.5,1556.5 1033.8,1560.3 992.2,1563.2 915.5,1570 910.4,1512.4 902.8,1432.3
+
+# --- New Gower St, south side
+47-newgower-33-35 | main | 41;39 | 3 | wood | P | New Gower | S+D | C.C. ; S. ; Dws. 2 3 | store on the ground floor, dwellings on the second and third; no partition drawn between 41 and 39; also number 16 on Holdsworth St; C.C. is not in the key of the plan, probably a wall covering (P. CL., composition siding, in 1946); opening in the back wall to 12 Holdsworth | 892.1,1316.4 958.9,1311.6 967.7,1427.7 902.8,1432.3
+47-newgower-27-29 | main | 35;33/37;35;33 | 3 | wood | P | New Gower | S | S. 1st. ; Offs 2nd | store with offices on the second floor; one building now with the former 37 (47-newgower-31): no wall is drawn between them any more; the front stands about 4 m behind the street line, the ground in front is open; side walls, back wall and the opening in it are those of 1946, so it is taken as the same building cut back, but it may have been rebuilt; 35 and 33 are written above the older 37 (probably struck out) and 35 33 (clearly struck out); also number 17 on Adelaide St; corner of Adelaide St | 963.2,1349.3 1081.4,1341.5 1087.7,1429.5 1013.3,1436.0 982.9,1438.0 982,1427 967.7,1427.7
+
+# --- Adelaide St, west side, and George St corner
+47-adelaide-15-whse | main | 15 | 2 | wood | P | Adelaide | S | S. | store; 4-storey warehouse in 1946: lowered by two storeys, or rebuilt on the same lines; opening to 35-33 New Gower | 1001.3,1436.8 1087.7,1429.5 1091.5,1480.2 1005.3,1486.2
+47-adelaide-11-13 | main | 13;11 | 3 | wood | P | Adelaide | S+D | Rest ; Dw Over | restaurant on the ground floor, dwelling above; no partition drawn between 13 and 11; corner of George St | 1027.8,1484.7 1091.5,1480.2 1096.4,1556.5 1033.8,1560.3
+
+# --- Holdsworth St, east side, and George St corner
+47-blockpump | main | 12 | 3 | wood | P | Holdsworth | S+D | Who Gro 1st ; Dw Over ; ASB CL | wholesale grocery on the ground floor as in 1946, now with a dwelling above; ASB CL (asbestos clad) is printed in the yard with an arrow to this building; sign for stairs in the north-west corner, by the key board-enclosed or open, with a gap in the Holdsworth St wall beside it | 902.8,1432.3 982,1427 988.0,1506.0 910.4,1512.4
+47-blacksmith | main | 32 | 2.5 | wood | P | George | S | S. | store, restaurant in 1946; corner of Holdsworth St | 910.4,1512.4 988.0,1506.0 992.2,1563.2 914.8,1570.5
+
+# --- lot lines and water supply
+fence | solid line along New Gower and Adelaide St around the open ground in front of 35-33 | 958.9,1311.6 1078.5,1303.8 1081.4,1341.5
+fence | solid line on George St between 32 and 11 Adelaide | 992.2,1563.2 1033.8,1560.3
+hydrant | 2 way, corner of New Gower and Holdsworth St | 873,1316
+# Water mains (thin lines): 10 inch (795,1248)-(935,1241) and 20 inch (752,1271)-(935,1260) in New Gower St, 8 inch from it down Holdsworth St (839,1267)-(843,1335), (876,1558)-(880,1650).

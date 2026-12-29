@@ -7,7 +7,9 @@
     "**/package-lock.json",
     "**/yarn.lock",
     "**/*.astro",
-    "apps/mitchellhynes.com/public/games/oregon-god-willing/index.html"
+    "apps/mitchellhynes.com/public/games/oregon-god-willing/index.html",
+    "projects/time-machine/data/**",
+    "projects/time-machine/web/public/**"
   ],
   "proseWrap": "preserve",
   "sortImports": true

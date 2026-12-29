@@ -1,0 +1,2791 @@
+[
+ {
+  "place": "46-newgower-55",
+  "years": [
+   1850,
+   1920
+  ],
+  "look": {
+   "storeyHeights": [
+    2.75,
+    2.45
+   ],
+   "windows": "2/2",
+   "win": [
+    0.8,
+    1.45
+   ],
+   "wall": "#cdc6b2",
+   "trim": "#a59e8b",
+   "dormers": 0
+  },
+  "basis": "photo",
+  "src": [
+   {
+    "id": "photo-mun-2714"
+   }
+  ]
+ },
+ {
+  "place": "46-newgower-57-59",
+  "years": [
+   1850,
+   1920
+  ],
+  "look": {
+   "split": [
+    0.565
+   ],
+   "dormers": 0,
+   "units": [
+    {
+     "windows": "8/8",
+     "win": [
+      0.86,
+      1.2
+     ],
+     "upper": [
+      [
+       0.19,
+       0.49,
+       0.8
+      ]
+     ],
+     "fronts": [
+      [
+       1850,
+       "old",
+       "(D.dS)"
+      ]
+     ],
+     "wall": "#8d8674",
+     "trim": "#7d7665",
+     "shopColour": "#7d7665",
+     "sash": "#cfc9b8"
+    },
+    {
+     "windows": "2/2",
+     "win": [
+      0.68,
+      1.1
+     ],
+     "upper": [
+      [
+       0.28,
+       0.68
+      ]
+     ],
+     "fronts": [
+      [
+       1850,
+       "old",
+       "(Sd)."
+      ]
+     ],
+     "wall": "#cbc4b0",
+     "trim": "#8d8674",
+     "shopColour": "#8d8674",
+     "sash": "#a59e8b"
+    }
+   ],
+   "stacks": [
+    [
+     0.38,
+     1.4,
+     0.4
+    ]
+   ]
+  },
+  "basis": "photo",
+  "src": [
+   {
+    "id": "photo-mun-2714"
+   }
+  ]
+ },
+ {
+  "place": "46-newgower-61-63",
+  "years": [
+   1850,
+   1920
+  ],
+  "look": {
+   "units": [
+    {
+     "front": "(DD)WW",
+     "windows": "6/6",
+     "upper": [
+      [
+       0.17,
+       0.54,
+       0.79
+      ]
+     ],
+     "wall": "#7f7866",
+     "trim": "#6c6555",
+     "sash": "#8f8977"
+    }
+   ],
+   "dormers": 1,
+   "stacks": [
+    [
+     0.8,
+     1.0,
+     0.35
+    ]
+   ],
+   "pitch": 52
+  },
+  "basis": "photo",
+  "src": [
+   {
+    "id": "photo-mun-2714"
+   }
+  ]
+ },
+ {
+  "place": "46-newgower-65",
+  "years": [
+   1850,
+   1920
+  ],
+  "look": {
+   "dormers": 2,
+   "units": [
+    {
+     "fronts": [
+      [
+       1850,
+       "old",
+       "(dS)(dS)"
+      ]
+     ],
+     "windows": "6/6",
+     "upper": [
+      [
+       0.28,
+       0.63,
+       0.86
+      ]
+     ],
+     "wall": "#8a8371",
+     "trim": "#6c6555",
+     "shopColour": "#6c6555",
+     "sash": "#8f8977"
+    }
+   ],
+   "stacks": [
+    [
+     0.27,
+     0.85,
+     0.5
+    ]
+   ]
+  },
+  "basis": "photo",
+  "src": [
+   {
+    "id": "photo-mun-2714"
+   }
+  ]
+ },
+ {
+  "place": "41-yard-arb38",
+  "years": [
+   1850,
+   1892
+  ],
+  "look": {
+   "storeyHeights": [
+    2.5,
+    2.3,
+    2.3,
+    2.2
+   ],
+   "roof": "flat"
+  },
+  "basis": "photo",
+  "src": [
+   {
+    "id": "photo-mun-2717"
+   },
+   {
+    "id": "plan-1880"
+   }
+  ],
+  "note": "Four storeys on the plans, but the photograph shows nothing above the roofs in front of it, so its floors were low."
+ },
+ {
+  "place": "41-newgower-48",
+  "years": [
+   1850,
+   1915
+  ],
+  "look": {
+   "stacks": [
+    [
+     0.06,
+     0.55,
+     0.25
+    ],
+    [
+     0.94,
+     0.65,
+     0.25
+    ]
+   ]
+  },
+  "basis": "photo",
+  "src": [
+   {
+    "id": "photo-mun-2717"
+   }
+  ]
+ },
+ {
+  "place": "41-newgower-50-52",
+  "years": [
+   1850,
+   1945
+  ],
+  "look": {
+   "stacks": [
+    [
+     0.04,
+     0.6,
+     0.25
+    ]
+   ]
+  },
+  "basis": "photo",
+  "src": [
+   {
+    "id": "photo-mun-2717"
+   }
+  ]
+ },
+ {
+  "place": "41-newgower-54",
+  "years": [
+   1850,
+   1905
+  ],
+  "look": {
+   "stacks": [
+    [
+     0.05,
+     0.6,
+     0.25
+    ]
+   ]
+  },
+  "basis": "photo",
+  "src": [
+   {
+    "id": "photo-mun-2717"
+   }
+  ]
+ },
+ {
+  "place": "LIVINGSTONE-livingstone-67-77",
+  "years": [
+   1959,
+   2001
+  ],
+  "look": {
+   "wall": "#a3aa94",
+   "trim": "#d9d5c8",
+   "windows": "1/1",
+   "win": [
+    1.15,
+    1.2
+   ],
+   "roofColour": "#4b4a48"
+  },
+  "basis": "guess"
+ },
+ {
+  "place": "LIVINGSTONE-livingstone-79-93",
+  "years": [
+   1959,
+   2001
+  ],
+  "look": {
+   "wall": "#b5a583",
+   "trim": "#d9d5c8",
+   "windows": "1/1",
+   "win": [
+    1.15,
+    1.2
+   ],
+   "roofColour": "#4b4a48"
+  },
+  "basis": "guess"
+ },
+ {
+  "place": "LIVINGSTONE-livingstone-95-105",
+  "years": [
+   1959,
+   2001
+  ],
+  "look": {
+   "wall": "#94a1a6",
+   "trim": "#d9d5c8",
+   "windows": "1/1",
+   "win": [
+    1.15,
+    1.2
+   ],
+   "roofColour": "#4b4a48"
+  },
+  "basis": "guess"
+ },
+ {
+  "place": "53-water-353",
+  "years": [
+   1950,
+   2001
+  ],
+  "look": {
+   "wall": "#a8683d",
+   "glass": "#28313a",
+   "shopColour": "#7c2320",
+   "sash": "#cfcabd",
+   "roofColour": "#755638"
+  },
+  "modern": {
+   "skin": "brick",
+   "tiers": [
+    {
+     "floors": 1,
+     "h": 3.7,
+     "kind": "glazed",
+     "bay": 2.2
+    },
+    {
+     "floors": 1,
+     "h": 6.4,
+     "kind": "blank"
+    }
+   ],
+   "parapet": 0.6
+  },
+  "basis": "photo",
+  "src": [
+   {
+    "id": "survey-7418"
+   },
+   {
+    "id": "look-air-1989"
+   }
+  ]
+ },
+ {
+  "place": "53-water-349",
+  "years": [
+   1950,
+   2001
+  ],
+  "look": {
+   "wall": "#bdb7a8",
+   "glass": "#333c42",
+   "shopColour": "#26282b",
+   "sash": "#e2ded2"
+  },
+  "modern": {
+   "skin": "panel",
+   "tiers": [
+    {
+     "floors": 1,
+     "h": 3.6,
+     "kind": "glazed",
+     "bay": 2.3
+    },
+    {
+     "floors": 2,
+     "h": 3.3,
+     "kind": "punched",
+     "bay": 2.3,
+     "open": 0.66
+    }
+   ],
+   "parapet": 0.6
+  },
+  "basis": "photo",
+  "src": [
+   {
+    "id": "survey-7418"
+   }
+  ]
+ },
+ {
+  "place": "53-water-359-b",
+  "years": [
+   1950,
+   2001
+  ],
+  "look": {
+   "wall": "#a8683d",
+   "glass": "#28313a",
+   "shopColour": "#7c2320",
+   "sash": "#cfcabd",
+   "roofColour": "#755638"
+  },
+  "modern": {
+   "skin": "brick",
+   "tiers": [
+    {
+     "floors": 1,
+     "h": 3.7,
+     "kind": "glazed",
+     "bay": 2.2
+    },
+    {
+     "floors": 1,
+     "h": 6.4,
+     "kind": "blank"
+    }
+   ],
+   "parapet": 0.6
+  },
+  "basis": "photo",
+  "src": [
+   {
+    "id": "survey-7418"
+   },
+   {
+    "id": "look-air-1989"
+   }
+  ]
+ },
+ {
+  "place": "54-water-331",
+  "years": [
+   1950,
+   2001
+  ],
+  "look": {
+   "wall": "#dcd8cc",
+   "glass": "#3a454c",
+   "shopColour": "#232527",
+   "sash": "#4b4a47"
+  },
+  "modern": {
+   "skin": "render",
+   "tiers": [
+    {
+     "floors": 1,
+     "h": 3.7,
+     "kind": "glazed",
+     "bay": 1.9
+    },
+    {
+     "floors": 1,
+     "h": 4,
+     "kind": "punched",
+     "bay": 4.4,
+     "open": 0.5
+    }
+   ],
+   "parapet": 0.6
+  },
+  "basis": "photo",
+  "src": [
+   {
+    "id": "survey-7417"
+   }
+  ]
+ },
+ {
+  "place": [
+   "54-water-317",
+   "54-water-319"
+  ],
+  "years": [
+   1936,
+   2001
+  ],
+  "look": {
+   "wall": "#7d4c3f",
+   "glass": "#46525a",
+   "shopColour": "#3a3f45",
+   "sash": "#e6e2d6"
+  },
+  "modern": {
+   "skin": "brick",
+   "tiers": [
+    {
+     "floors": 1,
+     "h": 3.8,
+     "kind": "glazed",
+     "bay": 2.1
+    },
+    {
+     "floors": 2,
+     "h": 3.3,
+     "kind": "ribbon",
+     "bay": 1.0,
+     "sill": 0.95,
+     "head": 2.5
+    }
+   ],
+   "parapet": 0.6
+  },
+  "basis": "photo",
+  "src": [
+   {
+    "id": "survey-7417"
+   }
+  ]
+ },
+ {
+  "place": "54-water-bank-b",
+  "years": [
+   1950,
+   2001
+  ],
+  "look": {
+   "wall": "#bdb8aa",
+   "glass": "#2d363c",
+   "sash": "#3a3936"
+  },
+  "modern": {
+   "skin": "stone",
+   "tiers": [
+    {
+     "floors": 1,
+     "h": 11.4,
+     "kind": "punched",
+     "bay": 11,
+     "open": 0.42,
+     "sill": 0.4,
+     "head": 8.6
+    }
+   ],
+   "parapet": 0.6
+  },
+  "basis": "photo",
+  "src": [
+   {
+    "id": "survey-7416"
+   }
+  ]
+ },
+ {
+  "place": "54-water-295-297",
+  "looks": [
+   [
+    1972,
+    {
+     "wall": "#cfc6b0"
+    }
+   ]
+  ],
+  "tone": 1984,
+  "basis": "photo",
+  "src": [
+   {
+    "id": "survey-7416"
+   }
+  ]
+ },
+ {
+  "place": "54-water-299-301",
+  "looks": [
+   [
+    1972,
+    {
+     "wall": "#cfc6b0"
+    }
+   ]
+  ],
+  "tone": 1984,
+  "basis": "photo",
+  "src": [
+   {
+    "id": "survey-7416"
+   }
+  ]
+ },
+ {
+  "place": "54-water-303",
+  "looks": [
+   [
+    1972,
+    {
+     "wall": "#8b6a58"
+    }
+   ]
+  ],
+  "tone": 1984,
+  "basis": "photo",
+  "src": [
+   {
+    "id": "survey-7416"
+   }
+  ]
+ },
+ {
+  "place": "54-water-305",
+  "looks": [
+   [
+    1972,
+    {
+     "wall": "#8b6a58"
+    }
+   ]
+  ],
+  "tone": 1984,
+  "basis": "photo",
+  "src": [
+   {
+    "id": "survey-7416"
+   }
+  ]
+ },
+ {
+  "place": "54-water-307-309",
+  "looks": [
+   [
+    1972,
+    {
+     "wall": "#6a4337"
+    }
+   ]
+  ],
+  "tone": 1984,
+  "basis": "photo",
+  "src": [
+   {
+    "id": "survey-7416"
+   }
+  ]
+ },
+ {
+  "place": "54-water-315",
+  "looks": [
+   [
+    1972,
+    {
+     "wall": "#96705b"
+    }
+   ]
+  ],
+  "tone": 1984,
+  "basis": "photo",
+  "src": [
+   {
+    "id": "survey-7416"
+   }
+  ]
+ },
+ {
+  "place": "54-water-321-323",
+  "looks": [
+   [
+    1972,
+    {
+     "wall": "#6b463b"
+    }
+   ]
+  ],
+  "tone": 1984,
+  "basis": "photo",
+  "src": [
+   {
+    "id": "survey-7417"
+   }
+  ]
+ },
+ {
+  "place": "54-water-325",
+  "looks": [
+   [
+    1972,
+    {
+     "wall": "#6b463b"
+    }
+   ]
+  ],
+  "tone": 1984,
+  "basis": "photo",
+  "src": [
+   {
+    "id": "survey-7417"
+   }
+  ]
+ },
+ {
+  "place": "54-water-327",
+  "looks": [
+   [
+    1972,
+    {
+     "wall": "#6e3f35"
+    }
+   ]
+  ],
+  "tone": 1984,
+  "basis": "photo",
+  "src": [
+   {
+    "id": "survey-7417"
+   }
+  ]
+ },
+ {
+  "place": "52-water-288",
+  "looks": [
+   [
+    1972,
+    {
+     "wall": "#6d4439"
+    }
+   ]
+  ],
+  "tone": 1984,
+  "basis": "photo",
+  "src": [
+   {
+    "id": "survey-7430"
+   }
+  ]
+ },
+ {
+  "place": "52-water-290",
+  "looks": [
+   [
+    1972,
+    {
+     "wall": "#6b4338"
+    }
+   ]
+  ],
+  "tone": 1984,
+  "basis": "photo",
+  "src": [
+   {
+    "id": "survey-7431"
+   }
+  ]
+ },
+ {
+  "place": "52-water-292-300",
+  "looks": [
+   [
+    1972,
+    {
+     "wall": "#d9d3c0"
+    }
+   ]
+  ],
+  "tone": 1984,
+  "basis": "photo",
+  "src": [
+   {
+    "id": "survey-7431"
+   }
+  ]
+ },
+ {
+  "place": "51-water-300a-302",
+  "looks": [
+   [
+    1972,
+    {
+     "wall": "#80533f"
+    }
+   ]
+  ],
+  "tone": 1984,
+  "basis": "photo",
+  "src": [
+   {
+    "id": "survey-7432"
+   }
+  ]
+ },
+ {
+  "place": "51-water-304-306",
+  "looks": [
+   [
+    1972,
+    {
+     "wall": "#5f3d35"
+    }
+   ]
+  ],
+  "tone": 1984,
+  "basis": "photo",
+  "src": [
+   {
+    "id": "survey-7432"
+   }
+  ]
+ },
+ {
+  "place": "51-water-308",
+  "looks": [
+   [
+    1972,
+    {
+     "wall": "#cfc8b6"
+    }
+   ]
+  ],
+  "tone": 1984,
+  "basis": "photo",
+  "src": [
+   {
+    "id": "survey-7432"
+   }
+  ]
+ },
+ {
+  "place": "51-water-312",
+  "looks": [
+   [
+    1972,
+    {
+     "wall": "#d6cfbd"
+    }
+   ]
+  ],
+  "tone": 1984,
+  "basis": "photo",
+  "src": [
+   {
+    "id": "survey-7433"
+   }
+  ]
+ },
+ {
+  "place": "51-water-314",
+  "looks": [
+   [
+    1972,
+    {
+     "wall": "#8a6352"
+    }
+   ]
+  ],
+  "tone": 1984,
+  "basis": "photo",
+  "src": [
+   {
+    "id": "survey-7433"
+   }
+  ]
+ },
+ {
+  "place": "50-noahbldg",
+  "looks": [
+   [
+    1972,
+    {
+     "wall": "#d4d0c4"
+    }
+   ]
+  ],
+  "tone": 1984,
+  "basis": "photo",
+  "src": [
+   {
+    "id": "survey-7433"
+   }
+  ]
+ },
+ {
+  "place": "50-water-326-328",
+  "looks": [
+   [
+    1972,
+    {
+     "wall": "#7a4a3d"
+    }
+   ]
+  ],
+  "tone": 1984,
+  "basis": "photo",
+  "src": [
+   {
+    "id": "survey-7434"
+   }
+  ]
+ },
+ {
+  "place": "50-water-330",
+  "looks": [
+   [
+    1972,
+    {
+     "wall": "#86594a"
+    }
+   ]
+  ],
+  "tone": 1984,
+  "basis": "photo",
+  "src": [
+   {
+    "id": "survey-7434"
+   }
+  ]
+ },
+ {
+  "place": "50-water-332",
+  "looks": [
+   [
+    1972,
+    {
+     "wall": "#d8d4c8"
+    }
+   ]
+  ],
+  "tone": 1984,
+  "basis": "photo",
+  "src": [
+   {
+    "id": "survey-7434"
+   }
+  ]
+ },
+ {
+  "place": "50-water-334",
+  "looks": [
+   [
+    1972,
+    {
+     "wall": "#c9c0ab"
+    }
+   ]
+  ],
+  "tone": 1984,
+  "basis": "photo",
+  "src": [
+   {
+    "id": "survey-7435"
+   }
+  ]
+ },
+ {
+  "place": "50-water-336",
+  "looks": [
+   [
+    1972,
+    {
+     "wall": "#7c4f41"
+    }
+   ]
+  ],
+  "tone": 1984,
+  "basis": "photo",
+  "src": [
+   {
+    "id": "survey-7435"
+   }
+  ]
+ },
+ {
+  "place": "48-water-340",
+  "looks": [
+   [
+    1972,
+    {
+     "wall": "#6a4136"
+    }
+   ]
+  ],
+  "tone": 1984,
+  "basis": "photo",
+  "src": [
+   {
+    "id": "survey-7435"
+   }
+  ]
+ },
+ {
+  "place": "48-water-342-346",
+  "looks": [
+   [
+    1972,
+    {
+     "wall": "#cdbf9c"
+    }
+   ]
+  ],
+  "tone": 1984,
+  "basis": "photo",
+  "src": [
+   {
+    "id": "survey-7435"
+   }
+  ]
+ },
+ {
+  "place": "46-water-350",
+  "looks": [
+   [
+    1972,
+    {
+     "wall": "#744a3e"
+    }
+   ]
+  ],
+  "tone": 1984,
+  "basis": "photo",
+  "src": [
+   {
+    "id": "survey-7436"
+   }
+  ]
+ },
+ {
+  "place": "46-water-354",
+  "years": [
+   1959,
+   2001
+  ],
+  "look": {
+   "wall": "#dcdacf",
+   "glass": "#3f5d74",
+   "shopColour": "#171b1c",
+   "sash": "#c5c9c8",
+   "trim": "#6f6759"
+  },
+  "modern": {
+   "skin": "panel",
+   "tiers": [
+    {
+     "floors": 1,
+     "h": 6.0,
+     "kind": "punched",
+     "bay": 3.4,
+     "open": 0.42,
+     "sill": 1.6,
+     "head": 3.9,
+     "skin": "panel",
+     "second": true,
+     "solid": [
+      [
+       7,
+       -1
+      ]
+     ],
+     "entry": [
+      0,
+      0
+     ]
+    },
+    {
+     "floors": 3,
+     "h": 4.0,
+     "kind": "punched",
+     "bay": 3.85,
+     "open": 0.5,
+     "sill": 0.95,
+     "head": 3.1,
+     "strip": "middle"
+    }
+   ],
+   "parapet": 1.4
+  },
+  "basis": "photo",
+  "src": [
+   {
+    "id": "survey-7436"
+   },
+   {
+    "id": "photo-mun-6468"
+   }
+  ]
+ },
+ {
+  "place": "46-postoffice",
+  "years": [
+   1882,
+   1959
+  ],
+  "look": {
+   "roof": "flat",
+   "storeyHeights": [
+    5.6,
+    6.0
+   ],
+   "step": 2.0,
+   "windows": "2/2",
+   "win": [
+    1.25,
+    2.8
+   ],
+   "upper": [
+    [
+     0.1,
+     0.42,
+     0.58,
+     0.76
+    ]
+   ],
+   "front": "W.D.D.W",
+   "dormers": 0,
+   "chimneys": 3,
+   "cornice": "dentil",
+   "trim": "#75614f",
+   "sash": "#cfc8b8",
+   "plainSides": true
+  },
+  "src": [
+   {
+    "id": "photo-mun-2870"
+   }
+  ],
+  "basis": "photo"
+ },
+ {
+  "id": "46-postoffice+1@1880",
+  "look": {
+   "trim": "#75614f",
+   "sash": "#cfc8b8"
+  },
+  "src": [
+   {
+    "id": "photo-mun-2870"
+   }
+  ],
+  "basis": "photo"
+ },
+ {
+  "place": "46-water-356",
+  "years": [
+   1920,
+   1959
+  ],
+  "look": {
+   "roof": "mansard",
+   "pitch": 48,
+   "storeyHeights": [
+    5.6,
+    5.7,
+    4.3
+   ],
+   "step": 1.9,
+   "windows": "2/2",
+   "win": [
+    0.72,
+    2.3
+   ],
+   "upper": [
+    [
+     0.36,
+     0.5,
+     0.64
+    ],
+    [
+     0.36,
+     0.5,
+     0.64
+    ]
+   ],
+   "front": ".W.W.W.",
+   "dormers": 0,
+   "cornice": "dentil",
+   "trim": "#75614f",
+   "plainSides": true
+  },
+  "src": [
+   {
+    "id": "photo-mun-2870"
+   }
+  ],
+  "basis": "photo"
+ },
+ {
+  "place": "51-water-310",
+  "years": [
+   1852,
+   2001
+  ],
+  "look": {
+   "roof": "gable",
+   "pitch": 34,
+   "storeyHeights": [
+    4.1,
+    4.2
+   ],
+   "step": 0.1,
+   "windows": "2/2",
+   "win": [
+    1.25,
+    2.0
+   ],
+   "upper": [
+    [
+     0.24,
+     0.5,
+     0.76
+    ]
+   ],
+   "fronts": [
+    [
+     1880,
+     "plate",
+     "(dSSd)"
+    ]
+   ],
+   "dormers": 1,
+   "dormer": "wide"
+  },
+  "src": [
+   {
+    "id": "photo-mun-3884"
+   }
+  ],
+  "basis": "photo"
+ },
+ {
+  "place": "52-water-290",
+  "years": [
+   1847,
+   2000
+  ],
+  "look": {
+   "siding": "brick"
+  },
+  "src": [
+   {
+    "id": "photo-mun-3873"
+   }
+  ],
+  "basis": "photo"
+ },
+ {
+  "place": "50-williamslane-a12",
+  "years": [
+   1901,
+   1930
+  ],
+  "look": {
+   "roof": "flat",
+   "storeyHeights": [
+    2.75,
+    2.45,
+    2.4,
+    2.4
+   ],
+   "step": 0.1,
+   "windows": "1/1",
+   "win": [
+    0.88,
+    1.55
+   ],
+   "upper": [
+    [
+     0.34,
+     0.85
+    ],
+    [
+     0.34,
+     0.85
+    ],
+    []
+   ],
+   "cornice": "plain",
+   "siding": "board",
+   "wall": "#8f887a",
+   "trim": "#4a443b",
+   "chimneys": 0
+  },
+  "src": [
+   {
+    "id": "photo-mun-2906"
+   }
+  ],
+  "basis": "photo"
+ },
+ {
+  "place": "50-salvationarmy",
+  "years": [
+   1905,
+   1930
+  ],
+  "look": {
+   "siding": "board",
+   "wall": "#8f887a",
+   "trim": "#4a443b"
+  },
+  "src": [
+   {
+    "id": "photo-mun-2906"
+   }
+  ],
+  "basis": "photo"
+ },
+ {
+  "place": "54-water-329-331",
+  "years": [
+   1920,
+   1936
+  ],
+  "look": {
+   "roof": "flat",
+   "storeyHeights": [
+    4.1,
+    3.5
+   ],
+   "step": 0.1,
+   "windows": "1/1",
+   "win": [
+    1.0,
+    1.9
+   ],
+   "wall": "#54423b",
+   "trim": "#2b2522",
+   "shopColour": "#2b2522",
+   "cornice": "plain",
+   "units": [
+    {
+     "upper": [
+      [
+       0.17,
+       0.5,
+       0.83
+      ]
+     ],
+     "fronts": [
+      [
+       1900,
+       "plate",
+       "(SDS)"
+      ]
+     ],
+     "shopColour": "#2b2522"
+    }
+   ]
+  },
+  "src": [
+   {
+    "id": "photo-mun-2791"
+   },
+   {
+    "id": "photo-mun-2793"
+   }
+  ],
+  "basis": "photo"
+ },
+ {
+  "place": "54-water-333",
+  "years": [
+   1869,
+   1936
+  ],
+  "look": {
+   "storeyHeights": [
+    4.1,
+    3.0
+   ],
+   "step": 0.1,
+   "windows": "1/1",
+   "win": [
+    1.15,
+    1.95
+   ],
+   "upper": [
+    [
+     0.17,
+     0.5,
+     0.83
+    ]
+   ],
+   "fronts": [
+    [
+     1900,
+     "plate",
+     "(SDS)"
+    ]
+   ],
+   "dormers": 3,
+   "dormer": "gable",
+   "shopColour": "#2b2522"
+  },
+  "looks": [
+   [
+    1915,
+    {
+     "wall": "#51433d",
+     "trim": "#2b2522"
+    }
+   ]
+  ],
+  "src": [
+   {
+    "id": "photo-mun-2791"
+   },
+   {
+    "id": "photo-mun-2793"
+   }
+  ],
+  "basis": "photo"
+ },
+ {
+  "place": "46-water-358-360",
+  "years": [
+   1892,
+   1959
+  ],
+  "look": {
+   "siding": "render",
+   "windows": "6/6",
+   "win": [
+    1.15,
+    2.05
+   ],
+   "wall": "#b9b1a1",
+   "units": [
+    {
+     "upper": [
+      [
+       0.205,
+       0.426,
+       0.643,
+       0.853
+      ],
+      [
+       0.205,
+       0.426,
+       0.643,
+       0.853
+      ]
+     ],
+     "fronts": [
+      [
+       1890,
+       "plate",
+       "(dSS)"
+      ]
+     ],
+     "shopColour": "#3b322b"
+    },
+    {}
+   ]
+  },
+  "src": [
+   {
+    "id": "photo-mun-2789"
+   }
+  ],
+  "basis": "photo"
+ },
+ {
+  "place": "41-finn-14-18",
+  "years": [
+   1936,
+   1965
+  ],
+  "look": {
+   "step": 1.0,
+   "siding": "clapboard",
+   "wall": "#cbc4b4",
+   "trim": "#a9a292",
+   "windows": "2/2",
+   "win": [
+    0.62,
+    1.2
+   ],
+   "cornice": "plain",
+   "parts": [
+    {
+     "roof": "flat",
+     "storeyHeights": [
+      2.4,
+      2.4,
+      2.6
+     ],
+     "front": "W.D",
+     "upper": [
+      [
+       0.27,
+       0.73
+      ],
+      [
+       0.27,
+       0.73
+      ]
+     ]
+    },
+    {
+     "roof": "gable",
+     "pitch": 44,
+     "storeyHeights": [
+      2.2,
+      2.0
+     ],
+     "front": "W.DD.W",
+     "upper": [
+      [
+       0.3,
+       0.76
+      ]
+     ]
+    }
+   ]
+  },
+  "src": [
+   {
+    "id": "photo-mun-10279"
+   }
+  ],
+  "basis": "photo"
+ },
+ {
+  "place": "41-finn-20-24",
+  "years": [
+   1936,
+   1965
+  ],
+  "look": {
+   "wall": "#cbc4b4",
+   "front": "W.D.W.D.W"
+  },
+  "src": [
+   {
+    "id": "photo-mun-10279"
+   }
+  ],
+  "basis": "photo"
+ },
+ {
+  "place": "55-bateshill-a117",
+  "years": [
+   1920,
+   1985
+  ],
+  "look": {
+   "bayWindow": "double",
+   "storeyHeights": [
+    2.9,
+    2.7
+   ],
+   "windows": "1/1",
+   "wall": "#a89f8c"
+  },
+  "src": [
+   {
+    "id": "photo-mun-2762"
+   }
+  ],
+  "basis": "photo"
+ },
+ {
+  "place": "52-water-292-300",
+  "looks": [
+   [
+    1998,
+    {
+     "units": [
+      {},
+      {},
+      {
+       "wall": "#e3bf2a"
+      },
+      {
+       "wall": "#e3bf2a"
+      }
+     ]
+    }
+   ]
+  ],
+  "basis": "photo",
+  "src": [
+   {
+    "id": "photo-commons-main-street-2005"
+   },
+   {
+    "id": "photo-commons-water-even-2013"
+   }
+  ]
+ },
+ {
+  "place": "54-water-303",
+  "years": [
+   1901,
+   2001
+  ],
+  "looks": [
+   [
+    1930,
+    {
+     "wall": "#54382f"
+    }
+   ]
+  ],
+  "basis": "photo",
+  "src": [
+   {
+    "id": "photo-mun-2897"
+   }
+  ]
+ },
+ {
+  "place": "54-water-305",
+  "years": [
+   1901,
+   2001
+  ],
+  "looks": [
+   [
+    1930,
+    {
+     "wall": "#54382f"
+    }
+   ]
+  ],
+  "basis": "photo",
+  "src": [
+   {
+    "id": "photo-mun-2897"
+   }
+  ]
+ },
+ {
+  "place": "8-63-19",
+  "looks": [
+   [
+    1996,
+    {
+     "wall": "#5b605f"
+    }
+   ]
+  ],
+  "basis": "photo",
+  "src": [
+   {
+    "id": "photo-commons-main-street-2005"
+   }
+  ]
+ },
+ {
+  "place": "8-63-16",
+  "looks": [
+   [
+    1996,
+    {
+     "wall": "#d8b45a"
+    }
+   ]
+  ],
+  "basis": "photo",
+  "src": [
+   {
+    "id": "photo-commons-main-street-2005"
+   }
+  ]
+ },
+ {
+  "place": "8-63-15",
+  "looks": [
+   [
+    1996,
+    {
+     "wall": "#6a3d37",
+     "trim": "#3f5f8a"
+    }
+   ]
+  ],
+  "basis": "photo",
+  "src": [
+   {
+    "id": "photo-commons-main-street-2005"
+   }
+  ]
+ },
+ {
+  "place": "8-63-12",
+  "looks": [
+   [
+    1996,
+    {
+     "wall": "#6c4148",
+     "trim": "#3f5f8a"
+    }
+   ]
+  ],
+  "basis": "photo",
+  "src": [
+   {
+    "id": "photo-commons-main-street-2005"
+   }
+  ]
+ },
+ {
+  "place": "8-63-9",
+  "looks": [
+   [
+    1996,
+    {
+     "wall": "#7e8488"
+    }
+   ]
+  ],
+  "basis": "photo",
+  "src": [
+   {
+    "id": "photo-commons-main-street-2005"
+   }
+  ]
+ },
+ {
+  "place": "8-63-7",
+  "looks": [
+   [
+    1996,
+    {
+     "wall": "#ddd6c4"
+    }
+   ]
+  ],
+  "basis": "photo",
+  "src": [
+   {
+    "id": "photo-commons-main-street-2005"
+   }
+  ]
+ },
+ {
+  "place": "8-63-6",
+  "looks": [
+   [
+    1996,
+    {
+     "wall": "#6f5145"
+    }
+   ]
+  ],
+  "basis": "photo",
+  "src": [
+   {
+    "id": "photo-commons-main-street-2005"
+   }
+  ]
+ },
+ {
+  "place": "8-65-48",
+  "looks": [
+   [
+    1996,
+    {
+     "wall": "#b9522f"
+    }
+   ]
+  ],
+  "basis": "photo",
+  "src": [
+   {
+    "id": "photo-commons-main-street-2005"
+   }
+  ]
+ },
+ {
+  "place": "8-65-1",
+  "looks": [
+   [
+    1996,
+    {
+     "wall": "#dcc46a"
+    }
+   ]
+  ],
+  "basis": "photo",
+  "src": [
+   {
+    "id": "photo-commons-main-street-2005"
+   }
+  ]
+ },
+ {
+  "place": "6-37-25",
+  "look": {
+   "upper": [
+    [
+     0.16,
+     0.5,
+     0.84
+    ]
+   ],
+   "windows": "2/2",
+   "win": [
+    1.1,
+    2.0
+   ]
+  },
+  "looks": [
+   [
+    1936,
+    {
+     "trim": "#2c5a45",
+     "sash": "#2f5f4a",
+     "shopColour": "#232b27"
+    }
+   ]
+  ],
+  "basis": "photo",
+  "src": [
+   {
+    "id": "photo-mun-6468"
+   }
+  ]
+ },
+ {
+  "place": "55-duckworth-354",
+  "years": [
+   1919,
+   2028
+  ],
+  "storeys": 4,
+  "outline": [
+   [
+    94.3,
+    89.9
+   ],
+   [
+    94.4,
+    87.2
+   ],
+   [
+    95.6,
+    86
+   ],
+   [
+    98,
+    85.7
+   ],
+   [
+    100.2,
+    87.3
+   ],
+   [
+    123.2,
+    105.4
+   ],
+   [
+    118.2,
+    113.6
+   ],
+   [
+    105.4,
+    119.2
+   ]
+  ],
+  "front": [
+   4,
+   7,
+   0,
+   1,
+   2,
+   3
+  ],
+  "party": [
+   5
+  ],
+  "modern": {
+   "made": "majestic",
+   "skin": "panel",
+   "tiers": [
+    {
+     "floors": 4,
+     "h": 3.2,
+     "kind": "blank"
+    }
+   ],
+   "parapet": 0
+  },
+  "look": {
+   "wall": "#cfcab9",
+   "trim": "#dedacb",
+   "roofColour": "#77786f",
+   "sash": "#6b675c",
+   "shopColour": "#5b564c",
+   "doorColour": "#4a3b30",
+   "units": [
+    {},
+    {
+     "wall": "#d9932b",
+     "trim": "#f2f2ee",
+     "shopColour": "#2f6f9f"
+    }
+   ]
+  },
+  "looks": [
+   [
+    1965,
+    {
+     "wall": "#4b4640",
+     "trim": "#e2dfd5",
+     "roofColour": "#a9a9a4"
+    }
+   ],
+   [
+    1980,
+    {
+     "wall": "#dcd9cd",
+     "trim": "#e6e4da",
+     "roofColour": "#d5d6d3"
+    }
+   ],
+   [
+    1995,
+    {
+     "wall": "#c3ccba",
+     "trim": "#ecebe2",
+     "roofColour": "#1d1b1c",
+     "shopColour": "#7c4a3b",
+     "doorColour": "#4b2f7e"
+    }
+   ],
+   [
+    2023,
+    {
+     "wall": "#3c5573",
+     "trim": "#eef0ef",
+     "roofColour": "#1f2022",
+     "shopColour": "#8d8a85",
+     "doorColour": "#26262a"
+    }
+   ]
+  ],
+  "basis": "photo",
+  "src": [
+   {
+    "id": "hp-5536"
+   },
+   {
+    "id": "survey-7837"
+   },
+   {
+    "id": "plan-2000"
+   }
+  ]
+ },
+ {
+  "place": "8-65-1",
+  "years": [
+   1898,
+   2028
+  ],
+  "storeys": 3,
+  "look": {
+   "wall": "#d9d5c6",
+   "trim": "#e9e6da",
+   "roofColour": "#2d3237",
+   "sash": "#3a3632",
+   "glass": "#2d363c",
+   "shopColour": "#2b2a29"
+  },
+  "looks": [
+   [
+    1995,
+    {
+     "wall": "#cdcdb0",
+     "trim": "#7f8a8c",
+     "roofColour": "#273035"
+    }
+   ]
+  ],
+  "modern": {
+   "skin": "brick",
+   "floor": 3.9,
+   "tiers": [
+    {
+     "floors": 1,
+     "h": 4.0,
+     "kind": "glazed",
+     "bay": 2.2
+    },
+    {
+     "floors": 2,
+     "h": 3.65,
+     "kind": "punched",
+     "bay": 2.15,
+     "open": 0.46,
+     "sill": 0.85,
+     "head": 2.75
+    }
+   ],
+   "parapet": 1.1
+  },
+  "parts": [
+   {
+    "outline": [
+     [
+      224.74,
+      72.0
+     ],
+     [
+      224.0,
+      73.8
+     ],
+     [
+      222.2,
+      74.54
+     ],
+     [
+      220.4,
+      73.8
+     ],
+     [
+      219.66,
+      72.0
+     ],
+     [
+      220.4,
+      70.2
+     ],
+     [
+      222.2,
+      69.46
+     ],
+     [
+      224.0,
+      70.2
+     ]
+    ],
+    "storeys": 2,
+    "modern": {
+     "skin": "brick",
+     "floor": 7.9,
+     "over": true,
+     "tiers": [
+      {
+       "floors": 2,
+       "h": 3.95,
+       "kind": "punched",
+       "bay": 1.6,
+       "open": 0.5,
+       "sill": 0.95,
+       "head": 2.9
+      }
+     ],
+     "parapet": 0,
+     "cap": 3.7
+    }
+   }
+  ],
+  "basis": "photo",
+  "src": [
+   {
+    "id": "survey-7415"
+   },
+   {
+    "id": "photo-commons-main-street-2005"
+   },
+   {
+    "id": "plan-2000"
+   }
+  ]
+ },
+ {
+  "place": "8-65-38",
+  "years": [
+   1906,
+   1986
+  ],
+  "storeys": 4,
+  "look": {
+   "wall": "#dedbd0",
+   "trim": "#ebe8de",
+   "sash": "#5a564c",
+   "glass": "#2d363c",
+   "shopColour": "#2a2c2e"
+  },
+  "modern": {
+   "skin": "render",
+   "tiers": [
+    {
+     "floors": 1,
+     "h": 4.4,
+     "kind": "glazed",
+     "bay": 2.4
+    },
+    {
+     "floors": 2,
+     "h": 3.8,
+     "kind": "punched",
+     "bay": 3.6,
+     "open": 0.74,
+     "sill": 0.8,
+     "head": 3.0
+    },
+    {
+     "floors": 1,
+     "h": 3.3,
+     "kind": "punched",
+     "bay": 1.8,
+     "open": 0.5,
+     "sill": 0.8,
+     "head": 2.3
+    }
+   ],
+   "parapet": 1.2,
+   "plant": [
+    2.6,
+    0.1
+   ]
+  },
+  "basis": "photo",
+  "src": [
+   {
+    "id": "survey-7415"
+   }
+  ]
+ },
+ {
+  "place": "8-63-19",
+  "looks": [
+   [
+    1995,
+    {
+     "wall": "#5b5d5a"
+    }
+   ]
+  ],
+  "basis": "photo",
+  "src": [
+   {
+    "id": "photo-commons-main-street-2005"
+   }
+  ]
+ },
+ {
+  "place": "8-63-16",
+  "looks": [
+   [
+    1995,
+    {
+     "wall": "#c9a95c",
+     "shopColour": "#6a7b30"
+    }
+   ]
+  ],
+  "basis": "photo",
+  "src": [
+   {
+    "id": "photo-commons-main-street-2005"
+   }
+  ]
+ },
+ {
+  "place": "8-63-15",
+  "looks": [
+   [
+    1995,
+    {
+     "wall": "#6a4d48",
+     "shopColour": "#1f5a4a"
+    }
+   ]
+  ],
+  "basis": "photo",
+  "src": [
+   {
+    "id": "photo-commons-main-street-2005"
+   }
+  ]
+ },
+ {
+  "place": "8-63-12",
+  "looks": [
+   [
+    1995,
+    {
+     "wall": "#7e4f4c",
+     "sash": "#2f5fa8",
+     "shopColour": "#41566a"
+    }
+   ]
+  ],
+  "basis": "photo",
+  "src": [
+   {
+    "id": "photo-commons-main-street-2005"
+   }
+  ]
+ },
+ {
+  "place": "8-63-9",
+  "looks": [
+   [
+    1995,
+    {
+     "wall": "#5f686b",
+     "shopColour": "#b5922f"
+    }
+   ]
+  ],
+  "basis": "photo",
+  "src": [
+   {
+    "id": "photo-commons-main-street-2005"
+   }
+  ]
+ },
+ {
+  "place": "8-63-7",
+  "looks": [
+   [
+    1995,
+    {
+     "wall": "#d8d8bd",
+     "trim": "#e8eaea"
+    }
+   ]
+  ],
+  "basis": "photo",
+  "src": [
+   {
+    "id": "photo-commons-main-street-2005"
+   }
+  ]
+ },
+ {
+  "place": "8-63-6",
+  "looks": [
+   [
+    1995,
+    {
+     "wall": "#7a7068"
+    }
+   ]
+  ],
+  "basis": "photo",
+  "src": [
+   {
+    "id": "photo-commons-main-street-2005"
+   }
+  ]
+ },
+ {
+  "place": "52-water-288",
+  "looks": [
+   [
+    2008,
+    {
+     "wall": "#bf9d90",
+     "roofColour": "#8a6765",
+     "shopColour": "#1a1c1b",
+     "trim": "#e7ba69"
+    }
+   ]
+  ],
+  "basis": "photo",
+  "src": [
+   {
+    "id": "photo-commons-yellowbelly-2012"
+   }
+  ]
+ },
+ {
+  "place": [
+   "54-beckscove-43",
+   "54-yard-21",
+   "54-yard-28",
+   "54-yard-29-b",
+   "54-yard-34",
+   "54-yard-store-a"
+  ],
+  "looks": [
+   [
+    1980,
+    {
+     "wall": "#dedcd4",
+     "roofColour": "#8a5a60",
+     "sash": "#f1f0ec",
+     "doorColour": "#5a2a2a"
+    }
+   ]
+  ],
+  "basis": "photo",
+  "src": [
+   {
+    "id": "hp-2232"
+   }
+  ]
+ },
+ {
+  "place": "8-63-52",
+  "looks": [
+   [
+    1980,
+    {
+     "wall": "#42454b",
+     "trim": "#e9e7e0",
+     "sash": "#e9e7e0",
+     "doorColour": "#2c2c30"
+    }
+   ]
+  ],
+  "basis": "photo",
+  "src": [
+   {
+    "id": "survey-7817"
+   }
+  ]
+ },
+ {
+  "place": "46-water-354",
+  "looks": [
+   [
+    2005,
+    {
+     "wall": "#c3bcaa",
+     "trim": "#6a3f3c"
+    }
+   ]
+  ],
+  "basis": "photo",
+  "src": [
+   {
+    "id": "photo-commons-351-2011"
+   }
+  ]
+ },
+ {
+  "place": "48-water-342-346",
+  "looks": [
+   [
+    2005,
+    {
+     "wall": "#9d9b86",
+     "trim": "#eeece4",
+     "sash": "#eeece4",
+     "shopColour": "#2b2724"
+    }
+   ]
+  ],
+  "basis": "photo",
+  "src": [
+   {
+    "id": "photo-commons-351-2011"
+   }
+  ]
+ },
+ {
+  "place": "50-adelaide-6-8",
+  "looks": [
+   [
+    2015,
+    {
+     "wall": "#414755",
+     "trim": "#eceae4",
+     "sash": "#eceae4"
+    }
+   ]
+  ],
+  "basis": "photo",
+  "src": [
+   {
+    "id": "george-street-live"
+   }
+  ]
+ },
+ {
+  "place": "50-salvationarmy",
+  "looks": [
+   [
+    2015,
+    {
+     "wall": "#c9974a",
+     "roofColour": "#3b3a40",
+     "shopColour": "#5a2d32"
+    }
+   ]
+  ],
+  "basis": "photo",
+  "src": [
+   {
+    "id": "george-street-live"
+   }
+  ]
+ },
+ {
+  "place": "51a-george-stonecutter",
+  "looks": [
+   [
+    2015,
+    {
+     "wall": "#dcd8d0",
+     "trim": "#5f424c",
+     "shopColour": "#8e7c78"
+    }
+   ]
+  ],
+  "basis": "photo",
+  "src": [
+   {
+    "id": "george-street-live"
+   }
+  ]
+ },
+ {
+  "place": "51a-george-a103",
+  "looks": [
+   [
+    2015,
+    {
+     "wall": "#cdccd1",
+     "shopColour": "#171829"
+    }
+   ]
+  ],
+  "basis": "photo",
+  "src": [
+   {
+    "id": "george-street-live"
+   }
+  ]
+ },
+ {
+  "place": "48-holdsworth-10",
+  "looks": [
+   [
+    2015,
+    {
+     "wall": "#26262e",
+     "trim": "#dfe3e2",
+     "sash": "#dfe3e2",
+     "shopColour": "#1d1d25"
+    }
+   ]
+  ],
+  "basis": "photo",
+  "src": [
+   {
+    "id": "listing-3-queen-2026"
+   }
+  ]
+ },
+ {
+  "place": "48-holdsworth-a12",
+  "looks": [
+   [
+    2015,
+    {
+     "wall": "#787069",
+     "trim": "#dedbd2"
+    }
+   ]
+  ],
+  "basis": "photo",
+  "src": [
+   {
+    "id": "listing-3-queen-2026"
+   }
+  ]
+ },
+ {
+  "place": "6-37-23",
+  "looks": [
+   [
+    2015,
+    {
+     "wall": "#7d5544",
+     "trim": "#cfc8bd"
+    }
+   ]
+  ],
+  "basis": "photo",
+  "src": [
+   {
+    "id": "listing-3-queen-2026"
+   }
+  ]
+ },
+ {
+  "place": "6-37-24",
+  "looks": [
+   [
+    2015,
+    {
+     "wall": "#7d5544",
+     "trim": "#cfc8bd"
+    }
+   ]
+  ],
+  "basis": "photo",
+  "src": [
+   {
+    "id": "listing-3-queen-2026"
+   }
+  ]
+ },
+ {
+  "place": "6-37-25",
+  "looks": [
+   [
+    2015,
+    {
+     "wall": "#7d5544",
+     "trim": "#cfc8bd"
+    }
+   ]
+  ],
+  "basis": "photo",
+  "src": [
+   {
+    "id": "listing-3-queen-2026"
+   }
+  ]
+ },
+ {
+  "place": "6-37-27",
+  "looks": [
+   [
+    2015,
+    {
+     "wall": "#8796a6",
+     "trim": "#d5dade",
+     "shopColour": "#081a52"
+    }
+   ]
+  ],
+  "basis": "photo",
+  "src": [
+   {
+    "id": "listing-3-queen-2026"
+   }
+  ]
+ },
+ {
+  "place": "49-adelaide-14",
+  "looks": [
+   [
+    2015,
+    {
+     "wall": "#1a2d33"
+    }
+   ]
+  ],
+  "basis": "photo",
+  "src": [
+   {
+    "id": "listing-3-queen-2026"
+   }
+  ]
+ },
+ {
+  "place": "51a-duckworth-367",
+  "looks": [
+   [
+    2015,
+    {
+     "wall": "#a1b2c1"
+    }
+   ]
+  ],
+  "basis": "photo",
+  "src": [
+   {
+    "id": "listing-3-queen-2026"
+   }
+  ]
+ },
+ {
+  "place": "52a-duckworth-347-349",
+  "looks": [
+   [
+    2015,
+    {
+     "wall": "#93454b",
+     "trim": "#e8e4e0"
+    }
+   ]
+  ],
+  "basis": "photo",
+  "src": [
+   {
+    "id": "listing-3-queen-2026"
+   }
+  ]
+ },
+ {
+  "place": "52a-duckworth-351",
+  "looks": [
+   [
+    2015,
+    {
+     "wall": "#5a322a"
+    }
+   ]
+  ],
+  "basis": "photo",
+  "src": [
+   {
+    "id": "listing-3-queen-2026"
+   }
+  ]
+ },
+ {
+  "place": "6-32b-12",
+  "look": {
+   "roof": "flat",
+   "chimneys": 0
+  },
+  "looks": [
+   [
+    1980,
+    {
+     "wall": "#e4e2d9",
+     "trim": "#f0efe9",
+     "sash": "#f0efe9",
+     "shopColour": "#d9d6cb"
+    }
+   ],
+   [
+    2005,
+    {
+     "wall": "#c3c8cc",
+     "trim": "#e4e6e8",
+     "sash": "#e4e6e8",
+     "shopColour": "#c3c8cc",
+     "roofColour": "#5c5a5b"
+    }
+   ]
+  ],
+  "basis": "photo",
+  "src": [
+   {
+    "id": "survey-7914"
+   },
+   {
+    "id": "photo-kartaview-new-gower-2017"
+   }
+  ]
+ },
+ {
+  "place": "6-32b-8",
+  "look": {
+   "roof": "flat",
+   "chimneys": 0
+  },
+  "looks": [
+   [
+    1980,
+    {
+     "wall": "#e6e3da",
+     "trim": "#f1efe8",
+     "sash": "#f1efe8",
+     "shopColour": "#5a5750"
+    }
+   ],
+   [
+    2022,
+    {
+     "wall": "#e98fa3",
+     "trim": "#f4f3f1",
+     "sash": "#ffffff",
+     "shopColour": "#2a2628",
+     "roofColour": "#5c5a5b"
+    }
+   ]
+  ],
+  "basis": "photo",
+  "src": [
+   {
+    "id": "survey-7914"
+   },
+   {
+    "id": "listing-3-queen-2026"
+   }
+  ]
+ },
+ {
+  "place": "46-holdsworth-21-23",
+  "years": [
+   1958,
+   2028
+  ],
+  "look": {
+   "roof": "flat",
+   "wall": "#e6e3da",
+   "trim": "#efece4",
+   "chimneys": 0
+  },
+  "looks": [
+   [
+    1996,
+    {
+     "wall": "#10294a",
+     "trim": "#d9d2be",
+     "sash": "#d9d2be",
+     "shopColour": "#0f2743",
+     "roofColour": "#3a3a3b"
+    }
+   ]
+  ],
+  "basis": "likely",
+  "src": [
+   {
+    "id": "survey-8125"
+   },
+   {
+    "id": "look-air-1989"
+   },
+   {
+    "id": "listing-3-queen-2026"
+   }
+  ]
+ },
+ {
+  "place": "46-newgower-47-53",
+  "looks": [
+   [
+    1980,
+    {
+     "wall": "#46614f",
+     "trim": "#ece6d8",
+     "sash": "#ece6d8",
+     "roofColour": "#2a211b",
+     "shopColour": "#46614f"
+    }
+   ]
+  ],
+  "basis": "likely",
+  "src": [
+   {
+    "id": "look-air-1989"
+   }
+  ]
+ },
+ {
+  "place": "46-newgower-53-55",
+  "looks": [
+   [
+    1980,
+    {
+     "wall": "#8a4540",
+     "roofColour": "#857a5f"
+    }
+   ]
+  ],
+  "basis": "likely",
+  "src": [
+   {
+    "id": "look-air-1989"
+   }
+  ]
+ },
+ {
+  "place": "46-queen-14",
+  "looks": [
+   [
+    1980,
+    {
+     "roofColour": "#7a8a6c"
+    }
+   ]
+  ],
+  "basis": "likely",
+  "src": [
+   {
+    "id": "look-air-1989"
+   }
+  ]
+ }
+]

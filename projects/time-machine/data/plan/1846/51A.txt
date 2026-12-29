@@ -1,0 +1,11 @@
+# Sheet 7, 1846, block 51A (Duckworth St, the later Williams' Lane and Mahon's Lane), traced from the map of the great fire of 9 June 1846 (printed for the House of Commons in 1851). The points that tie it to the 1914 frame are in data/plan/old-maps/1846.json; places are good to about 2 m. Format: see scripts/plan_tool.py
+# The map shows outlines only: hatched in the pink wash = burned on 9 June 1846, plain outside it = survived. It gives no storeys, walls, roofs, uses, house numbers or owners (so ? and 'other'), and a row of houses is one outline without partitions. It does not say whether sheds and other small buildings were left out.
+# Printed here: DUCKWORTH STREET. The two lanes are drawn without names.
+# Every building burned. No George Street: blocks 51A and 51 were one. The block line for both stands in 51.txt.
+
+51a-duckworth-a01 | main |  | ? | ? | ? | Duckworth | other |  | burned 9 June 1846; corner of the later Williams' Lane; one long outline, no partitions shown | 1828.6,1317.9 2096.8,1375.5 2084.0,1429.9 1816.0,1376.6
+51a-duckworth-a02 | main |  | ? | ? | ? | Duckworth | other |  | burned 9 June 1846; corner of the later Mahon's Lane | 2135.0,1383.0 2297.4,1413.4 2289.7,1466.5 2124.0,1434.3
+51a-mahonslane-a01 | main |  | ? | ? | ? | Mahon's Lane | other |  | burned 9 June 1846 | 2088.4,1479.2 2273.0,1518.3 2263.5,1567.9 2082.6,1530.7
+
+fence | street line of Duckworth Street, south side | 2096.8,1375.5 2135.0,1383.0
+fence | east side of the later Williams' Lane | 1816.0,1376.6 1806.3,1620.3

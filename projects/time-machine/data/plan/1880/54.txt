@@ -1,0 +1,97 @@
+# Sheet 7, 1880 ("Surveyed November 1880. Revised to March 1884"), block 54: Water Street south side between Warren's Cove (Codner's Cove on the later sheets) and Beck's Cove, down to the harbour. Format: see scripts/plan_tool.py
+# Firms lettered across the yards: Boyd & McDougall & Templeton (west), Alan Goodridge & Sons (middle), P. & L. Tessier (east). LUMBER YARD between them at x 1645.
+# "reference number" = the map-maker's own number of a building or yard, never a street number. Street numbers stand on the Water Street side only. Red underlined letters A (x 1655), B (x 1855) and C (x 2296) are keys of the reviser, not numbers.
+# "about 1910" in a note = the state drawn on the slips pasted on the 1893 sheet. They were drawn between 1909 and about July 1911, see the header of 1893/54.txt; what stood here in the year 1893 is hidden under them.
+# Changes in the notes are dated "between March 1884 and about 1910": March 1884 is the last revision of this sheet. The 1889 sheet is a copy of the same printing on which only street numbers were changed by hand, so it does not prove that a building still stood in 1889.
+# "WOODEN HOUSES, if not otherwise marked, have shingled roofs" (key of the plan): a ? in the roof column of a wooden or grey building means that no mark is printed.
+# The street numbers west of 315 and east of 299 changed between the directory of 1904 and that of 1908-09: 335 became 333, 333 became 331 and 329, 331 became 327, 327 became 325, 325 became 323 and 321, 321 became 319, 319 became 317, 311 became 309 and 307, 307 became 305, 295 and 293 became 297 and 295, 291 became 293, 289 became 291. 315, 303, 301 and 299 kept their numbers. The 1889 sheet still has the numbers of 1880 (checked there house by house). The directories of 1885 to 1904 give some of these shops other numbers than this plan, see the header of 1889/54.txt.
+# Reference number 5 stands in the open yard south of 4 (1508,2483) and belongs to no building.
+# Every shop that is coloured brick here from 333 to 303 is lettered 9" Brick Nogged (timber frame filled with brick) on the later sheets.
+block | 54 | 1348.0,2064.0 1427.0,2060.0 1495.0,2055.0 1575.0,2049.0 1693.0,2041.0 1722.0,2038.0 1793.0,2034.0 1859.0,2030.0 1942.0,2022.0 2001.0,2025.0 2072.0,2031.0 2192.0,2040.0 2279.0,2048.0 2466.0,2058.0 2540.0,2063.0 2512.0,2239.0 2471.0,2500.0 2454.0,2607.0 2442.0,2684.0 2402.0,2667.0 2371.0,2600.0 2294.0,2604.0 2289.0,2750.0 2286.0,2858.0 2228.0,2573.0 2157.0,2512.0 2056.0,2531.0 2050.0,2568.0 2021.0,2690.0 1887.0,2722.0 1807.0,2659.0 1735.0,2672.0 1736.0,2694.0 1669.0,2695.0 1519.0,2660.0 1520.0,2574.0 1506.0,2561.0 1461.0,2561.0 1461.0,2597.0 1408.0,2597.0 1354.0,2616.0 1358.0,2497.0 1361.0,2391.0 1357.0,2165.0
+
+# --- Water Street, west to east
+54-water-333 | main | 335 | 2.5 | stone | o | Water | S | D.G. | corner of Warren's Cove; opening to warehouse 2 behind; number 333 about 1910 | 1348.0,2064.0 1427.0,2060.0 1430.0,2161.0 1357.0,2165.0
+54-water-331 | main | 333 | 2.5 | brick | o | Water | S | Sal. ; Drugs | dashed partition at x 1463: 2 units, saloon west, drugs east; one number for both. Numbers 331 and 329 about 1910, still one building; by 1914 the east half is a separate two-storey building (54-water-329) | 1427.0,2060.0 1495.0,2055.0 1490.0,2151.0 1430.0,2153.0
+54-water-331 | ext |  | 2.5 | wood | m | Water | S |  | pale yellow; open to the saloon; gone by about 1910 | 1430.0,2153.0 1461.0,2152.0 1460.0,2175.0 1431.0,2177.0
+54-water-331 | ext |  | 2.5 | wood | m | Water | S |  | pale yellow; open to the drug store; gone by about 1910 | 1466.0,2152.0 1490.0,2151.0 1490.0,2174.0 1467.0,2175.0
+54-water-327 | main | 331 | 2.5 | brick | o | Water | S | Gro. | grocery; passage or driveway under at the east end (dashed, curved ends, x 1553 to 1573); stone strip along the back wall. Number 327 about 1910, then 3 storeys | 1495.0,2055.0 1575.0,2049.0 1568.0,2157.0 1490.0,2161.0 1490.0,2151.0
+54-water-325 | main | 327;325 | 2.5 | brick | o | Water | S | S. ; S. | dashed partition at x 1634 to 1628: 2 units; stone strip along the back wall; window marks in the east wall. By about 1910 there are two three-storey buildings with flat roofs here, 325 (west half) and 323-321 (east half, 54-water-321-323), the wall between them on the line of this partition: raised and divided between March 1884 and about 1910 | 1575.0,2049.0 1693.0,2041.0 1685.0,2148.0 1628.0,2152.0 1613.0,2155.0 1568.0,2157.0
+54-water-325 | ext |  | 2 | shed | ? | Water | S |  | open to 327 | 1568.0,2157.0 1613.0,2155.0 1612.0,2168.0 1568.0,2171.0
+54-water-319 | main | 321 | 3.5 | brick | o | Water | S | D.G. | two sets of window marks in the west wall; the slate mark of the pair 321 and 319 stands in 319. Number 319 about 1910 | 1722.0,2038.0 1793.0,2034.0 1809.0,2156.0 1740.0,2163.0
+54-water-319 | ext |  | 2 | shed | ? | Water | S | IRON CLAD | opening to the shop; small uncoloured light well at its east side (x 1787 to 1814, y 2182 to 2207) | 1740.0,2163.0 1809.0,2156.0 1812.0,2182.0 1787.0,2185.0 1791.0,2207.0 1752.0,2215.0
+54-water-317 | main | 319 | 3.5 | brick | o | Water | S | Dry Goods | no storey figure of its own: the 3 1/2 at the west end of 321 and the slate mark at the east end of 319 are taken to serve both; the words Dry Goods run on into 315. Number 317 about 1910 | 1793.0,2034.0 1859.0,2030.0 1865.0,2146.0 1809.0,2151.0
+54-water-315 | main | 315 | 2.5 | brick | m | Water | S | Dry Goods | metal roof; the words begin in 319; window marks at the south end of the east wall. Same number about 1910, then a slate mark | 1859.0,2030.0 1942.0,2022.0 1945.0,2140.0 1865.0,2146.0
+54-water-315 | ext |  | 2 | brick | ? | Water | S |  | window marks in the east wall; west of it a small uncoloured yard or light well with a dashed line | 1888.0,2145.0 1945.0,2140.0 1950.0,2161.0 1888.0,2169.0
+54-water-307-309 | main | 311 | 2.5 | brick | o | Water | other | Office | office, no shop; two sets of window marks in the west wall, on the open lane beside 315. Numbers 309 and 307 (drugs) about 1910 | 2001.0,2025.0 2072.0,2031.0 2064.0,2150.0 2001.0,2149.0
+54-water-307-309 | ext |  | 1 | ? | ? | Water | other |  | dashed outline, not coloured: open porch or shed behind the office; gone by about 1910 | 2027.0,2150.0 2056.0,2151.0 2056.0,2175.0 2027.0,2174.0
+54-water-305 | main | 307;303 | 3.5 | brick | o | Water | S | S. ; Confec. | dashed partition at x 2125 to 2116: 2 units, shop (307) west, confectioner (303) east. About 1910 the halves are drawn as two buildings, 305 and 303 (54-water-303), the wall between them on the line of this partition | 2072.0,2031.0 2192.0,2040.0 2182.0,2145.0 2064.0,2138.0
+54-water-305 | ext |  | 2 | wood | P | Water | S | NONE | behind 307; NONE runs along the south wall of the three back parts: no openings to the warehouse 34 | 2064.0,2138.0 2116.0,2141.0 2114.0,2177.0 2062.0,2175.0
+54-water-305 | ext |  | 1 | brick | m | Water | S | NONE | behind 303, between a narrow uncoloured strip and the two-storey part; window mark in the wall between them | 2125.0,2142.0 2142.0,2143.0 2150.0,2181.0 2130.0,2179.0
+54-water-305 | ext |  | 2 | brick | m | Water | S |  | behind 303, opening to it | 2142.0,2143.0 2182.0,2145.0 2178.0,2187.0 2150.0,2186.0
+54-water-299-301 | main | 301;299 | 3.5 | stone | o | Water | S | Gro. ; D.G. | dashed partition at x 2228 to 2222: 2 units, grocery (301) west, dry goods (299) east; the last figure of 299 lies under the circle of a hydrant | 2192.0,2040.0 2279.0,2048.0 2267.0,2150.0 2182.0,2145.0
+54-water-295-297 | main | 295;293;291 | 3 | stone | o | Water | S | Dry Goods ; Gro. | dashed partitions at x 2348 to 2337 and x 2400 to 2390: 3 units, dry goods in 295 and 293, grocery in 291. About 1910 the west two units are 297 and 295 and the east one is a building of its own, 293 (54-water-293) | 2279.0,2048.0 2466.0,2058.0 2449.0,2166.0 2267.0,2150.0
+54-water-291 | main | 289 | 3 | stone | o | Water | S | D.G. | corner of Beck's Cove; number 291 (with 289) about 1910 | 2466.0,2058.0 2540.0,2063.0 2512.0,2239.0 2438.0,2234.0 2445.0,2197.0 2449.0,2166.0
+54-water-291 | ext |  | 3 | stone | ? | Water | S |  | small link behind 291, opening to the shop | 2433.0,2164.0 2449.0,2166.0 2445.0,2197.0 2430.0,2188.0
+54-water-293 | ext |  | 2 | brick | x | Water | other |  | behind 291, the shop of 54-water-293 on the later sheets; shingle roof; opening to the stone link | 2407.0,2181.0 2430.0,2183.0 2430.0,2188.0 2445.0,2197.0 2438.0,2234.0 2400.0,2232.0
+
+# --- Warren's Cove, Boyd & McDougall & Templeton
+54-codnerscove-2 | main |  | 3.5 | brick | o | Warren's Cove | warehouse | Stone 1st | reference number 2; open to the shop 335; stone strip along the south end; Stone 1st stands along the dashed line to 3. By about 1910 its north end is a separate back part of 333 and the rest is 4 storeys, coloured as wood, with an 8" brick nogged wall on the cove, still Stone 1st: rebuilt above the first floor between March 1884 and about 1910 | 1357.0,2165.0 1430.0,2161.0 1432.0,2187.0 1460.0,2186.0 1460.0,2217.0 1463.0,2388.0 1361.0,2391.0
+54-yard-3 | main |  | 3 | brick | P | yard | warehouse | Lumber ; Wdws | reference number 3; stone strips along the north and south ends; windows in the east wall; dashed line to 2 | 1460.0,2217.0 1517.0,2216.0 1521.0,2387.0 1463.0,2388.0
+54-yard-3 | ext |  | 1 | shed | ? | yard | shed | NONE | NONE on the wall to 3: no openings; gone by about 1910 | 1460.0,2186.0 1497.0,2185.0 1497.0,2216.0 1460.0,2217.0
+54-yard-4 | out |  | 1 | wood | ? | yard | other | Off. | reference number 4; gone by about 1910 | 1462.0,2389.0 1506.0,2388.0 1505.0,2429.0 1462.0,2429.0
+54-codnerscove-6-b | out |  | 1 | shed | ? | Warren's Cove | shed |  | reference number 6; small shed under or beside the south edge of the flake; the long iron clad shed 6 of about 1910 stands here later | 1411.0,2471.0 1440.0,2471.0 1440.0,2497.0 1410.0,2497.0
+
+# --- lumber yard and Alan Goodridge & Sons
+54-yard-10 | out |  | 1.5 | wood | ? | yard | other | Off. | reference number 10; gone by about 1910 | 1565.0,2184.0 1629.0,2189.0 1626.0,2249.0 1560.0,2243.0
+54-yard-9 | out |  | 1 | shed | ? | yard | shed |  | reference number 9; no word for the use; gone by about 1910 | 1559.0,2271.0 1627.0,2275.0 1627.0,2361.0 1557.0,2357.0
+54-yard-20 | main |  | 2 | brick | P | yard | warehouse |  | reference number 20 | 1752.0,2215.0 1814.0,2204.0 1835.0,2288.0 1858.0,2400.0 1799.0,2413.0
+54-yard-store-a | main |  | ?;3 | brick | P;o | yard | warehouse |  | reference number 25; one building from the back wall of 319 to 28, no dividing line; flat roof mark at the north end without a storey figure, 3 storeys and slate at the south end; the east half is tinted like stone. By about 1910 the north part is a separate two-storey back part of 317 | 1809.0,2151.0 1865.0,2146.0 1872.0,2173.0 1893.0,2255.0 1897.0,2275.0 1835.0,2288.0 1814.0,2204.0 1812.0,2182.0
+54-yard-26 | main |  | 2.5 | stone | m | yard | other | Office ; Wdws ; Wdws | reference number 26; windows in the east and south walls | 1872.0,2173.0 1950.0,2161.0 1972.0,2237.0 1893.0,2255.0
+54-yard-28 | main |  | 2.5 | stone | o | yard | warehouse |  | reference number 28; opening in the north wall to 25; a dashed bridge or landing runs from its east side to 29; brick nogged on the later sheets | 1835.0,2288.0 1897.0,2275.0 1924.0,2270.0 1949.0,2367.0 1857.0,2387.0
+54-yard-21 | main |  | 3.5 | brick | o | yard | warehouse | Storage | reference number 21; passage or driveway under from north to south (dashed, curved ends); two sets of window marks in the west wall; 4 storeys about 1910 | 1711.0,2432.0 1799.0,2413.0 1858.0,2400.0 1890.0,2525.0 1721.0,2562.0
+54-yard-cask | main |  | 1 | shed | P | yard | warehouse | Flakes over | reference number 22; fish flakes on the roof, the words run on into 23; east side dashed (open to the passage); uncoloured dashed platform along the wall of 21 | 1721.0,2562.0 1824.0,2541.0 1852.0,2648.0 1807.0,2659.0 1745.0,2672.0 1735.0,2672.0
+54-yard-23 | main |  | 1 | shed | P | yard | warehouse | Flakes over | reference number 23 (the second figure could be a 5); west and south sides dashed (open) | 1845.0,2537.0 1890.0,2525.0 1904.0,2580.0 1936.0,2697.0 1883.0,2708.0
+54-yard-24 | main |  | 2 | shed | P | yard | warehouse |  | reference number 24 (blotted); south side dashed; one storey about 1910 | 1904.0,2580.0 1983.0,2563.0 2010.0,2678.0 1936.0,2697.0
+
+# --- P. & L. Tessier
+54-yard-29 | main |  | 2.5 | brick | m | yard | warehouse | WAREHOUSE | reference number 29; metal roof; passage or driveway under from north to south (dashed, curved ends, x 2025 to 2075); the storey figure stands twice | 1857.0,2387.0 1949.0,2367.0 2114.0,2333.0 2177.0,2321.0 2192.0,2385.0 2201.0,2441.0 1967.0,2487.0 1983.0,2563.0 1904.0,2580.0 1890.0,2525.0
+54-yard-34 | main |  | 2.5 | stone | ? | yard | warehouse |  | reference number 34; no roof mark found | 2080.0,2178.0 2150.0,2182.0 2150.0,2187.0 2177.0,2321.0 2114.0,2333.0 2096.0,2245.0
+54-yard-34 | ext |  | 1 | shed | ? | yard | shed |  | lean-to against the west wall of 34; replaced by the larger shed 36 by about 1910 | 2064.0,2185.0 2081.0,2182.0 2095.0,2245.0 2076.0,2249.0
+54-yard-34 | ext |  | 1 | ? | ? | yard | shed |  | small shed at the north end of the lean-to, hardly coloured; gone by about 1910 | 2046.0,2189.0 2064.0,2185.0 2067.0,2202.0 2050.0,2206.0
+54-yard-42 | main |  | 2 | shed | P | yard | warehouse | METAL CLAD | reference number 42; window mark in the wall to 44 | 2150.0,2186.0 2178.0,2187.0 2212.0,2178.0 2219.0,2203.0 2255.0,2372.0 2192.0,2385.0 2177.0,2321.0
+54-yard-44-b | main |  | 2.5 | brick | m | yard | warehouse | Wdws 2nd | reference number 44; windows on the 2nd floor in the west wall, above the lean-to; gone by about 1910. Not the concrete store 44 of 1914, which stands farther east | 2192.0,2385.0 2255.0,2372.0 2295.0,2559.0 2228.0,2573.0
+54-yard-44-b | ext |  | 1 | shed | m | yard | shed |  | reference number 36; lean-to along the west wall of 44; gone by about 1910 | 2179.0,2446.0 2201.0,2441.0 2224.0,2560.0 2205.0,2564.0
+54-yard-44-b | ext |  | ? | shed | ? | yard | shed |  | small shed on the east wall of 44, no storey figure; gone by about 1910 | 2273.0,2447.0 2292.0,2443.0 2298.0,2475.0 2280.0,2479.0
+54-yard-44-b | ext |  | 1 | shed | ? | yard | shed |  | small shed on the east wall of 44, at its south end; gone by about 1910 | 2291.0,2534.0 2311.0,2530.0 2314.0,2557.0 2295.0,2559.0
+54-yard-47 | main |  | 1 | shed | P | yard | warehouse |  | no number of its own (the bold 45 on it is the number of the quay); long wedge along the east side of pier 44, down to a point at y 2858; shed 47 of about 1910 and 1914 has the same east and west walls but stops 16 m farther north: shortened or rebuilt between March 1884 and about 1910 | 2228.0,2573.0 2295.0,2559.0 2297.0,2590.0 2294.0,2604.0 2289.0,2750.0 2286.0,2858.0
+54-yard-40 | main |  | 3 | shed | o | yard | warehouse | IRON CLAD | reference number 40; figure pale; behind 299, open to it | 2222.0,2147.0 2268.0,2150.0 2266.0,2178.0 2263.0,2206.0 2219.0,2202.0
+54-yard-40 | ext |  | ? | shed | ? | yard | shed |  | very small shed at the south-east corner of 40, its figure is not legible; gone by about 1910 | 2249.0,2205.0 2263.0,2206.0 2262.0,2225.0 2249.0,2223.0
+54-yard-41 | main |  | 2 | shed | P | yard | warehouse |  | reference number 41 covers this strip and the stable beside it; the storey figure is pale, but its strokes are those of the clear 2 in the stable | 2266.0,2178.0 2289.0,2181.0 2284.0,2261.0 2260.0,2259.0
+54-yard-41 | ext |  | 2 | shed | m | yard | stable |  | stable (X over the north half, dashed line across at y 2223); metal roof | 2289.0,2181.0 2353.0,2186.0 2347.0,2265.0 2284.0,2261.0
+54-yard-41 | ext |  | ? | shed | ? | yard | shed |  | low part at the south end; its figure lies under a red letter of the reviser (1 on the 1889 sheet); gone by about 1910 | 2284.0,2261.0 2339.0,2264.0 2337.0,2281.0 2282.0,2278.0
+
+# --- Beck's Cove
+54-beckscove-43 | main |  | 2.5 | stone | o | Beck's Cove | warehouse | STORAGE | reference number 43; a dashed line runs along its west side | 2404.0,2232.0 2438.0,2234.0 2512.0,2239.0 2471.0,2500.0 2365.0,2478.0
+54-beckscove-45 | main |  | 1 | shed | P | Beck's Cove | warehouse | Fish St?l?s | tiny letters up the west wall, best read as Fish Stalls (Fish Stage is possible); no reference number; covered passage under at the north end (dashed line at y 2515, curved ends); stands on the edge of pier 46 | 2425.0,2490.0 2471.0,2500.0 2454.0,2607.0 2442.0,2684.0 2413.0,2678.0 2402.0,2667.0 2418.0,2555.0 2424.0,2512.0
+
+pile | lumber, reference number 12: 12' TO 15' HIGH (dashed outline, hatched) | 1557.0,2358.0 1627.0,2361.0 1627.0,2447.0 1556.0,2446.0
+pile | lumber, reference number 13: 10' HIGH, a second note farther south on pier 40 (?0' HIGH) (dashed outline, hatched) | 1554.0,2506.0 1635.0,2505.0 1638.0,2620.0 1641.0,2690.0 1645.0,2850.0 1645.0,2990.0 1580.0,2990.0 1578.0,2860.0 1570.0,2750.0 1568.0,2620.0 1556.0,2560.0
+pile | lumber, reference number 14 (dashed outline, hatched) | 1519.0,2662.0 1548.0,2665.0 1549.0,2765.0 1517.0,2765.0
+pile | Flake: fish-drying platform south of 2, not coloured, south side dashed | 1361.0,2391.0 1462.0,2391.0 1461.0,2497.0 1358.0,2497.0
+pile | Flake, reference number 18: long fish-drying platform, not coloured, west side solid, east side dashed; a struck-out number (11) stands beside the 18 | 1693.0,2234.0 1729.0,2228.0 1772.0,2415.0 1711.0,2431.0
+stairs | narrow uncoloured strip with cross lines along the south wall of the office 4: a small flight of steps (or two tiny boxes) | 1484.0,2432.0 1505.0,2431.5 1505.0,2445.5 1484.0,2446.0
+fence | solid line from the office 4 down to the harbour, east side of the yard of Boyd & McDougall & Templeton | 1462.0,2429.0 1462.0,2561.0
+fence | solid line along Warren's Cove from warehouse 2 to pier 39 | 1361.0,2391.0 1358.0,2497.0 1354.0,2616.0
+fence | dashed line across the head of pier 39 | 1357.0,2537.0 1462.0,2539.0
+fence | narrow uncoloured yard behind the two back parts of 333 | 1431.0,2177.0 1432.0,2187.0 1497.0,2185.0
+fence | dashed line west of the back part of 315, small uncoloured yard or light well | 1888.0,2146.0 1888.0,2169.0
+fence | narrow uncoloured strip between the back parts of 307 and 303 | 2116.0,2141.0 2114.0,2177.0
+fence | dashed landing or bridge from 28 to 29 | 1933.0,2302.0 1981.0,2358.0 1947.0,2331.0
+fence | dashed enclosure north of 29 | 2025.0,2352.0 2022.0,2337.0 2055.0,2328.0 2093.0,2317.0 2088.0,2288.0
+fence | dashed lines south of 29, reference number 35 (open yard on the quay) | 1989.0,2505.0 2020.0,2494.0 2020.0,2480.0
+fence | dashed line from 29 down the quay to pier 43 | 1990.0,2505.0 2013.0,2605.0
+fence | dashed line south of 29 | 2083.0,2483.0 2146.0,2468.0
+fence | dashed platform on the east side of 44 | 2255.0,2372.0 2275.0,2367.0 2292.0,2440.0
+fence | dashed line along the west side of 43 | 2371.0,2335.0 2349.0,2470.0
+hydrant | Water Street in front of 315 | 1892.0,1994.0
+hydrant | Water Street in front of 299 and 295 | 2283.5,2020.0

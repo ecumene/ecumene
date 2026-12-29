@@ -1,0 +1,157 @@
+{
+ "overcast-fog": {
+  "file": "overcast-fog.hdr",
+  "px": [
+   2048,
+   1024
+  ],
+  "sun": null,
+  "brightest": {
+   "dir": [
+    0.5274,
+    0.6994,
+    0.4824
+   ],
+   "elevation_deg": 44.4,
+   "azimuth_deg": 42.5,
+   "bearing_deg": 132.5
+  },
+  "sky_irradiance": [
+   3.519,
+   3.825,
+   4.455
+  ],
+  "source_url": "https://polyhaven.com/a/kloofendal_misty_morning_puresky",
+  "download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/kloofendal_misty_morning_puresky_2k.hdr",
+  "author": "Greg Zaal, Poly Haven",
+  "licence": "CC0 1.0",
+  "notes": "Fog-grey overcast without features or shadows. The lower half is a blurred reflection of the sky, not ground: darken it to the colour of the street before lighting with it."
+ },
+ "overcast-bright": {
+  "file": "overcast-bright.hdr",
+  "px": [
+   2048,
+   1024
+  ],
+  "sun": null,
+  "brightest": {
+   "dir": [
+    0.0129,
+    0.8812,
+    -0.4725
+   ],
+   "elevation_deg": 61.8,
+   "azimuth_deg": 271.6,
+   "bearing_deg": 1.6
+  },
+  "sky_irradiance": [
+   1.741,
+   1.791,
+   2.042
+  ],
+  "source_url": "https://polyhaven.com/a/mud_road_puresky",
+  "download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/mud_road_puresky_2k.hdr",
+  "author": "Sergey Rudavin (Original), Jarod Guest (Sky Edits), Poly Haven",
+  "licence": "CC0 1.0",
+  "notes": "Bright overcast, soft cloud all over. The lower half is a blurred reflection of the sky, not ground: darken it to the colour of the street before lighting with it."
+ },
+ "broken-cloud": {
+  "file": "broken-cloud.hdr",
+  "px": [
+   2048,
+   1024
+  ],
+  "sun": {
+   "dir": [
+    0.5543,
+    0.7418,
+    0.3775
+   ],
+   "elevation_deg": 47.9,
+   "azimuth_deg": 34.3,
+   "bearing_deg": 124.3,
+   "irradiance": [
+    4.447,
+    4.487,
+    4.091
+   ]
+  },
+  "brightest": null,
+  "sky_irradiance": [
+   1.283,
+   1.481,
+   2.149
+  ],
+  "source_url": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky",
+  "download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/kloofendal_48d_partly_cloudy_puresky_2k.hdr",
+  "author": "Greg Zaal (Original), Jarod Guest (Sky edits), Poly Haven",
+  "licence": "CC0 1.0",
+  "notes": "Broken fair-weather cloud, the sun high at the edge of a cloud. The lower half is a blurred reflection of the sky, not ground: darken it to the colour of the street before lighting with it."
+ },
+ "clear-morning": {
+  "file": "clear-morning.hdr",
+  "px": [
+   2048,
+   1024
+  ],
+  "sun": {
+   "dir": [
+    0.7586,
+    0.3449,
+    0.5529
+   ],
+   "elevation_deg": 20.2,
+   "azimuth_deg": 36.1,
+   "bearing_deg": 126.1,
+   "irradiance": [
+    9.545,
+    7.771,
+    5.633
+   ]
+  },
+  "brightest": null,
+  "sky_irradiance": [
+   0.836,
+   1.133,
+   1.597
+  ],
+  "source_url": "https://polyhaven.com/a/qwantani_morning_puresky",
+  "download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/qwantani_morning_puresky_2k.hdr",
+  "author": "Jarod Guest, Poly Haven",
+  "licence": "CC0 1.0",
+  "notes": "Clear morning, haze at the horizon. The lower half is a blurred reflection of the sky, not ground: darken it to the colour of the street before lighting with it."
+ },
+ "low-sun": {
+  "file": "low-sun.hdr",
+  "px": [
+   2048,
+   1024
+  ],
+  "sun": {
+   "dir": [
+    0.6403,
+    0.1265,
+    0.7576
+   ],
+   "elevation_deg": 7.3,
+   "azimuth_deg": 49.8,
+   "bearing_deg": 139.8,
+   "irradiance": [
+    3.958,
+    3.347,
+    1.67
+   ]
+  },
+  "brightest": null,
+  "sky_irradiance": [
+   0.571,
+   0.635,
+   0.788
+  ],
+  "source_url": "https://polyhaven.com/a/table_mountain_2_puresky",
+  "download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/table_mountain_2_puresky_2k.hdr",
+  "author": "Greg Zaal (Original), Jarod Guest (Sky Edits), Poly Haven",
+  "licence": "CC0 1.0",
+  "notes": "Sun just above the horizon under broken cloud. The lower half is a blurred reflection of the sky, not ground: darken it to the colour of the street before lighting with it."
+ }
+}

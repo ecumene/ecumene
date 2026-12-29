@@ -1,0 +1,159 @@
+# Sheet 7, 1880 ("Surveyed November 1880. Revised to March 1884"), block 42 (Finn's, Adelaide, New Gower, Notre Dame, Lion Square, Cuddihy's Lane, Tank Hill Square = later Simms St). Format: see scripts/plan_tool.py
+# Key of this sheet: "NUMBERS PARALLEL with direction of Streets are existing Street numbers. REFERENCE NUMBERS are arbitrary, each block numbered separately." So the number field holds only the parallel ones: Tank Hill Square 22 to 1 and Lion Square 12 to 2. Finn's, Adelaide, Notre Dame and New Gower houses show only a reference number at right angles to the street: it stands in the note, the number field is empty. It is not an address.
+# Street names on the sheet: TANK HILL SQUARE (LATE LION SQUARE) for the later Simms St, LION SQUARE, CUDDIHY'S LANE, NOTRE DAME without lettering here, no name at the houses of Finn's. The street field keeps the names of the 1914 file so that the years can be compared.
+# Roof: "WOODEN HOUSES, if not otherwise marked, have shingled roofs" (key), so ? means unmarked and, by the key, shingled.
+# A plain yellow house carries no letter: use D on those lines is inferred from that, not printed (label left empty).
+# Paper: about y 655 to 1023 and x 440 to 1000 (Tank Hill Square, Lion Square, Notre Dame St, the back buildings on Lion Square) is paler with straight edges, probably a slip pasted on at the revision between November 1880 and March 1884. The 1889 copy shows the same buildings there. What stood there in November 1880 before a slip cannot be seen.
+# No bank (hachures) is drawn above the Finn's lots.
+block | 42-finn | 476,362 780,325 804,384 829,440 836.5,504 785,510 687.5,518.5 594,528 504,540 498,483
+block | 42-simms-north | 491,622 874,580.5 875.5,588 883.5,643 845,648 807,652.5 727,661 685,667 638,672 595,678 552,683 512,689 457,694.5 446,694.5 445,638 475,635 493,640
+block | 42-simms-lion | 458,752 501,747 537,741.5 581,735.5 625,729 665.5,723 721,714 730.5,763 733,778.5 759,774 766,818 777,877.5 727,884.5 686,892 588,906.5 496,922.5 485.5,878 481,860 474,858 472,841 467.5,812 464,792.5
+block | 42-simms-notredame | 815,708 931,679 945,734 828,764
+block | 42-lion-newgower | 544,963 632,967 722,970.5 752.5,971.5 831,976 836,1013 843.5,1080 852,1128 794.5,1133.5 738,1139.5 687,1139.5 634,1139.5 625,1139.5 625,1151 575,1151 572,1139.5 572.5,1086.5 551,1086.5 549.5,1067.5
+block | 42-notredame-adelaide | 829,440 947,432 969.5,429 1025.5,422.5 1029.5,465 1033.5,500 1036.5,537 1042,575 1044.5,619 1046,661.5 1048,706 1050,748.5 1055,885 1057,946 1059,1000 1061,1037 1069,1107.5 1029,1111 995,1114 943.5,1120.5 935,1055.5 931,1035 924,1001 886,1006 843,820 843,817 962,782 945,734 931,679 912,631 896,588 886,570 854,497
+
+# --- Finn's (no name printed), north side: reference numbers only
+42-finn-10-12 | main |  | 2.5 | wood | ? | Finn | D |  | dashed partition: 2 units, reference number 77 west, 78 east; red numbers 14 and 12 on the 1889 sheet | 498,483 588,473 594,528 504,540
+42-finn-10-12 | ext |  | 1 | wood | ? | Finn | D |  | small front porch of 77 | 514,540 528,538 529.5,545 515.5,547.5
+42-finn-10-12 | ext |  | 1 | wood | ? | Finn | D |  | front porch of 78, side by side with that of 79 | 584,531 600.5,529 601.5,542 586,544.5
+42-finn-6-8 | main |  | 2.5 | wood | ? | Finn | D |  | dashed partition: 2 units, reference number 79 west, 80 east; red numbers 10 and 8 on the 1889 sheet | 588,473 681,462.5 687.5,518.5 594,528
+42-finn-6-8 | ext |  | 1 | wood | ? | Finn | D |  | back porch, mostly behind 80 | 628,442.5 650,440 644,467 631,468.5
+42-finn-6-8 | ext |  | 1 | wood | ? | Finn | D |  | front porch of 79 | 600.5,529 619,527 621,539 602,542
+42-finn-6-8 | ext |  | 1 | wood | ? | Finn | D |  | small front porch of 80 | 671,521 681.5,519.5 683,530 673,531.5
+42-finn-2-4 | main |  | 2 | wood | ? | Finn | D |  | detached house at the bottom of the Adelaide St lots; reference number 83; red number 2 on the 1889 sheet | 779,452 828,446.5 836.5,504 785,510
+
+# --- Tank Hill Square (later Simms St), north side: real street numbers 22 to 8
+42-simms-22 | main | 22 | 2.5 | wood | ? | Simms | D |  | 22 Tank Hill Square, reference number 57; no S here (S on the 1893 sheet); dashed partition to 20, solid wall between 20 and 18 | 456,646.5 508,642.5 512,689 457,694.5
+42-simms-22 | ext |  | 1 | wood | ? | Simms | D |  | small back porch | 463,636.5 475,635 476.5,645 464,646
+42-simms-22 | ext |  | ? | wood | ? | Simms | other |  | gallery along the west wall and round the corner to the porch (dashed outline), not coloured, no storeys printed | 445,638 463,636.5 464,646 456,646.5 456.5,681 445,682
+42-simms-20 | main | 20 | 2.5 | wood | ? | Simms | D |  | 20 Tank Hill Square, reference number 59; one building with 22 | 508,642.5 547,638.5 552,683 512,689
+42-simms-18 | main | 18 | 2 | wood | ? | Simms | D |  | 18 Tank Hill Square, reference number 61; 18, 16, 14 and 12 are one building with dashed partitions | 547,638.5 591,634.5 595,678 552,683
+42-simms-16 | main | 16 | 2 | wood | ? | Simms | D |  | 16 Tank Hill Square, reference number 63; storeys as printed in 18, 14 and 12 | 591,634.5 634,629 638,672 595,678
+42-simms-14 | main | 14 | 2 | wood | ? | Simms | D |  | 14 Tank Hill Square, reference number 65 (second figure not certain) | 634,629 680,624.5 685,667 638,672
+42-simms-12 | main | 12 | 2 | wood | ? | Simms | D |  | 12 Tank Hill Square, reference number 67 | 680,624.5 722,620.5 727,661 685,667
+42-simms-12 | ext |  | 1 | wood | ? | Simms | D |  | back porch | 677,603.5 699,602 701,621.5 679,624
+42-simms-8-10 | main | 10;8 | 2.5 | wood | ? | Simms | D |  | 10 and 8 Tank Hill Square, no partition drawn; reference number 68 (second figure not certain); still there on the 1893 sheet, gone by 1914 | 722,622.5 803,612.5 807,652.5 727,661
+42-simms-arb70 | main |  | 2 | shed | ? | Simms | stable |  | stable (X), reference number 70, no street number; still there on the 1893 sheet, gone by 1914 (the smaller stable 42-finn-stable stands on part of the ground) | 803.5,612.5 838.5,608.5 845,648 807,652.5
+42-simms-arb70 | ext |  | 1 | shed | ? | Simms | stable |  | back part of the stable | 801.5,597 838,593 838.5,608.5 803.5,612.5
+42-simms-arb72 | main |  | 1 | shed | ? | Simms | shed |  | reference number 72, no street number, no word printed; still there on the 1893 sheet, gone by 1914 | 838,593 875.5,588 883.5,643 845,648
+
+# --- Tank Hill Square (later Simms St), south side: real street numbers 17 to 7 (renumbered 21 to 7 later), and Cuddihy's Lane
+42-simms-21 | main | 17 | 2.5 | wood | ? | Simms | D |  | 17 Tank Hill Square, corner of Cuddihy's Lane; reference number not legible | 458,752 501,747 506,787 464,792.5
+42-simms-21 | ext |  | 1 | wood | ? | Simms | D |  | back part on Cuddihy's Lane | 464,792.5 488,789 491,808 467.5,812
+42-simms-19 | main | 15 | 2.5 | wood | ? | Simms | D |  | 15 Tank Hill Square; one building with 17, where 2 1/2 is printed; reference number not legible | 501,747 537,741.5 542,782 506,787
+42-simms-15-17 | main | 13 | 2.5 | wood | ? | Simms | D |  | 13 Tank Hill Square, one number and no partition; reference number not legible | 537,741.5 581,735.5 587,775.5 542,782
+42-simms-11-13 | main | 11 | 2.5 | wood | ? | Simms | D |  | 11 Tank Hill Square, one number; one building with 13, where 2 1/2 is printed; reference number not legible | 581,735.5 625,729 632,770.5 587,775.5
+42-simms-9h | main | 9 | 2.5 | wood | ? | Simms | D |  | 9 Tank Hill Square; reference number not legible | 625,729 665.5,723 674,764 632,770.5
+42-simms-9h | ext |  | 1 | wood | ? | Simms | D |  | back part | 632,770.5 658,767 661.5,786 635.5,789.5
+42-simms-7-9 | main | 7 | 2.5 | wood | ? | Simms | D |  | 7 Tank Hill Square, a yellow dwelling here (grey stable in 1914); 2 1/2 is printed in 9, the wall between them is dashed; reference number not legible | 665.5,723 721,714 730.5,763 675,769.5
+42-simms-7-9 | ext |  | 1 | wood | ? | Simms | D |  | back part | 676,770 703.5,767 706,780.5 679,785
+42-cuddihy-stable | main |  | 1.5 | shed | ? | Cuddihy's Lane | stable |  | stable (X); reference number 54 | 467.5,812 518,806 523.5,833 472,841
+
+# --- 5, 3, 1 Tank Hill Square and the units behind them on Notre Dame St: one building on the slope, dashed partitions
+42-simms-5 | main | 5 | 2 | wood | ? | Simms | D |  | 5 Tank Hill Square; one building of six units with dashed partitions: 2 storeys on the square, 3 on the lower side towards Notre Dame St | 815,708 850,700 856,728.5 822,737
+42-simms-3 | main | 3 | 2 | wood | ? | Simms | D |  | see 42-simms-5; the partition to 1 stands further west than in 1914 | 850,700 893,690 898.5,717.5 856,728.5
+42-simms-1 | main | 1 | 2 | wood | ? | Simms | D |  | see 42-simms-5 | 893,690 931,679 938,706.5 898.5,717.5
+42-notredame-14 | main |  | 3 | wood | ? | Notre Dame | D |  | lower side of the same building; no number printed on Notre Dame St | 822,737 856,728.5 862,755 828,764
+42-notredame-16 | main |  | 3 | wood | ? | Notre Dame | D |  | see 42-notredame-14; no number | 856,728.5 898.5,717.5 904,745 862,755
+42-notredame-18 | main |  | 3 | wood | ? | Notre Dame | D |  | see 42-notredame-14; no number | 898.5,717.5 938,706.5 945,734 904,745
+
+# --- Lion Square, north side: real street numbers 12 to 2 (renumbered 18 to 2 by the directories between 1898 and 1904)
+42-lion-18 | main | 12 | 2.5 | wood | ? | Lion Square | D |  | 12 Lion Square, corner of Cuddihy's Lane; dashed partition to 10; steps are drawn inside the front beside the partition; reference number not legible | 485.5,878 526.5,870 539,915 496,922.5
+42-lion-18 | ext |  | 1 | wood | ? | Lion Square | D |  | back part, opening to the house | 481,860 522.5,853 526.5,870 485.5,878
+42-lion-18 | ext |  | ? | wood | ? | Lion Square | D |  | small front porch, not coloured, no storeys printed | 517,919 525,917.5 526.5,925.5 518.5,926.5
+42-lion-14-16 | main | 10 | 2.5 | wood | ? | Lion Square | D |  | 10 Lion Square; one building with 12, where 2 1/2 is printed; a yellow dwelling, no stable mark (stable in 1914); reference number not legible | 526.5,870 580,860 588,906.5 539,915
+42-lion-10-12 | main | 8 | 2.5 | wood | ? | Lion Square | D |  | 8 Lion Square; dashed partition to 6; a yellow dwelling (stable in 1914); reference number not legible | 580,857.5 633.3,848 642.3,898.2 588,906.5
+42-lion-10-12 | ext |  | 1.5 | wood | ? | Lion Square | D |  | back building, yellow, opening to the house (grey stable part in 1914) | 571.5,800 616.5,793.5 625,849.5 580,857.5
+42-lion-10-12 | ext |  | ? | wood | ? | Lion Square | D |  | small front porch, not coloured, no storeys printed | 611.5,903 621.5,901.5 622,911 613,912.5
+42-lion-8 | main | 6 | 2.5 | wood | ? | Lion Square | D |  | 6 Lion Square; dashed partitions to 8, where 2 1/2 is printed, and to 4; reference number begins with 5, second figure not certain | 633.3,848 677,842 686,892 642.3,898.2
+42-lion-8 | ext |  | 1 | wood | ? | Lion Square | D |  | back porch | 641,833.5 667,829.5 669,842 643,847
+42-lion-4-6 | main | 4 | 2.5 | wood | ? | Lion Square | S | S. | 4 Lion Square, shop; dashed partition to 6; reference number begins with 5, second figure not certain | 677,842 719,836 727,884.5 686,892
+42-lion-4-6 | ext |  | 1 | wood | ? | Lion Square | S |  | back part, opening to the shop | 698.5,825 717,822 720,834.5 701,838
+42-lion-2 | main | 2 | 2.5 | wood | ? | Lion Square | S | S. | 2 Lion Square, shop, corner of Notre Dame St; reference number 53 | 719.5,826.5 766,818 777,877.5 727,884.5
+42-lion-2 | ext |  | 1 | wood | ? | Lion Square | S |  | back part, opening to the shop | 713.5,800 762,791 766,818 719.5,826.5
+42-lion-2 | ext |  | 1 | wood | ? | Lion Square | S |  | second back part behind the first, opening between them | 711.5,784 759,774 762,791 713.5,800
+42-lion-2 | ext |  | 1 | wood | ? | Lion Square | S |  | small porch on the west side | 696,786 711.5,784 713.5,800 699.5,802.5
+42-lion-2 | ext |  | 1 | wood | ? | Lion Square | S |  | small porch on the Notre Dame St side | 762,791 775.5,789 776.5,801 764.5,803
+
+# --- New Gower St between Cuddihy's Lane and Notre Dame St: reference numbers 43 to 39 (red 46 to 38 on the 1889 sheet)
+42-newgower-46-b | main |  | 2.5 | wood | ? | New Gower | S | S | reference number 43; red number 46 on the 1889 sheet; replaced by the 3-storey 42-newgower-46 between 1889 and about 1911 (corrected 1893 sheet); dashed partition to 42 (reference number) | 572.5,1067.5 633,1067.5 634,1139.5 572,1139.5
+42-newgower-46-b | ext |  | 1 | wood | ? | New Gower | S |  | front porch, standing in the street line | 572,1139.5 625,1139.5 625,1151 575,1151
+42-newgower-46 | ext |  | 2 | wood | ? | New Gower | factory | Bakery | bakery on Lion Square and Cuddihy's Lane, reference number 45, opening to the shop 42-newgower-46-b; it has the id of 42-newgower-46 because this back building stayed when the shop in front was replaced: candy factory with the same outline on the 1893 and 1914 sheets | 544,963 632,967 633,1067.5 549,1067.5
+42-newgower-46-b | ext |  | 1 | shed | ? | New Gower | shed |  | grey shed on the Cuddihy's Lane side | 549.5,1067.5 572.5,1067.5 572.5,1086.5 551,1086.5
+42-newgower-44 | main |  | 2.5 | wood | ? | New Gower | S | S | reference number 42; red number 44 on the 1889 sheet | 633.5,1060.5 687.5,1060.5 687,1139.5 634,1139.5
+42-newgower-44 | ext |  | ? | wood | ? | New Gower | S |  | back part, no storeys printed | 633.5,1041 659.5,1041.5 659.5,1060.5 633.5,1060.5
+42-newgower-44 | out |  | 1 | wood | ? | Lion Square | shed |  | small shed on Lion Square beside the bakery | 632,967 661.5,968.5 664.5,980 633,984
+42-newgower-42-b | main |  | 2.5 | wood | ? | New Gower | S | S. | reference number 41; red number 42 on the 1889 sheet; still there on the corrected 1893 sheet, replaced by the 3-storey 42-newgower-42 by 1914 | 687.5,1074 737.5,1074 738,1139.5 687,1139.5
+42-newgower-42-b | ext |  | 2 | wood | P | New Gower | S |  | back building | 703.5,1017 727.5,1013.5 732,1053 708,1054.5
+42-newgower-42-b | ext |  | 1 | wood | P | New Gower | S |  | link between the back building and the shop | 708,1054.5 732,1053 737.5,1074 711,1074
+42-newgower-40 | main |  | 3 | wood | ? | New Gower | D |  | no word printed; reference number 40; red number 40 on the 1889 sheet | 737.5,1069 787,1067 794.5,1133.5 738,1139.5
+42-newgower-40 | ext |  | 3 | wood | ? | New Gower | D |  | back part | 731,1038.5 770,1038 770,1067 737.5,1069
+42-newgower-40 | ext |  | 1 | wood | ? | New Gower | D |  | long back building to Lion Square, opening to the back part; reference number 52 on Lion Square | 722,970.5 752.5,971.5 761.5,1037.5 731,1038.5
+42-newgower-38-b | main |  | 2.5 | wood | ? | New Gower | S | Gro | grocery, corner of Notre Dame St; reference number 39; red number 38 on the 1889 sheet; replaced by the 3-storey 42-newgower-38 between 1889 and about 1911 (corrected 1893 sheet) | 789.5,1084 843.5,1080 852,1128 794.5,1133.5
+42-newgower-38-b | ext |  | 1 | wood | ? | New Gower | S |  | back part, opening to the shop | 798.5,1058 840,1053 843.5,1080 801,1083
+42-newgower-38-b | ext |  | 1 | wood | ? | New Gower | S |  | narrow part between the back part and 40 | 787,1058 798.5,1057 801,1083 789.5,1084
+42-lion-arb54 | main |  | 1.5 | wood | ? | Lion Square | D |  | yellow building in the yard of 39, on Lion Square; reference number 54, no word printed; replaced by the grey 3 and 4-storey works behind 42-newgower-38 between 1889 and about 1911 (corrected 1893 sheet) | 779,982 831,976 836,1013 783.5,1020.5
+
+# --- Notre Dame St, east side (standing 1 to 1.5 m behind the solid street line)
+42-notredame-8 | main |  | 3 | wood | P | Notre Dame | S | S. | shop; reference number 60; dashed partition to 62 | 874.5,900 938.5,891.5 944.5,948 881,956
+42-notredame-6 | main |  | 3 | wood | P | Notre Dame | S | S. | shop; reference number 62 | 881,956 944.5,948 949.5,996.5 886,1006
+42-notredame-6 | ext |  | 1 | wood | P | Notre Dame | S |  | back part | 944.5,948 971,943.5 976.5,992.5 949.5,996.5
+42-notredame-6 | ext |  | 1 | wood | ? | Notre Dame | S |  | small porch at the south-east corner | 968.5,993 980.5,991.5 982,1003.5 971.5,1006.5
+42-yard-privy | out |  | ? | shed | ? | yard | shed |  | tiny grey building in the yard behind the New Gower St houses, no storeys printed (probably a privy); not on the 1893 sheet | 1006,988 1017,986 1018.5,996 1007.5,998
+
+# --- New Gower St, corner of Notre Dame St to the corner of Adelaide St: reference numbers 36 to 34 (no red numbers on the 1889 sheet; 34, 32, 30 on the 1893 sheet)
+42-newgower-34 | main |  | 3.5 | wood | ? | New Gower | S | S. | shop, corner of Notre Dame St; reference number 36 | 935,1055.5 988,1052.5 995,1114 943.5,1120.5
+42-newgower-34 | ext |  | 1 | wood | ? | New Gower | S |  | back part | 931,1035 987,1029.5 988,1052.5 935,1055.5
+42-newgower-32 | main |  | 3.5 | wood | ? | New Gower | D |  | reference number 35; no word printed; dashed partition to 34 (reference number) | 988.5,1042.5 1024,1040 1029,1111 995,1114
+42-newgower-32 | ext |  | 1 | wood | ? | New Gower | D |  | back part | 987,1029.5 1005.5,1027.5 1007,1041 988.5,1042.5
+42-newgower-30 | main |  | 3.5 | wood | ? | New Gower | S | Sal. | saloon, corner of Adelaide St; reference number 34; 3 1/2 is printed in 35 | 1024,1040 1061,1037 1069,1107.5 1029,1111
+42-adelaide-19 | main |  | 2 | wood | ? | Adelaide | D |  | back building of the saloon on Adelaide St, no number and no word printed | 1028.5,997 1059,995.5 1061,1037 1031.5,1039
+42-adelaide-19 | ext |  | 1 | shed | ? | Adelaide | shed |  | small grey shed on Adelaide St | 1038.5,977 1058.5,976 1059,995.5 1039.5,996.5
+
+# --- Adelaide St, west side: reference numbers 20 to 30 (red 35 to 21 for the houses on the 1889 sheet)
+42-adelaide-35 | main |  | 2.5 | wood | ? | Adelaide | D |  | reference number 20; dashed partition to 21; red number 35 on the 1889 sheet | 969.5,429 1025.5,422.5 1029.5,465 974,471
+42-adelaide-35 | ext |  | 1 | shed | ? | Adelaide | shed |  | small grey back part | 947,431 969.5,429 971,447 950,450
+42-adelaide-33 | main |  | 2.5 | wood | ? | Adelaide | D |  | reference number 21; 2 1/2 is printed in 20; red number 33 on the 1889 sheet | 974,471 1029.5,465 1033.5,500 979,506
+42-adelaide-33 | ext |  | 1 | shed | ? | Adelaide | shed |  | small grey back part | 960.5,495.5 976.5,494 979,506 962,508.5
+42-adelaide-31 | main |  | 2.5 | wood | ? | Adelaide | D |  | reference number 22; dashed partition to 23; red number 31 on the 1889 sheet | 979,506 1033.5,500 1036.5,537 983.5,542.5
+42-adelaide-31 | ext |  | 1 | wood | ? | Adelaide | D |  | back part, dashed partition to that of 23 | 960.5,527 981,525 983.5,542.5 963,544.5
+42-adelaide-29 | main |  | 2.5 | wood | ? | Adelaide | D |  | reference number 23; 2 1/2 is printed in 22; red number 29 on the 1889 sheet | 983.5,542.5 1036.5,537 1042,575 987.5,579.5
+42-adelaide-29 | ext |  | 1 | wood | ? | Adelaide | D |  | back part, opening to the house | 963,544.5 983.5,542.5 987.5,579.5 966.5,581
+42-adelaide-27 | main |  | 2.5 | wood | ? | Adelaide | D |  | reference number 24; dashed partition to 25; red number 27 on the 1889 sheet | 980,580.5 1042,575 1044.5,619 982,622
+42-adelaide-27 | ext |  | 1 | shed | ? | Adelaide | shed |  | small grey back part | 966.5,581.5 980,580.5 980.5,593 967.5,594.5
+42-adelaide-25 | main |  | 2.5 | wood | ? | Adelaide | D |  | reference number 25; 2 1/2 is printed in 24; red number 25 on the 1889 sheet; pencil figures inside, not part of the print and not legible | 982,622 1044.5,619 1046,661.5 983,665
+42-adelaide-25 | ext |  | 1 | wood | ? | Adelaide | D |  | back part | 960,648.5 982.5,647 983,665 961,665.5
+42-adelaide-23h | main |  | 2.5 | wood | ? | Adelaide | D |  | reference number 26; dashed partition to 27; red number 23 on the 1889 sheet, 23 on the first drawing of 1893, 23 1/2 in 1914 | 983,665 1046,661.5 1048,706 985,707.5
+42-adelaide-21 | main |  | 2.5 | wood | ? | Adelaide | D |  | reference number 27; 2 1/2 is printed in 26; red number 21 on the 1889 sheet; replaced by the 4-storey 42-adelaide-23 between 1898 and 1904 by the directories (corrected 1893 sheet) | 985,707.5 1048,706 1050,748.5 986,751.5
+42-adelaide-arb28 | main |  | 1 | shed | ? | Adelaide | shed |  | grey shed, reference number 28, no word printed; replaced by the builders' supplies (42-adelaide-ellis) between 1889 and 1904 by the directories (corrected 1893 sheet) | 989,779 1033,776.5 1035.5,810.5 991,812.5
+42-adelaide-arb29 | main |  | 1.5 | shed | ? | Adelaide | shed |  | grey shed, reference number 29, no word printed; replaced by the builders' supplies (42-adelaide-ellis) between 1889 and 1904 by the directories (corrected 1893 sheet) | 991,812.5 1052,809.5 1055,885 1001.5,886.5 993,850
+42-adelaide-arb29 | ext |  | ? | shed | ? | Adelaide | shed |  | tiny box on the yard side, no storeys printed | 982.5,822.5 990.5,821.5 991,832 984,833
+42-adelaide-arb29 | ext |  | 1 | shed | ? | Adelaide | shed |  | small grey part towards the yard | 1001.5,886.5 1024,885.5 1024.5,899 1003,900
+42-adelaide-arb30 | main |  | 1.5 | shed | ? | Adelaide | shed |  | grey shed, reference number 30, no word printed; replaced by the stable 42-adelaide-75 between 1889 and about 1911 (corrected 1893 sheet) | 1024,885.5 1055,885 1057,946 1026,948
+
+# --- lot lines and ground
+stairs | steps at the south end of the gallery of 22 Tank Hill Square | 445,682 456,681 456,694 446,694.5
+stairs | steps inside the front of 12 Lion Square, beside the partition | 536,896 547,895 549,913 539,915
+fence | solid line: north limit of the Finn's lots | 476,362 780,325
+fence | solid line: west limit of the lot of 77 Finn's (reference number) | 476,362 498,483
+fence | dashed lot line between 77 and 78 Finn's (reference numbers) | 524,365 540,478
+fence | dashed lot line between 78 and 79 Finn's (reference numbers) | 574,357 588,473
+fence | dashed lot line east of 80 Finn's (reference number) | 669,345 676,430 684,440 694,462 700,500 705,533
+fence | dashed back limit of the Adelaide St lots | 780,330 829,440 854,497 886,570 896,588 912,631 929,677
+fence | dashed north limit of the first Adelaide St lot | 838,445 947,432
+fence | dashed line from the detached house to the stable on Tank Hill Square | 851,500 840,509 799,543 801,578
+fence | dashed back limit of the Tank Hill Square lots | 493,640 491,622 886,579
+fence | solid line on Adelaide St between 27 and the sheds | 1050.5,745 1052,809.5
+fence | solid line on Adelaide St between the shed 30 and the small shed behind the saloon | 1057,946 1058.5,976
+fence | solid yard line on Lion Square, between the shed beside the bakery and the long building 52 | 661.5,968.5 722,970.5
+fence | solid yard line on Lion Square, from the long building 52 to the building 54 | 752.5,971.5 831,976
+fence | dashed yard line behind 42 New Gower (reference number) | 664.5,980 685,1060
+fence | yard line between 40 and 39 New Gower (reference numbers), solid, then dashed | 779,973 783.5,1020 787,1048
+fence | dashed line from the stable on Cuddihy's Lane to the back building of 8 Lion Square | 523,806 571.5,800
+fence | solid line on Cuddihy's Lane between the stable and 12 Lion Square | 472,841 474,858 481,860
+fence | solid street line on Notre Dame St | 843,820 886,1006
+fence | dashed north limit of the lot on Notre Dame St | 843,817 962,782 980,829
+fence | dashed line in the yard behind the sheds on Adelaide St | 1004,906 1013,940 1021,990 1023,1038
+fence | solid street wall on Notre Dame St between 62 and 36 | 924,1001 931,1035
+fence | short dashed line in the yard behind 62 Notre Dame St | 982,990.5 1006,988
+# The hydrant (blue circle) in New Gower St at 945.5,1219 is recorded with block 47.

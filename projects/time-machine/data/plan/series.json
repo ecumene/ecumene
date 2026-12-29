@@ -1,0 +1,46 @@
+[
+ {
+  "id": "post-office",
+  "title": "The Post Office corner",
+  "text": "Water Street at Queen Street, 1904 to 2011.",
+  "stops": [
+   "mun-3867",
+   "mun-2870",
+   "mun-2789",
+   "mun-6468",
+   "commons-351-2011"
+  ]
+ },
+ {
+  "id": "water-288",
+  "title": "One row of shops",
+  "text": "288 to 300 Water Street in 1904 and in 2013. The same brick walls, painted.",
+  "stops": [
+   "mun-3873",
+   "commons-main-street-2005",
+   "commons-water-even-2013"
+  ]
+ },
+ {
+  "id": "city-hall",
+  "title": "Before City Hall",
+  "text": "The streets that were cleared in the 1960s.",
+  "stops": [
+   "mun-2717",
+   "mun-2714",
+   "mun-10279",
+   "mun-10280"
+  ]
+ },
+ {
+  "id": "arena",
+  "title": "From houses to hockey",
+  "text": "The slope between New Gower Street and Livingstone Street, 1940s to 2017.",
+  "stops": [
+   "mun-10279",
+   "mun-10280",
+   "commons-mile-one-2004",
+   "kartaview-new-gower-2017"
+  ]
+ }
+]

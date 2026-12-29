@@ -1,0 +1,3947 @@
+{
+ "41-newgower-48": {
+  "title": "Arthur T. Wood Limited",
+  "summary": "Thomas Walsh sold groceries and spirits on this corner in 1864. In 1890 Mrs. Patrick Leary kept the grocery and Patrick Leary was a coachman. Garam Simmons traded here in 1904, Malen Noah sold clothing and jewellery in 1908, and Miss Bridget Cassell had fruit and sweets from 1915 to 1919. By 1924 it belonged to Arthur T. Wood Limited, candy makers. The 1925 plan shows their office here and their factory behind it on Cuddihy’s Lane. In 1936 they also sold syrups, jams, vinegar and lime juice. They were still here in 1956; in 1960 it was the Dominion Machinery and Equipment Company.",
+  "summary_src": [
+   {
+    "id": "dir-1864-65",
+    "page": 205
+   },
+   {
+    "id": "dir-1890",
+    "page": 225
+   },
+   {
+    "id": "dir-1904",
+    "page": 313
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 320
+   },
+   {
+    "id": "dir-1915",
+    "page": 100
+   },
+   {
+    "id": "dir-1919",
+    "page": 97
+   },
+   {
+    "id": "dir-1924",
+    "page": 363
+   },
+   {
+    "id": "dir-1924",
+    "page": 49
+   },
+   {
+    "id": "plan-1925",
+    "page": 10
+   },
+   {
+    "id": "dir-1936",
+    "page": 663
+   },
+   {
+    "id": "dir-1956",
+    "page": 121
+   },
+   {
+    "id": "dir-1960-61",
+    "page": 643
+   }
+  ],
+  "fix": [
+   {
+    "quote": "48 Simon Garam",
+    "who": "Garam Simmons",
+    "last": "Simmons",
+    "work": "trader",
+    "tenure": "householder"
+   },
+   {
+    "quote": "Cassell Miss Bridget, 48 New Gower",
+    "who": "Miss Bridget Cassell",
+    "last": "Cassell",
+    "work": "fruit and confectionery"
+   },
+   {
+    "quote": "48 Cassell Miss Bridget, fruit and",
+    "who": "Miss Bridget Cassell",
+    "last": "Cassell",
+    "work": "fruit and confectionery"
+   },
+   {
+    "quote": "56 Wood A T Ltd",
+    "who": "Arthur T. Wood Ltd",
+    "last": null,
+    "work": "wholesale confectioners"
+   },
+   {
+    "quote": "Wood Arthur T Ltd wholesale confect 56 New Gower",
+    "who": "Arthur T. Wood Ltd",
+    "last": null,
+    "work": "wholesale confectioners"
+   },
+   {
+    "quote": "Wood Arthur T 56 New Gower",
+    "who": "Arthur T. Wood Ltd",
+    "last": null,
+    "work": "wholesale confectioners"
+   },
+   {
+    "quote": "Arthur T. Wood Ltd., 56 New Gower St.",
+    "who": "Arthur T. Wood Ltd",
+    "last": null,
+    "work": "wholesale confectioners"
+   },
+   {
+    "quote": "56 Dominion Machinery & Equip Co",
+    "who": "Dominion Machinery & Equipment Co. Ltd",
+    "last": null
+   }
+  ],
+  "signs": [
+   [
+    1864,
+    1865,
+    "THOMAS WALSH",
+    "Groceries & Spirits"
+   ],
+   [
+    1890,
+    1893,
+    "MRS. P. LEARY",
+    "Grocer"
+   ],
+   [
+    1904,
+    1907,
+    "G. SIMMONS",
+    "Trader"
+   ],
+   [
+    1908,
+    1914,
+    "M. NOAH",
+    "Clothing & Jewellery"
+   ],
+   [
+    1915,
+    1923,
+    "MISS B. CASSELL",
+    "Fruit & Confectionery"
+   ],
+   [
+    1924,
+    1959,
+    "ARTHUR T. WOOD LTD.",
+    "Wholesale Confectioners"
+   ],
+   [
+    1960,
+    1961,
+    "DOMINION MACHINERY",
+    "& Equipment Co. Ltd."
+   ]
+  ],
+  "entries": [
+   {
+    "year": 1864,
+    "kind": "directory",
+    "text": "Thomas Walsh, mason.",
+    "quote": "Walsh Thomas, mason, 48 New Gower.",
+    "src": "dir-1864-65",
+    "page": 205,
+    "basis": "printed",
+    "who": "Thomas Walsh",
+    "work": "mason"
+   },
+   {
+    "year": 1885,
+    "kind": "photo",
+    "text": "A photograph taken before the fire of 1892 shows the corner shop. Its door stands between two windows of small panes filled with goods. A woman is in the doorway, and a crowd of men and boys stands outside.",
+    "src": "photo-mun-2717",
+    "basis": "photo"
+   },
+   {
+    "year": 1885,
+    "kind": "directory",
+    "text": "Patrick Leary, coachman.",
+    "quote": "Leary, Patrick, coachman, 48 New Gower street.",
+    "src": "dir-1885-86",
+    "page": 119,
+    "basis": "printed",
+    "who": "Patrick Leary",
+    "work": "coachman"
+   },
+   {
+    "year": 1890,
+    "kind": "directory",
+    "text": "Mrs. Patrick Leary, grocer.",
+    "quote": "Mrs Patrick, grocer 48New Gower, res same.",
+    "src": "dir-1890",
+    "page": 225,
+    "basis": "printed",
+    "who": "Mrs. Patrick Leary",
+    "work": "grocer",
+    "tenure": "living here"
+   },
+   {
+    "year": 1890,
+    "kind": "directory",
+    "text": "Patrick Leary jr, clerk, John Steer.",
+    "quote": "Patrick jr, clerk John Steer,r es 48 New Gower.",
+    "src": "dir-1890",
+    "page": 225,
+    "basis": "printed",
+    "who": "Patrick Leary jr",
+    "work": "clerk, John Steer",
+    "tenure": "living here"
+   },
+   {
+    "year": 1908,
+    "kind": "directory",
+    "text": "Malen Noah, clothing and jewellery.",
+    "quote": "Noah Merlin, clothing and jewellry, 302 Water west and 48 New Gower, h 48 do",
+    "checked": true,
+    "src": "dir-1908-09",
+    "page": 320,
+    "basis": "printed",
+    "who": "Malen Noah",
+    "work": "clothing and jewellery",
+    "tenure": "householder"
+   },
+   {
+    "year": 1913,
+    "kind": "directory",
+    "text": "Malen Noah, variety store.",
+    "quote": "Noah Malen, variety store, 48 New Gower and 382 Water h 93 New Gower",
+    "checked": true,
+    "src": "dir-1913",
+    "page": 289,
+    "basis": "printed",
+    "who": "Malen Noah",
+    "work": "variety store"
+   },
+   {
+    "year": 1924,
+    "kind": "directory",
+    "text": "Arthur T. Wood Ltd, candy manufacturers.",
+    "quote": "Wood A T Ltd candy mfg Fty & Warehouse New Gower",
+    "src": "dir-1924",
+    "page": 363,
+    "basis": "likely",
+    "why": "This line gives the street without the number. The street list in the same book puts Wood at the corner of Cuddihy’s Lane.",
+    "who": "Arthur T. Wood Ltd",
+    "work": "candy manufacturers"
+   },
+   {
+    "year": 1936,
+    "kind": "directory",
+    "text": "Arthur T. Wood Ltd, wholesale confectioners.",
+    "quote": "Manufacturers and Importers of: CONFECTIONERY Syrups, Jams, Vinegar, Lime Juice, Etc. Outport Inquiries Solicited",
+    "src": "dir-1936",
+    "page": 663,
+    "basis": "printed",
+    "who": "Arthur T. Wood Ltd",
+    "work": "wholesale confectioners"
+   },
+   {
+    "year": 1942,
+    "kind": "telephone",
+    "text": "Arthur T. Wood Ltd, wholesale confectioners.",
+    "quote": "Wood, Arthur T. Ltd., Office, 56 New Gower",
+    "checked": true,
+    "src": "tel-1942",
+    "page": 114,
+    "basis": "printed",
+    "who": "Arthur T. Wood Ltd",
+    "work": "wholesale confectioners"
+   },
+   {
+    "year": 1948,
+    "kind": "directory",
+    "text": "Arthur T. Wood Ltd, wholesale confectioners.",
+    "quote": "ARTHUR T. WOOD LTD. Wholesale Confectionery 56 New Gower Street",
+    "src": "dir-1948",
+    "page": 17,
+    "basis": "printed",
+    "who": "Arthur T. Wood Ltd",
+    "work": "wholesale confectioners"
+   }
+  ]
+ },
+ "41-newgower-50-52": {
+  "summary": "There were two shops here under one roof. The west one had Mary Hines, a milliner, in 1864 and Patrick Coleman, a tailor, in 1885. The east one was the Ways’ grocery and fruit shop: Joanna Way, a widow, had it in 1890 and Kate Way from 1894 to 1904. Amelia Connors sold fruit and groceries there from 1908. In the west shop Alfonso Learning cut hair from 1904 to 1919, and Samuel Bearns was the barber by 1932. Henry Bugden drove a taxi for the Newfoundland Hotel in 1936 and had a confectionery store here. By 1948 that was Vokey’s, which still sold sweets in 1960.",
+  "summary_src": [
+   {
+    "id": "dir-1864-65",
+    "page": 122
+   },
+   {
+    "id": "dir-1885-86",
+    "page": 53
+   },
+   {
+    "id": "dir-1890",
+    "page": 317
+   },
+   {
+    "id": "dir-1894-97",
+    "page": 392
+   },
+   {
+    "id": "dir-1904",
+    "page": 345
+   },
+   {
+    "id": "dir-1904",
+    "page": 218
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 145
+   },
+   {
+    "id": "dir-1913",
+    "page": 105
+   },
+   {
+    "id": "dir-1919",
+    "page": 180
+   },
+   {
+    "id": "dir-1932",
+    "page": 91
+   },
+   {
+    "id": "dir-1936",
+    "page": 175
+   },
+   {
+    "id": "dir-1948",
+    "page": 17
+   },
+   {
+    "id": "dir-1960-61",
+    "page": 513
+   },
+   {
+    "id": "plan-1893",
+    "page": 7
+   }
+  ],
+  "drop": [
+   "Picco, Charles, 20 Buchanan................ A | Pike, H. K., #60 New Gower............. A"
+  ],
+  "fix": [
+   {
+    "quote": "Brophy Edward, tailor, 228 Water, house 50 New Gower.",
+    "work": "tailor on Water Street"
+   },
+   {
+    "quote": "Way Mrs Johanna, 50 New Gower.",
+    "who": "Joanna Way",
+    "last": "Way",
+    "work": "grocer, widow of John",
+    "tenure": "householder"
+   },
+   {
+    "quote": "Way Mrs Kate, 50 New Gower",
+    "who": "Kate Way",
+    "last": "Way",
+    "work": "fruit store",
+    "tenure": "householder"
+   },
+   {
+    "quote": "Way Katie F, h 50 New Gower",
+    "who": "Kate F. Way",
+    "last": "Way"
+   },
+   {
+    "quote": "50 Way Catherine",
+    "who": "Kate Way",
+    "last": "Way",
+    "work": "grocer",
+    "tenure": "householder"
+   },
+   {
+    "quote": "54 Learning Albert",
+    "who": "Alfonso Learning",
+    "last": "Learning",
+    "work": "barber",
+    "tenure": "householder"
+   },
+   {
+    "quote": "Learning Alphonse, 52 New Gower",
+    "who": "Alfonso Learning",
+    "last": "Learning",
+    "work": "barber"
+   },
+   {
+    "quote": "Learning Alphonse 52 New Gower",
+    "who": "Alfonso Learning",
+    "last": "Learning",
+    "work": "barber"
+   },
+   {
+    "quote": "Learning Ernest, barber Alphonse Learning, bds 52 New Gower",
+    "who": "Ernest Learning",
+    "last": "Learning",
+    "work": "barber with Alfonso Learning",
+    "tenure": "boarder"
+   },
+   {
+    "quote": "Connors Amelia, 50 New Gower",
+    "who": "Amelia Connors",
+    "last": "Connors",
+    "work": "grocer",
+    "tenure": "householder"
+   },
+   {
+    "quote": "62 Seynear L J",
+    "who": "Leo J. Seynear",
+    "last": "Seynear",
+    "work": "barber"
+   },
+   {
+    "quote": "60 Hennessey Miss M",
+    "who": "Miss May Hennessey",
+    "last": "Hennessey",
+    "work": "groceries",
+    "tenure": "householder"
+   },
+   {
+    "quote": "Bearns barber shop S M Bearns mgr 62 New Gower",
+    "who": "Samuel M. Bearns",
+    "last": "Bearns",
+    "work": "barber"
+   },
+   {
+    "quote": "Bearns W M 62 New Gower",
+    "who": "Samuel M. Bearns",
+    "last": "Bearns",
+    "work": "barber"
+   },
+   {
+    "quote": "Bearns Samuel M 62 New Gower",
+    "who": "Samuel M. Bearns",
+    "last": "Bearns",
+    "work": "barber"
+   },
+   {
+    "quote": "Bugden H confectionery store 58 New Gower",
+    "who": "Henry Bugden",
+    "last": "Bugden",
+    "work": "confectionery"
+   },
+   {
+    "quote": "58 Budden's Confect Store",
+    "who": "Henry Bugden",
+    "last": "Bugden",
+    "work": "confectionery"
+   },
+   {
+    "quote": "60 Budden H taximan",
+    "who": "Henry Bugden",
+    "last": "Bugden",
+    "work": "taxi driver"
+   },
+   {
+    "quote": "Bagden H 60 New Gower",
+    "who": "Henry Bugden",
+    "last": "Bugden",
+    "work": "taxi driver"
+   },
+   {
+    "quote": "Bugden T taximan res 60 New Gower",
+    "who": "T. Bugden",
+    "last": "Bugden",
+    "work": "taxi driver",
+    "tenure": "living here"
+   },
+   {
+    "quote": "Bugden Henry txmn Nfld Hotel Tax h 60 New Gower confy store 58 do",
+    "who": "Henry Bugden",
+    "last": "Bugden",
+    "work": "taxi driver, Newfoundland Hotel Taxi, and confectionery",
+    "tenure": "householder"
+   },
+   {
+    "quote": "Verge G H 93 St Clare oo...  Vokey Wm 58 New Gower.......00..000 cc",
+    "who": "William Vokey",
+    "last": "Vokey",
+    "work": "confectionery"
+   }
+  ],
+  "signs": [
+   [
+    1864,
+    1865,
+    "MARY HINES",
+    "Milliner"
+   ],
+   [
+    1885,
+    1886,
+    "P. COLEMAN",
+    "Tailor"
+   ],
+   [
+    1890,
+    1893,
+    "MRS. J. WAY",
+    "Grocer"
+   ],
+   [
+    1894,
+    1907,
+    "KATE WAY",
+    "Fruit & Groceries"
+   ],
+   [
+    1904,
+    1919,
+    "A. LEARNING",
+    "Barber"
+   ],
+   [
+    1908,
+    1918,
+    "A. CONNORS",
+    "Fruit & Groceries"
+   ],
+   [
+    1919,
+    1923,
+    "J. CONNORS",
+    "Store"
+   ],
+   [
+    1924,
+    1931,
+    "MISS M. HENNESSEY",
+    "Groceries & Confectionery"
+   ],
+   [
+    1928,
+    1931,
+    "L. J. SEYNEAR",
+    "Barber"
+   ],
+   [
+    1932,
+    1936,
+    "H. BUGDEN",
+    "Confectionery"
+   ],
+   [
+    1932,
+    1936,
+    "S. M. BEARNS",
+    "Barber"
+   ],
+   [
+    1948,
+    1961,
+    "VOKEY’S",
+    "Fruit & Confectionery"
+   ]
+  ],
+  "entries": [
+   {
+    "year": 1885,
+    "kind": "photo",
+    "text": "In a photograph taken before the fire of 1892 the two shops share one roof. Goods fill the window of the east shop. The window of the west shop is covered.",
+    "src": "photo-mun-2717",
+    "basis": "photo"
+   },
+   {
+    "year": 1885,
+    "kind": "directory",
+    "text": "Miss Barron.",
+    "quote": "Barron, Miss, 50 New Gower street.",
+    "src": "dir-1885-86",
+    "page": 25,
+    "basis": "printed",
+    "who": "Miss Barron"
+   },
+   {
+    "year": 1885,
+    "kind": "directory",
+    "text": "Patrick Coleman, tailor.",
+    "quote": "Coleman, Patrick, tailor, 54 New Gower street.",
+    "src": "dir-1885-86",
+    "page": 53,
+    "basis": "printed",
+    "who": "Patrick Coleman",
+    "work": "tailor"
+   },
+   {
+    "year": 1908,
+    "kind": "directory",
+    "text": "Amelia Connors, fruit and groceries.",
+    "quote": "Connors Amelia, fruit, groceries, etc, 50 New Gower, h 52 do",
+    "src": "dir-1908-09",
+    "page": 145,
+    "basis": "printed",
+    "who": "Amelia Connors",
+    "work": "fruit and groceries",
+    "tenure": "householder"
+   },
+   {
+    "year": 1908,
+    "kind": "directory",
+    "text": "Alfonso Learning, barber.",
+    "quote": "Learning Alfonzo, barber, 54 New Gower, h do",
+    "src": "dir-1908-09",
+    "page": 269,
+    "basis": "printed",
+    "who": "Alfonso Learning",
+    "work": "barber",
+    "tenure": "householder"
+   },
+   {
+    "year": 1913,
+    "kind": "directory",
+    "text": "Alfonso Learning, barber.",
+    "quote": "LEARNING ALFONZO, barber, 54 New Gower, h do",
+    "src": "dir-1913",
+    "page": 231,
+    "basis": "likely",
+    "why": "Every book from 1904 to 1913 gives 54, and those from 1915 on give 52. The 1914 plan has struck out the old 54 on this shop.",
+    "who": "Alfonso Learning",
+    "work": "barber",
+    "tenure": "householder"
+   },
+   {
+    "year": 1913,
+    "kind": "directory",
+    "text": "Robert Crossman, engineer, Job Brothers.",
+    "quote": "Crossman Robert, engineer Job Bros, h 54 New Gower",
+    "src": "dir-1913",
+    "page": 118,
+    "basis": "likely",
+    "why": "This book still uses the old numbers: its barber at 54 is at 52 two years later.",
+    "who": "Robert Crossman",
+    "work": "engineer, Job Brothers",
+    "tenure": "householder"
+   },
+   {
+    "year": 1924,
+    "kind": "directory",
+    "text": "Miss May Hennessey, confectioner.",
+    "quote": "Hennessey miss May conf",
+    "src": "dir-1924",
+    "page": 49,
+    "basis": "likely",
+    "why": "The list gives no number, but names her straight after Wood’s corner shop, and in 1928 she has the east shop here.",
+    "who": "Miss May Hennessey",
+    "work": "confectioner"
+   },
+   {
+    "year": 1936,
+    "kind": "directory",
+    "text": "Mrs. Henry Bugden, confectionery.",
+    "quote": "Bugden Mrs Henry 60 New Gower",
+    "src": "dir-1936",
+    "page": 1303,
+    "basis": "printed",
+    "who": "Mrs. Henry Bugden",
+    "work": "confectionery"
+   },
+   {
+    "year": 1948,
+    "kind": "directory",
+    "text": "Vokey’s Store, fruit, confectionery, soft drinks and tobaccos.",
+    "quote": "Frut, Confectionery, Soft Drinks and Tobaccos 58 New Gower Street",
+    "src": "dir-1948",
+    "page": 17,
+    "basis": "printed",
+    "who": "Vokey’s Store",
+    "work": "fruit, confectionery, soft drinks and tobaccos"
+   }
+  ]
+ },
+ "41-newgower-54": {
+  "title": "Cabot House",
+  "summary": "Honorah Mackey kept a boarding house here in 1864, and in 1870 Peter Brennan, a Member of the House of Assembly, was at this address. Jane Fraser, a widow, took boarders from 1885 to 1894; in 1890 one of them was James McNairn, a veterinary surgeon. In 1908 it was Cabot House, kept by Theresa Butler, with the Spurrell brothers’ tailor shop. By 1919 there was a butcher’s shop, first Blackler and O’Brien, later M. J. Blackler, and the 1925 plan still marks a boarding house over it. J. O’Brien sold sweets here in 1932, and in 1936 it was R. J. Butler’s Glasgow Cafe.",
+  "summary_src": [
+   {
+    "id": "dir-1864-65",
+    "page": 147
+   },
+   {
+    "id": "dir-1870-71",
+    "page": 13
+   },
+   {
+    "id": "dir-1885-86",
+    "page": 79
+   },
+   {
+    "id": "dir-1890",
+    "page": 166
+   },
+   {
+    "id": "dir-1890",
+    "page": 235
+   },
+   {
+    "id": "dir-1894-97",
+    "page": 208
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 115
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 396
+   },
+   {
+    "id": "dir-1919",
+    "page": 120
+   },
+   {
+    "id": "dir-1928",
+    "page": 105
+   },
+   {
+    "id": "plan-1925",
+    "page": 10
+   },
+   {
+    "id": "dir-1932",
+    "page": 416
+   },
+   {
+    "id": "dir-1932",
+    "page": 300
+   },
+   {
+    "id": "dir-1936",
+    "page": 304
+   }
+  ],
+  "drop": [
+   "Learning Alfonzo, 54 New Gower",
+   "Crossman Robert, engineer Job Bros, h 54 New Gower"
+  ],
+  "fix": [
+   {
+    "quote": "Brennan Peter, M.H.A. 56 New Gower",
+    "who": "Peter Brennan",
+    "last": "Brennan",
+    "work": "Member of the House of Assembly"
+   },
+   {
+    "quote": "Brennan Peter, M.P.P., 56 New Gower",
+    "who": "Peter Brennan",
+    "last": "Brennan",
+    "work": "Member of the House of Assembly"
+   },
+   {
+    "quote": "Bartlett Thomas, hair dresser, (W. H. Bartlett), h 56 New Gower",
+    "work": "hairdresser with W. H. Bartlett"
+   },
+   {
+    "quote": "O'Brien Confectionery Store J O'Brien mgr 66 New Gower",
+    "who": "J. O’Brien",
+    "last": "O'Brien",
+    "work": "confectionery store"
+   },
+   {
+    "quote": "O'Brien J 66 New Gower",
+    "who": "J. O’Brien",
+    "last": "O'Brien",
+    "work": "confectionery store"
+   },
+   {
+    "quote": "Butler R J 66 New Gower",
+    "who": "R. J. Butler",
+    "last": "Butler",
+    "work": "Glasgow Cafe"
+   },
+   {
+    "quote": "Mulcahy John 64 New Gower .....................  F",
+    "who": "John Mulcahy",
+    "last": "Mulcahy"
+   }
+  ],
+  "signs": [
+   [
+    1890,
+    1897,
+    "J. McNAIRN",
+    "Veterinary Surgeon"
+   ],
+   [
+    1908,
+    1912,
+    "CABOT HOUSE",
+    "Mrs. T. Butler, Prop."
+   ],
+   [
+    1908,
+    1912,
+    "SPURRELL BROS.",
+    "Custom Tailors"
+   ],
+   [
+    1919,
+    1919,
+    "BLACKLER & O’BRIEN",
+    "Butchers"
+   ],
+   [
+    1920,
+    1931,
+    "M. J. BLACKLER",
+    "Butcher"
+   ],
+   [
+    1932,
+    1935,
+    "O’BRIEN’S",
+    "Confectionery"
+   ],
+   [
+    1936,
+    1936,
+    "GLASGOW CAFE",
+    "R. J. Butler, Prop."
+   ],
+   [
+    1960,
+    1961,
+    "",
+    "Butcher"
+   ]
+  ],
+  "entries": [
+   {
+    "year": 1885,
+    "kind": "photo",
+    "text": "In a photograph taken before the fire of 1892 this is a plain house front between the shops, with one window shuttered.",
+    "src": "photo-mun-2717",
+    "basis": "photo"
+   },
+   {
+    "year": 1885,
+    "kind": "directory",
+    "text": "Mrs. W. Fraser, boarding house.",
+    "quote": "Fraser, Mrs. W., widow, boarding-house, 56 New Gower street.",
+    "src": "dir-1885-86",
+    "page": 79,
+    "basis": "printed",
+    "who": "Mrs. W. Fraser",
+    "work": "boarding house"
+   },
+   {
+    "year": 1890,
+    "kind": "directory",
+    "text": "James McNairn, veterinary surgeon.",
+    "quote": "McNairn James, Veterinary Surgeon 56 New Gower, bds same.",
+    "src": "dir-1890",
+    "page": 235,
+    "basis": "printed",
+    "who": "James McNairn",
+    "work": "veterinary surgeon",
+    "tenure": "boarder"
+   },
+   {
+    "year": 1894,
+    "kind": "directory",
+    "text": "James McNairn, veterinary surgeon.",
+    "quote": "McNairn James, 56 New Gower",
+    "src": "dir-1894-97",
+    "page": 55,
+    "basis": "printed",
+    "who": "James McNairn",
+    "work": "veterinary surgeon"
+   },
+   {
+    "year": 1908,
+    "kind": "directory",
+    "text": "Theresa Butler, proprietress of Cabot House.",
+    "quote": "Butler Theresa, Propress Cabot House, h 56 New Gower",
+    "src": "dir-1908-09",
+    "page": 115,
+    "basis": "printed",
+    "who": "Theresa Butler",
+    "work": "proprietress of Cabot House",
+    "tenure": "householder"
+   },
+   {
+    "year": 1908,
+    "kind": "directory",
+    "text": "Patrick Butler, temperance drinks on Water Street.",
+    "quote": "Butler Patrick, temp drinks, 126½ Water, h 56 New Gower",
+    "src": "dir-1908-09",
+    "page": 115,
+    "basis": "printed",
+    "who": "Patrick Butler",
+    "work": "temperance drinks on Water Street",
+    "tenure": "householder"
+   },
+   {
+    "year": 1908,
+    "kind": "directory",
+    "text": "Spurrell Brothers, custom tailors, cleaning and pressing.",
+    "quote": "Custom Tailors, Cleaning and Pressing, 56 New Gower.",
+    "src": "dir-1908-09",
+    "page": 396,
+    "basis": "printed",
+    "who": "Spurrell Brothers",
+    "work": "custom tailors, cleaning and pressing"
+   },
+   {
+    "year": 1908,
+    "kind": "directory",
+    "text": "Fred Freeman, electrical engineer, Reid Newfoundland Company.",
+    "quote": "Freeman Fred, elec engr Reid Nfld Co, bds 56 New Gower",
+    "src": "dir-1908-09",
+    "page": 198,
+    "basis": "printed",
+    "who": "Fred Freeman",
+    "work": "electrical engineer, Reid Newfoundland Company",
+    "tenure": "boarder"
+   },
+   {
+    "year": 1908,
+    "kind": "directory",
+    "text": "W. J. Nauffts, motorman.",
+    "quote": "Nauffts W J, motorman, bds 56 New Gower",
+    "src": "dir-1908-09",
+    "page": 317,
+    "basis": "printed",
+    "who": "W. J. Nauffts",
+    "work": "motorman",
+    "tenure": "boarder"
+   },
+   {
+    "year": 1908,
+    "kind": "directory",
+    "text": "Thomas English, labourer.",
+    "quote": "English Thomas, laborer, bds 56 New Gower",
+    "src": "dir-1908-09",
+    "page": 184,
+    "basis": "printed",
+    "who": "Thomas English",
+    "work": "labourer",
+    "tenure": "boarder"
+   },
+   {
+    "year": 1913,
+    "kind": "directory",
+    "text": "Daniel Scanlan, mate of the steamship City of Sydney.",
+    "quote": "Scanlan Daniel, mate S S City of Sydney, h 56 New Gower",
+    "src": "dir-1913",
+    "page": 352,
+    "basis": "printed",
+    "who": "Daniel Scanlan",
+    "work": "mate of the steamship City of Sydney",
+    "tenure": "householder"
+   },
+   {
+    "year": 1913,
+    "kind": "directory",
+    "text": "David Scanlan, cabinet maker, Callahan & Glass.",
+    "quote": "Scanlan David, cabinet maker Callahan & Glass, bds 56 New Gower",
+    "src": "dir-1913",
+    "page": 352,
+    "basis": "printed",
+    "who": "David Scanlan",
+    "work": "cabinet maker, Callahan & Glass",
+    "tenure": "boarder"
+   },
+   {
+    "year": 1924,
+    "kind": "directory",
+    "text": "W. Hartery, labourer, Government Railway.",
+    "quote": "Hartery W lab Govt Rly h 56 New Gower",
+    "src": "dir-1924",
+    "page": 190,
+    "basis": "printed",
+    "who": "W. Hartery",
+    "work": "labourer, Government Railway",
+    "tenure": "householder"
+   },
+   {
+    "year": 1924,
+    "kind": "directory",
+    "text": "T. Hartery, apprentice engineer, Government Railway.",
+    "quote": "Hartery T app engr Govt Rly h 56 New Gower",
+    "src": "dir-1924",
+    "page": 190,
+    "basis": "printed",
+    "who": "T. Hartery",
+    "work": "apprentice engineer, Government Railway",
+    "tenure": "householder"
+   }
+  ]
+ },
+ "41-newgower-58": {
+  "title": "Walsh’s Beauty Shoppe",
+  "summary": "Thomas Cullen, a cooper, was here in 1864. George Ayre, of the bakers John B. & G. Ayre at No. 46, lived here in 1890, and his widow Isabella stayed until 1898. William O’Brien sold provisions and groceries here in 1908. Then it became a barber’s: James Snooks in 1913 and James H. Walsh from 1915. By 1931 it was Walsh’s Beauty Shoppe. In 1936 Walsh advertised marcel waving, water waving, manicuring, hair cutting, facials and scalp treatment. The shop was still Walsh’s in 1950.",
+  "summary_src": [
+   {
+    "id": "dir-1864-65",
+    "page": 84
+   },
+   {
+    "id": "dir-1890",
+    "page": 33
+   },
+   {
+    "id": "dir-1890",
+    "page": 28
+   },
+   {
+    "id": "dir-1897",
+    "page": 21
+   },
+   {
+    "id": "dir-1898",
+    "page": 97
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 325
+   },
+   {
+    "id": "dir-1913",
+    "page": 365
+   },
+   {
+    "id": "dir-1915",
+    "page": 338
+   },
+   {
+    "id": "dir-1919",
+    "page": 238
+   },
+   {
+    "id": "tel-1931",
+    "page": 209
+   },
+   {
+    "id": "dir-1932",
+    "page": 387
+   },
+   {
+    "id": "dir-1936",
+    "page": 635
+   },
+   {
+    "id": "tel-1950",
+    "page": 171
+   }
+  ],
+  "fix": [
+   {
+    "quote": "58 Brown J",
+    "who": "Josiah Brown",
+    "last": "Brown",
+    "work": "engineer, Gorton Pew Company"
+   },
+   {
+    "quote": "Snooks Jas J, 58 New Gower",
+    "who": "James J. Snooks",
+    "last": "Snooks",
+    "work": "barber"
+   },
+   {
+    "quote": "Walsh James H, 58 New Gower",
+    "who": "James H. Walsh",
+    "last": "Walsh",
+    "work": "barber"
+   },
+   {
+    "quote": "Walsh J H barber 70 New Gower",
+    "who": "James H. Walsh",
+    "last": "Walsh",
+    "work": "barber"
+   },
+   {
+    "quote": "Walsh's Beauty Shoppe J H Walsh prop 70 New Gower",
+    "who": "Walsh’s Beauty Shoppe",
+    "last": null,
+    "work": "J. H. Walsh, proprietor"
+   },
+   {
+    "quote": "70 Walsh's Beauty Shop",
+    "who": "Walsh’s Beauty Shoppe",
+    "last": null
+   },
+   {
+    "quote": "Seward, A. Allandale A | Sheehan, J. P., 68 New Gower............ ",
+    "who": "J. P. Sheehan",
+    "last": "Sheehan"
+   }
+  ],
+  "signs": [
+   [
+    1908,
+    1912,
+    "W. O’BRIEN",
+    "Provisions & Groceries"
+   ],
+   [
+    1913,
+    1914,
+    "J. J. SNOOKS",
+    "Barber"
+   ],
+   [
+    1915,
+    1928,
+    "J. H. WALSH",
+    "Barber"
+   ],
+   [
+    1929,
+    1950,
+    "WALSH’S BEAUTY SHOPPE",
+    "J. H. Walsh, Prop."
+   ],
+   [
+    1951,
+    1963,
+    "WALSH",
+    "Hairdresser"
+   ]
+  ],
+  "entries": [
+   {
+    "year": 1885,
+    "kind": "photo",
+    "text": "A photograph taken before the fire of 1892 shows the mansard roof with two round-headed dormers, and a shop window under a heavy cornice. Someone in a white apron stands at the door.",
+    "src": "photo-mun-2717",
+    "basis": "photo"
+   },
+   {
+    "year": 1908,
+    "kind": "directory",
+    "text": "William O’Brien, provisions and groceries.",
+    "quote": "O'Brien William, provision and grocery, 58a New Gower, h do",
+    "src": "dir-1908-09",
+    "page": 325,
+    "basis": "printed",
+    "who": "William O’Brien",
+    "work": "provisions and groceries",
+    "tenure": "householder"
+   },
+   {
+    "year": 1915,
+    "kind": "directory",
+    "text": "William Gorman, checker.",
+    "quote": "Gorman William, checker, h 58a New Gower",
+    "src": "dir-1915",
+    "page": 164,
+    "basis": "printed",
+    "who": "William Gorman",
+    "work": "checker",
+    "tenure": "householder"
+   },
+   {
+    "year": 1915,
+    "kind": "directory",
+    "text": "Dennis White, wheelwright.",
+    "quote": "White Dennis, wheelwright, h 58a New Gower",
+    "src": "dir-1915",
+    "page": 342,
+    "basis": "printed",
+    "who": "Dennis White",
+    "work": "wheelwright",
+    "tenure": "householder"
+   },
+   {
+    "year": 1919,
+    "kind": "directory",
+    "text": "James H. Walsh, hairdresser.",
+    "quote": "Walsh J H hairdresser 58 New Gower",
+    "checked": true,
+    "src": "dir-1919",
+    "page": 238,
+    "basis": "printed",
+    "who": "James H. Walsh",
+    "work": "hairdresser"
+   },
+   {
+    "year": 1924,
+    "kind": "directory",
+    "text": "James H. Walsh, barber.",
+    "quote": "60 Walsh J barber",
+    "src": "dir-1924",
+    "page": 49,
+    "basis": "likely",
+    "why": "The list prints 60, next to the Whitten Hotel at the same number. Walsh’s shop is at 58 in 1919 and at 70, the new number of 58, in 1928.",
+    "who": "James H. Walsh",
+    "work": "barber"
+   },
+   {
+    "year": 1931,
+    "kind": "telephone",
+    "text": "James H. Walsh, beauty shop.",
+    "quote": "2781—Walsh, James, H. (Beauty Shoppe) New Gower Street.",
+    "src": "tel-1931",
+    "page": 209,
+    "basis": "printed",
+    "who": "James H. Walsh",
+    "work": "beauty shop"
+   },
+   {
+    "year": 1936,
+    "kind": "directory",
+    "text": "Walsh’s Beauty Shoppe, J. H. Walsh, proprietor.",
+    "quote": "Marcel Waving, Water Waving, Manicuring, Hair Cutting, Facials, Scalp Treatment",
+    "src": "dir-1936",
+    "page": 635,
+    "basis": "printed",
+    "who": "Walsh’s Beauty Shoppe",
+    "work": "J. H. Walsh, proprietor"
+   },
+   {
+    "year": 1936,
+    "kind": "directory",
+    "text": "Ernest Lawrence.",
+    "quote": "68 Lawrence Ernest",
+    "src": "dir-1936",
+    "page": 93,
+    "basis": "printed",
+    "who": "Ernest Lawrence"
+   },
+   {
+    "year": 1944,
+    "kind": "telephone",
+    "text": "James H. Walsh, beauty shop.",
+    "quote": "Walsh, Jas. H., Beauty Shoppe, New Gower",
+    "checked": true,
+    "src": "tel-1944",
+    "page": 129,
+    "basis": "printed",
+    "who": "James H. Walsh",
+    "work": "beauty shop"
+   },
+   {
+    "year": 1950,
+    "kind": "telephone",
+    "text": "James H. Walsh, beauty shop.",
+    "quote": "Walsh, James H., (Beauty Shoppe), 70 New Gower",
+    "checked": true,
+    "src": "tel-1950",
+    "page": 171,
+    "basis": "printed",
+    "who": "James H. Walsh",
+    "work": "beauty shop"
+   },
+   {
+    "year": 1963,
+    "kind": "photo",
+    "text": "In a photograph of the 1960s the board over this shop reads “Walsh Hairdresser”. A notice with the word “SOLD” is stuck over its first letter.",
+    "quote": "… storefront, 74 New Gower Street, St. John’s, circa 1960s.",
+    "checked": true,
+    "src": "look-leb",
+    "page": 38,
+    "basis": "photo",
+    "why": "The caption names only the shop next door, and gives no exact year. That shop closed in 1964."
+   }
+  ]
+ },
+ "41-newgower-60": {
+  "title": "Whitten Hotel",
+  "summary": "Robert Down made boots and shoes here from 1864 to 1871. Philip Motty, a sailmaker, was here from 1885 to 1908, and the 1893 plan marks the sail loft. In 1913 it was the house of Captain William J. Dawe. The four boarders were a bartender, two conductors and a man from the post office. Mrs. Lewis Channing had a candy store here in 1919. By 1924 it was the Whitten Hotel, which offered outport visitors “a hearty welcome in homelike surroundings”. By 1932 it was the fruit and sweet shop of Albert and Bedra Michael, who had come from Lebanon in 1909. Leo Michael’s Orchestra could be booked here in 1949. The shop closed in 1964, when the City expropriated this part of New Gower Street.",
+  "summary_src": [
+   {
+    "id": "dir-1864-65",
+    "page": 91
+   },
+   {
+    "id": "dir-1871",
+    "page": 307
+   },
+   {
+    "id": "dir-1885-86",
+    "page": 144
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 308
+   },
+   {
+    "id": "plan-1893",
+    "page": 7
+   },
+   {
+    "id": "dir-1913",
+    "page": 124
+   },
+   {
+    "id": "dir-1913",
+    "page": 54
+   },
+   {
+    "id": "dir-1913",
+    "page": 174
+   },
+   {
+    "id": "dir-1913",
+    "page": 335
+   },
+   {
+    "id": "dir-1913",
+    "page": 395
+   },
+   {
+    "id": "dir-1919",
+    "page": 131
+   },
+   {
+    "id": "dir-1924",
+    "page": 49
+   },
+   {
+    "id": "dir-1928",
+    "page": 75
+   },
+   {
+    "id": "dir-1932",
+    "page": 266
+   },
+   {
+    "id": "look-leb",
+    "page": 143
+   },
+   {
+    "id": "dir-1949-50",
+    "page": 43
+   },
+   {
+    "id": "look-leb",
+    "page": 145
+   }
+  ],
+  "drop": [
+   "60 Walsh J barber"
+  ],
+  "fix": [
+   {
+    "quote": "Down Robert, boot and shoemaker, 60 New Gower",
+    "work": "boot and shoe maker"
+   },
+   {
+    "quote": "Down Robert, shoemaker, 60 New Gower",
+    "work": "boot and shoe maker"
+   },
+   {
+    "quote": "Motty Philip, 60 New Gower.",
+    "who": "Philip Motty",
+    "last": "Motty",
+    "work": "sailmaker",
+    "tenure": "householder"
+   },
+   {
+    "quote": "60 Motty Phil",
+    "who": "Philip Motty",
+    "last": "Motty",
+    "work": "sailmaker",
+    "tenure": "householder"
+   },
+   {
+    "quote": "Belbin Herbert, emp G P O, bds 60 New Gower",
+    "work": "employee of the General Post Office"
+   },
+   {
+    "quote": "Tucker Edmund, conductor Street Ry, bds 60 New Gower",
+    "work": "conductor on the street railway"
+   },
+   {
+    "quote": "Dawe William J, captain, h 60 New Gower",
+    "who": "Captain William J. Dawe",
+    "last": "Dawe",
+    "work": "master mariner"
+   },
+   {
+    "quote": "Dawe William G (O A S), bds 60 New Gower",
+    "work": "on active service"
+   },
+   {
+    "quote": "Whitten Bride of Whitten Hotel 72 New Gower",
+    "who": "Bride Whitten",
+    "last": "Whitten",
+    "work": "Whitten Hotel"
+   },
+   {
+    "quote": "Michael M 74 New Gower",
+    "who": "Michael Michael",
+    "last": "Michael",
+    "work": "confectioner"
+   },
+   {
+    "quote": "Michael's Confectionery Store 74 New Gower",
+    "who": "Michael’s Confectionery Store",
+    "last": null
+   },
+   {
+    "quote": "Jones Mrs Helen 72 New Gower",
+    "who": "Mrs. Helen Jones",
+    "last": "Jones",
+    "work": "confectionery"
+   },
+   {
+    "quote": "Michael Albert 74 New Gower",
+    "who": "Albert Michael",
+    "last": "Michael",
+    "work": "confectionery",
+    "tenure": "householder"
+   }
+  ],
+  "signs": [
+   [
+    1864,
+    1871,
+    "R. DOWN",
+    "Boot & Shoe Maker"
+   ],
+   [
+    1885,
+    1912,
+    "P. MOTTY",
+    "Sailmaker"
+   ],
+   [
+    1914,
+    1915,
+    "RESTAURANT",
+    ""
+   ],
+   [
+    1919,
+    1921,
+    "MRS. L. CHANNING",
+    "Candy Store"
+   ],
+   [
+    1922,
+    1931,
+    "WHITTEN HOTEL",
+    ""
+   ],
+   [
+    1932,
+    1935,
+    "MICHAEL’S",
+    "Confectionery"
+   ],
+   [
+    1936,
+    1953,
+    "ALBERT MICHAEL",
+    "Fruit & Confectionery"
+   ],
+   [
+    1948,
+    1948,
+    "MRS. J. SHEEHAN",
+    "Fruit & Confectionery"
+   ],
+   [
+    1954,
+    1964,
+    "MICHAEL’S",
+    "Confectionery"
+   ],
+   [
+    1954,
+    1959,
+    "JOY’S SNACK BAR",
+    ""
+   ]
+  ],
+  "entries": [
+   {
+    "year": 1885,
+    "kind": "photo",
+    "text": "In a photograph taken before the fire of 1892 this is the last house of the row to be seen. Two people stand outside.",
+    "src": "photo-mun-2717",
+    "basis": "photo"
+   },
+   {
+    "year": 1885,
+    "kind": "directory",
+    "text": "Philip Motty, sailmaker.",
+    "quote": "Motty, Philip, sailmaker, 60 New Gower street.",
+    "src": "dir-1885-86",
+    "page": 144,
+    "basis": "printed",
+    "who": "Philip Motty",
+    "work": "sailmaker"
+   },
+   {
+    "year": 1898,
+    "kind": "directory",
+    "text": "Philip Motty, sailmaker.",
+    "quote": "Motty Philip, sailmaker, 60 New Gower, h do",
+    "src": "dir-1898",
+    "page": 283,
+    "basis": "printed",
+    "who": "Philip Motty",
+    "work": "sailmaker",
+    "tenure": "householder"
+   },
+   {
+    "year": 1908,
+    "kind": "directory",
+    "text": "Philip J. Motty, sailmaker.",
+    "quote": "Motty Philip J, sailmaker, 60a New Gower, h 60 do",
+    "src": "dir-1908-09",
+    "page": 308,
+    "basis": "printed",
+    "who": "Philip J. Motty",
+    "work": "sailmaker",
+    "tenure": "householder"
+   },
+   {
+    "year": 1924,
+    "kind": "directory",
+    "text": "Whitten Hotel.",
+    "quote": "60 Whitten Hotel",
+    "src": "dir-1924",
+    "page": 49,
+    "basis": "printed",
+    "who": "Whitten Hotel"
+   },
+   {
+    "year": 1928,
+    "kind": "directory",
+    "text": "Whitten Hotel.",
+    "quote": "WHITTEN HOTEL, 74 New Gower Street. Outport visitors will receive a hearty welcome in homelike surroundings.",
+    "src": "dir-1928",
+    "page": 75,
+    "basis": "printed",
+    "who": "Whitten Hotel"
+   },
+   {
+    "year": 1932,
+    "kind": "book",
+    "text": "Albert and Bedra Michael have moved their shop here from 204 New Gower Street.",
+    "quote": "Sometime between 1924 and 1932 they moved east along the street to number 74",
+    "checked": true,
+    "src": "look-leb",
+    "page": 145,
+    "basis": "printed"
+   },
+   {
+    "year": 1936,
+    "kind": "directory",
+    "text": "Malcolm Squires.",
+    "quote": "72 Squires Malcolm",
+    "src": "dir-1936",
+    "page": 93,
+    "basis": "printed",
+    "who": "Malcolm Squires"
+   },
+   {
+    "year": 1936,
+    "kind": "directory",
+    "text": "Mrs. A. Squires, widow.",
+    "quote": "72 Squires Mrs A wid",
+    "src": "dir-1936",
+    "page": 93,
+    "basis": "printed",
+    "who": "Mrs. A. Squires",
+    "work": "widow"
+   },
+   {
+    "year": 1936,
+    "kind": "directory",
+    "text": "Walter Lawrence.",
+    "quote": "72 Lawrence Walter",
+    "src": "dir-1936",
+    "page": 93,
+    "basis": "printed",
+    "who": "Walter Lawrence"
+   },
+   {
+    "year": 1948,
+    "kind": "directory",
+    "text": "Albert Michael’s Fruit Store, fruit, confectionery and soft drinks.",
+    "quote": "ALBERT MICHAEL'S FRUIT STORE Fruit, Confectionery and Soft Drinks 74 New Gower Street",
+    "src": "dir-1948",
+    "page": 17,
+    "basis": "printed",
+    "who": "Albert Michael’s Fruit Store",
+    "work": "fruit, confectionery and soft drinks"
+   },
+   {
+    "year": 1948,
+    "kind": "directory",
+    "text": "Mrs. J. Sheehan, fruit, confectionery, soft drinks and pastries.",
+    "quote": "MRS. J. SHEEHAN Fruit, Confectionery, Soft Drinks and Pastries 72 New Gower Street",
+    "src": "dir-1948",
+    "page": 17,
+    "basis": "printed",
+    "who": "Mrs. J. Sheehan",
+    "work": "fruit, confectionery, soft drinks and pastries"
+   },
+   {
+    "year": 1949,
+    "kind": "directory",
+    "text": "Leo Michael’s Orchestra.",
+    "quote": "LEO MICHAEL'S ORCHESTRA 74 New Gower St. Dial 2791L St. John's Leading Orchestra",
+    "src": "dir-1949-50",
+    "page": 43,
+    "basis": "printed",
+    "who": "Leo Michael’s Orchestra"
+   },
+   {
+    "year": 1963,
+    "kind": "photo",
+    "text": "A photograph of the 1960s shows the shopfront with “MICHAEL’S” on the board. Cars are parked on the empty corner lot beside it, where No. 76 had stood.",
+    "quote": "… storefront, 74 New Gower Street, St. John’s, circa 1960s.",
+    "checked": true,
+    "src": "look-leb",
+    "page": 38,
+    "basis": "photo",
+    "why": "The caption gives no exact year. The directory of 1960–61 lists No. 76 as vacant, and the shop closed in 1964."
+   },
+   {
+    "year": 1964,
+    "kind": "book",
+    "text": "Michael’s closes when the City of St. John’s takes a large part of New Gower Street.",
+    "quote": "Michael’s Confectionery continued at this location until 1964 when the City of St. John’s expropriated a major slice of New Gower Street.",
+    "checked": true,
+    "src": "look-leb",
+    "page": 145,
+    "basis": "printed"
+   }
+  ]
+ },
+ "41-newgower-62": {
+  "title": "The auction rooms",
+  "summary": "Richard Cuddihy sold groceries on this corner of Barter’s Hill in 1864, and Lawrence Cuddihy was the storekeeper in 1870. Joseph Lynch had groceries and dry goods here by 1890, when Elizabeth Lynch was a dressmaker at the same address. Philip Power followed in 1898, Edmund Rogers in 1904 and Joseph Barnes in 1908. Solomon Shefman dealt in marine stores in 1913, and Samuel Haines had a restaurant in 1919. By 1924 it was the Native Auction Rooms. In 1932 M. Nikosey advertised hardware, wallpaper, ice cream and chocolates here, “Best Quality, Lowest Prices”.",
+  "summary_src": [
+   {
+    "id": "dir-1864-65",
+    "page": 84
+   },
+   {
+    "id": "dir-1870-71",
+    "page": 20
+   },
+   {
+    "id": "dir-1890",
+    "page": 231
+   },
+   {
+    "id": "dir-1898",
+    "page": 319
+   },
+   {
+    "id": "dir-1904",
+    "page": 298
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 92
+   },
+   {
+    "id": "dir-1913",
+    "page": 357
+   },
+   {
+    "id": "dir-1919",
+    "page": 161
+   },
+   {
+    "id": "dir-1919",
+    "page": 303
+   },
+   {
+    "id": "dir-1924",
+    "page": 49
+   },
+   {
+    "id": "dir-1932",
+    "page": 293
+   }
+  ],
+  "drop": [
+   "Barter's Hill runs north from 62 New Gower."
+  ],
+  "fix": [
+   {
+    "quote": "Motty Philip, 62 New Gower",
+    "who": "Philip Motty",
+    "last": "Motty",
+    "work": "sailmaker"
+   },
+   {
+    "quote": "Rogers Edmund, 62 New Gower",
+    "who": "Edmund Rogers",
+    "last": "Rogers",
+    "work": "grocer"
+   },
+   {
+    "quote": "62 Suepman Solomon, grocer",
+    "who": "Solomon Shefman",
+    "last": "Shefman",
+    "work": "general dealer",
+    "tenure": "householder"
+   },
+   {
+    "quote": "Haines Samuel rest 62 New Gower",
+    "who": "Samuel Haines",
+    "last": "Haines",
+    "work": "restaurant"
+   },
+   {
+    "quote": "76 Wylie Robert",
+    "who": "Robert J. Wiley",
+    "last": "Wiley",
+    "work": "auctioneer"
+   },
+   {
+    "quote": "Nfld Auction Store M Nikosey prop 76 New Gower",
+    "who": "Nfld. Auction Store",
+    "last": null,
+    "work": "M. Nikosey, proprietor"
+   },
+   {
+    "quote": "Nfld Fruit and Confectionery Store M Nikosey prop 76 New Gower",
+    "who": "Nfld. Fruit and Confectionery Store",
+    "last": null,
+    "work": "M. Nikosey, proprietor"
+   },
+   {
+    "quote": "76 Nidd Fruit & Confect St",
+    "who": "Nfld. Fruit and Confectionery Store",
+    "last": null
+   },
+   {
+    "quote": "Nkosey M 76 New Gower",
+    "who": "M. Nikosey",
+    "last": "Nikosey",
+    "work": "fruit"
+   },
+   {
+    "quote": "Nikosey M 76 New Gower",
+    "who": "M. Nikosey",
+    "last": "Nikosey",
+    "work": "confectionery"
+   }
+  ],
+  "signs": [
+   [
+    1864,
+    1869,
+    "R. CUDDIHY",
+    "Groceries"
+   ],
+   [
+    1870,
+    1871,
+    "L. CUDDIHY",
+    "Storekeeper"
+   ],
+   [
+    1885,
+    1897,
+    "J. M. LYNCH",
+    "Groceries & Dry Goods"
+   ],
+   [
+    1898,
+    1903,
+    "P. F. POWER",
+    "Groceries & Dry Goods"
+   ],
+   [
+    1904,
+    1907,
+    "E. ROGERS",
+    "Grocer"
+   ],
+   [
+    1908,
+    1912,
+    "J. J. BARNES",
+    "Provisions & Groceries"
+   ],
+   [
+    1913,
+    1918,
+    "S. SHEFMAN",
+    "Marine Stores"
+   ],
+   [
+    1919,
+    1921,
+    "S. HAINES",
+    "Restaurant"
+   ],
+   [
+    1922,
+    1927,
+    "NATIVE AUCTION ROOMS",
+    ""
+   ],
+   [
+    1928,
+    1946,
+    "M. NIKOSEY",
+    "Fruit & Confectionery"
+   ],
+   [
+    1932,
+    1946,
+    "NFLD. AUCTION STORE",
+    "Hardware & Wall Papers"
+   ]
+  ],
+  "entries": [
+   {
+    "year": 1885,
+    "kind": "directory",
+    "text": "J. M. Lynch, general dealer.",
+    "quote": "Lynch, J. M., 62 New Gower street.",
+    "src": "dir-1885-86",
+    "page": 223,
+    "basis": "printed",
+    "who": "J. M. Lynch",
+    "work": "general dealer"
+   },
+   {
+    "year": 1890,
+    "kind": "directory",
+    "text": "Joseph M. Lynch, grocer and dry goods.",
+    "quote": "Joseph M, grocer, dry goods, etc, 2 Barter's Hill and 62 New Gower, h same.",
+    "src": "dir-1890",
+    "page": 231,
+    "basis": "printed",
+    "who": "Joseph M. Lynch",
+    "work": "grocer and dry goods",
+    "tenure": "householder"
+   },
+   {
+    "year": 1890,
+    "kind": "directory",
+    "text": "Miss Elizabeth M. Lynch, dressmaker.",
+    "quote": "Miss Elizabeth M, dressmaker 62 New Gower, res same.",
+    "src": "dir-1890",
+    "page": 231,
+    "basis": "printed",
+    "who": "Miss Elizabeth M. Lynch",
+    "work": "dressmaker",
+    "tenure": "living here"
+   },
+   {
+    "year": 1894,
+    "kind": "directory",
+    "text": "Joseph Lynch, dry goods.",
+    "quote": "LYNCH JOSEPH, dry goods, 62 New Gower, h do",
+    "src": "dir-1894-97",
+    "page": 282,
+    "basis": "printed",
+    "who": "Joseph Lynch",
+    "work": "dry goods",
+    "tenure": "householder"
+   },
+   {
+    "year": 1898,
+    "kind": "directory",
+    "text": "Philip F. Power, groceries and dry goods.",
+    "quote": "Power Philip F, groceries & dry goods, 62 New Gower, h do",
+    "src": "dir-1898",
+    "page": 319,
+    "basis": "printed",
+    "who": "Philip F. Power",
+    "work": "groceries and dry goods",
+    "tenure": "householder"
+   },
+   {
+    "year": 1908,
+    "kind": "directory",
+    "text": "Joseph J. Barnes, provisions and groceries.",
+    "quote": "Barnes Joseph J, pro & groc, 62a New Gower, bds 7 Boggan",
+    "src": "dir-1908-09",
+    "page": 92,
+    "basis": "printed",
+    "who": "Joseph J. Barnes",
+    "work": "provisions and groceries"
+   },
+   {
+    "year": 1908,
+    "kind": "directory",
+    "text": "William Knight, barber with H. V. Tuff.",
+    "quote": "Knight William, barber H V Tuff, bds 62 New Gower",
+    "src": "dir-1908-09",
+    "page": 264,
+    "basis": "printed",
+    "who": "William Knight",
+    "work": "barber with H. V. Tuff",
+    "tenure": "boarder"
+   },
+   {
+    "year": 1913,
+    "kind": "directory",
+    "text": "Solomon Shefman, marine stores.",
+    "quote": "Shefman Solomon, marine stores, 62a New Gower, h 4 Barter's Hill",
+    "src": "dir-1913",
+    "page": 357,
+    "basis": "printed",
+    "who": "Solomon Shefman",
+    "work": "marine stores"
+   },
+   {
+    "year": 1924,
+    "kind": "directory",
+    "text": "Native Auction Rooms.",
+    "quote": "Native Auction Rooms",
+    "src": "dir-1924",
+    "page": 49,
+    "basis": "printed",
+    "who": "Native Auction Rooms"
+   },
+   {
+    "year": 1928,
+    "kind": "book",
+    "text": "Michael Nikosey and his wife Mary, both apparently born in Beirut, run a confectionery store and an auction store on New Gower Street. He had kept a shop on Bell Island before.",
+    "quote": "operating a confectionery store on New Gower Street, and also an auction store on the same street, into the 1930s",
+    "checked": true,
+    "src": "look-leb",
+    "page": 116,
+    "basis": "likely",
+    "why": "The book does not give the number. The directories of 1932 and 1936 have both of M. Nikosey’s stores at this corner."
+   },
+   {
+    "year": 1932,
+    "kind": "directory",
+    "text": "M. Nikosey, hardware, wallpaper, fruit and confectionery.",
+    "quote": "Hardware, Enamelware, Wall Papers. Best Quality, Lowest Prices. Fruit and Ice Cream, Chocolates, Candies, Tobaccos, Cigars and Cigarettes.",
+    "src": "dir-1932",
+    "page": 293,
+    "basis": "printed",
+    "who": "M. Nikosey",
+    "work": "hardware, wallpaper, fruit and confectionery"
+   },
+   {
+    "year": 1936,
+    "kind": "directory",
+    "text": "Nfld. Fruit and Confectionery Store, M. Nikosey, proprietor.",
+    "quote": "76 Nfld Fruit & Confy Store Nikosey M prop",
+    "src": "dir-1936",
+    "page": 93,
+    "basis": "printed",
+    "who": "Nfld. Fruit and Confectionery Store",
+    "work": "M. Nikosey, proprietor"
+   }
+  ]
+ },
+ "41-bartershill-4": {
+  "summary": "This three-storey house stood behind the corner shop at 62 New Gower Street, with a door between the two. Patrick Murphy, a labourer, and Walter Pottle, a motorman, lived here in 1908. In 1913 it was the home of Solomon Shefman, who dealt in marine stores in the shop. Joseph Pearce, a wheelwright, was here from 1915 to 1919. In 1924 John Dwyer, a shipping clerk at Ayre & Sons, had No. 4 and John Dawe, a labourer, No. 2. By 1928 Dawe was a truckman and shared No. 4 with Thomas Fleming, a carpenter. Mrs. W. Lush had a telephone here in 1944 and 1946.",
+  "summary_src": [
+   {
+    "id": "plan-1914",
+    "page": 8
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 313
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 349
+   },
+   {
+    "id": "dir-1913",
+    "page": 357
+   },
+   {
+    "id": "dir-1915",
+    "page": 269
+   },
+   {
+    "id": "dir-1919",
+    "page": 77
+   },
+   {
+    "id": "dir-1924",
+    "page": 157
+   },
+   {
+    "id": "dir-1924",
+    "page": 144
+   },
+   {
+    "id": "dir-1928",
+    "page": 171
+   },
+   {
+    "id": "dir-1928",
+    "page": 205
+   },
+   {
+    "id": "tel-1944",
+    "page": 84
+   },
+   {
+    "id": "tel-1946",
+    "page": 95
+   }
+  ],
+  "drop": [
+   "Nightingale & Downton, 4 Barter's Hill",
+   "4 Nightingale & Downton",
+   "4 Dwyer John"
+  ],
+  "fix": [
+   {
+    "quote": "Lush, Mrs. W., r 4 Barter’s .",
+    "who": "Mrs. W. Lush",
+    "last": "Lush"
+   },
+   {
+    "quote": "Lowe, Mrs. Grace, r 14 Cavell... ...  Lush, Mrs, W., r 4 Barter’s .. .... ... ",
+    "who": "Mrs. W. Lush",
+    "last": "Lush"
+   },
+   {
+    "quote": "Shefman Solomon, marine stores, 62a New Gower, h 4 Barter's Hill",
+    "work": "marine stores"
+   }
+  ],
+  "signs": [],
+  "entries": [
+   {
+    "year": 1924,
+    "kind": "directory",
+    "text": "John Dwyer, shipping clerk, Ayre & Sons.",
+    "quote": "Dwyer John shipping clk Ayre & Sons h 4 Barter's Hill",
+    "checked": true,
+    "src": "dir-1924",
+    "page": 157,
+    "basis": "printed",
+    "who": "John Dwyer",
+    "work": "shipping clerk, Ayre & Sons",
+    "tenure": "householder"
+   },
+   {
+    "year": 1924,
+    "kind": "directory",
+    "text": "John Dawe, labourer.",
+    "quote": "Dawe John lab h 2 Barter's Hill",
+    "src": "dir-1924",
+    "page": 144,
+    "basis": "likely",
+    "why": "The plans do not print this number. This is the only dwelling between the corner shop and the aerated water works at No. 6.",
+    "who": "John Dawe",
+    "work": "labourer",
+    "tenure": "householder"
+   },
+   {
+    "year": 1924,
+    "kind": "directory",
+    "text": "Edward Evans.",
+    "quote": "2 Evans Edward",
+    "src": "dir-1924",
+    "page": 14,
+    "basis": "likely",
+    "why": "The plans do not print this number. This is the only dwelling between the corner shop and the aerated water works at No. 6.",
+    "who": "Edward Evans"
+   },
+   {
+    "year": 1924,
+    "kind": "directory",
+    "text": "Mrs. Eliz. Patterson, widow.",
+    "quote": "4½ Patterson Mrs Eliz wid",
+    "checked": true,
+    "src": "dir-1924",
+    "page": 14,
+    "basis": "likely",
+    "why": "The plans do not print this number. This is the only dwelling between the corner shop and the aerated water works at No. 6.",
+    "who": "Mrs. Eliz. Patterson",
+    "work": "widow"
+   }
+  ]
+ },
+ "41-bartershill-garage": {
+  "title": "Royal Aerated Water Company",
+  "summary": "This was a storage shed on the 1893 plan and a garage by 1914. Nightingale & Downton, motor engineers, had it in 1915. By 1924 the Royal Aerated Water Company was making soft drinks here. Garrett Brownrigg was the manager in 1928 and the proprietor by 1932. The 1946 plan shows the bottling on the ground floor and the office and syrup room upstairs. The telephone books of the 1940s carried the line “When you buy from Royal Aerated Water Co. you buy Quality”. G. Brownrigg & Son were still here in 1960.",
+  "summary_src": [
+   {
+    "id": "plan-1893",
+    "page": 7
+   },
+   {
+    "id": "plan-1914",
+    "page": 8
+   },
+   {
+    "id": "dir-1915",
+    "page": 255
+   },
+   {
+    "id": "dir-1924",
+    "page": 308
+   },
+   {
+    "id": "dir-1928",
+    "page": 114
+   },
+   {
+    "id": "dir-1932",
+    "page": 343
+   },
+   {
+    "id": "plan-1946",
+    "page": 9
+   },
+   {
+    "id": "tel-1942",
+    "page": 40
+   },
+   {
+    "id": "tel-1948",
+    "page": 48
+   },
+   {
+    "id": "dir-1960-61",
+    "page": 171
+   },
+   {
+    "id": "dir-1960-61",
+    "page": 552
+   }
+  ],
+  "fix": [
+   {
+    "quote": "10 The Royal Aerated Waters",
+    "who": "Royal Aerated Water Co.",
+    "last": null,
+    "work": "Garrett Brownrigg"
+   },
+   {
+    "quote": "Royal Aerated Water Co prop G Brownrigg 8-10 Barter's Hill",
+    "who": "Royal Aerated Water Co.",
+    "last": null,
+    "work": "G. Brownrigg, proprietor"
+   },
+   {
+    "quote": "8-10 The Royal Aerated",
+    "who": "Royal Aerated Water Co.",
+    "last": null,
+    "work": "G. Brownrigg, proprietor"
+   },
+   {
+    "quote": "Royal Aerated Water Co., 10 Barter's Hill.",
+    "who": "Royal Aerated Water Co.",
+    "last": null
+   },
+   {
+    "quote": "10 Brownrigg G & Son bottlem ",
+    "who": "G. Brownrigg & Son",
+    "last": null,
+    "work": "bottlers"
+   }
+  ],
+  "signs": [
+   [
+    1915,
+    1923,
+    "NIGHTINGALE & DOWNTON",
+    "Motor Engineers"
+   ],
+   [
+    1924,
+    1956,
+    "ROYAL AERATED WATER CO.",
+    "G. Brownrigg, Prop."
+   ],
+   [
+    1957,
+    1959,
+    "ROYAL AERATED WATER CO.",
+    ""
+   ],
+   [
+    1960,
+    1961,
+    "G. BROWNRIGG & SON",
+    "Bottlers"
+   ]
+  ],
+  "entries": [
+   {
+    "year": 1915,
+    "kind": "directory",
+    "text": "Nightingale & Downton, motor engineers.",
+    "quote": "NIGHTINGALE & DOWNTON, Motor Engineers, 4 Barter's Hill",
+    "src": "dir-1915",
+    "page": 255,
+    "basis": "likely",
+    "why": "No. 4 is the dwelling beside this building. The 1914 plan marks this one “GARAGE”.",
+    "who": "Nightingale & Downton",
+    "work": "motor engineers"
+   },
+   {
+    "year": 1919,
+    "kind": "directory",
+    "text": "Nightingale & Downton, motor engineers.",
+    "quote": "Nightingale & Downtown 4 Barters Hill",
+    "src": "dir-1919",
+    "page": 300,
+    "basis": "likely",
+    "why": "No. 4 is the dwelling beside this building. The 1914 plan marks this one “GARAGE”.",
+    "who": "Nightingale & Downton",
+    "work": "motor engineers"
+   },
+   {
+    "year": 1924,
+    "kind": "directory",
+    "text": "Royal Aerated Water Co..",
+    "quote": "Royal Aerated Water Co Ltd h 6 Barter's Hill",
+    "checked": true,
+    "src": "dir-1924",
+    "page": 308,
+    "basis": "printed",
+    "who": "Royal Aerated Water Co."
+   },
+   {
+    "year": 1935,
+    "kind": "telephone",
+    "text": "Charles E. Nightingale.",
+    "quote": "Nightingale, Charles E., Residence",
+    "src": "tel-1935",
+    "page": 152,
+    "basis": "printed",
+    "who": "Charles E. Nightingale"
+   },
+   {
+    "year": 1942,
+    "to": 1950,
+    "kind": "telephone",
+    "text": "Royal Aerated Water Co., soft drinks.",
+    "quote": "When you buy from Royal Aerated Water Co. you buy Quality",
+    "src": "tel-1942",
+    "page": 40,
+    "basis": "printed",
+    "who": "Royal Aerated Water Co.",
+    "work": "soft drinks"
+   },
+   {
+    "year": 1948,
+    "kind": "directory",
+    "text": "Royal Aerated Water Co., soft drinks, G. Brownrigg & Son.",
+    "quote": "THE ROYAL AERATED WATER CO. Manufacturers of all kinds of Soft Drinks G. Brownrigg & Son 10 Barter's Hill",
+    "src": "dir-1948",
+    "page": 28,
+    "basis": "printed",
+    "who": "Royal Aerated Water Co.",
+    "work": "soft drinks, G. Brownrigg & Son"
+   },
+   {
+    "year": 1956,
+    "kind": "directory",
+    "text": "Royal Aerated Water Co..",
+    "quote": "Royal Aerated Water Co., Ltd., 10 Barter's Hill.",
+    "src": "dir-1956",
+    "page": 116,
+    "basis": "printed",
+    "who": "Royal Aerated Water Co."
+   }
+  ]
+ },
+ "41-bartershill-stable": {
+  "summary": "The plans of 1893 and 1914 mark a stable here. By 1925 it was a stable and warehouse, and in 1936 M. J. O’Brien had a warehouse at this spot, at No. 10½. By 1946 G. Brownrigg & Son kept bottles in it for their soft drink works next door.",
+  "summary_src": [
+   {
+    "id": "plan-1893",
+    "page": 7
+   },
+   {
+    "id": "plan-1914",
+    "page": 8
+   },
+   {
+    "id": "plan-1925",
+    "page": 10
+   },
+   {
+    "id": "dir-1936",
+    "page": 45
+   },
+   {
+    "id": "plan-1946",
+    "page": 9
+   }
+  ],
+  "signs": [],
+  "entries": [
+   {
+    "year": 1936,
+    "kind": "directory",
+    "text": "M. J. O’Brien, warehouse.",
+    "quote": "10½ O'Brien M J Warehouse",
+    "checked": true,
+    "src": "dir-1936",
+    "page": 45,
+    "basis": "likely",
+    "why": "No plan prints 10½. The directory lists it between the aerated water works at 8–10 and the house at 12, and this is the building between them.",
+    "who": "M. J. O’Brien",
+    "work": "warehouse"
+   }
+  ]
+ },
+ "41-bartershill-12": {
+  "summary": "G. Brownrigg & Son, who made soft drinks lower down the hill, put up this store for their bottles between 1936 and 1946. It took the place of the house where Bernard Kelly, a labourer, had lived in 1936. A photograph shows it as a low building with a flat roof and a front made to look like brick.",
+  "summary_src": [
+   {
+    "id": "plan-1925",
+    "page": 10
+   },
+   {
+    "id": "plan-1946",
+    "page": 9
+   },
+   {
+    "id": "dir-1936",
+    "page": 375
+   },
+   {
+    "id": "look-ph10280"
+   }
+  ],
+  "signs": [],
+  "entries": [
+   {
+    "year": 1945,
+    "kind": "photo",
+    "text": "A photograph shows the upper end of the bottle store, low and flat-roofed, with a covering made to look like brick.",
+    "src": "look-ph10280",
+    "basis": "photo",
+    "why": "The photograph has no date. Brownrigg’s store for bottles, built between 1936 and 1946, stands in it."
+   }
+  ]
+ },
+ "41-bartershill-10": {
+  "summary": "Two fishermen, John and Lawrence Hickey, lived in this two-storey house in 1885. In 1890 John shared it with Simeon Wheeler, also a fisherman. William Mallard was here in 1904. William paved streets for a living; Elizabeth Mallard was a tailoress and Ellen worked for the Imperial Tobacco Company. By 1908 Cecilia Mallard was his widow, and John Fleming, a painter, had moved in. Fleming stayed until 1924. Bernard Kelly, a labourer, was here in 1936. By 1946 the house had made way for a store for bottles.",
+  "summary_src": [
+   {
+    "id": "dir-1885-86",
+    "page": 102
+   },
+   {
+    "id": "dir-1890",
+    "page": 203
+   },
+   {
+    "id": "dir-1890",
+    "page": 318
+   },
+   {
+    "id": "dir-1904",
+    "page": 225
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 289
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 192
+   },
+   {
+    "id": "dir-1924",
+    "page": 170
+   },
+   {
+    "id": "dir-1936",
+    "page": 375
+   },
+   {
+    "id": "plan-1946",
+    "page": 9
+   }
+  ],
+  "signs": [],
+  "entries": [
+   {
+    "year": 1885,
+    "kind": "directory",
+    "text": "John Hickey, fisherman.",
+    "quote": "Hickey, John, fisherman, 10 Barter's hill.",
+    "src": "dir-1885-86",
+    "page": 102,
+    "basis": "printed",
+    "who": "John Hickey",
+    "work": "fisherman"
+   },
+   {
+    "year": 1885,
+    "kind": "directory",
+    "text": "Lawrence Hickey, fisherman.",
+    "quote": "Hickey, Lawrence, fisherman, 10 Barter's hill.",
+    "src": "dir-1885-86",
+    "page": 102,
+    "basis": "printed",
+    "who": "Lawrence Hickey",
+    "work": "fisherman"
+   }
+  ]
+ },
+ "41-bartershill-12-16": {
+  "summary": "Three houses under one mansard roof, put up between 1880 and 1884. Alfred King, a seaman, lived at No. 12 from 1890 to 1904, and John Wiseman, a tailor, at No. 16 from 1904 to 1924. In 1924 Belle, Isobel and Mabel Wiseman, at the same address, all worked for the Newfoundland Clothing Company. Later the houses were numbered 14, 16 and 18. Martin O’Neill, a railway painter, was in the middle one from 1924 to 1936. Silas Jenkins, an electrician, was at No. 18 by 1928, and in 1932 Fred and Herbert Jenkins there were both letter carriers.",
+  "summary_src": [
+   {
+    "id": "plan-1880",
+    "page": 8
+   },
+   {
+    "id": "dir-1890",
+    "page": 221
+   },
+   {
+    "id": "dir-1904",
+    "page": 213
+   },
+   {
+    "id": "dir-1904",
+    "page": 361
+   },
+   {
+    "id": "dir-1924",
+    "page": 363
+   },
+   {
+    "id": "dir-1924",
+    "page": 361
+   },
+   {
+    "id": "dir-1924",
+    "page": 278
+   },
+   {
+    "id": "dir-1936",
+    "page": 498
+   },
+   {
+    "id": "dir-1928",
+    "page": 264
+   },
+   {
+    "id": "dir-1932",
+    "page": 228
+   }
+  ],
+  "drop": [
+   "Winter Thos asst secy Diocesan Synod B of Trade Bldg bds Ordnance INTER T & M General Merchants, agts Guardian Assurance Co 189-195 Duckworth St (see advt) bier ip Alice clk-S Milley h 16 Barter's",
+   "Wiseman Isobel tailoress Nfld Clo Co Ltd h 16 Barter's Hill Experience is a wise teacher. WwW. C. WINSBORROW ELECTRICAL SUPPLIES Electric Light, Telephones and General Work",
+   "14 Upshall M"
+  ],
+  "fix": [
+   {
+    "quote": "Motty Wm, sailmaker Philip Motty, h 14 Barter's Hill.",
+    "work": "sailmaker with Philip Motty"
+   },
+   {
+    "quote": "McDonald Stephn, wtchmn Bishop & Monroe, h 16 Barter's H",
+    "who": "Stephen McDonald",
+    "last": "McDonald",
+    "work": "watchman, Bishop & Monroe"
+   },
+   {
+    "quote": "O'Farrell Gertie Miss, mchnst Shoe Fcty, bds 14 Barter's Hil",
+    "who": "Miss Gertie O’Farrell",
+    "last": "O'Farrell",
+    "work": "machinist, shoe factory"
+   },
+   {
+    "quote": "Bishop Cyril, (O A S), bds 14 Barter's Hill",
+    "work": "on active service"
+   },
+   {
+    "quote": "Wiseman John, emp Mark Chaplin, bds 16 Barter's Hill",
+    "work": "tailor, Mark Chaplin"
+   },
+   {
+    "quote": "Rodgers Robert, laborer, h 16 Barter's Hill",
+    "work": "labourer"
+   },
+   {
+    "quote": "Wiseman Belle coat dept Nfld Clothing Co.Ltd bds 16 Barter's Hill",
+    "work": "coat department, Newfoundland Clothing Co."
+   },
+   {
+    "quote": "O'Neill Annie coat dept Nfld Clothing — Co Ltd bds 14 Barter's Hill",
+    "work": "coat department, Newfoundland Clothing Co."
+   },
+   {
+    "quote": "Wiseman Harold. H app Pope's Furn Fty h 16 Barter's Hill ,",
+    "who": "Harold H. Wiseman",
+    "last": "Wiseman",
+    "work": "apprentice, Pope’s furniture factory"
+   },
+   {
+    "quote": "Wiseman Mabel Nfld Clo Co Ltd h 16 Barter's Hill",
+    "who": "Mabel Wiseman",
+    "last": "Wiseman",
+    "work": "Newfoundland Clothing Co."
+   },
+   {
+    "quote": "Power Michael moulder Con Fndry h 16 Barter's Hill",
+    "work": "moulder, Consolidated Foundry"
+   },
+   {
+    "quote": "Curran Eugene chasseur S Levitz res 14 Barter's Hill",
+    "work": "chauffeur, S. Levitz"
+   },
+   {
+    "quote": "Jenkins C electrician N L & P Co res 18 Barter's Hill",
+    "work": "electrician, Newfoundland Light & Power Co."
+   },
+   {
+    "quote": "O'Neill Martin emp car shop N G Ry res 16 Barter's Hill",
+    "work": "car shop, Newfoundland Government Railway"
+   },
+   {
+    "quote": "Power Michael emp Nfld Foundry res 16 Barter's Hill",
+    "work": "Newfoundland Foundry"
+   },
+   {
+    "quote": "Jenkins Miss Minnie slsldy Ayre & Sons Ltd h 18 Barter's Hill",
+    "work": "saleswoman, Ayre & Sons"
+   },
+   {
+    "quote": "Power Michael J iron mldr United Nail & Foundry Co Ltd h 16 Barter's Hill",
+    "work": "iron moulder, United Nail & Foundry Co."
+   },
+   {
+    "quote": "O'Neill, Miss Spee r 16 Barter’s .. ‘Sizes",
+    "who": "Miss Stella O’Neill",
+    "last": "O'Neill"
+   },
+   {
+    "quote": "Doyle Clarence 18 Barter’s .............0...00.. H",
+    "who": "Clarence Doyle",
+    "last": "Doyle"
+   }
+  ],
+  "signs": [],
+  "entries": [
+   {
+    "year": 1885,
+    "kind": "directory",
+    "text": "Daniel Deady, labourer.",
+    "quote": "Deady, Daniel, laborer, 12 Barter's hill.",
+    "src": "dir-1885-86",
+    "page": 63,
+    "basis": "likely",
+    "why": "In this book some low numbers on Barter’s Hill belong to a lane on the other side of the street.",
+    "who": "Daniel Deady",
+    "work": "labourer"
+   },
+   {
+    "year": 1885,
+    "kind": "directory",
+    "text": "Lawrence Barron, collector.",
+    "quote": "Barron, Lawrence, collector, 12 Barter's hill.",
+    "src": "dir-1885-86",
+    "page": 25,
+    "basis": "likely",
+    "why": "In this book some low numbers on Barter’s Hill belong to a lane on the other side of the street.",
+    "who": "Lawrence Barron",
+    "work": "collector"
+   },
+   {
+    "year": 1885,
+    "kind": "directory",
+    "text": "Robert Pringle, clerk.",
+    "quote": "Pringle, Robert, clerk, 14 Barter's hill.",
+    "src": "dir-1885-86",
+    "page": 168,
+    "basis": "likely",
+    "why": "In this book some low numbers on Barter’s Hill belong to a lane on the other side of the street.",
+    "who": "Robert Pringle",
+    "work": "clerk"
+   },
+   {
+    "year": 1885,
+    "kind": "directory",
+    "text": "James Ivany, mason.",
+    "quote": "Ivany, James, mason, 14 Barter's hill.",
+    "src": "dir-1885-86",
+    "page": 106,
+    "basis": "likely",
+    "why": "In this book some low numbers on Barter’s Hill belong to a lane on the other side of the street.",
+    "who": "James Ivany",
+    "work": "mason"
+   },
+   {
+    "year": 1885,
+    "kind": "directory",
+    "text": "Edward Byrne, labourer.",
+    "quote": "Byrne, Edward, laborer, 14 Barter's hill.",
+    "src": "dir-1885-86",
+    "page": 40,
+    "basis": "likely",
+    "why": "In this book some low numbers on Barter’s Hill belong to a lane on the other side of the street.",
+    "who": "Edward Byrne",
+    "work": "labourer"
+   },
+   {
+    "year": 1885,
+    "kind": "directory",
+    "text": "Jeremiah Fitzgibbon, fisherman.",
+    "quote": "Fitzgibbon, Jeremiah, fisherman, 14 Barter's hill.",
+    "src": "dir-1885-86",
+    "page": 75,
+    "basis": "likely",
+    "why": "In this book some low numbers on Barter’s Hill belong to a lane on the other side of the street.",
+    "who": "Jeremiah Fitzgibbon",
+    "work": "fisherman"
+   },
+   {
+    "year": 1885,
+    "kind": "directory",
+    "text": "Henry Chislet, ship carpenter.",
+    "quote": "Chislet, Henry, ship carpenter, 16 Barter's hill.",
+    "src": "dir-1885-86",
+    "page": 49,
+    "basis": "printed",
+    "who": "Henry Chislet",
+    "work": "ship carpenter"
+   },
+   {
+    "year": 1885,
+    "kind": "directory",
+    "text": "William Taylor, cooper.",
+    "quote": "Taylor, William, cooper, 16 Barter's hill.",
+    "src": "dir-1885-86",
+    "page": 195,
+    "basis": "printed",
+    "who": "William Taylor",
+    "work": "cooper"
+   },
+   {
+    "year": 1885,
+    "kind": "directory",
+    "text": "Andrew Kane, fisherman.",
+    "quote": "Kane, Andrew, fisherman, 16 Barter's hill.",
+    "src": "dir-1885-86",
+    "page": 109,
+    "basis": "printed",
+    "who": "Andrew Kane",
+    "work": "fisherman"
+   },
+   {
+    "year": 1894,
+    "kind": "directory",
+    "text": "John Harris, cooper.",
+    "quote": "Harris John, cooper, h 12 Barter's Mill",
+    "src": "dir-1894-97",
+    "page": 232,
+    "basis": "printed",
+    "who": "John Harris",
+    "work": "cooper",
+    "tenure": "householder"
+   },
+   {
+    "year": 1897,
+    "kind": "directory",
+    "text": "Willis Antle, engineer.",
+    "quote": "Antle Willis, engineer, 14 Barter's hill",
+    "src": "dir-1897",
+    "page": 17,
+    "basis": "printed",
+    "who": "Willis Antle",
+    "work": "engineer"
+   },
+   {
+    "year": 1897,
+    "kind": "directory",
+    "text": "Martin Ivany, fisherman.",
+    "quote": "Ivany Martin, fisherman, 12 Barter's hill",
+    "src": "dir-1897",
+    "page": 181,
+    "basis": "printed",
+    "who": "Martin Ivany",
+    "work": "fisherman"
+   },
+   {
+    "year": 1897,
+    "kind": "directory",
+    "text": "Alfred King, mariner.",
+    "quote": "King Alfred, mariner, 12 Barter's hill",
+    "src": "dir-1897",
+    "page": 203,
+    "basis": "printed",
+    "who": "Alfred King",
+    "work": "mariner"
+   },
+   {
+    "year": 1897,
+    "kind": "directory",
+    "text": "Joseph Moore, baker.",
+    "quote": "Moore Joseph, baker, 14 Barter's hill",
+    "src": "dir-1897",
+    "page": 243,
+    "basis": "printed",
+    "who": "Joseph Moore",
+    "work": "baker"
+   },
+   {
+    "year": 1919,
+    "kind": "directory",
+    "text": "Hedley Hart, brakesman, Reid Newfoundland Company.",
+    "quote": "Hart Hedley brakesman Reid Nfld Co 12 Barter's Hill",
+    "src": "dir-1919",
+    "page": 163,
+    "basis": "printed",
+    "who": "Hedley Hart",
+    "work": "brakesman, Reid Newfoundland Company"
+   },
+   {
+    "year": 1919,
+    "kind": "directory",
+    "text": "Robert Rodgers, fisherman, Bowring Brothers.",
+    "quote": "Rodgers Robert fisherman Bowring Bros 16 Barter's Hill",
+    "src": "dir-1919",
+    "page": 217,
+    "basis": "printed",
+    "who": "Robert Rodgers",
+    "work": "fisherman, Bowring Brothers"
+   },
+   {
+    "year": 1919,
+    "kind": "directory",
+    "text": "M. Upshall, labourer, Reid Newfoundland Company.",
+    "quote": "Upshall M lab Reid Nfld Co. 14 Barter's Hill",
+    "src": "dir-1919",
+    "page": 236,
+    "basis": "printed",
+    "who": "M. Upshall",
+    "work": "labourer, Reid Newfoundland Company"
+   },
+   {
+    "year": 1924,
+    "kind": "directory",
+    "text": "Alice Wiseman, clerk, S. Milley.",
+    "quote": "Wiseman Alice clk S Milley h 16 Barter's Hill",
+    "checked": true,
+    "src": "dir-1924",
+    "page": 361,
+    "basis": "printed",
+    "who": "Alice Wiseman",
+    "work": "clerk, S. Milley",
+    "tenure": "householder"
+   },
+   {
+    "year": 1924,
+    "kind": "directory",
+    "text": "Isobel Wiseman, tailoress, Newfoundland Clothing Co..",
+    "quote": "Wiseman Isobel tailoress Nfld Clo Co Ltd h 16 Barter's Hill",
+    "src": "dir-1924",
+    "page": 361,
+    "basis": "printed",
+    "who": "Isobel Wiseman",
+    "work": "tailoress, Newfoundland Clothing Co.",
+    "tenure": "householder"
+   },
+   {
+    "year": 1924,
+    "kind": "directory",
+    "text": "Martin O’Neill, painter, Government Railway.",
+    "quote": "O'Neill Martin painter Govt Railway h 14 Barter's Hill",
+    "src": "dir-1924",
+    "page": 278,
+    "basis": "printed",
+    "who": "Martin O’Neill",
+    "work": "painter, Government Railway",
+    "tenure": "householder"
+   },
+   {
+    "year": 1936,
+    "kind": "directory",
+    "text": "Fred E. Jenkins, letter carrier, General Post Office.",
+    "quote": "Jenkins Fred E letter carrier GPO h 18 Barter's Hill",
+    "src": "dir-1936",
+    "page": 366,
+    "basis": "printed",
+    "who": "Fred E. Jenkins",
+    "work": "letter carrier, General Post Office",
+    "tenure": "householder"
+   },
+   {
+    "year": 1945,
+    "kind": "photo",
+    "text": "A photograph shows the three houses with a dormer each and lace curtains in the windows. The two lower doors are reached by wooden steps on posts, high above the pavement. A woman in white walks up the hill past the end of Finn’s Lane.",
+    "src": "look-ph10280",
+    "basis": "photo",
+    "why": "The photograph has no date. Brownrigg’s store for bottles, built between 1936 and 1946, stands in it."
+   }
+  ]
+ },
+ "41-bartershill-20": {
+  "summary": "Two households shared this house, No. 18 and No. 20. In 1894 a shoemaker, Walter Candow, and a sea captain, Charles Smith, were both at No. 18. Luke Menchinton, a mariner and later a labourer, was there from 1908 to 1915. John Jones, a fisherman and labourer, was at No. 20 from 1915 to 1924. By 1928 the two were numbered 20 and 22, and had a brakesman, Paul Temple, and a travelling salesman, Herbert Martin. Mrs. W. Daly had a telephone at No. 22 from 1944 to 1954.",
+  "summary_src": [
+   {
+    "id": "plan-1893",
+    "page": 7
+   },
+   {
+    "id": "dir-1894-97",
+    "page": 132
+   },
+   {
+    "id": "dir-1894-97",
+    "page": 368
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 297
+   },
+   {
+    "id": "dir-1915",
+    "page": 22
+   },
+   {
+    "id": "dir-1915",
+    "page": 196
+   },
+   {
+    "id": "dir-1919",
+    "page": 173
+   },
+   {
+    "id": "dir-1924",
+    "page": 212
+   },
+   {
+    "id": "dir-1928",
+    "page": 444
+   },
+   {
+    "id": "dir-1928",
+    "page": 314
+   },
+   {
+    "id": "tel-1944",
+    "page": 52
+   },
+   {
+    "id": "tel-1954",
+    "page": 62
+   }
+  ],
+  "fix": [
+   {
+    "quote": "Squires Fred, asst dry goods dept Ayre & Sons Ltd, bds 20 Barter's Hill",
+    "work": "assistant, dry goods department, Ayre & Sons"
+   },
+   {
+    "quote": "Squires Hudson, asst dry goods dept Ayre & Sons Ltd, bds 20 Barter's Hill",
+    "work": "assistant, dry goods department, Ayre & Sons"
+   },
+   {
+    "quote": "Daly, Mrs. W., 22 Barter’s........ssese- A",
+    "who": "Mrs. W. Daly",
+    "last": "Daly"
+   },
+   {
+    "quote": "Daly Mrs W 22 Barter’s ............0..-...- A Davis Gilbert F Albany .....................",
+    "who": "Mrs. W. Daly",
+    "last": "Daly"
+   }
+  ],
+  "signs": [],
+  "entries": [
+   {
+    "year": 1908,
+    "kind": "directory",
+    "text": "Luke Menchinton, mariner.",
+    "quote": "Menchinton Luke, mariner, h 18 Barter's Hill",
+    "src": "dir-1908-09",
+    "page": 297,
+    "basis": "printed",
+    "who": "Luke Menchinton",
+    "work": "mariner",
+    "tenure": "householder"
+   },
+   {
+    "year": 1913,
+    "kind": "directory",
+    "text": "Luke Menchinton, labourer.",
+    "quote": "Menchinton Luke, laborer, h 18 Barter's Hill",
+    "src": "dir-1913",
+    "page": 250,
+    "basis": "printed",
+    "who": "Luke Menchinton",
+    "work": "labourer",
+    "tenure": "householder"
+   },
+   {
+    "year": 1913,
+    "kind": "directory",
+    "text": "Florrie Menchington, assistant, dry goods department, Ayre & Sons.",
+    "quote": "Menchington Florrie, asst dry goods dept Ayre & Sons Ltd, bds 18",
+    "src": "dir-1913",
+    "page": 250,
+    "basis": "printed",
+    "who": "Florrie Menchington",
+    "work": "assistant, dry goods department, Ayre & Sons",
+    "tenure": "boarder"
+   },
+   {
+    "year": 1915,
+    "kind": "directory",
+    "text": "Luke Menchinton, labourer.",
+    "quote": "Menchinton Luke, laborer, h 18 Barter's Hill",
+    "src": "dir-1915",
+    "page": 234,
+    "basis": "printed",
+    "who": "Luke Menchinton",
+    "work": "labourer",
+    "tenure": "householder"
+   },
+   {
+    "year": 1919,
+    "kind": "directory",
+    "text": "Mrs. C. Crocker, dressmaker.",
+    "quote": "Crocker C Mrs drsmkr 18 Barter's Hill",
+    "src": "dir-1919",
+    "page": 139,
+    "basis": "printed",
+    "who": "Mrs. C. Crocker",
+    "work": "dressmaker"
+   },
+   {
+    "year": 1919,
+    "kind": "directory",
+    "text": "Eric Crocker, express office, Reid Newfoundland Company.",
+    "quote": "Crocker Eric express office Reid Nfld Co 18 Barter's Hill",
+    "src": "dir-1919",
+    "page": 139,
+    "basis": "printed",
+    "who": "Eric Crocker",
+    "work": "express office, Reid Newfoundland Company"
+   },
+   {
+    "year": 1924,
+    "kind": "directory",
+    "text": "Eric Crocker, Government Railway.",
+    "quote": "Crocker Eric Govt Rly h 18 Barter's Hill",
+    "src": "dir-1924",
+    "page": 136,
+    "basis": "printed",
+    "who": "Eric Crocker",
+    "work": "Government Railway",
+    "tenure": "householder"
+   },
+   {
+    "year": 1924,
+    "kind": "directory",
+    "text": "Mrs. J. Crocker, widow.",
+    "quote": "18 Crocker Mrs J wid",
+    "src": "dir-1924",
+    "page": 14,
+    "basis": "printed",
+    "who": "Mrs. J. Crocker",
+    "work": "widow"
+   },
+   {
+    "year": 1928,
+    "kind": "directory",
+    "text": "Herbert Martin, travelling salesman, James Baird.",
+    "quote": "Martin Herbert trav salesman Jas Baird Ltd h 22 Barter's Hill",
+    "src": "dir-1928",
+    "page": 314,
+    "basis": "printed",
+    "who": "Herbert Martin",
+    "work": "travelling salesman, James Baird",
+    "tenure": "householder"
+   },
+   {
+    "year": 1932,
+    "kind": "directory",
+    "text": "R. Temple, brakesman, Newfoundland Government Railway.",
+    "quote": "Temple R brakesman N G Ry res 22 Barter's Hill",
+    "src": "dir-1932",
+    "page": 374,
+    "basis": "printed",
+    "who": "R. Temple",
+    "work": "brakesman, Newfoundland Government Railway",
+    "tenure": "living here"
+   },
+   {
+    "year": 1936,
+    "kind": "directory",
+    "text": "Solomon Lane, carpenter.",
+    "quote": "Lane Solomon carp h 22 Barter's Hill",
+    "src": "dir-1936",
+    "page": 389,
+    "basis": "printed",
+    "who": "Solomon Lane",
+    "work": "carpenter",
+    "tenure": "householder"
+   },
+   {
+    "year": 1936,
+    "kind": "directory",
+    "text": "Nathaniel Lundrigan jr, labourer.",
+    "quote": "Lundrigan Nathaniel Jr lab h 20 Barter's Hill",
+    "src": "dir-1936",
+    "page": 407,
+    "basis": "printed",
+    "who": "Nathaniel Lundrigan jr",
+    "work": "labourer",
+    "tenure": "householder"
+   },
+   {
+    "year": 1958,
+    "kind": "photo",
+    "text": "A colour photograph of the hill shows this house with a curved mansard roof, between the end of Finn’s Lane and the larger house above it.",
+    "quote": "Barter’s Hill, used with permission of City of St. John’s Archives",
+    "checked": true,
+    "src": "look-paintshop",
+    "page": 9,
+    "basis": "photo",
+    "why": "The photograph has no date. The cars suggest the later 1950s."
+   }
+  ]
+ },
+ "41-bartershill-22-26": {
+  "title": "B. H. Grocery",
+  "summary": "John Ryan, a printer and by 1904 a foreman at the Daily News, lived here from 1894 to 1904, and Ann O’Neil, a widow, from 1898 to 1915. In 1913 Mrs. Jemima Pearce sold clothing at No. 22. Six Moaklers were there in 1919: a soldier, a seaman, a tinsmith, a telegraph clerk and two men at the tobacco factory. The plans of 1925 and 1946 mark a shop at No. 26. It was the B. H. Grocery, kept by Agnes Grills in 1932 and Walter Wescott in 1936. Leo P. Moakler, at No. 24 in 1936, was a compiler of the Newfoundland Directories, the book that gives this address.",
+  "summary_src": [
+   {
+    "id": "dir-1894-97",
+    "page": 358
+   },
+   {
+    "id": "dir-1898",
+    "page": 337
+   },
+   {
+    "id": "dir-1904",
+    "page": 303
+   },
+   {
+    "id": "dir-1898",
+    "page": 300
+   },
+   {
+    "id": "dir-1915",
+    "page": 263
+   },
+   {
+    "id": "dir-1913",
+    "page": 307
+   },
+   {
+    "id": "dir-1919",
+    "page": 189
+   },
+   {
+    "id": "plan-1925",
+    "page": 10
+   },
+   {
+    "id": "plan-1946",
+    "page": 9
+   },
+   {
+    "id": "dir-1932",
+    "page": 195
+   },
+   {
+    "id": "dir-1936",
+    "page": 153
+   },
+   {
+    "id": "dir-1936",
+    "page": 437
+   }
+  ],
+  "drop": [
+   "Cooper Peter, seaman, h 26 Barter's Hill",
+   "Murphy Maurice, carpenter, h 26 Barter's Hill",
+   "Pearce Jemima, 22 Barter's Hill"
+  ],
+  "fix": [
+   {
+    "quote": "O'Neil James, cooper, 5 Cuddihy's, h 22 Barter's Hill",
+    "work": "cooper"
+   },
+   {
+    "quote": "Carew Thomas, rep. Evening Herald, h 24 Barter's Hill",
+    "work": "reporter, Evening Herald"
+   },
+   {
+    "quote": "O'NEILL WM J, West End Tobacco Store and Billiard Saloon, 365 Water west. bds 22 Barter's Hill. See adv",
+    "who": "William J. O’Neill",
+    "last": "O'Neill",
+    "work": "tobacco store and billiard saloon on Water Street"
+   },
+   {
+    "quote": "Hudson Wm G, upholsterer, 52 Flower Hill, h 22 Barter's Hill",
+    "work": "upholsterer on Flower Hill"
+   },
+   {
+    "quote": "Kennedy Terence, emp S B Kesner, h 26 Barter's Hill",
+    "work": "employee of S. B. Kesner"
+   },
+   {
+    "quote": "Moore Michael, emp Can Iron & Metal Co, bds 26 Barter's Hill",
+    "work": "employee of the Canadian Iron & Metal Co."
+   },
+   {
+    "quote": "Moakler James Office hand Tobacco Factory 22 Barter's Hill",
+    "who": "James Moakler",
+    "last": "Moakler",
+    "work": "office hand, tobacco factory"
+   },
+   {
+    "quote": "Moakler Wm Bond Store Tobacco Factory 22 Barter's Hill",
+    "who": "William Moakler",
+    "last": "Moakler",
+    "work": "bond store, tobacco factory"
+   },
+   {
+    "quote": "Moakler Wm 22 Barters Hill",
+    "who": "William Moakler",
+    "last": "Moakler",
+    "work": "tinsmith"
+   },
+   {
+    "quote": "Crills Wm seaman Bowring Bros h 26 Barter's Hill '",
+    "who": "William Grills",
+    "last": "Grills",
+    "work": "seaman, Bowring Brothers"
+   },
+   {
+    "quote": "26 Grills Wm",
+    "who": "William Grills",
+    "last": "Grills",
+    "work": "seaman, Bowring Brothers"
+   },
+   {
+    "quote": "Grills Miss Agnes prop B H Grocery Store res 26 Barter's Hill",
+    "work": "proprietor, B. H. Grocery Store"
+   },
+   {
+    "quote": "Grills Miss Agnes elk B H Grocery h 26 Barter's Hill",
+    "work": "clerk, B. H. Grocery"
+   },
+   {
+    "quote": "Grills Miss Bride grocy 34 Flower Hill h 26 Barter's Hill",
+    "work": "grocery at 34 Flower Hill"
+   },
+   {
+    "quote": "Holmes Capt Willis freighter h 24 Barter's Hill",
+    "who": "Captain Willis Holmes",
+    "last": "Holmes",
+    "work": "freighter"
+   },
+   {
+    "quote": "Moakler Leo P compiler Nfld Directories h 24 Barter's Hill",
+    "who": "Leo P. Moakler",
+    "last": "Moakler",
+    "work": "compiler, Newfoundland Directories"
+   },
+   {
+    "quote": "Moakler Mrs Josephine hsehldr h 24 Barter's Hill",
+    "who": "Mrs. Josephine Moakler",
+    "last": "Moakler",
+    "work": null
+   },
+   {
+    "quote": "Moakler Roderick J tnsmth h 24 Barter's Hill T. & M. Winter Agents logo.",
+    "work": "tinsmith"
+   },
+   {
+    "quote": "B-H Grocery 26 Barters Hill",
+    "who": "B. H. Grocery",
+    "last": null,
+    "work": "Walter Wescott, proprietor"
+   },
+   {
+    "quote": "26 BH Grocery Walter",
+    "who": "B. H. Grocery",
+    "last": null,
+    "work": "Walter Wescott, proprietor"
+   },
+   {
+    "quote": "Westcott Walter 26 Barter's Hill",
+    "who": "Walter Wescott",
+    "last": "Wescott",
+    "work": "B. H. Grocery"
+   },
+   {
+    "quote": "Greene, Mrs. A., 34 Henry ............. ....L | Grills, Miss Margaret, 26 Barter’s ...F",
+    "who": "Miss Margaret Grills",
+    "last": "Grills"
+   },
+   {
+    "quote": "Miss Margaret, 26 Barter’s F",
+    "who": "Miss Margaret Grills",
+    "last": "Grills"
+   }
+  ],
+  "signs": [
+   [
+    1913,
+    1914,
+    "MRS. J. PEARCE",
+    "Clothing"
+   ],
+   [
+    1932,
+    1936,
+    "B. H. GROCERY",
+    ""
+   ]
+  ],
+  "entries": [
+   {
+    "year": 1894,
+    "kind": "directory",
+    "text": "Mrs. William March.",
+    "quote": "March Mrs William, h 24 Barter's Hill",
+    "checked": true,
+    "src": "dir-1894-97",
+    "page": 292,
+    "basis": "printed",
+    "who": "Mrs. William March",
+    "tenure": "householder"
+   },
+   {
+    "year": 1913,
+    "kind": "directory",
+    "text": "Mrs. Jemima Pearce, clothing dealer.",
+    "quote": "Pearce Mrs Jemima, clothing dealer, 22 Barter's Hill, h do",
+    "src": "dir-1913",
+    "page": 307,
+    "basis": "printed",
+    "who": "Mrs. Jemima Pearce",
+    "work": "clothing dealer",
+    "tenure": "householder"
+   },
+   {
+    "year": 1919,
+    "kind": "directory",
+    "text": "Albert Moakler, seaman, Baine, Johnson & Co..",
+    "quote": "Moakler Albert seaman Baine, Johnson 22 Barter's Hill",
+    "src": "dir-1919",
+    "page": 189,
+    "basis": "printed",
+    "who": "Albert Moakler",
+    "work": "seaman, Baine, Johnson & Co."
+   },
+   {
+    "year": 1919,
+    "kind": "directory",
+    "text": "Thomas Moakler, tinsmith.",
+    "quote": "Moakler Thomas tinsmith Shop Water, 22 Barter's Hill",
+    "src": "dir-1919",
+    "page": 189,
+    "basis": "printed",
+    "who": "Thomas Moakler",
+    "work": "tinsmith"
+   },
+   {
+    "year": 1919,
+    "kind": "directory",
+    "text": "J. Hamilton, longshoreman, Harvey & Co..",
+    "quote": "Hamilton J longshoreman Harvey & Co 24 Barter's Hill",
+    "src": "dir-1919",
+    "page": 162,
+    "basis": "printed",
+    "who": "J. Hamilton",
+    "work": "longshoreman, Harvey & Co."
+   },
+   {
+    "year": 1948,
+    "kind": "telephone",
+    "text": "Mrs. Josephine Moakler.",
+    "quote": "Moakler, Mrs. Josephine, 24 Barter's",
+    "checked": true,
+    "src": "tel-1948",
+    "page": 104,
+    "basis": "printed",
+    "who": "Mrs. Josephine Moakler"
+   },
+   {
+    "year": 1958,
+    "kind": "photo",
+    "text": "A colour photograph of the hill shows the house in brown, with a row of dormers in the mansard roof and high wooden steps to its lower door.",
+    "quote": "Barter’s Hill, used with permission of City of St. John’s Archives",
+    "checked": true,
+    "src": "look-paintshop",
+    "page": 9,
+    "basis": "photo",
+    "why": "The photograph has no date. The cars suggest the later 1950s."
+   }
+  ]
+ },
+ "41-bartershill-28-30": {
+  "summary": "John Evans, a carpenter, lived at No. 30 from 1904 to 1915. At No. 28 in 1904 Nathaniel Sparks, a labourer, had a printer, a clerk and a barber boarding, all named Sparks. John Angel, a baker, was here from 1919 to 1928, and Mrs. Annie Martin from 1937 to 1950. By 1946 Louis A. Young, a “qualified radiotrician”, repaired radios at No. 28. If you despaired of “your old worthless radio”, the advertisement said, a call to Young “will undoubtedly save it from the junk pile”.",
+  "summary_src": [
+   {
+    "id": "dir-1904",
+    "page": 154
+   },
+   {
+    "id": "dir-1915",
+    "page": 146
+   },
+   {
+    "id": "dir-1904",
+    "page": 319
+   },
+   {
+    "id": "dir-1919",
+    "page": 114
+   },
+   {
+    "id": "dir-1924",
+    "page": 75
+   },
+   {
+    "id": "dir-1928",
+    "page": 20
+   },
+   {
+    "id": "tel-1937",
+    "page": 65
+   },
+   {
+    "id": "tel-1950",
+    "page": 118
+   },
+   {
+    "id": "tel-1946",
+    "page": 152
+   },
+   {
+    "id": "tel-1948",
+    "page": 155
+   }
+  ],
+  "drop": [
+   "28 Hampden",
+   "30 Parsons Mrs. John"
+  ],
+  "fix": [
+   {
+    "quote": "Sparke Isaac, clerk (Royal Stores), bds 28 Barter's Hill",
+    "who": "Isaac Sparks",
+    "last": "Sparks",
+    "work": "clerk, Royal Stores"
+   },
+   {
+    "quote": "Kearney Joseph, express drvr R Callahan, bds 28 Barter's Hill",
+    "work": "express driver, R. Callahan"
+   },
+   {
+    "quote": "Martin Miss Sadie bkbndr Dicks & Co Ltd h 30 Barter's Hill",
+    "work": "bookbinder, Dicks & Co."
+   },
+   {
+    "quote": "Woodfine George broommkr Canadian National Institute for the Blind of Nfld bds 30 Barter's Hill",
+    "work": "broom maker, Canadian National Institute for the Blind"
+   },
+   {
+    "quote": "Mrs. Annie, 30 Barter’s........",
+    "who": "Mrs. Annie Martin",
+    "last": "Martin"
+   },
+   {
+    "quote": "Martin, . Annie, 30 Barter’s........ A",
+    "who": "Mrs. Annie Martin",
+    "last": "Martin"
+   },
+   {
+    "quote": "Granter James 30 Barter’s ......................... A (Green L J 49 Bennett .....202.).98..4....4 H",
+    "who": "James Granter",
+    "last": "Granter"
+   }
+  ],
+  "signs": [
+   [
+    1946,
+    1949,
+    "LOUIS A. YOUNG",
+    "Radio Servicing"
+   ]
+  ],
+  "entries": [
+   {
+    "year": 1936,
+    "kind": "directory",
+    "text": "Alexander Martin, plasterer, E. Shute.",
+    "quote": "Martin Alexander plstr E Shute bds 30 Barter's Hill",
+    "src": "dir-1936",
+    "page": 426,
+    "basis": "printed",
+    "who": "Alexander Martin",
+    "work": "plasterer, E. Shute",
+    "tenure": "boarder"
+   },
+   {
+    "year": 1936,
+    "kind": "directory",
+    "text": "Charles Martin, gardener, Victoria Park.",
+    "quote": "Martin Charles gdnr Victoria Park h 30 Barter's Hill",
+    "src": "dir-1936",
+    "page": 426,
+    "basis": "printed",
+    "who": "Charles Martin",
+    "work": "gardener, Victoria Park",
+    "tenure": "householder"
+   },
+   {
+    "year": 1946,
+    "kind": "telephone",
+    "text": "Louis A. Young, radio repairs.",
+    "quote": "If its new and good we can make it better, and even if you do despair about your old worthless radio, a call from 2837 will undoubtedly save it from the junk pile.",
+    "src": "tel-1946",
+    "page": 152,
+    "basis": "printed",
+    "who": "Louis A. Young",
+    "work": "radio repairs"
+   },
+   {
+    "year": 1948,
+    "kind": "telephone",
+    "text": "Louis A. Young, radio servicing.",
+    "quote": "Is longer in the business and the only full time Radiotrician in the country with wide experience on all make radios",
+    "src": "tel-1948",
+    "page": 155,
+    "basis": "printed",
+    "who": "Louis A. Young",
+    "work": "radio servicing"
+   },
+   {
+    "year": 1958,
+    "kind": "photo",
+    "text": "A colour photograph of the hill shows this three-storey house faced with a pink covering made to look like brick, with a bay window beside the door.",
+    "quote": "Barter’s Hill, used with permission of City of St. John’s Archives",
+    "checked": true,
+    "src": "look-paintshop",
+    "page": 9,
+    "basis": "photo",
+    "why": "The photograph has no date. The cars suggest the later 1950s."
+   }
+  ]
+ },
+ "41-bartershill-32": {
+  "summary": "Thomas Carew, a reporter, is the first person on record in this three-storey house, in 1898. It held two or three households at a time, at 32, 32a and 32½. Jacob Breen, a shoemaker, and Walter Davis, a moulder, were here in 1904, and in 1908 Edward and Robert Pierce, who drove carts for Ayre & Sons. Thomas Pope, a blacksmith, was at 32½ from 1913 to 1919. James Hamilton, a labourer, came by 1924, and Mrs. J. Hamilton still had a telephone here in 1950. By the late 1950s the front was bare boards, and the door and window at street level were boarded up.",
+  "summary_src": [
+   {
+    "id": "plan-1893",
+    "page": 7
+   },
+   {
+    "id": "dir-1898",
+    "page": 131
+   },
+   {
+    "id": "dir-1904",
+    "page": 94
+   },
+   {
+    "id": "dir-1904",
+    "page": 136
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 343
+   },
+   {
+    "id": "dir-1913",
+    "page": 318
+   },
+   {
+    "id": "dir-1919",
+    "page": 210
+   },
+   {
+    "id": "dir-1924",
+    "page": 186
+   },
+   {
+    "id": "dir-1936",
+    "page": 321
+   },
+   {
+    "id": "tel-1950",
+    "page": 95
+   },
+   {
+    "id": "look-paintshop",
+    "page": 9
+   }
+  ],
+  "drop": [
+   "32 Brew Jacob",
+   "32 Roelis Henry"
+  ],
+  "fix": [
+   {
+    "quote": "Pierce Edward,, carter Ayre & Sons, Ltd, 32 Barter's Hill",
+    "work": "carter, Ayre & Sons"
+   },
+   {
+    "quote": "Pierce Robert, carter Ayre & Sons, Ltd, 32 Barter's Hill",
+    "work": "carter, Ayre & Sons"
+   },
+   {
+    "quote": "Gorman Chesley A 32 Barter’s",
+    "who": "Chesley A. Gorman",
+    "last": "Gorman"
+   },
+   {
+    "quote": "32 Hamilton James",
+    "who": "James Hamilton",
+    "last": "Hamilton",
+    "work": "labourer"
+   }
+  ],
+  "signs": [],
+  "entries": [
+   {
+    "year": 1904,
+    "kind": "directory",
+    "text": "Mary Redmond, widow of James.",
+    "quote": "Redmond Mary, wid. James, h 32½ Barter's Hill",
+    "src": "dir-1904",
+    "page": 292,
+    "basis": "printed",
+    "who": "Mary Redmond",
+    "work": "widow of James",
+    "tenure": "householder"
+   },
+   {
+    "year": 1908,
+    "kind": "directory",
+    "text": "Bartholomew Evans, wheelwright.",
+    "quote": "Evans Bartholonew, wheelwright, h 32a Barter's Hill",
+    "src": "dir-1908-09",
+    "page": 185,
+    "basis": "printed",
+    "who": "Bartholomew Evans",
+    "work": "wheelwright",
+    "tenure": "householder"
+   },
+   {
+    "year": 1913,
+    "kind": "directory",
+    "text": "Thomas Pope, blacksmith, James Brennan.",
+    "quote": "Pope Thomas, blacksmith Jas Brennan, h 32½ Barter's Hill",
+    "src": "dir-1913",
+    "page": 318,
+    "basis": "printed",
+    "who": "Thomas Pope",
+    "work": "blacksmith, James Brennan",
+    "tenure": "householder"
+   },
+   {
+    "year": 1913,
+    "kind": "directory",
+    "text": "Mary Tobin, widow of James.",
+    "quote": "Tobin Mary, wid James, h 32a Barter's Hill",
+    "src": "dir-1913",
+    "page": 392,
+    "basis": "printed",
+    "who": "Mary Tobin",
+    "work": "widow of James",
+    "tenure": "householder"
+   },
+   {
+    "year": 1913,
+    "kind": "directory",
+    "text": "Margaret Tobin, Imperial Tobacco factory.",
+    "quote": "Tobin Margaret, emp Imp Tob Facty, bds 32 a Barter's Hill",
+    "src": "dir-1913",
+    "page": 392,
+    "basis": "printed",
+    "who": "Margaret Tobin",
+    "work": "Imperial Tobacco factory",
+    "tenure": "boarder"
+   },
+   {
+    "year": 1913,
+    "kind": "directory",
+    "text": "Peter Tobin, labourer, Franklin & Co..",
+    "quote": "Tobin Peter, laborer Franklin & Co, bds 32a Barter's Hill",
+    "src": "dir-1913",
+    "page": 392,
+    "basis": "printed",
+    "who": "Peter Tobin",
+    "work": "labourer, Franklin & Co.",
+    "tenure": "boarder"
+   },
+   {
+    "year": 1913,
+    "kind": "directory",
+    "text": "Agnes Wall, Royal Stores.",
+    "quote": "Wall Agnes, emp Royal Stores, bds 32½ Barter's Hill",
+    "src": "dir-1913",
+    "page": 402,
+    "basis": "printed",
+    "who": "Agnes Wall",
+    "work": "Royal Stores",
+    "tenure": "boarder"
+   },
+   {
+    "year": 1915,
+    "kind": "directory",
+    "text": "Thomas Pope, blacksmith.",
+    "quote": "Pope Thomas, blacksmith, h 32½ Barter's Hill",
+    "src": "dir-1915",
+    "page": 279,
+    "basis": "printed",
+    "who": "Thomas Pope",
+    "work": "blacksmith",
+    "tenure": "householder"
+   },
+   {
+    "year": 1919,
+    "kind": "directory",
+    "text": "Thomas Pope, blacksmith, Joseph Miller.",
+    "quote": "Pope Thomas blacksmith Jos Miller 32½ Barter's Hill",
+    "src": "dir-1919",
+    "page": 210,
+    "basis": "printed",
+    "who": "Thomas Pope",
+    "work": "blacksmith, Joseph Miller"
+   },
+   {
+    "year": 1924,
+    "kind": "directory",
+    "text": "Robert Power.",
+    "quote": "32½ Power Robert",
+    "checked": true,
+    "src": "dir-1924",
+    "page": 14,
+    "basis": "printed",
+    "who": "Robert Power"
+   },
+   {
+    "year": 1932,
+    "kind": "directory",
+    "text": "Mrs. J. Parsons, widow.",
+    "quote": "Parsons Mrs J wid res 36 Barter's Hill",
+    "src": "dir-1932",
+    "page": 310,
+    "basis": "printed",
+    "who": "Mrs. J. Parsons",
+    "work": "widow",
+    "tenure": "living here"
+   },
+   {
+    "year": 1958,
+    "kind": "photo",
+    "text": "A colour photograph of the hill shows the front of this house in bare, weathered boards, with the door and window at street level boarded up.",
+    "quote": "Barter’s Hill, used with permission of City of St. John’s Archives",
+    "checked": true,
+    "src": "look-paintshop",
+    "page": 9,
+    "basis": "photo",
+    "why": "The photograph has no date. The cars suggest the later 1950s."
+   }
+  ]
+ },
+ "41-bartershill-34": {
+  "summary": "Maurice Murphy, a carpenter, lived in this small mansard-roofed house from 1894, when it was new, until 1928. In that time its number changed twice, from 26 to 34 and then to 38. In 1913 Murphy was a carpenter with W. J. Ellis. In 1932 and 1936 Miss Annie Murphy was here, an operator at the Newfoundland Clothing Company. A colour photograph of the late 1950s shows the house painted dark red all over, trim and all.",
+  "summary_src": [
+   {
+    "id": "plan-1893",
+    "page": 7
+   },
+   {
+    "id": "dir-1894-97",
+    "page": 322
+   },
+   {
+    "id": "dir-1898",
+    "page": 287
+   },
+   {
+    "id": "dir-1928",
+    "page": 336
+   },
+   {
+    "id": "dir-1913",
+    "page": 268
+   },
+   {
+    "id": "dir-1932",
+    "page": 280
+   },
+   {
+    "id": "dir-1936",
+    "page": 454
+   },
+   {
+    "id": "look-paintshop",
+    "page": 9
+   }
+  ],
+  "drop": [
+   "34 Murphy Wallace"
+  ],
+  "fix": [
+   {
+    "quote": "Flynn James 38 Barter’s ..0.......00...0..000-.  F",
+    "who": "James Flynn",
+    "last": "Flynn"
+   }
+  ],
+  "signs": [],
+  "entries": [
+   {
+    "year": 1894,
+    "kind": "directory",
+    "text": "Maurice Murphy, carpenter.",
+    "quote": "Murphy Maurice, carpenter, h 26 Barter's Hill",
+    "src": "dir-1894-97",
+    "page": 322,
+    "basis": "likely",
+    "why": "The 1893 plan prints both 26 and 34 on this house. Murphy is at 26 in 1894 and at 34 from 1898.",
+    "who": "Maurice Murphy",
+    "work": "carpenter",
+    "tenure": "householder"
+   },
+   {
+    "year": 1894,
+    "kind": "directory",
+    "text": "Peter Cooper, seaman.",
+    "quote": "Cooper Peter, seaman, h 26 Barter's Hill",
+    "src": "dir-1894-97",
+    "page": 160,
+    "basis": "likely",
+    "why": "The 1893 plan prints both 26 and 34 on this house. Murphy is at 26 in 1894 and at 34 from 1898.",
+    "who": "Peter Cooper",
+    "work": "seaman",
+    "tenure": "householder"
+   },
+   {
+    "year": 1919,
+    "kind": "directory",
+    "text": "M. Murphy, carpenter, E. & M. Kennedy.",
+    "quote": "Murphy M carpenter E & M Kennedy 34 Barter's Hill",
+    "src": "dir-1919",
+    "page": 194,
+    "basis": "printed",
+    "who": "M. Murphy",
+    "work": "carpenter, E. & M. Kennedy"
+   },
+   {
+    "year": 1924,
+    "kind": "directory",
+    "text": "Wallace Murphy, carpenter, M. & E. Kennedy.",
+    "quote": "Murphy Wallace carp M & E Kennedy h 34 Barter's Hill",
+    "src": "dir-1924",
+    "page": 262,
+    "basis": "printed",
+    "who": "Wallace Murphy",
+    "work": "carpenter, M. & E. Kennedy",
+    "tenure": "householder"
+   },
+   {
+    "year": 1958,
+    "kind": "photo",
+    "text": "A colour photograph of the hill shows the house painted dark red all over, with two round-headed dormers and a deep hood over the porch and door.",
+    "quote": "Barter’s Hill, used with permission of City of St. John’s Archives",
+    "checked": true,
+    "src": "look-paintshop",
+    "page": 9,
+    "basis": "photo",
+    "why": "The photograph has no date. The cars suggest the later 1950s."
+   }
+  ]
+ },
+ "41-bartershill-36": {
+  "summary": "In 1898 this was the home of Joseph Basha, a peddler. The Bashas are understood to have come from Baalbek in Lebanon. The directory printed the name as “Basher”, and listed four more of them, all traders, across the street at No. 29. George Thorne, a cooper, was here in 1904 and Herbert Moyst, a street car conductor, in 1908. Cornelius Glynn, of the repair department at the Royal Stores, was here by 1913 and the O’Neills from 1919 to 1928. Patrick Walsh, who worked for the Municipal Council, stayed longest, from 1932 to 1954.",
+  "summary_src": [
+   {
+    "id": "dir-1898",
+    "page": 104
+   },
+   {
+    "id": "look-leb",
+    "page": 112
+   },
+   {
+    "id": "dir-1904",
+    "page": 333
+   },
+   {
+    "id": "dir-1908-09",
+    "page": 309
+   },
+   {
+    "id": "dir-1913",
+    "page": 165
+   },
+   {
+    "id": "dir-1915",
+    "page": 163
+   },
+   {
+    "id": "dir-1919",
+    "page": 203
+   },
+   {
+    "id": "dir-1928",
+    "page": 361
+   },
+   {
+    "id": "dir-1932",
+    "page": 389
+   },
+   {
+    "id": "dir-1936",
+    "page": 636
+   },
+   {
+    "id": "tel-1954",
+    "page": 205
+   }
+  ],
+  "drop": [
+   "Lacey Richard, h 36 Barter's Hill.",
+   "Collins Joseph, laborer, h 36 Barter's Hill"
+  ],
+  "fix": [
+   {
+    "quote": "Moyst Herbert, conductor street cars, h 36 Barter's Hill",
+    "work": "street car conductor"
+   },
+   {
+    "quote": "Glynn Cornelius, foreman Royal Stores Repair Dept, h 36 Barter's Hill",
+    "work": "foreman, Royal Stores repair department"
+   },
+   {
+    "quote": "O'Neill Frank emp Imperial Oil Co Ltd h 36 Barter's Hill",
+    "work": "Imperial Oil Co."
+   },
+   {
+    "quote": "O'Neill Gilbert checker Anglo Am Tel Co bds 36 Barter's Hill",
+    "work": "checker, Anglo-American Telegraph Co."
+   },
+   {
+    "quote": "O'Neill G clk Anglo-Am Tel Co h 40 Barter's Hill",
+    "work": "clerk, Anglo-American Telegraph Co."
+   },
+   {
+    "quote": "O'Neill James F clk Dept Public Works h 40 Barter's Hill",
+    "work": "clerk, Department of Public Works"
+   },
+   {
+    "quote": "Walsh Patrick emp Municipal Council h 40 Barter's Hill",
+    "work": "Municipal Council"
+   },
+   {
+    "quote": "Patrick 40 Barter’s",
+    "who": "Patrick Walsh",
+    "last": "Walsh"
+   }
+  ],
+  "signs": [],
+  "entries": [
+   {
+    "year": 1898,
+    "kind": "book",
+    "text": "Joseph Basha is a peddler here. A history of the Lebanese families of Newfoundland says that all the Bashas are understood to have come from Baalbek, and that Joseph later went to Bell Island.",
+    "quote": "Joseph “Basher” as a peddler, residing at 36 Barter’s Hill",
+    "checked": true,
+    "src": "look-leb",
+    "page": 112,
+    "basis": "printed"
+   },
+   {
+    "year": 1919,
+    "kind": "directory",
+    "text": "F. O’Neil, weigh master, Standard Oil Co..",
+    "quote": "O'Neil F weight master Standard Oil Co 36 Barter's Hill",
+    "src": "dir-1919",
+    "page": 203,
+    "basis": "printed",
+    "who": "F. O’Neil",
+    "work": "weigh master, Standard Oil Co."
+   },
+   {
+    "year": 1958,
+    "kind": "photo",
+    "text": "A colour photograph of the hill shows the house with white walls and a grey mansard roof. A round-headed dormer and a tiny pointed one stand side by side in it.",
+    "quote": "Barter’s Hill, used with permission of City of St. John’s Archives",
+    "checked": true,
+    "src": "look-paintshop",
+    "page": 9,
+    "basis": "photo",
+    "why": "The photograph has no date. The cars suggest the later 1950s."
+   }
+  ]
+ },
+ "41-bartershill-arb55": {
+  "summary": "James Doyle, a labourer, lived in this house in 1885. In 1890 it was the home of James O’Neill, a cooper, and Mrs. James O’Neill kept a grocery here and at 5 Cuddihy’s Lane. The house was gone by 1893.",
+  "summary_src": [
+   {
+    "id": "dir-1885-86",
+    "page": 68
+   },
+   {
+    "id": "dir-1890",
+    "page": 261
+   },
+   {
+    "id": "plan-1889",
+    "page": 7
+   },
+   {
+    "id": "plan-1893",
+    "page": 7
+   }
+  ],
+  "signs": [
+   [
+    1890,
+    1892,
+    "MRS. J. O’NEILL",
+    "Grocer"
+   ]
+  ],
+  "entries": [
+   {
+    "year": 1885,
+    "kind": "directory",
+    "text": "James Doyle, labourer.",
+    "quote": "Doyle, James, laborer, 24 Barter's hill.",
+    "src": "dir-1885-86",
+    "page": 68,
+    "basis": "printed",
+    "who": "James Doyle",
+    "work": "labourer"
+   },
+   {
+    "year": 1890,
+    "kind": "directory",
+    "text": "Mrs. James O’Neill, grocer.",
+    "quote": "Mrs James, grocer 5 Cuddihy's lane and 24 Barter's Hill, res same.",
+    "src": "dir-1890",
+    "page": 261,
+    "basis": "printed",
+    "who": "Mrs. James O’Neill",
+    "work": "grocer",
+    "tenure": "living here"
+   }
+  ]
+ }
+}

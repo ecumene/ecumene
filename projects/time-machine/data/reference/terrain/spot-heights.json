@@ -1,0 +1,433 @@
+{
+ "about": "Every height in brackets on sheet 7, read by eye. Pixels are at 200 dpi: 1880 = PDF page 8, 1893 = page 7, 1914 = page 8, 1925 = page 10. world is from the 1914 matrix. lidar_today_m and used_m are metres above present mean sea level.",
+ "key": [
+  {
+   "year": 1914,
+   "sheet": 1,
+   "quote": "FIGURES IN BRACKETS THUS (50') DENOTE RELATIVE HEIGHTS OF GROUND"
+  },
+  {
+   "year": 1925,
+   "sheet": "1A",
+   "quote": "BRACKETS (130') - RELATIVE GRADE ELEVATION"
+  }
+ ],
+ "harbour_note": [
+  {
+   "year": 1880,
+   "quote": "H.W.= 6' L.W.= 0'",
+   "px": [1447, 3007]
+  },
+  {
+   "year": 1914,
+   "quote": "(H.W.= 6') (L.W.= 0')",
+   "px": [1370, 2985]
+  },
+  {
+   "year": 1925,
+   "quote": "(L.W. 0' H.W 6')",
+   "px": [1212, 3200]
+  }
+ ],
+ "datum": {
+  "zero": "low water of spring tides",
+  "why": "The plans only say H.W. 6', L.W. 0'. Charts of 1856 and 1862 give 6 feet as the rise of spring tides, so 0 is low water of spring tides: an inference.",
+  "tide_notes": [
+   {
+    "quote": "High Water full and change, 7 hours, 50 minutes. Spring Tides 6 feet. Neaps 3 1/2 feet.",
+    "source": "F. R. Page, Chart of the Harbour and Narrows, and Plan of the Town of St. John's, Newfoundland, 10 June 1856"
+   },
+   {
+    "quote": "H.W.F & C. VIIh 30m Springs rise 6 feet Neaps 4 feet.",
+    "source": "Admiralty chart 298, St. John's Harbour, surveyed by Captain Orlebar 1862, published 1864"
+   }
+  ],
+  "below_mean_sea_level_m": 1.19,
+  "how": "middle difference between the lidar and the plan at the 9 street corners below 100 ft that kept their level",
+  "spread_m": [-2.83, 2.65],
+  "city_datum": {
+   "quote": "Elevations Refer to Datum Mark ATD 1912 Cut on East Face of Granite Pillar of the Court House and which is 23'8\" above L.W. Ordinary S. Tides.",
+   "source": "W. P. Ryan, City Engineer, Map of Saint John's Newfoundland, 1932, https://collections.mun.ca/digital/collection/maps/id/171"
+  }
+ },
+ "verdict": "Most of the figures were printed in 1880 and copied into later editions; (151') first shows in 1893, (147') and (70') in 1914. Once the zero is allowed for, 8 of the 9 street corners below 100 ft are within 1.6 m of the lidar and (60') at Carter's Hill is 3.8 m too low. In the upper town the figures are 3 to 9 m too high, on streets whose old houses still stand, so (147') and (151') are not used: Wickford Street was about 38 m above mean sea level, not 44.",
+ "tide_m_above_mean_sea_level": {
+  "mean_water": 0.0,
+  "mean_high_water": 0.37,
+  "mean_low_water": -0.38,
+  "high_water_large_tide": 0.82,
+  "low_water_large_tide": -0.75,
+  "highest_recorded": 1.55,
+  "lowest_recorded": -1.24
+ },
+ "sheet7": [
+  {
+   "feet": 147,
+   "printed": "(147')",
+   "where": "Lime St, Wickford St and Codner's Lane",
+   "px": {
+    "1914": [1371, 166],
+    "1925": [1358, 195]
+   },
+   "world": [-64.3, 69.7],
+   "plan_m": 44.81,
+   "lidar_today_m": 37.83,
+   "lidar_within_6m": [37.02, 38.53],
+   "lidar_minus_plan_m": -6.98,
+   "since_then": "same level",
+   "used_m": 37.9
+  },
+  {
+   "feet": 151,
+   "printed": "(151')",
+   "where": "Carter's Hill and Wickford St",
+   "px": {
+    "1893": [2573, 60],
+    "1914": [2537, 206],
+    "1925": [2547, 182]
+   },
+   "world": [6.9, 187.6],
+   "plan_m": 46.02,
+   "lidar_today_m": 38.29,
+   "lidar_within_6m": [37.84, 39.02],
+   "lidar_minus_plan_m": -7.73,
+   "since_then": "same level; the ground south of it was cut down in the 1960s",
+   "used_m": 38.3
+  },
+  {
+   "feet": 35,
+   "printed": "(35')",
+   "where": "New Gower St, Queen St and Barter's Hill",
+   "px": {
+    "1880": [119, 1219],
+    "1893": [136, 1194],
+    "1914": [191, 1321],
+    "1925": [148, 1332]
+   },
+   "world": [-12.5, -117.8],
+   "plan_m": 10.67,
+   "lidar_today_m": 9.48,
+   "lidar_within_6m": [9.24, 9.74],
+   "lidar_minus_plan_m": -1.19,
+   "since_then": "same level",
+   "used_m": 9.5
+  },
+  {
+   "feet": 38,
+   "printed": "(38')",
+   "where": "New Gower St and Adelaide St",
+   "px": {
+    "1880": [1139, 1146],
+    "1893": [1197, 1132]
+   },
+   "world": [31.1, -19.5],
+   "plan_m": 11.58,
+   "lidar_today_m": 10.31,
+   "lidar_within_6m": [10.05, 10.59],
+   "lidar_minus_plan_m": -1.27,
+   "since_then": "same level",
+   "used_m": 10.3
+  },
+  {
+   "feet": 50,
+   "printed": "(50')",
+   "where": "New Gower St, Gower St and Duckworth St",
+   "px": {
+    "1880": [1959, 1101],
+    "1893": [1899, 1102]
+   },
+   "world": [74.8, 62.3],
+   "plan_m": 15.24,
+   "lidar_today_m": 13.75,
+   "lidar_within_6m": [13.4, 14.13],
+   "lidar_minus_plan_m": -1.49,
+   "since_then": "same level",
+   "used_m": 13.8
+  },
+  {
+   "feet": 60,
+   "printed": "(60')",
+   "where": "Gower St, Queen's Rd and Carter's Hill",
+   "px": {
+    "1880": [2606, 1015],
+    "1893": [2605, 1010],
+    "1914": [2589, 1069],
+    "1925": [2575, 1033]
+   },
+   "world": [104.6, 136.1],
+   "plan_m": 18.29,
+   "lidar_today_m": 20.94,
+   "lidar_within_6m": [20.45, 21.33],
+   "lidar_minus_plan_m": 2.65,
+   "since_then": "same level",
+   "used_m": 20.9
+  },
+  {
+   "feet": 70,
+   "printed": "(70')",
+   "where": "Gower St and Bates Hill",
+   "px": {
+    "1914": [2730, 1064],
+    "1925": [2773, 1025]
+   },
+   "world": [112.5, 150.4],
+   "plan_m": 21.34,
+   "lidar_today_m": 21.39,
+   "lidar_within_6m": [20.9, 21.78],
+   "lidar_minus_plan_m": 0.05,
+   "since_then": "same level",
+   "used_m": 21.4
+  },
+  {
+   "feet": 44,
+   "printed": "(44')",
+   "where": "Duckworth St and Beck's Cove Hill",
+   "px": {
+    "1880": [2668, 1449],
+    "1893": [2655, 1451],
+    "1914": [2720, 1523],
+    "1925": [2752, 1484]
+   },
+   "world": [157.6, 122.2],
+   "plan_m": 13.41,
+   "lidar_today_m": 13.27,
+   "lidar_within_6m": [13.11, 13.48],
+   "lidar_minus_plan_m": -0.14,
+   "since_then": "same level",
+   "used_m": 13.3
+  },
+  {
+   "feet": 20,
+   "printed": "(20')",
+   "where": "Water St, Queen St and Stewart's Cove",
+   "px": {
+    "1880": [81, 2091],
+    "1893": [98, 2081],
+    "1914": [144, 2123],
+    "1925": [131, 2123]
+   },
+   "world": [64.6, -170.1],
+   "plan_m": 6.1,
+   "lidar_today_m": 5.01,
+   "lidar_within_6m": [4.73, 5.18],
+   "lidar_minus_plan_m": -1.09,
+   "since_then": "same level",
+   "used_m": 5.0
+  },
+  {
+   "feet": 23,
+   "printed": "(23')",
+   "where": "Water St, Adelaide St and Codner's Cove",
+   "px": {
+    "1880": [1239, 1996],
+    "1893": [1216, 1992],
+    "1914": [1275, 2062],
+    "1925": [1287, 2043]
+   },
+   "world": [125.6, -53.8],
+   "plan_m": 7.01,
+   "lidar_today_m": 4.9,
+   "lidar_within_6m": [4.54, 5.2],
+   "lidar_minus_plan_m": -2.11,
+   "since_then": "same level",
+   "used_m": 4.9
+  },
+  {
+   "feet": 23,
+   "printed": "(23')",
+   "where": "Water St and Beck's Cove",
+   "px": {
+    "1880": [2660, 1997],
+    "1893": [2619, 2016],
+    "1914": [2631, 2066],
+    "1925": [2658, 2025]
+   },
+   "world": [206.4, 81.1],
+   "plan_m": 7.01,
+   "lidar_today_m": 4.18,
+   "lidar_within_6m": [3.88, 4.47],
+   "lidar_minus_plan_m": -2.83,
+   "since_then": "same level",
+   "used_m": 4.2
+  },
+  {
+   "feet": 10,
+   "printed": "(10')",
+   "where": "Stewart's Cove, harbour end",
+   "px": {
+    "1880": [77, 2754],
+    "1914": [71, 2797],
+    "1925": [61, 2799]
+   },
+   "world": [127.4, -217.3],
+   "plan_m": 3.05,
+   "lidar_today_m": 1.6,
+   "lidar_within_6m": [1.44, 1.84],
+   "lidar_minus_plan_m": -1.45,
+   "since_then": "quay, now inside Harbour Drive",
+   "used_m": 1.6
+  },
+  {
+   "feet": 10,
+   "printed": "(10')",
+   "where": "Quay between piers 30 and 32",
+   "px": {
+    "1880": [331, 2838]
+   },
+   "world": [150.7, -198.4],
+   "plan_m": 3.05,
+   "lidar_today_m": 1.72,
+   "lidar_within_6m": [1.56, 1.8],
+   "lidar_minus_plan_m": -1.33,
+   "since_then": "quay, now inside Harbour Drive",
+   "used_m": 1.6
+  },
+  {
+   "feet": 10,
+   "printed": "(10')",
+   "where": "Quay at piers 35 and 36",
+   "px": {
+    "1880": [816, 2668],
+    "1914": [747, 2689],
+    "1925": [685, 2675]
+   },
+   "world": [156.7, -143.6],
+   "plan_m": 3.05,
+   "lidar_today_m": 1.33,
+   "lidar_within_6m": [1.26, 1.59],
+   "lidar_minus_plan_m": -1.72,
+   "since_then": "quay, now inside Harbour Drive",
+   "used_m": 1.6
+  },
+  {
+   "feet": 10,
+   "printed": "(10')",
+   "where": "Codner's Cove, harbour end",
+   "px": {
+    "1880": [1290, 2564],
+    "1914": [1268, 2572],
+    "1925": [1283, 2573]
+   },
+   "world": [176.0, -84.7],
+   "plan_m": 3.05,
+   "lidar_today_m": 1.11,
+   "lidar_within_6m": [1.09, 1.25],
+   "lidar_minus_plan_m": -1.94,
+   "since_then": "quay, now inside Harbour Drive",
+   "used_m": 1.6
+  },
+  {
+   "feet": 10,
+   "printed": "(10')",
+   "where": "Beck's Cove, harbour end",
+   "px": {
+    "1880": [2530, 2617],
+    "1914": [2479, 2636],
+    "1925": [2528, 2587]
+   },
+   "world": [254.2, 32.2],
+   "plan_m": 3.05,
+   "lidar_today_m": 1.5,
+   "lidar_within_6m": [1.4, 1.68],
+   "lidar_minus_plan_m": -1.55,
+   "since_then": "quay, now inside Harbour Drive",
+   "used_m": 1.6
+  }
+ ],
+ "other_sheets": [
+  {
+   "sheet": "1914 sheet 8",
+   "feet": 101,
+   "where": "New Gower St and Dick's Square",
+   "world": [138, 260],
+   "plan_m": 30.78,
+   "lidar_today_m": 30.94,
+   "lidar_minus_plan_m": 0.16
+  },
+  {
+   "sheet": "1914 sheet 8",
+   "feet": 120,
+   "where": "Queen's Rd west of Long's Hill",
+   "world": [166, 340],
+   "plan_m": 36.58,
+   "lidar_today_m": 35.77,
+   "lidar_minus_plan_m": -0.81
+  },
+  {
+   "sheet": "1914 sheet 8",
+   "feet": 124,
+   "where": "Queen's Rd and Long's Hill",
+   "world": [186, 390],
+   "plan_m": 37.8,
+   "lidar_today_m": 35.76,
+   "lidar_minus_plan_m": -2.04
+  },
+  {
+   "sheet": "1914 sheet 8",
+   "feet": 52,
+   "where": "Duckworth St and McBride's Hill",
+   "world": [294, 272],
+   "plan_m": 15.85,
+   "lidar_today_m": 15.2,
+   "lidar_minus_plan_m": -0.65
+  },
+  {
+   "sheet": "1914 sheet 8",
+   "feet": 80,
+   "where": "Duckworth St and Church Hill",
+   "world": [337, 343],
+   "plan_m": 24.38,
+   "lidar_today_m": 19.55,
+   "lidar_minus_plan_m": -4.83
+  },
+  {
+   "sheet": "1880 sheet 13",
+   "feet": 215,
+   "where": "Carter's Hill and Cookstown Rd",
+   "world": [-90, 234],
+   "plan_m": 65.53,
+   "lidar_today_m": 55.69,
+   "lidar_minus_plan_m": -9.84
+  },
+  {
+   "sheet": "1880 sheet 13",
+   "feet": 220,
+   "where": "LeMarchant Rd west of Boncloddy St",
+   "world": [-293, 115],
+   "plan_m": 67.06,
+   "lidar_today_m": 62.75,
+   "lidar_minus_plan_m": -4.31
+  },
+  {
+   "sheet": "1880 sheet 13",
+   "feet": 242,
+   "where": "LeMarchant Rd and Cookstown Rd",
+   "world": [-225, 239],
+   "plan_m": 73.76,
+   "lidar_today_m": 67.09,
+   "lidar_minus_plan_m": -6.67
+  },
+  {
+   "sheet": "1880 sheet 13",
+   "feet": 247,
+   "where": "Freshwater Rd and LeMarchant Rd",
+   "world": [-219, 297],
+   "plan_m": 75.29,
+   "lidar_today_m": 68.32,
+   "lidar_minus_plan_m": -6.97
+  },
+  {
+   "sheet": "1880 sheet 13",
+   "feet": 270,
+   "where": "Freshwater Rd and Pennywell Rd",
+   "world": [-346, 248],
+   "plan_m": 82.3,
+   "lidar_today_m": 74.26,
+   "lidar_minus_plan_m": -8.04
+  }
+ ],
+ "later_edition": {
+  "year": "1967-1969",
+  "note": "Sheet 19 replaces (151') at Carter's Hill and Wickford Street by (120') = 36.6 m and still prints (147') at Lime Street; it adds (120') at Livingstone Street and Allan's Square and (190') at Cabot and Lime Streets, both within 1 m of the lidar."
+ }
+}

@@ -1,0 +1,16 @@
+# Sheet 7, 1846, block 49 (Adelaide St, New Gower St, the later Williams' Lane), traced from the map of the great fire of 9 June 1846 (printed for the House of Commons in 1851). The points that tie it to the 1914 frame are in data/plan/old-maps/1846.json; places are good to about 2 m. Format: see scripts/plan_tool.py
+# The map shows outlines only: hatched in the pink wash = burned on 9 June 1846, plain outside it = survived. It gives no storeys, walls, roofs, uses, house numbers or owners (so ? and 'other'), and a row of houses is one outline without partitions. It does not say whether sheds and other small buildings were left out.
+# Printed here: ADELAIDE STREET, DUCKWORTH STREET (the later New Gower St). Williams' Lane is drawn without a name.
+# Every building burned. No George Street: blocks 49 and 50 were one, with open ground in the middle. The block line for both stands in this file.
+# New Gower Street is 12 to 14 m wide here, but only 7 to 8 m between x 1410 and 1590, where the front stands 2 to 3 m further into the street than on the 1880 sheet (no more than the error of the map).
+block | 49-50 | 1191.9,1305.0 1202.7,1429.0 1254.5,1419.6 1265.8,1525.3 1272.8,1570.4 1295.3,1801.1 1305.2,1915.5 1307.0,2005.2 1356.0,1999.4 1404.7,1998.8 1452.4,1995.8 1500.7,1993.3 1760.5,1988.0 1757.8,1895.9 1757.8,1657.5 1760.7,1507.4 1774.4,1288.7 1592.2,1267.0 1592.8,1243.7 1477.7,1245.0 1474.4,1251.2 1408.8,1261.4 1379.9,1265.7 1375.2,1277.9 1338.5,1282.9
+
+49-newgower-a01 | main |  | ? | ? | ? | New Gower | other |  | burned 9 June 1846; corner of Adelaide Street, bent around a small yard | 1191.9,1305.0 1338.5,1282.9 1349.8,1353.6 1291.7,1366.4 1287.0,1337.3 1245.0,1345.1 1254.5,1419.6 1202.7,1429.0
+49-newgower-a02 | main |  | ? | ? | ? | New Gower | other |  | burned 9 June 1846 | 1379.9,1265.7 1408.8,1261.4 1416.1,1314.6 1382.7,1322.4 1375.2,1277.9
+49-newgower-a03 | main |  | ? | ? | ? | New Gower | other |  | burned 9 June 1846 | 1408.8,1261.4 1474.4,1251.2 1477.7,1245.0 1592.8,1243.7 1591.4,1302.3 1471.2,1304.9 1416.1,1314.6
+49-newgower-a04 | main |  | ? | ? | ? | New Gower | other |  | burned 9 June 1846; corner of the later Williams' Lane, L-shaped | 1592.2,1267.0 1774.4,1288.7 1760.7,1507.4 1721.6,1508.4 1729.4,1346.7 1592.3,1330.0
+49-adelaide-a01 | main |  | ? | ? | ? | Adelaide | other |  | burned 9 June 1846 | 1265.8,1525.3 1327.9,1518.7 1335.7,1562.1 1272.8,1570.4
+
+fence | street line of New Gower Street, south side | 1338.5,1282.9 1375.2,1277.9
+fence | plot line | 1416.1,1314.6 1449.6,1497.4 1327.9,1518.7
+fence | street line of Adelaide Street, east side | 1254.5,1419.6 1265.8,1525.3

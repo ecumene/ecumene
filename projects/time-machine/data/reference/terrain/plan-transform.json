@@ -1,0 +1,1110 @@
+{
+ "about": "world = matrix x [px, py, 1]: pixels of plan sheet 7 rendered at 200 dpi (x right, y down) to metres east and north of 47.5615 N, 52.7122 W. miss_m = where the corner is today minus where the matrix puts it.",
+ "1914": {
+  "matrix": [
+   [0.059317111, 0.099637655, -155.49158],
+   [0.099637655, -0.059317111, -58.484356]
+  ],
+  "inverse": [
+   [4.4114464, 7.4101076, 1119.3182],
+   [7.4101076, -4.4114464, 894.20875]
+  ],
+  "kind": "similarity",
+  "scale_m_per_px": [0.11596, 0.11596],
+  "turn_deg": [59.23, 59.23],
+  "pdf": "sources/plans/1914/1914.pdf",
+  "page": 8,
+  "size_px": [2791, 3286],
+  "rms_m": {
+   "south_54_corners": 1.22,
+   "north_26_corners": 2.23,
+   "all": 1.62
+  },
+  "affine": {
+   "matrix": [
+    [0.058782035, 0.099918562, -154.90887],
+    [0.09906153, -0.059625313, -56.918771]
+   ],
+   "scale_m_per_px": [0.11519, 0.11636],
+   "turn_deg": [59.32, 59.17],
+   "rms_m": {
+    "south_54_corners": 1.15,
+    "north_26_corners": 1.95,
+    "all": 1.46
+   },
+   "note": "The houses of blocks 42 and 43B move only 0.3 to 1.2 m between the two, so the simpler one is used."
+  },
+  "south_only": {
+   "matrix": [
+    [0.058977204, 0.099916758, -155.33652],
+    [0.099916758, -0.058977204, -59.701776]
+   ],
+   "scale_m_per_px": [0.11602, 0.11602],
+   "turn_deg": [59.45, 59.45],
+   "rms_m": {
+    "south_54_corners": 1.19,
+    "north_26_corners": 2.72
+   },
+   "note": "A check: fitted without the north, it still puts the north houses this near."
+  },
+  "control": [
+   {
+    "name": "288 Water SE",
+    "px": [2542.0, 1971.0],
+    "world": [192.53, 76.91],
+    "miss_m": [0.85, -0.97],
+    "weight": 1
+   },
+   {
+    "name": "288/290 Water",
+    "px": [2490.5, 1962.6],
+    "world": [188.85, 72.07],
+    "miss_m": [1.06, -1.18],
+    "weight": 1
+   },
+   {
+    "name": "290/292 Water",
+    "px": [2432.6, 1958.4],
+    "world": [184.83, 66.77],
+    "miss_m": [0.9, -0.96],
+    "weight": 1
+   },
+   {
+    "name": "292/294 Water",
+    "px": [2381.0, 1953.0],
+    "world": [181.47, 62.34],
+    "miss_m": [1.14, -0.57],
+    "weight": 1
+   },
+   {
+    "name": "294/296 Water",
+    "px": [2333.0, 1948.0],
+    "world": [178.21, 58.05],
+    "miss_m": [1.22, -0.37],
+    "weight": 1
+   },
+   {
+    "name": "288 Water NE",
+    "px": [2584.0, 1850.8],
+    "world": [181.79, 88.84],
+    "miss_m": [-0.4, -0.36],
+    "weight": 1
+   },
+   {
+    "name": "312/314 Water",
+    "px": [1851.7, 1914.4],
+    "world": [145.97, 12.22],
+    "miss_m": [0.88, -0.24],
+    "weight": 1
+   },
+   {
+    "name": "310/312 Water",
+    "px": [1905.8, 1911.1],
+    "world": [149.16, 18.38],
+    "miss_m": [1.19, 0.34],
+    "weight": 1
+   },
+   {
+    "name": "308/310 Water",
+    "px": [1970.5, 1917.5],
+    "world": [153.63, 24.73],
+    "miss_m": [1.18, 0.62],
+    "weight": 1
+   },
+   {
+    "name": "306/308 Water",
+    "px": [2031.0, 1921.7],
+    "world": [157.43, 30.14],
+    "miss_m": [0.97, 0.25],
+    "weight": 1
+   },
+   {
+    "name": "302/304 Water",
+    "px": [2110.8, 1927.0],
+    "world": [161.98, 36.61],
+    "miss_m": [0.26, -0.92],
+    "weight": 1
+   },
+   {
+    "name": "300A Water SE",
+    "px": [2186.0, 1931.4],
+    "world": [167.39, 44.29],
+    "miss_m": [0.77, -0.47],
+    "weight": 1
+   },
+   {
+    "name": "336 Water SW",
+    "px": [1299.3, 1956.0],
+    "world": [116.58, -45.31],
+    "miss_m": [0.11, -0.26],
+    "weight": 1
+   },
+   {
+    "name": "334/336 Water",
+    "px": [1351.7, 1952.0],
+    "world": [119.44, -39.6],
+    "miss_m": [0.26, -0.01],
+    "weight": 1
+   },
+   {
+    "name": "332/334 Water",
+    "px": [1398.7, 1946.0],
+    "world": [122.3, -33.88],
+    "miss_m": [0.93, 0.67],
+    "weight": 1
+   },
+   {
+    "name": "330/332 Water",
+    "px": [1459.3, 1943.3],
+    "world": [125.5, -27.48],
+    "miss_m": [0.8, 0.87],
+    "weight": 1
+   },
+   {
+    "name": "328/330 Water",
+    "px": [1526.3, 1937.7],
+    "world": [128.93, -20.63],
+    "miss_m": [0.82, 0.72],
+    "weight": 1
+   },
+   {
+    "name": "326/328 Water",
+    "px": [1566.0, 1934.3],
+    "world": [130.88, -16.73],
+    "miss_m": [0.75, 0.46],
+    "weight": 1
+   },
+   {
+    "name": "324/326 Water",
+    "px": [1600.3, 1931.7],
+    "world": [132.63, -13.24],
+    "miss_m": [0.73, 0.38],
+    "weight": 1
+   },
+   {
+    "name": "309 Water NW",
+    "px": [1957.2, 2082.0],
+    "world": [167.65, 12.24],
+    "miss_m": [-0.4, -0.79],
+    "weight": 1
+   },
+   {
+    "name": "303/301 Water",
+    "px": [2135.2, 2096.8],
+    "world": [180.23, 30.52],
+    "miss_m": [0.15, 0.63],
+    "weight": 1
+   },
+   {
+    "name": "295/293 Water",
+    "px": [2338.0, 2110.0],
+    "world": [193.98, 50.49],
+    "miss_m": [0.55, 1.18],
+    "weight": 1
+   },
+   {
+    "name": "319 Water NW",
+    "px": [1679.0, 2091.0],
+    "world": [153.09, -14.89],
+    "miss_m": [0.65, 0.33],
+    "weight": 1
+   },
+   {
+    "name": "317/319 Water",
+    "px": [1750.4, 2085.0],
+    "world": [156.38, -8.12],
+    "miss_m": [0.3, -0.37],
+    "weight": 1
+   },
+   {
+    "name": "315/317 Water",
+    "px": [1817.5, 2078.8],
+    "world": [159.95, -0.77],
+    "miss_m": [0.51, -0.07],
+    "weight": 1
+   },
+   {
+    "name": "315 Water NE",
+    "px": [1897.5, 2075.8],
+    "world": [163.62, 6.78],
+    "miss_m": [-0.27, -0.67],
+    "weight": 1
+   },
+   {
+    "name": "344 Water, Gear building SW",
+    "px": [942.0, 2004.6],
+    "world": [100.92, -83.95],
+    "miss_m": [0.8, -0.42],
+    "weight": 1
+   },
+   {
+    "name": "340/342 Water",
+    "px": [1082.3, 1988.8],
+    "world": [106.54, -68.64],
+    "miss_m": [-0.33, -0.02],
+    "weight": 1
+   },
+   {
+    "name": "340 Water SE",
+    "px": [1141.2, 1978.5],
+    "world": [108.95, -62.08],
+    "miss_m": [-0.38, 0.06],
+    "weight": 1
+   },
+   {
+    "name": "Gear building rear W",
+    "px": [930.4, 1900.4],
+    "world": [89.4, -78.51],
+    "miss_m": [0.35, -0.0],
+    "weight": 1
+   },
+   {
+    "name": "12/14 Holdsworth",
+    "px": [922.7, 1790.8],
+    "world": [77.81, -73.03],
+    "miss_m": [0.14, -0.26],
+    "weight": 1
+   },
+   {
+    "name": "5/3 Adelaide",
+    "px": [1125.8, 1838.0],
+    "world": [95.15, -55.89],
+    "miss_m": [0.73, -0.55],
+    "weight": 1
+   },
+   {
+    "name": "7/5 Adelaide",
+    "px": [1120.8, 1794.6],
+    "world": [89.78, -53.48],
+    "miss_m": [-0.02, -0.22],
+    "weight": 1
+   },
+   {
+    "name": "348/350 Water",
+    "px": [772.0, 2025.4],
+    "world": [93.31, -102.37],
+    "miss_m": [1.2, -0.67],
+    "weight": 1
+   },
+   {
+    "name": "George and Adelaide, block 49 SW",
+    "px": [1246.5, 1540.0],
+    "world": [72.33, -26.03],
+    "miss_m": [0.44, -0.4],
+    "weight": 1
+   },
+   {
+    "name": "367/365 Duckworth",
+    "px": [1933.8, 1347.7],
+    "world": [91.63, 56.03],
+    "miss_m": [-1.87, 1.78],
+    "weight": 1
+   },
+   {
+    "name": "363/361 Duckworth",
+    "px": [2025.0, 1376.9],
+    "world": [100.12, 63.56],
+    "miss_m": [-1.7, 1.95],
+    "weight": 1
+   },
+   {
+    "name": "361 Duckworth E",
+    "px": [2097.3, 1399.6],
+    "world": [106.36, 69.61],
+    "miss_m": [-2.01, 2.14],
+    "weight": 1
+   },
+   {
+    "name": "367 Duckworth W",
+    "px": [1873.5, 1327.7],
+    "world": [86.37, 50.4],
+    "miss_m": [-1.56, 0.97],
+    "weight": 1
+   },
+   {
+    "name": "367 Duckworth, George St SW",
+    "px": [1833.0, 1522.3],
+    "world": [104.04, 34.66],
+    "miss_m": [-0.88, 0.81],
+    "weight": 1
+   },
+   {
+    "name": "367 Duckworth, carriage works",
+    "px": [1929.2, 1538.5],
+    "world": [111.22, 42.34],
+    "miss_m": [-1.02, -0.14],
+    "weight": 1
+   },
+   {
+    "name": "Blacksmith, George St SE",
+    "px": [2085.0, 1568.0],
+    "world": [123.18, 55.15],
+    "miss_m": [-1.24, -1.1],
+    "weight": 1
+   },
+   {
+    "name": "351 Duckworth W",
+    "px": [2342.0, 1477.6],
+    "world": [128.62, 86.61],
+    "miss_m": [-2.03, -0.61],
+    "weight": 1
+   },
+   {
+    "name": "351/349 Duckworth",
+    "px": [2391.7, 1501.0],
+    "world": [134.4, 90.43],
+    "miss_m": [-1.53, -0.35],
+    "weight": 1
+   },
+   {
+    "name": "347/345 Duckworth",
+    "px": [2482.4, 1541.4],
+    "world": [144.13, 96.86],
+    "miss_m": [-1.21, -0.56],
+    "weight": 1
+   },
+   {
+    "name": "343/341 Duckworth",
+    "px": [2547.9, 1573.4],
+    "world": [151.52, 101.75],
+    "miss_m": [-0.89, -0.3],
+    "weight": 1
+   },
+   {
+    "name": "341/339 Duckworth",
+    "px": [2596.2, 1597.6],
+    "world": [156.73, 105.19],
+    "miss_m": [-0.96, -0.24],
+    "weight": 1
+   },
+   {
+    "name": "339 Duckworth E",
+    "px": [2669.7, 1629.3],
+    "world": [164.88, 110.58],
+    "miss_m": [-0.33, -0.29],
+    "weight": 1
+   },
+   {
+    "name": "351 Duckworth, George St SW",
+    "px": [2282.4, 1639.0],
+    "world": [143.11, 72.0],
+    "miss_m": [-0.09, 0.29],
+    "weight": 1
+   },
+   {
+    "name": "339 Duckworth, George St SE",
+    "px": [2620.3, 1752.8],
+    "world": [175.17, 97.57],
+    "miss_m": [0.59, -1.06],
+    "weight": 1
+   },
+   {
+    "name": "Majestic NE",
+    "px": [2470.5, 1155.7],
+    "world": [105.55, 118.66],
+    "miss_m": [-0.65, -0.46],
+    "weight": 1
+   },
+   {
+    "name": "Majestic E bend",
+    "px": [2480.0, 1257.0],
+    "world": [117.52, 112.94],
+    "miss_m": [0.66, -1.12],
+    "weight": 1
+   },
+   {
+    "name": "Majestic S",
+    "px": [2450.0, 1348.6],
+    "world": [123.01, 105.1],
+    "miss_m": [-1.2, -0.53],
+    "weight": 1
+   },
+   {
+    "name": "271 Gower W",
+    "px": [2484.8, 1149.5],
+    "world": [105.48, 119.69],
+    "miss_m": [-0.95, -1.22],
+    "weight": 1
+   },
+   {
+    "name": "Carter's Hill 82 N (sheet 19)",
+    "px": [2497.7, -885.5],
+    "world": [-95.36, 244.01],
+    "miss_m": [0.2, 1.1],
+    "weight": 0.5
+   },
+   {
+    "name": "Carter's Hill 80/78 (sheet 19)",
+    "px": [2501.4, -833.9],
+    "world": [-89.86, 241.02],
+    "miss_m": [0.34, 0.8],
+    "weight": 0.5
+   },
+   {
+    "name": "Carter's Hill 76/74 (sheet 19)",
+    "px": [2507.3, -779.2],
+    "world": [-84.47, 237.78],
+    "miss_m": [-0.07, 0.22],
+    "weight": 0.5
+   },
+   {
+    "name": "Carter's Hill 72 S (sheet 19)",
+    "px": [2513.8, -731.2],
+    "world": [-78.91, 234.62],
+    "miss_m": [0.32, -0.74],
+    "weight": 0.5
+   },
+   {
+    "name": "Carter's Hill 64 N (sheet 19)",
+    "px": [2542.8, -647.8],
+    "world": [-71.34, 231.14],
+    "miss_m": [-2.13, -2.16],
+    "weight": 0.5
+   },
+   {
+    "name": "Carter's Hill 64/62 (sheet 19)",
+    "px": [2549.0, -596.5],
+    "world": [-65.92, 228.57],
+    "miss_m": [-2.19, -2.3],
+    "weight": 0.5
+   },
+   {
+    "name": "Carter's Hill 62 S (sheet 19)",
+    "px": [2555.4, -545.3],
+    "world": [-60.04, 225.85],
+    "miss_m": [-1.79, -2.62],
+    "weight": 0.5
+   },
+   {
+    "name": "Carter's Hill 60 N (sheet 19)",
+    "px": [2535.5, -541.5],
+    "world": [-60.23, 224.94],
+    "miss_m": [-1.19, -1.33],
+    "weight": 0.5
+   },
+   {
+    "name": "Carter's Hill 60/58 (sheet 19)",
+    "px": [2541.3, -492.2],
+    "world": [-54.53, 222.32],
+    "miss_m": [-0.74, -1.6],
+    "weight": 0.5
+   },
+   {
+    "name": "66 Lime N (sheet 19)",
+    "px": [1286.9, -573.7],
+    "world": [-135.4, 104.68],
+    "miss_m": [0.92, 0.91],
+    "weight": 0.5
+   },
+   {
+    "name": "64/62 Lime (sheet 19)",
+    "px": [1308.6, -460.7],
+    "world": [-123.64, 101.21],
+    "miss_m": [0.14, 1.98],
+    "weight": 0.5
+   },
+   {
+    "name": "62/60 Lime (sheet 19)",
+    "px": [1317.2, -407.6],
+    "world": [-118.08, 98.88],
+    "miss_m": [-0.1, 1.94],
+    "weight": 0.5
+   },
+   {
+    "name": "60/58 Lime (sheet 19)",
+    "px": [1325.3, -358.4],
+    "world": [-112.48, 96.65],
+    "miss_m": [0.11, 1.82],
+    "weight": 0.5
+   },
+   {
+    "name": "58/56 Lime (sheet 19)",
+    "px": [1332.8, -303.6],
+    "world": [-107.92, 94.73],
+    "miss_m": [-1.24, 2.4],
+    "weight": 0.5
+   },
+   {
+    "name": "56/54 Lime (sheet 19)",
+    "px": [1337.7, -256.7],
+    "world": [-102.22, 92.58],
+    "miss_m": [-0.51, 2.55],
+    "weight": 0.5
+   },
+   {
+    "name": "54/52 Lime (sheet 19)",
+    "px": [1343.7, -208.4],
+    "world": [-96.71, 90.52],
+    "miss_m": [-0.16, 2.76],
+    "weight": 0.5
+   },
+   {
+    "name": "52/50 Lime (sheet 19)",
+    "px": [1348.0, -170.9],
+    "world": [-91.88, 89.05],
+    "miss_m": [0.68, 3.09],
+    "weight": 0.5
+   },
+   {
+    "name": "50 Lime S (sheet 19)",
+    "px": [1352.6, -126.7],
+    "world": [-87.45, 87.32],
+    "miss_m": [0.44, 3.51],
+    "weight": 0.5
+   },
+   {
+    "name": "21 Goodview back N (sheet 19)",
+    "px": [1493.2, -365.5],
+    "world": [-102.77, 111.19],
+    "miss_m": [0.56, -0.79],
+    "weight": 0.5
+   },
+   {
+    "name": "21 Goodview back S (sheet 19)",
+    "px": [1491.4, -309.7],
+    "world": [-97.89, 108.41],
+    "miss_m": [-0.01, -0.07],
+    "weight": 0.5
+   },
+   {
+    "name": "65 Lime N (sheet 18)",
+    "px": [1246.5, -146.3],
+    "world": [-95.44, 73.15],
+    "miss_m": [0.69, -1.24],
+    "weight": 0.5
+   },
+   {
+    "name": "65 Lime S (sheet 18)",
+    "px": [1257.9, -92.2],
+    "world": [-89.27, 70.37],
+    "miss_m": [0.79, -1.95],
+    "weight": 0.5
+   },
+   {
+    "name": "53 Lime S (sheet 18)",
+    "px": [1187.6, -403.5],
+    "world": [-124.28, 85.9],
+    "miss_m": [0.97, 2.12],
+    "weight": 0.5
+   },
+   {
+    "name": "77 Lime S (sheet 18)",
+    "px": [1147.7, -645.3],
+    "world": [-150.84, 96.15],
+    "miss_m": [0.87, 2.01],
+    "weight": 0.5
+   },
+   {
+    "name": "71/69 Lime (sheet 18)",
+    "px": [1148.7, -588.2],
+    "world": [-144.67, 93.64],
+    "miss_m": [1.29, 2.78],
+    "weight": 0.5
+   },
+   {
+    "name": "69/67 Lime (sheet 18)",
+    "px": [1162.9, -545.2],
+    "world": [-138.96, 91.5],
+    "miss_m": [1.88, 1.78],
+    "weight": 0.5
+   }
+  ],
+  "sheet_ties": {
+   "19": {
+    "rms_m": 0.42,
+    "to_sheet7_px": [
+     [0.97217671, 0.18682606, 819.78042],
+     [-0.18682606, 0.97217671, -2490.8186]
+    ],
+    "points": [
+     {
+      "name": "Lime E, Wickford S",
+      "sheet": [63.6, 2702.7],
+      "sheet7": [1390.0, 124.8]
+     },
+     {
+      "name": "Wickford S, step 1",
+      "sheet": [172.0, 2742.7],
+      "sheet7": [1497.6, 140.0]
+     },
+     {
+      "name": "Wickford S, step 2",
+      "sheet": [634.5, 2841.0],
+      "sheet7": [1970.0, 149.5]
+     },
+     {
+      "name": "Carter's Hill W, Wickford S",
+      "sheet": [1166.4, 2936.4],
+      "sheet7": [2500.5, 149.5]
+     },
+     {
+      "name": "Carter's Hill E, Livingstone S",
+      "sheet": [1229.0, 2963.6],
+      "sheet7": [2572.9, 160.0]
+     },
+     {
+      "name": "Goodview E, Wickford N",
+      "sheet": [351.8, 2668.2],
+      "sheet7": [1658.6, 36.2]
+     },
+     {
+      "name": "Goodview W, Wickford N",
+      "sheet": [231.0, 2668.2],
+      "sheet7": [1541.4, 63.8]
+     },
+     {
+      "name": "Lime E, Wickford N",
+      "sheet": [61.8, 2647.3],
+      "sheet7": [1373.8, 71.4]
+     },
+     {
+      "name": "Carter's Hill W, Wickford N",
+      "sheet": [1175.5, 2880.0],
+      "sheet7": [2497.6, 87.6]
+     },
+     {
+      "name": "16 Wickford SW",
+      "sheet": [808.2, 2795.5],
+      "sheet7": [2128.0, 81.0]
+     },
+     {
+      "name": "4-6 Wickford",
+      "sheet": [1101.0, 2865.5],
+      "sheet7": [2425.0, 87.0]
+     }
+    ]
+   },
+   "18": {
+    "rms_m": 0.67,
+    "to_sheet7_px": [
+     [0.95833429, 0.14095413, -1678.2246],
+     [-0.14095413, 0.95833429, -2288.1578]
+    ],
+    "points": [
+     {
+      "name": "44 Codner's SW",
+      "sheet": [1845.2, 2995.7],
+      "sheet7": [507.5, 315.6]
+     },
+     {
+      "name": "40/38 Codner's",
+      "sheet": [1953.0, 3008.7],
+      "sheet7": [612.5, 315.0]
+     },
+     {
+      "name": "38 Codner's SW",
+      "sheet": [1945.2, 3060.9],
+      "sheet7": [612.5, 365.0]
+     },
+     {
+      "name": "34 Codner's SE",
+      "sheet": [2033.9, 3069.6],
+      "sheet7": [701.3, 366.3]
+     },
+     {
+      "name": "6 Codner's SE",
+      "sheet": [2630.4, 3008.7],
+      "sheet7": [1270.6, 223.8]
+     },
+     {
+      "name": "4 Codner's SW",
+      "sheet": [2646.9, 2963.5],
+      "sheet7": [1268.0, 174.4]
+     },
+     {
+      "name": "Lime corner house SE",
+      "sheet": [2696.5, 2966.0],
+      "sheet7": [1331.9, 174.4]
+     },
+     {
+      "name": "Block 43A NW",
+      "sheet": [2515.7, 3038.3],
+      "sheet7": [1165.0, 271.3]
+     },
+     {
+      "name": "Block 43A NE",
+      "sheet": [2704.3, 3039.0],
+      "sheet7": [1344.0, 247.7]
+     },
+     {
+      "name": "Barter's Hill bend N",
+      "sheet": [1838.3, 2928.7],
+      "sheet7": [493.0, 257.5]
+     },
+     {
+      "name": "Barter's Hill bend S",
+      "sheet": [1854.8, 2939.0],
+      "sheet7": [507.5, 267.5]
+     },
+     {
+      "name": "Block 41 top house NW",
+      "sheet": [1627.0, 2787.0],
+      "sheet7": [282.6, 156.8]
+     },
+     {
+      "name": "Block 41 top house NE",
+      "sheet": [1689.6, 2788.7],
+      "sheet7": [337.4, 151.6]
+     },
+     {
+      "name": "Block 41 top house SE",
+      "sheet": [1689.6, 2853.0],
+      "sheet7": [342.6, 209.7]
+     },
+     {
+      "name": "Block 41 top house SW",
+      "sheet": [1627.0, 2852.0],
+      "sheet7": [286.5, 216.8]
+     },
+     {
+      "name": "71 Barter's Hill NW",
+      "sheet": [1600.9, 2885.0],
+      "sheet7": [265.8, 253.5]
+     },
+     {
+      "name": "71 Barter's Hill NE",
+      "sheet": [1689.6, 2888.7],
+      "sheet7": [346.5, 243.2]
+     },
+     {
+      "name": "71 Barter's Hill SE",
+      "sheet": [1689.6, 2929.6],
+      "sheet7": [352.3, 282.6]
+     },
+     {
+      "name": "71 Barter's Hill SW",
+      "sheet": [1600.9, 2926.0],
+      "sheet7": [269.7, 291.0]
+     }
+    ]
+   }
+  }
+ },
+ "1925": {
+  "matrix": [
+   [0.059989415, 0.099121654, -154.08529],
+   [0.096528795, -0.061819802, -51.416482]
+  ],
+  "inverse": [
+   [4.656288, 7.4658759, 1101.3346],
+   [7.2705809, -4.5184227, 887.9682]
+  ],
+  "kind": "the 1914 matrix after the pixel map from 1925 to 1914",
+  "scale_m_per_px": [0.11365, 0.11682],
+  "turn_deg": [58.14, 58.05],
+  "pdf": "sources/plans/1925/1925.pdf",
+  "page": 10,
+  "size_px": [2796, 3275],
+  "rms_m": {
+   "to_1914_sheet": 0.3,
+   "south_30_corners": 1.42
+  },
+  "why": "The 1925 sheet was traced from the 1914 drawing. Tying it to the 1914 sheet keeps a house in the same place in both years.",
+  "direct_similarity": {
+   "matrix": [
+    [0.060094625, 0.097265935, -150.71618],
+    [0.097265935, -0.060094625, -55.985758]
+   ],
+   "scale_m_per_px": [0.11433, 0.11433],
+   "turn_deg": [58.29, 58.29],
+   "rms_m": 1.92
+  },
+  "direct_affine": {
+   "matrix": [
+    [0.059708196, 0.10234001, -159.28091],
+    [0.09601915, -0.064107937, -46.344989]
+   ],
+   "scale_m_per_px": [0.11307, 0.12076],
+   "turn_deg": [58.13, 57.94],
+   "rms_m": 1.04,
+   "note": "Good on Water and Duckworth Streets only; there is no control north of New Gower Street."
+  },
+  "control": [
+   {
+    "name": "288 Water SE",
+    "px": [2572.2, 1928.7],
+    "world": [192.53, 76.91],
+    "miss_m": [1.13, -0.73]
+   },
+   {
+    "name": "288/290 Water",
+    "px": [2529.7, 1922.2],
+    "world": [188.85, 72.07],
+    "miss_m": [0.65, -1.87]
+   },
+   {
+    "name": "290/292 Water",
+    "px": [2471.6, 1920.1],
+    "world": [184.83, 66.77],
+    "miss_m": [0.32, -1.69]
+   },
+   {
+    "name": "292/294 Water",
+    "px": [2416.8, 1914.8],
+    "world": [181.47, 62.34],
+    "miss_m": [0.77, -1.16]
+   },
+   {
+    "name": "294/296 Water",
+    "px": [2368.7, 1910.7],
+    "world": [178.21, 58.05],
+    "miss_m": [0.81, -1.06]
+   },
+   {
+    "name": "288 Water NE",
+    "px": [2617.6, 1808.6],
+    "world": [181.79, 88.84],
+    "miss_m": [-0.42, -0.61]
+   },
+   {
+    "name": "308/310 Water",
+    "px": [1992.2, 1885.4],
+    "world": [153.63, 24.73],
+    "miss_m": [1.32, 0.4]
+   },
+   {
+    "name": "302/304 Water",
+    "px": [2129.4, 1896.3],
+    "world": [161.98, 36.61],
+    "miss_m": [0.36, -0.29]
+   },
+   {
+    "name": "300A Water SE",
+    "px": [2208.3, 1900.2],
+    "world": [167.39, 44.29],
+    "miss_m": [0.65, 0.01]
+   },
+   {
+    "name": "336 Water SW",
+    "px": [1307.3, 1938.3],
+    "world": [116.58, -45.31],
+    "miss_m": [0.11, -0.26]
+   },
+   {
+    "name": "334/336 Water",
+    "px": [1360.7, 1932.4],
+    "world": [119.44, -39.6],
+    "miss_m": [0.36, -0.07]
+   },
+   {
+    "name": "332/334 Water",
+    "px": [1408.5, 1925.5],
+    "world": [122.3, -33.88],
+    "miss_m": [1.03, 0.61]
+   },
+   {
+    "name": "330/332 Water",
+    "px": [1468.2, 1922.7],
+    "world": [125.5, -27.48],
+    "miss_m": [0.93, 1.07]
+   },
+   {
+    "name": "309 Water NW",
+    "px": [1979.1, 2051.9],
+    "world": [167.65, 12.24],
+    "miss_m": [-0.38, -0.54]
+   },
+   {
+    "name": "303/301 Water",
+    "px": [2160.9, 2060.3],
+    "world": [180.23, 30.52],
+    "miss_m": [0.46, 0.71]
+   },
+   {
+    "name": "319 Water NW",
+    "px": [1694.3, 2059.2],
+    "world": [153.09, -14.89],
+    "miss_m": [1.42, 0.28]
+   },
+   {
+    "name": "317/319 Water",
+    "px": [1768.1, 2056.9],
+    "world": [156.38, -8.12],
+    "miss_m": [0.51, -0.22]
+   },
+   {
+    "name": "315/317 Water",
+    "px": [1836.5, 2049.4],
+    "world": [159.95, -0.77],
+    "miss_m": [0.72, 0.06]
+   },
+   {
+    "name": "315 Water NE",
+    "px": [1918.0, 2044.9],
+    "world": [163.62, 6.78],
+    "miss_m": [-0.05, -0.53]
+   },
+   {
+    "name": "344 Water, Gear building SW",
+    "px": [943.9, 1994.3],
+    "world": [100.92, -83.95],
+    "miss_m": [0.7, -0.36]
+   },
+   {
+    "name": "Gear building rear W",
+    "px": [924.8, 1891.2],
+    "world": [89.4, -78.51],
+    "miss_m": [0.55, 0.55]
+   },
+   {
+    "name": "12/14 Holdsworth",
+    "px": [920.7, 1781.5],
+    "world": [77.81, -73.03],
+    "miss_m": [0.08, -0.36]
+   },
+   {
+    "name": "348/350 Water",
+    "px": [771.9, 2016.2],
+    "world": [93.31, -102.37],
+    "miss_m": [1.24, -0.82]
+   },
+   {
+    "name": "George and Adelaide, block 49 SW",
+    "px": [1244.6, 1523.5],
+    "world": [72.33, -26.03],
+    "miss_m": [0.74, -0.57]
+   },
+   {
+    "name": "367/365 Duckworth",
+    "px": [1939.7, 1322.6],
+    "world": [91.63, 56.03],
+    "miss_m": [-1.74, 1.97]
+   },
+   {
+    "name": "363/361 Duckworth",
+    "px": [2032.3, 1349.9],
+    "world": [100.12, 63.56],
+    "miss_m": [-1.52, 2.25]
+   },
+   {
+    "name": "361 Duckworth E",
+    "px": [2106.6, 1371.1],
+    "world": [106.36, 69.61],
+    "miss_m": [-1.83, 2.44]
+   },
+   {
+    "name": "367 Duckworth, George St SW",
+    "px": [1839.5, 1496.9],
+    "world": [104.04, 34.66],
+    "miss_m": [-0.6, 1.05]
+   },
+   {
+    "name": "Blacksmith, George St SE",
+    "px": [2099.6, 1537.4],
+    "world": [123.18, 55.15],
+    "miss_m": [-1.08, -1.06]
+   },
+   {
+    "name": "351 Duckworth W",
+    "px": [2362.9, 1443.8],
+    "world": [128.62, 86.61],
+    "miss_m": [-2.16, -0.81]
+   }
+  ]
+ },
+ "px_1914_to_1925": [
+  [1.0200799, 0.021087429, -59.315956],
+  [-0.018935187, 0.99244341, 21.711115]
+ ],
+ "left_out": [
+  {
+   "point": "34 Codner's Lane NE, sheet 18 to sheet 7",
+   "why": "2.7 m from where the other 19 ties put it; the corner is read differently on the two sheets"
+  },
+  {
+   "point": "24 of the 54 corners on the 1925 sheet",
+   "why": "the ink round the corner does not match the 1914 sheet clearly (redrawn, pasted over or faint)"
+  },
+  {
+   "point": "the four street centres of a first trial",
+   "why": "replaced by building corners; their misfit is listed under old_control_points"
+  }
+ ],
+ "other_maps": {
+  "ryan-1922": {
+   "matrix": [
+    [0.38929324, 0.42099249, -3131.3086],
+    [0.44002369, -0.41335169, -845.27082]
+   ],
+   "inverse": [
+    [1.1941001, 1.216173, 4767.0913],
+    [1.2711508, -1.1245994, 3029.7742]
+   ],
+   "image": "sources/maps/ryan-1922-city-map/ryan-1922-city-map.jpg",
+   "size_px": [9000, 4996],
+   "rms_m": 2.0,
+   "control": "17 block corners on sheet 7",
+   "note": "Good round sheet 7 only. Beck's Cove pier and Ayre's Cove stand 8 m too far south-west on it."
+  },
+  "page-1856": {
+   "matrix": [
+    [0.37687171, 0.0096568269, -357.73465],
+    [0.0096568269, -0.37687171, 1383.3247]
+   ],
+   "inverse": [
+    [2.6516818, 0.067945752, 854.60742],
+    [0.067945752, -2.6516818, 3692.4435]
+   ],
+   "image": "sources/maps/page-1856-plan-of-town/page-1856-plan-of-town.jpg",
+   "size_px": [9000, 6706],
+   "rms_m": 1.8,
+   "control": "11 block corners between New Gower and Water Streets, Queen Street to Williams Lane",
+   "note": "Good round those blocks only; 5 to 7 m out at Beck's Cove and Queen Street, about 10 m north of New Gower Street."
+  },
+  "air-1948": {
+   "matrix": [
+    [0.50978923, 1.0213362, -2922.8919],
+    [0.96094209, -0.51039277, -943.39908]
+   ],
+   "inverse": [
+    [0.41106418, 0.82257185, 1977.5097],
+    [0.77393116, -0.41057809, 1874.7781]
+   ],
+   "image": "sources/maps/aerial-composite-1948/aerial-composite-1948.jpg",
+   "size_px": [4080, 2640],
+   "rms_m": 2.4,
+   "control": "110 patches where the photo matches the pattern of today's streets and the 1914 lanes",
+   "note": "Good from Cuddihy's Lane and Queen Street eastward: the 1914 houses of blocks 42, 43B and 47 to 50 fall on their roofs. West of that the mosaic is badly joined: Barter's Hill shows twice and blocks 41 and 46 are 20 to 25 m too wide."
+  }
+ },
+ "old_control_points": [
+  {
+   "name": "George and Adelaide",
+   "px": [1187, 1617],
+   "world": [75.6, -35.8],
+   "miss_m": [-0.4, 0.3]
+  },
+  {
+   "name": "Water and Adelaide",
+   "px": [1220, 2042],
+   "world": [120.9, -56.8],
+   "miss_m": [0.6, 1.3]
+  },
+  {
+   "name": "Water and Queen",
+   "px": [72, 2163],
+   "world": [66.1, -178.5],
+   "miss_m": [1.8, 1.1]
+  },
+  {
+   "name": "Water and Beck's Cove",
+   "px": [2592, 2050],
+   "world": [204.2, 72.8],
+   "miss_m": [1.7, -5.4]
+  }
+ ],
+ "old_matrix": {
+  "matrix": [
+   [0.059413911, 0.097291482, -150.11184],
+   [0.097291482, -0.059413911, -55.981524]
+  ],
+  "scale_m_per_px": [0.114, 0.114],
+  "turn_deg": [58.59, 58.59],
+  "rms_m": {
+   "south_54_corners": 3.19,
+   "north_26_corners": 7.22
+  },
+  "note": "It put the houses of blocks 42 and 43B 2.7 to 4.4 m from where the new one puts them, mostly too far east."
+ },
+ "control_from": "Corners of buildings that stand today: City of St. John's building outlines (map.stjohns.ca), moved 1.3 m west to sit on the 2020 lidar roofs. OpenStreetMap agrees to 1-3 m. Good to about 0.5 m."
+}

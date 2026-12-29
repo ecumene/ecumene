@@ -1,0 +1,928 @@
+[
+ {
+  "id": "mun-2717",
+  "title": "New Gower Street at the foot of Cuddihy’s Lane",
+  "year": 1885,
+  "when": "Before 1892",
+  "src": "photo-mun-2717",
+  "image": "photos/mun-2717.jpg",
+  "credit": "Geography Collection, Archives and Special Collections, Memorial University Libraries",
+  "rights": "Taken before 1949, so out of copyright in Canada",
+  "at": [
+   8.74,
+   -77.31
+  ],
+  "eye": 1.31,
+  "bearing": 250.2,
+  "pitch": 0,
+  "fov": 55.0,
+  "centre": [
+   0.5,
+   0.636
+  ],
+  "lens": 0.727
+ },
+ {
+  "id": "mun-2714",
+  "title": "Houses and children on the south side of New Gower Street",
+  "year": 1885,
+  "when": "Before 1892",
+  "src": "photo-mun-2714",
+  "image": "photos/mun-2714.jpg",
+  "credit": "Geography Collection, Archives and Special Collections, Memorial University Libraries",
+  "rights": "Taken before 1949, so out of copyright in Canada",
+  "at": [
+   -9.0,
+   -95.76
+  ],
+  "eye": 1.42,
+  "bearing": 152.3,
+  "pitch": 0,
+  "fov": 50.9,
+  "centre": [
+   0.5,
+   0.724
+  ],
+  "lens": 0.79
+ },
+ {
+  "id": "mun-3884",
+  "title": "S. H. Parsons, photographer, 310 Water Street",
+  "year": 1890,
+  "when": "About 1890",
+  "src": "photo-mun-3884",
+  "image": "photos/mun-3884.jpg",
+  "credit": "Geography Collection, Archives and Special Collections, Memorial University Libraries",
+  "rights": "Taken before 1949, so out of copyright in Canada",
+  "at": [
+   159.8,
+   15.5
+  ],
+  "eye": 1.5,
+  "bearing": 302.8,
+  "pitch": 0,
+  "fov": 60.3,
+  "centre": [
+   0.5,
+   0.85
+  ],
+  "lens": 1.1,
+  "note": "The library gives no date. The directories of 1885 and 1890 list Parsons here.",
+  "open": true,
+  "signs": [
+   {
+    "place": "51-water-310",
+    "from": 1885,
+    "to": 1896,
+    "text": "Pictures Copied & Enlarged",
+    "colour": "#d9d2be",
+    "letters": "#2b2622",
+    "trade": "photographer"
+   },
+   {
+    "place": "51-water-310",
+    "from": 1885,
+    "to": 1896,
+    "text": "P   A   R   S   O   N   S",
+    "kind": "painted",
+    "on": [
+     0,
+     0.5,
+     7.5,
+     7.4,
+     0.66
+    ],
+    "letters": "#e8e2d2"
+   },
+   {
+    "place": "51-water-310",
+    "from": 1885,
+    "to": 1896,
+    "text": "Photographer",
+    "kind": "painted",
+    "on": [
+     0,
+     0.5,
+     6.95,
+     2.7,
+     0.3
+    ],
+    "letters": "#e8e2d2"
+   },
+   {
+    "place": "51-water-310",
+    "from": 1885,
+    "to": 1896,
+    "text": "310",
+    "kind": "painted",
+    "on": [
+     0,
+     0.375,
+     5.3,
+     0.8,
+     0.5
+    ],
+    "letters": "#e8e2d2"
+   },
+   {
+    "place": "51-water-310",
+    "from": 1885,
+    "to": 1896,
+    "text": "310",
+    "kind": "painted",
+    "on": [
+     0,
+     0.625,
+     5.3,
+     0.8,
+     0.5
+    ],
+    "letters": "#e8e2d2"
+   }
+  ]
+ },
+ {
+  "id": "mun-3867",
+  "title": "Water Street in deep snow, looking east from Queen Street",
+  "year": 1904,
+  "src": "photo-mun-3867",
+  "image": "photos/mun-3867.jpg",
+  "credit": "Geography Collection, Archives and Special Collections, Memorial University Libraries",
+  "rights": "Taken before 1949, so out of copyright in Canada",
+  "at": [
+   39.8,
+   -214.1
+  ],
+  "eye": 1.7,
+  "bearing": 36.5,
+  "pitch": 0,
+  "fov": 23.9,
+  "centre": [
+   0.5,
+   0.57
+  ],
+  "lens": 1.849,
+  "winter": true
+ },
+ {
+  "id": "mun-3873",
+  "title": "Shovelling out Water Street before J. J. O’Reilly’s, No. 290",
+  "year": 1904,
+  "src": "photo-mun-3873",
+  "image": "photos/mun-3873.jpg",
+  "credit": "Geography Collection, Archives and Special Collections, Memorial University Libraries",
+  "rights": "Taken before 1949, so out of copyright in Canada",
+  "at": [
+   209.1,
+   70.6
+  ],
+  "eye": 1.5,
+  "bearing": 260.5,
+  "pitch": 0,
+  "fov": 31.5,
+  "centre": [
+   0.5,
+   0.6
+  ],
+  "lens": 1.487,
+  "note": "The directory of 1904 has O’Reilly, grocer, at this number.",
+  "winter": true,
+  "signs": [
+   {
+    "place": "52-water-290",
+    "from": 1890,
+    "to": 1916,
+    "text": "J. J. O’Reilly",
+    "colour": "#2a2320",
+    "letters": "#d8cba6"
+   },
+   {
+    "place": "52-water-290",
+    "from": 1890,
+    "to": 1916,
+    "text": "Provisions",
+    "kind": "painted",
+    "on": [
+     0,
+     0.13,
+     6.3,
+     1.7,
+     0.36
+    ],
+    "letters": "#cfc6b2"
+   },
+   {
+    "place": "52-water-290",
+    "from": 1890,
+    "to": 1916,
+    "text": "Groceries",
+    "kind": "painted",
+    "on": [
+     0,
+     0.54,
+     6.3,
+     1.7,
+     0.36
+    ],
+    "letters": "#cfc6b2"
+   },
+   {
+    "place": "52-water-292-300",
+    "from": 1900,
+    "to": 1912,
+    "text": "T. J. Aylward",
+    "sub": "Tailor",
+    "unit": 3
+   },
+   {
+    "place": "52-water-292-300",
+    "from": 1900,
+    "to": 1912,
+    "text": "G. Langmead",
+    "unit": 2
+   },
+   {
+    "place": "52-water-292-300",
+    "from": 1900,
+    "to": 1912,
+    "text": "Mrs. Sideman",
+    "unit": 1
+   },
+   {
+    "place": "52-water-288",
+    "from": 1900,
+    "to": 1916,
+    "text": "A. D. Rankin"
+   }
+  ]
+ },
+ {
+  "id": "mun-2906",
+  "title": "Hotel Metropole, George Street",
+  "year": 1913,
+  "src": "photo-mun-2906",
+  "image": "photos/mun-2906.jpg",
+  "credit": "Geography Collection, Archives and Special Collections, Memorial University Libraries",
+  "rights": "Taken before 1949, so out of copyright in Canada",
+  "at": [
+   99.5,
+   35.1
+  ],
+  "eye": 1.5,
+  "bearing": 156.2,
+  "pitch": 0,
+  "fov": 37.5,
+  "centre": [
+   0.5,
+   0.71
+  ],
+  "lens": 1.101,
+  "signs": [
+   {
+    "place": "50-williamslane-a12",
+    "from": 1905,
+    "to": 1925,
+    "text": "The Hotel",
+    "kind": "painted",
+    "on": [
+     2,
+     0.5,
+     9.05,
+     2.6,
+     0.5
+    ],
+    "letters": "#2e2a25"
+   },
+   {
+    "place": "50-williamslane-a12",
+    "from": 1905,
+    "to": 1925,
+    "text": "Metropole",
+    "kind": "painted",
+    "on": [
+     2,
+     0.5,
+     8.4,
+     3.4,
+     0.55
+    ],
+    "letters": "#2e2a25"
+   }
+  ]
+ },
+ {
+  "id": "mun-2870",
+  "title": "The General Post Office, Water Street",
+  "year": 1922,
+  "when": "Between 1914 and 1925",
+  "src": "photo-mun-2870",
+  "image": "photos/mun-2870.jpg",
+  "credit": "Geography Collection, Archives and Special Collections, Memorial University Libraries",
+  "rights": "Taken before 1949, so out of copyright in Canada",
+  "at": [
+   103.0,
+   -113.9
+  ],
+  "eye": 1.5,
+  "bearing": 256.7,
+  "pitch": 0,
+  "fov": 79.0,
+  "centre": [
+   0.5,
+   0.77
+  ],
+  "lens": 0.734,
+  "note": "The tall wing at the left had one storey on the plan of 1914 and three on that of 1925."
+ },
+ {
+  "id": "mun-2793",
+  "title": "The Broadway House of Fashion, 331 and 333 Water Street",
+  "year": 1926,
+  "when": "1920s",
+  "src": "photo-mun-2793",
+  "image": "photos/mun-2793.jpg",
+  "credit": "Geography Collection, Archives and Special Collections, Memorial University Libraries",
+  "rights": "Taken before 1949, so out of copyright in Canada",
+  "at": [
+   119.7,
+   -49.8
+  ],
+  "eye": 1.5,
+  "bearing": 81.8,
+  "pitch": 0,
+  "fov": 36.5,
+  "centre": [
+   0.5,
+   0.67
+  ],
+  "lens": 1.057,
+  "note": "The directory of 1928 lists it at this address.",
+  "open": true,
+  "winter": true,
+  "signs": [
+   {
+    "place": "54-water-329-331",
+    "from": 1922,
+    "to": 1930,
+    "text": "The Broadway House of Fashion",
+    "colour": "#2b2522",
+    "letters": "#d9d0bb",
+    "trade": "ladies wear",
+    "face": "sans"
+   },
+   {
+    "place": "54-water-329-331",
+    "from": 1922,
+    "to": 1930,
+    "text": "The Broadway House of Fashion",
+    "on": [
+     2,
+     0.5,
+     7.0,
+     6.9,
+     0.62
+    ],
+    "colour": "#221d1b",
+    "letters": "#f1ecdf"
+   },
+   {
+    "place": "54-water-333",
+    "from": 1922,
+    "to": 1930,
+    "text": "The Broadway House of Fashion",
+    "colour": "#2b2522",
+    "letters": "#f1ecdf",
+    "trade": "ladies wear",
+    "face": "sans"
+   }
+  ]
+ },
+ {
+  "id": "mun-2791",
+  "title": "The Broadway House of Fashion, seen from the west",
+  "year": 1926,
+  "when": "1920s",
+  "src": "photo-mun-2791",
+  "image": "photos/mun-2791.jpg",
+  "credit": "Geography Collection, Archives and Special Collections, Memorial University Libraries",
+  "rights": "Taken before 1949, so out of copyright in Canada",
+  "at": [
+   127.6,
+   -26.3
+  ],
+  "eye": 1.5,
+  "bearing": 148.3,
+  "pitch": 0,
+  "fov": 35.9,
+  "centre": [
+   0.5,
+   0.67
+  ],
+  "lens": 1.185,
+  "open": true,
+  "winter": true
+ },
+ {
+  "id": "mun-2762",
+  "title": "Two men and their cart on Bates Hill",
+  "year": 1930,
+  "when": "About 1930",
+  "src": "photo-mun-2762",
+  "image": "photos/mun-2762.jpg",
+  "credit": "Geography Collection, Archives and Special Collections, Memorial University Libraries",
+  "rights": "Taken before 1949, so out of copyright in Canada",
+  "at": [
+   145.8,
+   138.7
+  ],
+  "eye": 1.5,
+  "bearing": 311.0,
+  "pitch": 0,
+  "fov": 39.9,
+  "centre": [
+   0.5,
+   0.58
+  ],
+  "lens": 1.0
+ },
+ {
+  "id": "mun-2789",
+  "title": "M. Connors, druggist, 360 Water Street",
+  "year": 1935,
+  "when": "About 1935",
+  "src": "photo-mun-2789",
+  "image": "photos/mun-2789.jpg",
+  "credit": "Geography Collection, Archives and Special Collections, Memorial University Libraries",
+  "rights": "Taken before 1949, so out of copyright in Canada",
+  "at": [
+   73.4,
+   -171.1
+  ],
+  "eye": 1.5,
+  "bearing": 305.4,
+  "pitch": 0,
+  "fov": 32.4,
+  "centre": [
+   0.5,
+   0.69
+  ],
+  "lens": 1.3,
+  "open": true,
+  "signs": [
+   {
+    "place": "46-water-358-360",
+    "from": 1894,
+    "to": 1945,
+    "text": "M. Connors",
+    "sub": "Wholesale and Retail Druggist",
+    "unit": 0,
+    "colour": "#3b322b",
+    "letters": "#e3d9c0"
+   }
+  ]
+ },
+ {
+  "id": "mun-10279",
+  "title": "Finn’s Lane, seen from Cuddihy’s Lane",
+  "year": 1945,
+  "when": "1940s",
+  "src": "photo-mun-10279",
+  "image": "photos/mun-10279.jpg",
+  "credit": "Patrick Walsh and Dale Gilbert Jarvis, Memorial University Digital Archives Initiative",
+  "rights": "CC BY-NC 2.0 CA",
+  "at": [
+   -49.2,
+   -54.1
+  ],
+  "eye": 1.5,
+  "bearing": 241.6,
+  "pitch": 9.2,
+  "fov": 34.6,
+  "centre": [
+   0.5,
+   0.5
+  ],
+  "lens": 1.29,
+  "note": "City Hall stands on this ground now."
+ },
+ {
+  "id": "mun-10280",
+  "title": "Barter’s Hill, Nos. 14 to 18",
+  "year": 1945,
+  "when": "1940s",
+  "src": "photo-mun-10280",
+  "image": "photos/mun-10280.jpg",
+  "credit": "Patrick Walsh and Dale Gilbert Jarvis, Memorial University Digital Archives Initiative",
+  "rights": "CC BY-NC 2.0 CA",
+  "at": [
+   -64.7,
+   -105.2
+  ],
+  "eye": 1.5,
+  "bearing": 0.0,
+  "pitch": 12,
+  "fov": 33.3,
+  "centre": [
+   0.5,
+   0.5
+  ],
+  "lens": 1.344,
+  "note": "The library gives no date. The row is on the plan of 1946 and was pulled down in the 1960s."
+ },
+ {
+  "id": "mun-10263",
+  "title": "Two children on Adelaide Street",
+  "year": 1946,
+  "when": "1940s",
+  "src": "photo-mun-10263",
+  "image": "photos/mun-10263.jpg",
+  "credit": "Patrick Walsh and Dale Gilbert Jarvis, Memorial University Digital Archives Initiative",
+  "rights": "CC BY-NC 2.0 CA",
+  "at": [
+   87.5,
+   -33.4
+  ],
+  "eye": 1.35,
+  "bearing": 112.8,
+  "pitch": -8.4,
+  "fov": 35.4,
+  "centre": [
+   0.5,
+   0.5
+  ],
+  "lens": 1.0,
+  "note": "The place is a likely one: the doors, the slope and the harbour fit the east side of the street."
+ },
+ {
+  "id": "mun-2897",
+  "title": "The Arcade, 303 and 305 Water Street",
+  "year": 1945,
+  "when": "About 1940",
+  "src": "photo-mun-2897",
+  "image": "photos/mun-2897.jpg",
+  "credit": "Geography Collection, Archives and Special Collections, Memorial University Libraries",
+  "rights": "Taken before 1949, so out of copyright in Canada",
+  "at": [
+   165.6,
+   30.8
+  ],
+  "eye": 1.5,
+  "bearing": 120.8,
+  "pitch": 0,
+  "fov": 63.7,
+  "centre": [
+   0.5,
+   0.7
+  ],
+  "lens": 1.0,
+  "note": "The library says about 1904, but the dresses in the window and the telephone books put it in the late 1930s or the 1940s.",
+  "open": true,
+  "signs": [
+   {
+    "place": "54-water-303",
+    "from": 1936,
+    "to": 1957,
+    "text": "The Arcade",
+    "colour": "#1f1b19",
+    "letters": "#efe9da",
+    "trade": "ladies wear",
+    "face": "sans"
+   },
+   {
+    "place": "54-water-305",
+    "from": 1936,
+    "to": 1957,
+    "text": "The Arcade",
+    "colour": "#1f1b19",
+    "letters": "#efe9da",
+    "trade": "ladies wear",
+    "face": "sans"
+   },
+   {
+    "place": "54-water-303",
+    "from": 1936,
+    "to": 1957,
+    "text": "303",
+    "kind": "painted",
+    "on": [
+     2,
+     0.13,
+     7.9,
+     1.0,
+     0.5
+    ],
+    "letters": "#e8e2d2",
+    "face": "sans"
+   },
+   {
+    "place": "54-water-303",
+    "from": 1936,
+    "to": 1957,
+    "text": "303",
+    "kind": "painted",
+    "on": [
+     2,
+     0.83,
+     7.9,
+     1.0,
+     0.5
+    ],
+    "letters": "#e8e2d2",
+    "face": "sans"
+   },
+   {
+    "place": "54-water-305",
+    "from": 1936,
+    "to": 1957,
+    "text": "305",
+    "kind": "painted",
+    "on": [
+     2,
+     0.29,
+     7.9,
+     1.0,
+     0.5
+    ],
+    "letters": "#e8e2d2",
+    "face": "sans"
+   },
+   {
+    "place": "54-water-303",
+    "from": 1936,
+    "to": 1957,
+    "text": "Arcade",
+    "kind": "painted",
+    "on": [
+     2,
+     0.32,
+     6.75,
+     0.72,
+     3.4
+    ],
+    "letters": "#e8e2d2",
+    "stack": true,
+    "face": "sans"
+   },
+   {
+    "place": "54-water-303",
+    "from": 1936,
+    "to": 1957,
+    "text": "Arcade",
+    "kind": "painted",
+    "on": [
+     2,
+     0.69,
+     6.75,
+     0.72,
+     3.4
+    ],
+    "letters": "#e8e2d2",
+    "stack": true,
+    "face": "sans"
+   },
+   {
+    "place": "54-water-305",
+    "from": 1936,
+    "to": 1957,
+    "text": "Arcade",
+    "kind": "painted",
+    "on": [
+     2,
+     0.06,
+     6.75,
+     0.72,
+     3.4
+    ],
+    "letters": "#e8e2d2",
+    "stack": true,
+    "face": "sans"
+   },
+   {
+    "place": "54-water-305",
+    "from": 1936,
+    "to": 1957,
+    "text": "Arcade",
+    "kind": "painted",
+    "on": [
+     2,
+     0.52,
+     6.75,
+     0.72,
+     3.4
+    ],
+    "letters": "#e8e2d2",
+    "stack": true,
+    "face": "sans"
+   }
+  ]
+ },
+ {
+  "id": "mun-6468",
+  "title": "The new Post Office, Water Street at Queen Street",
+  "year": 1962,
+  "when": "29 June 1962",
+  "src": "photo-mun-6468",
+  "image": "photos/mun-6468.jpg",
+  "credit": "Allen and Pearl Squires, Portugal Cove-St. Philip’s Archives, Memorial University Digital Archives Initiative",
+  "rights": "CC BY-NC 2.0 CA",
+  "at": [
+   62.4,
+   -202.0
+  ],
+  "eye": 1.5,
+  "bearing": 339.8,
+  "pitch": 4.5,
+  "fov": 26.4,
+  "centre": [
+   0.5,
+   0.5
+  ],
+  "lens": 1.39,
+  "colour": true,
+  "signs": [
+   {
+    "place": "46-water-354",
+    "from": 1959,
+    "to": 2028,
+    "text": "POST  OFFICE",
+    "kind": "painted",
+    "on": [
+     7,
+     0.938,
+     2.95,
+     4.6,
+     0.46
+    ],
+    "letters": "#d6d9d6",
+    "face": "sans"
+   },
+   {
+    "place": "6-37-25",
+    "from": 1936,
+    "to": 1985,
+    "text": "Trask Foundry",
+    "colour": "#bdb9a8",
+    "letters": "#2f2d29",
+    "trade": "hardware",
+    "face": "sans"
+   }
+  ]
+ },
+ {
+  "id": "commons-main-street-2005",
+  "title": "Water Street at Beck’s Cove",
+  "year": 2005,
+  "when": "14 August 2005",
+  "src": "photo-commons-main-street-2005",
+  "image": "photos/commons-main-street-2005.jpg",
+  "credit": "Aconcagua, Wikimedia Commons",
+  "rights": "CC BY-SA 3.0",
+  "at": [
+   264.8,
+   111.3
+  ],
+  "eye": 1.5,
+  "bearing": 243.8,
+  "pitch": 5.9,
+  "fov": 26.1,
+  "centre": [
+   0.5,
+   0.5
+  ],
+  "lens": 1.62,
+  "colour": true
+ },
+ {
+  "id": "commons-351-2011",
+  "title": "The Post Office from the harbour side",
+  "year": 2011,
+  "when": "4 September 2011",
+  "src": "photo-commons-351-2011",
+  "image": "photos/commons-351-2011.jpg",
+  "credit": "Newfoundlander&Labradorian, Wikimedia Commons",
+  "rights": "CC BY-SA 3.0",
+  "at": [
+   135.5,
+   -217.5
+  ],
+  "eye": 1.5,
+  "bearing": 325.4,
+  "pitch": 0,
+  "fov": 41.0,
+  "centre": [
+   0.5,
+   0.4
+  ],
+  "lens": 1.0,
+  "note": "Woolworth’s had just been pulled down for the offices at 351 Water Street. The model shows paving where the photograph shows the building site.",
+  "colour": true
+ },
+ {
+  "id": "commons-water-even-2013",
+  "title": "288 to 300 Water Street",
+  "year": 2013,
+  "when": "18 July 2013",
+  "src": "photo-commons-water-even-2013",
+  "image": "photos/commons-water-even-2013.jpg",
+  "credit": "Magicpiano, Wikimedia Commons",
+  "rights": "CC BY-SA 3.0",
+  "at": [
+   178.0,
+   27.4
+  ],
+  "eye": 1.5,
+  "bearing": 352.0,
+  "pitch": 4.5,
+  "fov": 38.5,
+  "centre": [
+   0.5,
+   0.5
+  ],
+  "lens": 0.95,
+  "colour": true
+ },
+ {
+  "id": "commons-mile-one-2004",
+  "title": "Mile One Stadium, New Gower Street",
+  "year": 2004,
+  "src": "photo-commons-mile-one-2004",
+  "image": "photos/commons-mile-one-2004.jpg",
+  "credit": "Jcmurphy, Wikimedia Commons",
+  "rights": "CC BY-SA 3.0",
+  "at": [
+   -52.6,
+   -168.1
+  ],
+  "eye": 1.5,
+  "bearing": 293.5,
+  "pitch": 21.3,
+  "fov": 36.1,
+  "centre": [
+   0.5,
+   0.5
+  ],
+  "lens": 1.15,
+  "colour": true
+ },
+ {
+  "id": "kartaview-new-gower-2017",
+  "title": "New Gower Street and Mile One Centre",
+  "year": 2017,
+  "when": "25 April 2017",
+  "src": "photo-kartaview-new-gower-2017",
+  "image": "photos/kartaview-new-gower-2017.jpg",
+  "credit": "stjohnsnl, KartaView",
+  "rights": "CC BY-SA 4.0",
+  "at": [
+   -20.6,
+   -113.0
+  ],
+  "eye": 1.2,
+  "bearing": 203.3,
+  "pitch": 15.6,
+  "fov": 47.1,
+  "centre": [
+   0.5,
+   0.5
+  ],
+  "lens": 0.646,
+  "colour": true
+ },
+ {
+  "id": "commons-aerial-2026",
+  "title": "The arena, downtown and the harbour from the air",
+  "year": 2026,
+  "when": "20 June 2026",
+  "src": "photo-commons-aerial-2026",
+  "image": "photos/commons-aerial-2026.jpg",
+  "credit": "Quintin Soloviev, Wikimedia Commons",
+  "rights": "CC BY 4.0",
+  "at": [
+   -452.8,
+   -411.8
+  ],
+  "eye": 180,
+  "bearing": 75.0,
+  "pitch": -21.8,
+  "fov": 49.2,
+  "centre": [
+   0.5,
+   0.5
+  ],
+  "lens": 0.7273,
+  "note": "Away from the streets you can walk, only the well-known buildings are modelled one by one. The other houses are plain stand-ins.",
+  "roll": 0.5,
+  "z": 188.2,
+  "colour": true,
+  "places": [
+   "now-1841665",
+   "now-1841670",
+   "city-hall",
+   "now-118768547",
+   "now-327341734",
+   "now-118768548",
+   "now-118342556",
+   "now-1415830191"
+  ]
+ }
+]

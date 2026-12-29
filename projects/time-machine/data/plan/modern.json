@@ -1,0 +1,8909 @@
+{
+ "streets": {
+  "from": 1975,
+  "skip": [
+   "way/112699030",
+   "way/1006617144",
+   "way/1006617142"
+  ]
+ },
+ "skip": [
+  "relation/1841668",
+  "way/118768548",
+  "way/326995012",
+  "way/522103199",
+  "way/522103439",
+  "way/1153634168",
+  "way/1198432763",
+  "way/327340817"
+ ],
+ "buildings": [
+  {
+   "id": "city-hall",
+   "address": "City Hall, 10 New Gower Street",
+   "from": 1970,
+   "fromBasis": "printed",
+   "walls": "concrete",
+   "use": "public",
+   "storeys": 4,
+   "basis": "photo",
+   "look": {
+    "wall": "#aaa08f",
+    "trim": "#b3a998",
+    "shopColour": "#8d7f6c",
+    "sash": "#2f2b27",
+    "glass": "#3a352f",
+    "units": [
+     {},
+     {
+      "wall": "#7c6a60",
+      "trim": "#d5d8d4",
+      "sash": "#6d625a",
+      "roofColour": "#b9b8b4",
+      "glass": "#8fa79c"
+     },
+     {
+      "wall": "#8f7d68",
+      "trim": "#a89a86"
+     }
+    ]
+   },
+   "modern": {
+    "skin": "concrete",
+    "floor": 12.6,
+    "tiers": [
+     {
+      "floors": 1,
+      "h": 2.45,
+      "kind": "ribbon",
+      "bay": 1.5,
+      "sill": 0.75,
+      "head": 2.4,
+      "poly": [
+       [
+        -54.16,
+        -20.62
+       ],
+       [
+        -43.24,
+        3.29
+       ],
+       [
+        -41.04,
+        2.25
+       ],
+       [
+        -37.49,
+        8.73
+       ],
+       [
+        -15.99,
+        -2.35
+       ],
+       [
+        -18.74,
+        -8.05
+       ],
+       [
+        -9.37,
+        -12.58
+       ],
+       [
+        -21.18,
+        -36.92
+       ]
+      ]
+     },
+     {
+      "floors": 1,
+      "h": 1.55,
+      "kind": "blank",
+      "poly": [
+       [
+        -55.8,
+        -21.2
+       ],
+       [
+        -20.6,
+        -38.6
+       ],
+       [
+        -7.7,
+        -12.0
+       ],
+       [
+        -17.07,
+        -7.47
+       ],
+       [
+        -14.34,
+        -1.8
+       ],
+       [
+        -38.0,
+        10.4
+       ],
+       [
+        -41.57,
+        3.88
+       ],
+       [
+        -43.85,
+        4.96
+       ]
+      ]
+     },
+     {
+      "floors": 1,
+      "h": 1.85,
+      "kind": "ribbon",
+      "bay": 1.5,
+      "sill": 0.08,
+      "head": 1.8,
+      "poly": [
+       [
+        -53.75,
+        -19.41
+       ],
+       [
+        -43.25,
+        3.29
+       ],
+       [
+        -41.04,
+        2.25
+       ],
+       [
+        -37.49,
+        8.73
+       ],
+       [
+        -15.99,
+        -2.35
+       ],
+       [
+        -18.73,
+        -8.04
+       ],
+       [
+        -11.56,
+        -11.57
+       ],
+       [
+        -22.58,
+        -34.43
+       ]
+      ]
+     },
+     {
+      "floors": 1,
+      "h": 1.55,
+      "kind": "blank",
+      "poly": [
+       [
+        -55.4,
+        -20.0
+       ],
+       [
+        -22.0,
+        -36.1
+       ],
+       [
+        -9.9,
+        -11.0
+       ],
+       [
+        -17.07,
+        -7.47
+       ],
+       [
+        -14.34,
+        -1.8
+       ],
+       [
+        -38.0,
+        10.4
+       ],
+       [
+        -41.57,
+        3.88
+       ],
+       [
+        -43.85,
+        4.96
+       ]
+      ]
+     },
+     {
+      "floors": 1,
+      "h": 1.85,
+      "kind": "ribbon",
+      "bay": 1.5,
+      "sill": 0.08,
+      "head": 1.8,
+      "poly": [
+       [
+        -53.34,
+        -18.39
+       ],
+       [
+        -43.25,
+        3.29
+       ],
+       [
+        -41.04,
+        2.25
+       ],
+       [
+        -37.49,
+        8.73
+       ],
+       [
+        -15.99,
+        -2.35
+       ],
+       [
+        -18.73,
+        -8.05
+       ],
+       [
+        -13.36,
+        -10.68
+       ],
+       [
+        -23.65,
+        -32.11
+       ]
+      ]
+     },
+     {
+      "floors": 1,
+      "h": 1.55,
+      "kind": "blank",
+      "poly": [
+       [
+        -55.0,
+        -19.0
+       ],
+       [
+        -23.06,
+        -33.76
+       ],
+       [
+        -11.7,
+        -10.1
+       ],
+       [
+        -17.07,
+        -7.47
+       ],
+       [
+        -14.34,
+        -1.8
+       ],
+       [
+        -38.0,
+        10.4
+       ],
+       [
+        -41.57,
+        3.88
+       ],
+       [
+        -43.85,
+        4.96
+       ]
+      ]
+     },
+     {
+      "floors": 1,
+      "h": 1.85,
+      "kind": "ribbon",
+      "bay": 1.5,
+      "sill": 0.08,
+      "head": 1.8,
+      "poly": [
+       [
+        -52.64,
+        -16.99
+       ],
+       [
+        -43.25,
+        3.29
+       ],
+       [
+        -41.04,
+        2.25
+       ],
+       [
+        -37.49,
+        8.73
+       ],
+       [
+        -15.99,
+        -2.35
+       ],
+       [
+        -18.73,
+        -8.04
+       ],
+       [
+        -15.26,
+        -9.77
+       ],
+       [
+        -24.8,
+        -29.75
+       ]
+      ]
+     },
+     {
+      "floors": 1,
+      "h": 1.55,
+      "kind": "blank",
+      "poly": [
+       [
+        -54.3,
+        -17.6
+       ],
+       [
+        -24.2,
+        -31.4
+       ],
+       [
+        -13.6,
+        -9.2
+       ],
+       [
+        -17.07,
+        -7.47
+       ],
+       [
+        -14.34,
+        -1.8
+       ],
+       [
+        -38.0,
+        10.4
+       ],
+       [
+        -41.57,
+        3.88
+       ],
+       [
+        -43.85,
+        4.96
+       ]
+      ]
+     }
+    ],
+    "parapet": 0.25,
+    "bridges": [
+     {
+      "from": 1988,
+      "to": 2028,
+      "path": [
+       [
+        -15.6,
+        -6.6
+       ],
+       [
+        36.2,
+        -30.3
+       ]
+      ],
+      "floor": [
+       18.0,
+       17.8
+      ],
+      "w": 3.6,
+      "h": 4.0,
+      "unit": 1
+     }
+    ]
+   },
+   "fromSrc": [
+    {
+     "id": "look-phyne"
+    },
+    {
+     "id": "cca-parkin"
+    }
+   ],
+   "outline": [
+    [
+     -54.51,
+     -17.88
+    ],
+    [
+     -43.85,
+     4.96
+    ],
+    [
+     -41.57,
+     3.88
+    ],
+    [
+     -39.61,
+     7.57
+    ],
+    [
+     -38.09,
+     10.61
+    ],
+    [
+     -38.66,
+     11.23
+    ],
+    [
+     -39.71,
+     11.79
+    ],
+    [
+     -40.57,
+     12.19
+    ],
+    [
+     -41.55,
+     12.79
+    ],
+    [
+     -42.65,
+     13.4
+    ],
+    [
+     -43.9,
+     14.56
+    ],
+    [
+     -44.71,
+     15.99
+    ],
+    [
+     -45.03,
+     17.61
+    ],
+    [
+     -45.09,
+     19.4
+    ],
+    [
+     -44.84,
+     20.74
+    ],
+    [
+     -44.42,
+     22.1
+    ],
+    [
+     -43.46,
+     23.29
+    ],
+    [
+     -42.19,
+     24.77
+    ],
+    [
+     -40.74,
+     25.28
+    ],
+    [
+     -38.96,
+     25.66
+    ],
+    [
+     -37.52,
+     25.48
+    ],
+    [
+     -35.84,
+     24.99
+    ],
+    [
+     -34.22,
+     28.08
+    ],
+    [
+     -26.95,
+     24.19
+    ],
+    [
+     -20.54,
+     20.95
+    ],
+    [
+     -1.23,
+     11.37
+    ],
+    [
+     -9.33,
+     -4.11
+    ],
+    [
+     -14.34,
+     -1.8
+    ],
+    [
+     -15.58,
+     -4.49
+    ],
+    [
+     -17.07,
+     -7.47
+    ],
+    [
+     -7.7,
+     -12.0
+    ],
+    [
+     -20.6,
+     -38.6
+    ],
+    [
+     -29.82,
+     -34.04
+    ],
+    [
+     -35.07,
+     -32.84
+    ],
+    [
+     -36.39,
+     -30.79
+    ],
+    [
+     -55.8,
+     -21.2
+    ],
+    [
+     -55.28,
+     -20.06
+    ],
+    [
+     -55.4,
+     -20.0
+    ],
+    [
+     -54.95,
+     -19.02
+    ],
+    [
+     -55.0,
+     -19.0
+    ],
+    [
+     -54.48,
+     -17.89
+    ]
+   ],
+   "src": [
+    {
+     "id": "look-hf613"
+    },
+    {
+     "id": "listing-3-queen-2026"
+    },
+    {
+     "id": "plan-2000"
+    }
+   ],
+   "looks": [
+    [
+     2000,
+     {
+      "wall": "#978c7e",
+      "trim": "#a1968a"
+     }
+    ]
+   ],
+   "parts": [
+    {
+     "outline": [
+      [
+       -45.5,
+       -14.8
+      ],
+      [
+       -27.0,
+       -24.5
+      ],
+      [
+       -20.5,
+       -10.5
+      ],
+      [
+       -38.0,
+       1.5
+      ]
+     ],
+     "storeys": 1,
+     "modern": {
+      "skin": "panel",
+      "floor": 26.8,
+      "over": true,
+      "unit": 2,
+      "tiers": [
+       {
+        "floors": 1,
+        "h": 2.9,
+        "kind": "blank"
+       }
+      ],
+      "parapet": 0.1
+     }
+    },
+    {
+     "outline": [
+      [
+       -1.23,
+       11.37
+      ],
+      [
+       -17.47,
+       19.59
+      ],
+      [
+       -25.56,
+       4.11
+      ],
+      [
+       -9.32,
+       -4.11
+      ]
+     ],
+     "storeys": 3,
+     "modern": {
+      "skin": "concrete",
+      "floor": 15.9,
+      "parapet": 0.4,
+      "tiers": [
+       {
+        "floors": 1,
+        "h": 3.3,
+        "kind": "punched",
+        "bay": 8.6,
+        "open": 0.6,
+        "sill": 0.6,
+        "head": 2.5
+       },
+       {
+        "floors": 1,
+        "h": 6.4,
+        "kind": "blank"
+       },
+       {
+        "floors": 1,
+        "h": 3.4,
+        "kind": "ribbon",
+        "bay": 1.7,
+        "sill": 1.35,
+        "head": 1.95
+       }
+      ]
+     }
+    },
+    {
+     "outline": [
+      [
+       -19.96,
+       20.86
+      ],
+      [
+       -34.21,
+       28.08
+      ],
+      [
+       -42.3,
+       12.59
+      ],
+      [
+       -28.06,
+       5.38
+      ]
+     ],
+     "storeys": 3,
+     "modern": {
+      "skin": "concrete",
+      "floor": 15.9,
+      "parapet": 0.4,
+      "tiers": [
+       {
+        "floors": 1,
+        "h": 3.3,
+        "kind": "punched",
+        "bay": 8.6,
+        "open": 0.6,
+        "sill": 0.6,
+        "head": 2.5
+       },
+       {
+        "floors": 1,
+        "h": 6.4,
+        "kind": "blank"
+       },
+       {
+        "floors": 1,
+        "h": 3.4,
+        "kind": "ribbon",
+        "bay": 1.7,
+        "sill": 1.35,
+        "head": 1.95
+       }
+      ]
+     }
+    },
+    {
+     "outline": [
+      [
+       -17.47,
+       19.59
+      ],
+      [
+       -19.96,
+       20.86
+      ],
+      [
+       -28.06,
+       5.38
+      ],
+      [
+       -25.56,
+       4.11
+      ]
+     ],
+     "storeys": 3,
+     "modern": {
+      "skin": "concrete",
+      "floor": 15.9,
+      "tiers": [
+       {
+        "floors": 1,
+        "h": 10.1,
+        "kind": "blank"
+       }
+      ],
+      "parapet": 0.2
+     }
+    },
+    {
+     "outline": [
+      [
+       -35.4,
+       25.8
+      ],
+      [
+       -38.96,
+       25.66
+      ],
+      [
+       -42.19,
+       24.77
+      ],
+      [
+       -44.42,
+       22.1
+      ],
+      [
+       -45.09,
+       19.4
+      ],
+      [
+       -44.71,
+       15.99
+      ],
+      [
+       -41.9,
+       13.4
+      ]
+     ],
+     "storeys": 2,
+     "modern": {
+      "skin": "concrete",
+      "floor": 19,
+      "tiers": [
+       {
+        "floors": 1,
+        "h": 7.6,
+        "kind": "blank"
+       }
+      ],
+      "parapet": 0.2
+     }
+    },
+    {
+     "outline": [
+      [
+       -19.5,
+       -9.2
+      ],
+      [
+       -15.0,
+       -0.3
+      ],
+      [
+       -22.4,
+       3.3
+      ],
+      [
+       -26.7,
+       -5.6
+      ]
+     ],
+     "storeys": 2,
+     "modern": {
+      "skin": "concrete",
+      "floor": 26.0,
+      "over": true,
+      "tiers": [
+       {
+        "floors": 1,
+        "h": 6.5,
+        "kind": "blank"
+       }
+      ],
+      "parapet": 0.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "now-655620637",
+   "osm": [
+    "way/655620637"
+   ],
+   "stair": {
+    "across": [
+     0.9515,
+     0.3078
+    ],
+    "wide": 3.85,
+    "face": [
+     0.31,
+     -0.95
+    ]
+   },
+   "from": 1986,
+   "fromBasis": "likely",
+   "walls": "vinyl",
+   "cover": "asphalt",
+   "use": "D",
+   "storeys": 3,
+   "basis": "photo",
+   "src": [
+    {
+     "id": "look-hf628"
+    },
+    {
+     "id": "look-hf632"
+    }
+   ],
+   "look": {
+    "roof": "mansard",
+    "siding": "vinyl",
+    "trim": "#e6e2d6",
+    "sash": "#a85a54",
+    "roofColour": "#6a302b",
+    "doorColour": "#7d3a34",
+    "windows": "1/1",
+    "win": [
+     0.95,
+     1.4
+    ],
+    "storeyHeights": [
+     2.75,
+     2.65
+    ],
+    "chimneys": 0,
+    "cornice": "plain"
+   },
+   "colours": [
+    {
+     "wall": "#8f979b"
+    },
+    {
+     "wall": "#7fa58e"
+    },
+    {
+     "wall": "#7b9cc0"
+    },
+    {
+     "wall": "#e2d5ae"
+    }
+   ],
+   "fromSrc": [
+    {
+     "id": "look-phyne"
+    }
+   ],
+   "looks": [
+    [
+     2008,
+     {
+      "roofColour": "#8a4a40"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "now-655620636",
+   "osm": [
+    "way/655620636"
+   ],
+   "stair": {
+    "across": [
+     -0.952,
+     -0.307
+    ],
+    "wide": 3.85,
+    "face": [
+     -0.32,
+     0.947
+    ]
+   },
+   "from": 1986,
+   "fromBasis": "likely",
+   "walls": "vinyl",
+   "cover": "asphalt",
+   "use": "D",
+   "storeys": 3,
+   "basis": "photo",
+   "src": [
+    {
+     "id": "look-hf628"
+    },
+    {
+     "id": "look-hf632"
+    }
+   ],
+   "look": {
+    "roof": "mansard",
+    "siding": "vinyl",
+    "trim": "#e6e2d6",
+    "sash": "#a85a54",
+    "roofColour": "#6a302b",
+    "doorColour": "#7d3a34",
+    "windows": "1/1",
+    "win": [
+     0.95,
+     1.4
+    ],
+    "storeyHeights": [
+     2.75,
+     2.65
+    ],
+    "chimneys": 0,
+    "cornice": "plain"
+   },
+   "colours": [
+    {
+     "wall": "#7b9cc0"
+    },
+    {
+     "wall": "#e2d5ae"
+    },
+    {
+     "wall": "#8f979b"
+    },
+    {
+     "wall": "#7fa58e"
+    }
+   ],
+   "fromSrc": [
+    {
+     "id": "look-phyne"
+    }
+   ],
+   "looks": [
+    [
+     2008,
+     {
+      "roofColour": "#8a4a40"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "now-655688743",
+   "osm": [
+    "way/655688743"
+   ],
+   "stair": {
+    "across": [
+     -0.31,
+     0.95
+    ],
+    "wide": 3.85,
+    "face": [
+     0.957,
+     0.291
+    ]
+   },
+   "from": 1986,
+   "fromBasis": "likely",
+   "walls": "vinyl",
+   "cover": "asphalt",
+   "use": "D",
+   "storeys": 3,
+   "basis": "photo",
+   "src": [
+    {
+     "id": "look-hf628"
+    },
+    {
+     "id": "look-hf632"
+    }
+   ],
+   "look": {
+    "roof": "mansard",
+    "siding": "vinyl",
+    "trim": "#e6e2d6",
+    "sash": "#a85a54",
+    "roofColour": "#6a302b",
+    "doorColour": "#7d3a34",
+    "windows": "1/1",
+    "win": [
+     0.95,
+     1.4
+    ],
+    "storeyHeights": [
+     2.75,
+     2.65
+    ],
+    "chimneys": 0,
+    "cornice": "plain"
+   },
+   "colours": [
+    {
+     "wall": "#7fa58e"
+    },
+    {
+     "wall": "#7b9cc0"
+    },
+    {
+     "wall": "#e2d5ae"
+    },
+    {
+     "wall": "#8f979b"
+    }
+   ],
+   "fromSrc": [
+    {
+     "id": "look-phyne"
+    }
+   ],
+   "looks": [
+    [
+     2008,
+     {
+      "roofColour": "#8a4a40"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "now-655688744",
+   "osm": [
+    "way/655688744"
+   ],
+   "stair": {
+    "across": [
+     0.94,
+     0.34
+    ],
+    "wide": 3.85,
+    "face": [
+     -0.34,
+     0.94
+    ]
+   },
+   "from": 1986,
+   "fromBasis": "likely",
+   "walls": "vinyl",
+   "cover": "asphalt",
+   "use": "D",
+   "storeys": 3,
+   "basis": "photo",
+   "src": [
+    {
+     "id": "look-hf628"
+    },
+    {
+     "id": "look-hf632"
+    }
+   ],
+   "look": {
+    "roof": "mansard",
+    "siding": "vinyl",
+    "trim": "#e6e2d6",
+    "sash": "#a85a54",
+    "roofColour": "#6a302b",
+    "doorColour": "#7d3a34",
+    "windows": "1/1",
+    "win": [
+     0.95,
+     1.4
+    ],
+    "storeyHeights": [
+     2.75,
+     2.65
+    ],
+    "chimneys": 0,
+    "cornice": "plain"
+   },
+   "colours": [
+    {
+     "wall": "#e2d5ae"
+    },
+    {
+     "wall": "#8f979b"
+    },
+    {
+     "wall": "#7fa58e"
+    },
+    {
+     "wall": "#7b9cc0"
+    }
+   ],
+   "fromSrc": [
+    {
+     "id": "look-phyne"
+    }
+   ],
+   "looks": [
+    [
+     2008,
+     {
+      "roofColour": "#8a4a40"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "now-118768547",
+   "osm": [
+    "way/118768547"
+   ],
+   "address": "Cabot Place, 100 New Gower Street",
+   "from": 1988,
+   "fromBasis": "likely",
+   "walls": "concrete",
+   "use": "other",
+   "storeys": 12,
+   "basis": "photo",
+   "look": {
+    "wall": "#e6e8e8",
+    "shopColour": "#1a3064",
+    "sash": "#1a3064",
+    "glass": "#274f9e",
+    "units": [
+     {},
+     {
+      "wall": "#7f97a8",
+      "trim": "#dfe2e2",
+      "sash": "#c9ced0",
+      "roofColour": "#7f97a8",
+      "glass": "#7f97a8"
+     }
+    ],
+    "trim": "#e6e8e8"
+   },
+   "modern": {
+    "skin": "panel",
+    "tiers": [
+     {
+      "floors": 1,
+      "h": 4.2,
+      "kind": "glazed",
+      "bay": 2.4
+     },
+     {
+      "floors": 3,
+      "h": 3.6,
+      "kind": "ribbon",
+      "bay": 1.6,
+      "sill": 1.35,
+      "head": 3.05
+     },
+     {
+      "floors": 8,
+      "h": 3.6,
+      "kind": "curtain",
+      "bay": 1.6,
+      "pier": 0.42
+     }
+    ],
+    "parapet": 2.6,
+    "plant": [
+     3.4,
+     0.25
+    ],
+    "bridges": [
+     {
+      "from": 1988,
+      "to": 2028,
+      "path": [
+       [
+        -117.7,
+        -252.4
+       ],
+       [
+        -126.3,
+        -275.2
+       ]
+      ],
+      "floor": [
+       17.3,
+       17.4
+      ],
+      "w": 3.0,
+      "h": 4.0,
+      "unit": 1
+     }
+    ]
+   },
+   "src": [
+    {
+     "id": "photo-kartaview-new-gower-2017"
+    }
+   ],
+   "fromSrc": [
+    {
+     "id": "look-phyne"
+    }
+   ]
+  },
+  {
+   "id": "now-327341734",
+   "osm": [
+    "way/327341734"
+   ],
+   "address": "John Cabot Building, 10 Barter’s Hill",
+   "from": 1988,
+   "fromBasis": "likely",
+   "walls": "concrete",
+   "use": "other",
+   "storeys": 13,
+   "basis": "photo",
+   "look": {
+    "wall": "#e6e8e8",
+    "shopColour": "#3a2420",
+    "sash": "#3a2420",
+    "glass": "#6a4338",
+    "units": [
+     {},
+     {
+      "wall": "#b4b8bb",
+      "trim": "#e4e6e6",
+      "sash": "#d5d8da",
+      "roofColour": "#b4b6b2",
+      "glass": "#b9bdc1"
+     }
+    ],
+    "trim": "#e6e8e8"
+   },
+   "modern": {
+    "skin": "panel",
+    "tiers": [
+     {
+      "floors": 1,
+      "h": 4.2,
+      "kind": "glazed",
+      "bay": 2.4
+     },
+     {
+      "floors": 3,
+      "h": 3.4,
+      "kind": "ribbon",
+      "bay": 1.6,
+      "sill": 1.35,
+      "head": 2.8499999999999996
+     },
+     {
+      "floors": 9,
+      "h": 3.4,
+      "kind": "curtain",
+      "bay": 1.6,
+      "pier": 0.42
+     }
+    ],
+    "parapet": 2.6,
+    "plant": [
+     3.4,
+     0.25
+    ],
+    "bridges": [
+     {
+      "from": 2005,
+      "to": 2028,
+      "path": [
+       [
+        -116.2,
+        -210.7
+       ],
+       [
+        -101.1,
+        -167.4
+       ]
+      ],
+      "floor": [
+       17.9,
+       17.9
+      ],
+      "w": 3.0,
+      "h": 4.2,
+      "unit": 1
+     }
+    ]
+   },
+   "src": [
+    {
+     "id": "photo-kartaview-new-gower-2017"
+    }
+   ],
+   "fromSrc": [
+    {
+     "id": "look-phyne"
+    }
+   ]
+  },
+  {
+   "id": "now-118342556",
+   "osm": [
+    "way/118342556"
+   ],
+   "address": "Atlantic Place, 215 Water Street",
+   "from": 1975,
+   "fromBasis": "printed",
+   "walls": "concrete",
+   "use": "other",
+   "storeys": 9,
+   "basis": "guess",
+   "look": {
+    "wall": "#8d5f4c",
+    "shopColour": "#3a332c",
+    "sash": "#3f342c",
+    "glass": "#3a332c"
+   },
+   "modern": {
+    "skin": "brick",
+    "tiers": [
+     {
+      "floors": 1,
+      "h": 4.2,
+      "kind": "glazed",
+      "bay": 2.4
+     },
+     {
+      "floors": 8,
+      "h": 4.4,
+      "kind": "ribbon",
+      "bay": 1.6
+     }
+    ],
+    "parapet": 1.0,
+    "plant": [
+     3.4,
+     0.25
+    ]
+   },
+   "fromSrc": [
+    {
+     "id": "tall-list"
+    }
+   ]
+  },
+  {
+   "id": "now-1415830191",
+   "osm": [
+    "way/1415830191"
+   ],
+   "address": "Scotia Centre, 235 Water Street",
+   "from": 1987,
+   "fromBasis": "printed",
+   "walls": "concrete",
+   "use": "other",
+   "storeys": 11,
+   "basis": "guess",
+   "look": {
+    "wall": "#a9967f",
+    "shopColour": "#2f2c28",
+    "sash": "#3a352f",
+    "glass": "#2f2c28"
+   },
+   "modern": {
+    "skin": "stone",
+    "tiers": [
+     {
+      "floors": 1,
+      "h": 4.2,
+      "kind": "glazed",
+      "bay": 2.4
+     },
+     {
+      "floors": 10,
+      "h": 3.65,
+      "kind": "ribbon",
+      "bay": 1.6
+     }
+    ],
+    "parapet": 1.0,
+    "plant": [
+     3.4,
+     0.25
+    ]
+   },
+   "fromSrc": [
+    {
+     "id": "tall-list"
+    }
+   ]
+  },
+  {
+   "id": "now-118768548",
+   "address": "120 New Gower Street",
+   "fromBasis": "printed",
+   "fromSrc": [
+    {
+     "id": "look-phyne"
+    }
+   ],
+   "walls": "concrete",
+   "use": "other",
+   "storeys": 10,
+   "basis": "photo",
+   "look": {
+    "wall": "#bdb6a8",
+    "trim": "#bdb6a8",
+    "sash": "#4a4338",
+    "glass": "#4c453a",
+    "shopColour": "#4a4338",
+    "units": [
+     {},
+     {
+      "wall": "#b4b8bb",
+      "trim": "#e4e6e6",
+      "sash": "#d5d8da",
+      "roofColour": "#b4b6b2",
+      "glass": "#b9bdc1"
+     },
+     {
+      "wall": "#cdc6b8",
+      "trim": "#3a3226",
+      "sash": "#2c261d",
+      "glass": "#6b5836",
+      "shopColour": "#cdc6b8"
+     },
+     {
+      "wall": "#eceeec",
+      "trim": "#eceeec",
+      "sash": "#dfe6e8",
+      "glass": "#2f9fc2",
+      "shopColour": "#eceeec"
+     }
+    ]
+   },
+   "modern": {
+    "skin": "concrete",
+    "floor": 13.0,
+    "tiers": [
+     {
+      "floors": 1,
+      "h": 4.6,
+      "kind": "punched",
+      "bay": 6.5,
+      "open": 0.3
+     },
+     {
+      "floors": 1,
+      "h": 5.4,
+      "kind": "blank"
+     }
+    ],
+    "parapet": 0.6,
+    "bridges": [
+     {
+      "from": 2016,
+      "to": 2028,
+      "path": [
+       [
+        -118.2,
+        -285.2
+       ],
+       [
+        -81.6,
+        -298.9
+       ],
+       [
+        -58.6,
+        -264.9
+       ]
+      ],
+      "floor": [
+       16.8,
+       16.8
+      ],
+      "w": 3.6,
+      "h": 4.0,
+      "unit": 1,
+      "posts": [
+       0.44,
+       0.52
+      ]
+     }
+    ]
+   },
+   "from": 1987,
+   "outline": [
+    [
+     -176.1,
+     -265.1
+    ],
+    [
+     -174.0,
+     -263.2
+    ],
+    [
+     -170.1,
+     -262.1
+    ],
+    [
+     -157.4,
+     -266.5
+    ],
+    [
+     -166.6,
+     -291.4
+    ],
+    [
+     -147.77,
+     -298.42
+    ],
+    [
+     -152.65,
+     -311.02
+    ],
+    [
+     -133.55,
+     -318.43
+    ],
+    [
+     -120.1,
+     -284.3
+    ],
+    [
+     -133.4,
+     -318.6
+    ],
+    [
+     -133.41,
+     -320.03
+    ],
+    [
+     -144.86,
+     -315.57
+    ],
+    [
+     -153.83,
+     -342.36
+    ],
+    [
+     -135.4,
+     -349.4
+    ],
+    [
+     -136.2,
+     -351.8
+    ],
+    [
+     -160.96,
+     -342.67
+    ],
+    [
+     -161.4,
+     -343.9
+    ],
+    [
+     -217.5,
+     -321.0
+    ],
+    [
+     -213.6,
+     -310.4
+    ],
+    [
+     -210.5,
+     -311.6
+    ],
+    [
+     -207.3,
+     -303.0
+    ],
+    [
+     -204.5,
+     -304.0
+    ],
+    [
+     -201.5,
+     -295.9
+    ],
+    [
+     -198.9,
+     -296.9
+    ],
+    [
+     -195.9,
+     -288.9
+    ],
+    [
+     -193.2,
+     -289.9
+    ],
+    [
+     -190.6,
+     -283.0
+    ]
+   ],
+   "src": [
+    {
+     "id": "photo-commons-aerial-2026"
+    }
+   ],
+   "parts": [
+    {
+     "outline": [
+      [
+       -120.3,
+       -284.0
+      ],
+      [
+       -125.89,
+       -281.83
+      ],
+      [
+       -123.8,
+       -276.43
+      ],
+      [
+       -130.32,
+       -273.89
+      ],
+      [
+       -132.42,
+       -279.3
+      ],
+      [
+       -139.22,
+       -276.66
+      ],
+      [
+       -152.52,
+       -310.96
+      ],
+      [
+       -133.6,
+       -318.3
+      ]
+     ],
+     "storeys": 10,
+     "modern": {
+      "skin": "concrete",
+      "floor": 13.0,
+      "tiers": [
+       {
+        "floors": 1,
+        "h": 5.2,
+        "kind": "punched",
+        "bay": 5.4,
+        "open": 0.6,
+        "sill": 0.3,
+        "head": 4.2
+       },
+       {
+        "floors": 9,
+        "h": 3.35,
+        "kind": "punched",
+        "bay": 5.4,
+        "open": 0.6,
+        "sill": 0.35,
+        "head": 3.0,
+        "strip": true
+       },
+       {
+        "floors": 1,
+        "h": 3.6,
+        "kind": "blank"
+       }
+      ],
+      "unit": 2,
+      "parapet": 0.6
+     }
+    },
+    {
+     "outline": [
+      [
+       -127.1,
+       -322.6
+      ],
+      [
+       -144.8,
+       -315.7
+      ],
+      [
+       -153.7,
+       -342.3
+      ],
+      [
+       -136.0,
+       -349.2
+      ]
+     ],
+     "storeys": 10,
+     "modern": {
+      "skin": "concrete",
+      "floor": 13.0,
+      "tiers": [
+       {
+        "floors": 1,
+        "h": 5.2,
+        "kind": "punched",
+        "bay": 5.4,
+        "open": 0.6,
+        "sill": 0.3,
+        "head": 4.2
+       },
+       {
+        "floors": 9,
+        "h": 3.35,
+        "kind": "punched",
+        "bay": 5.4,
+        "open": 0.6,
+        "sill": 0.35,
+        "head": 3.0,
+        "strip": true
+       },
+       {
+        "floors": 1,
+        "h": 1.6,
+        "kind": "blank"
+       }
+      ],
+      "unit": 2,
+      "parapet": 0.6
+     }
+    },
+    {
+     "outline": [
+      [
+       -143.8,
+       -349.3
+      ],
+      [
+       -160.9,
+       -342.8
+      ],
+      [
+       -171.9,
+       -373.5
+      ],
+      [
+       -154.3,
+       -380.3
+      ]
+     ],
+     "storeys": 10,
+     "modern": {
+      "skin": "concrete",
+      "floor": 13.0,
+      "tiers": [
+       {
+        "floors": 1,
+        "h": 5.2,
+        "kind": "blank"
+       },
+       {
+        "floors": 9,
+        "h": 3.35,
+        "kind": "punched",
+        "bay": 4.0,
+        "open": 0.7,
+        "sill": 0.55,
+        "head": 2.95,
+        "clad": [
+         2
+        ]
+       },
+       {
+        "floors": 1,
+        "h": 1.6,
+        "kind": "blank"
+       }
+      ],
+      "unit": 3,
+      "parapet": 0.6
+     }
+    },
+    {
+     "outline": [
+      [
+       -132.76,
+       -318.61
+      ],
+      [
+       -135.8,
+       -326.44
+      ],
+      [
+       -146.24,
+       -322.39
+      ],
+      [
+       -143.2,
+       -314.56
+      ]
+     ],
+     "storeys": 1,
+     "modern": {
+      "skin": "concrete",
+      "floor": 13.0,
+      "tiers": [
+       {
+        "floors": 1,
+        "h": 42.6,
+        "kind": "blank"
+       }
+      ],
+      "unit": 2,
+      "parapet": 0.3
+     }
+    },
+    {
+     "outline": [
+      [
+       -139.06,
+       -339.61
+      ],
+      [
+       -142.1,
+       -347.44
+      ],
+      [
+       -152.54,
+       -343.39
+      ],
+      [
+       -149.5,
+       -335.56
+      ]
+     ],
+     "storeys": 1,
+     "modern": {
+      "skin": "concrete",
+      "floor": 13.0,
+      "tiers": [
+       {
+        "floors": 1,
+        "h": 42.6,
+        "kind": "blank"
+       }
+      ],
+      "unit": 2,
+      "parapet": 0.3
+     }
+    },
+    {
+     "outline": [
+      [
+       -195,
+       -317
+      ],
+      [
+       -167.5,
+       -326.5
+      ],
+      [
+       -170.5,
+       -338.5
+      ],
+      [
+       -199,
+       -327.5
+      ]
+     ],
+     "storeys": 1,
+     "modern": {
+      "skin": "concrete",
+      "floor": 13.0,
+      "tiers": [
+       {
+        "floors": 1,
+        "h": 13.8,
+        "kind": "blank"
+       }
+      ],
+      "unit": 0,
+      "parapet": 0.3
+     }
+    }
+   ]
+  },
+  {
+   "id": "now-522103094",
+   "osm": [
+    "way/522103094"
+   ],
+   "address": "341 and 343 Water Street",
+   "fromBasis": "printed",
+   "fromSrc": [
+    {
+     "id": "survey-7417"
+    }
+   ],
+   "walls": "brick",
+   "use": "S",
+   "storeys": 2,
+   "basis": "photo",
+   "src": [
+    {
+     "id": "survey-7417"
+    },
+    {
+     "id": "photo-commons-351-2011"
+    }
+   ],
+   "look": {
+    "wall": "#5f4439",
+    "glass": "#2c3338",
+    "sash": "#d9d4c6",
+    "shopColour": "#2b2a29"
+   },
+   "modern": {
+    "skin": "brick",
+    "tiers": [
+     {
+      "floors": 1,
+      "h": 3.5,
+      "kind": "glazed",
+      "bay": 2.4,
+      "clad": [
+       1
+      ]
+     },
+     {
+      "floors": 1,
+      "h": 3.6,
+      "kind": "punched",
+      "bay": 3.1,
+      "open": 0.42,
+      "clad": [
+       1
+      ]
+     }
+    ],
+    "parapet": 0.5,
+    "floor": 5.0
+   },
+   "from": 1980,
+   "front": [
+    0,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "now-1841665",
+   "osm": [
+    "relation/1841665"
+   ],
+   "address": "50 New Gower Street",
+   "from": 2001,
+   "fromBasis": "printed",
+   "walls": "brick",
+   "use": "public",
+   "storeys": 3,
+   "basis": "photo",
+   "look": {
+    "wall": "#a8936a",
+    "trim": "#d9dcd3",
+    "doorColour": "#782022",
+    "roofColour": "#c3c5be",
+    "sash": "#c9ced0",
+    "shopColour": "#b4b9bf",
+    "glass": "#8fb0b8",
+    "units": [
+     {},
+     {
+      "wall": "#a45a40",
+      "trim": "#eceeec",
+      "doorColour": "#28306b",
+      "roofColour": "#b9bec4",
+      "sash": "#2a2c31",
+      "shopColour": "#8b8b86",
+      "glass": "#e6e6dc"
+     },
+     {
+      "wall": "#a3a7ad",
+      "trim": "#e4e6e6",
+      "sash": "#d5d8da",
+      "roofColour": "#b4b6b2",
+      "glass": "#b9bdc1"
+     }
+    ]
+   },
+   "modern": {
+    "made": "arena",
+    "skin": "brick",
+    "tiers": [
+     {
+      "floors": 3,
+      "h": 4.3,
+      "kind": "blank"
+     }
+    ],
+    "parapet": 0,
+    "names": [
+     [
+      2001,
+      2006,
+      "mile one stadium"
+     ],
+     [
+      2006,
+      2022,
+      "mile one centre"
+     ],
+     [
+      2022,
+      2028,
+      "Mary Brown’s/Centre"
+     ]
+    ],
+    "bridges": [
+     {
+      "from": 2001,
+      "to": 2028,
+      "path": [
+       [
+        -61.3,
+        -152.9
+       ],
+       [
+        -14.0,
+        -171.3
+       ]
+      ],
+      "floor": [
+       17.2,
+       15.0
+      ],
+      "w": 3.6,
+      "h": 4.0,
+      "unit": 2,
+      "posts": [
+       0.13
+      ],
+      "mast": [
+       0.75,
+       26.2
+      ]
+     }
+    ]
+   },
+   "fromSrc": [
+    {
+     "id": "wiki-arena"
+    }
+   ],
+   "src": [
+    {
+     "id": "photo-commons-mile-one-2004"
+    },
+    {
+     "id": "photo-kartaview-new-gower-2017"
+    },
+    {
+     "id": "plan-2000"
+    }
+   ]
+  },
+  {
+   "address": "Convention Centre, New Gower Street",
+   "walls": "brick",
+   "use": "public",
+   "basis": "photo",
+   "place": "now-1841670",
+   "id": "now-1841670a",
+   "outline": [
+    [
+     -12.39,
+     -168.5
+    ],
+    [
+     -13.93,
+     -171.56
+    ],
+    [
+     -15.1,
+     -173.05
+    ],
+    [
+     -18.52,
+     -176.43
+    ],
+    [
+     -22.02,
+     -176.56
+    ],
+    [
+     -24.05,
+     -179.68
+    ],
+    [
+     -22.81,
+     -180.5
+    ],
+    [
+     -34.54,
+     -199.65
+    ],
+    [
+     -39.5,
+     -207.5
+    ],
+    [
+     -19.2,
+     -218.7
+    ],
+    [
+     -19.2,
+     -227
+    ],
+    [
+     0.8,
+     -238.2
+    ],
+    [
+     5.5,
+     -233.2
+    ],
+    [
+     14.78,
+     -241.51
+    ],
+    [
+     32.3,
+     -209.92
+    ],
+    [
+     26.38,
+     -206.41
+    ],
+    [
+     27.97,
+     -203.48
+    ],
+    [
+     28.29,
+     -201.95
+    ],
+    [
+     28.21,
+     -200.31
+    ],
+    [
+     27.64,
+     -198.63
+    ],
+    [
+     26.73,
+     -197.07
+    ],
+    [
+     25.7,
+     -196
+    ],
+    [
+     24.47,
+     -195.2
+    ],
+    [
+     24.66,
+     -192.8
+    ],
+    [
+     24.2,
+     -190.82
+    ],
+    [
+     23.29,
+     -188.98
+    ],
+    [
+     21.84,
+     -187.54
+    ],
+    [
+     9.93,
+     -180.76
+    ],
+    [
+     5.14,
+     -184.28
+    ],
+    [
+     2.82,
+     -181.78
+    ],
+    [
+     0.22,
+     -180.07
+    ],
+    [
+     -3.71,
+     -178.97
+    ],
+    [
+     -2.9,
+     -173.89
+    ]
+   ],
+   "from": 2001,
+   "to": 2016,
+   "fromBasis": "printed",
+   "toBasis": "printed",
+   "storeys": 3,
+   "look": {
+    "wall": "#9a4a38",
+    "trim": "#c9ccce",
+    "shopColour": "#c9b48c",
+    "roofColour": "#c3c5be",
+    "sash": "#8d9498",
+    "glass": "#5d86a8",
+    "units": [
+     {},
+     {
+      "trim": "#c9ccce",
+      "doorColour": "#2b3c86",
+      "sash": "#4b5257",
+      "glass": "#6b93b5"
+     }
+    ]
+   },
+   "modern": {
+    "made": "centre",
+    "stage": 1,
+    "skin": "brick",
+    "tiers": [
+     {
+      "floors": 3,
+      "h": 3.6,
+      "kind": "blank"
+     }
+    ],
+    "parapet": 0
+   },
+   "fromSrc": [
+    {
+     "id": "centre-report-2009"
+    }
+   ],
+   "toSrc": [
+    {
+     "id": "cbc-centre-2016"
+    }
+   ],
+   "src": [
+    {
+     "id": "centre-report-2009"
+    },
+    {
+     "id": "city-air"
+    }
+   ]
+  },
+  {
+   "address": "Convention Centre, New Gower Street",
+   "walls": "brick",
+   "use": "public",
+   "basis": "photo",
+   "place": "now-1841670",
+   "id": "now-1841670b",
+   "osm": [
+    "relation/1841670"
+   ],
+   "from": 2016,
+   "fromBasis": "printed",
+   "storeys": 3,
+   "look": {
+    "wall": "#6d6262",
+    "trim": "#b3bbbe",
+    "shopColour": "#434851",
+    "roofColour": "#c3c5be",
+    "sash": "#848b8e",
+    "glass": "#5a6c65",
+    "units": [
+     {},
+     {
+      "wall": "#9c4a27",
+      "trim": "#c6c9cc",
+      "doorColour": "#4a4d50",
+      "shopColour": "#2c3a49",
+      "sash": "#aeb5b8",
+      "glass": "#6f9a9a"
+     },
+     {
+      "wall": "#4aa5c9"
+     },
+     {
+      "wall": "#86c02f"
+     }
+    ],
+    "doorColour": "#d2491f"
+   },
+   "modern": {
+    "made": "centre",
+    "stage": 2,
+    "skin": "brick",
+    "tiers": [
+     {
+      "floors": 3,
+      "h": 3.6,
+      "kind": "blank"
+     }
+    ],
+    "parapet": 0
+   },
+   "fromSrc": [
+    {
+     "id": "cbc-centre-2016"
+    }
+   ],
+   "src": [
+    {
+     "id": "photo-kartaview-new-gower-2017"
+    },
+    {
+     "id": "plan-2000"
+    }
+   ]
+  },
+  {
+   "id": "late-corner-a",
+   "outline": [
+    [
+     -23.77,
+     -149.61
+    ],
+    [
+     -19.13,
+     -140.28
+    ],
+    [
+     -9.23,
+     -146.11
+    ],
+    [
+     -13.21,
+     -153.3
+    ],
+    [
+     -16.16,
+     -151.43
+    ],
+    [
+     -17.1,
+     -153.14
+    ]
+   ],
+   "address": "New Gower Street",
+   "storeys": 3,
+   "walls": "wood",
+   "use": "S",
+   "cover": "felt",
+   "from": 1990,
+   "fromBasis": "guess",
+   "basis": "photo",
+   "src": [
+    {
+     "id": "photo-kartaview-new-gower-2017"
+    },
+    {
+     "id": "city-air"
+    },
+    {
+     "id": "look-air-1989"
+    },
+    {
+     "id": "listing-3-queen-2026"
+    }
+   ],
+   "looks": [
+    [
+     2022,
+     {
+      "wall": "#84a9c0",
+      "trim": "#f0f1f1"
+     }
+    ]
+   ],
+   "look": {
+    "roof": "flat",
+    "roofColour": "#4c4a48",
+    "storeyHeights": [
+     3.3,
+     2.9,
+     2.7
+    ],
+    "chimneys": 0,
+    "cornice": "plain",
+    "wall": "#6b5546",
+    "trim": "#e9e3d0",
+    "sash": "#f0ede4",
+    "shopColour": "#b5522f",
+    "windows": "6/6"
+   }
+  },
+  {
+   "id": "late-corner-b",
+   "outline": [
+    [
+     -25.89,
+     -153.88
+    ],
+    [
+     -23.77,
+     -149.61
+    ],
+    [
+     -17.14,
+     -153.21
+    ],
+    [
+     -19.39,
+     -157.29
+    ]
+   ],
+   "address": "New Gower Street",
+   "storeys": 1,
+   "walls": "wood",
+   "use": "S",
+   "cover": "felt",
+   "from": 1990,
+   "fromBasis": "guess",
+   "basis": "photo",
+   "src": [
+    {
+     "id": "photo-kartaview-new-gower-2017"
+    },
+    {
+     "id": "city-air"
+    },
+    {
+     "id": "look-air-1989"
+    }
+   ],
+   "look": {
+    "roof": "flat",
+    "roofColour": "#4c4a48",
+    "storeyHeights": [
+     3.3
+    ],
+    "chimneys": 0,
+    "cornice": "plain",
+    "wall": "#b9562f",
+    "trim": "#d9b25a",
+    "sash": "#d9c48a",
+    "shopColour": "#b9562f",
+    "windows": "1/1"
+   }
+  },
+  {
+   "id": "late-corner-d",
+   "outline": [
+    [
+     -4.96,
+     -148.66
+    ],
+    [
+     5.27,
+     -154.73
+    ],
+    [
+     1.75,
+     -160.92
+    ],
+    [
+     -8.52,
+     -155.11
+    ]
+   ],
+   "address": "Queen Street",
+   "storeys": 3,
+   "walls": "wood",
+   "use": "S",
+   "cover": "felt",
+   "from": 1970,
+   "fromBasis": "guess",
+   "basis": "photo",
+   "src": [
+    {
+     "id": "survey-7914"
+    },
+    {
+     "id": "listing-3-queen-2026"
+    }
+   ],
+   "looks": [
+    [
+     2022,
+     {
+      "wall": "#e98fa3",
+      "trim": "#f4f3f1",
+      "sash": "#ffffff",
+      "shopColour": "#2a2628"
+     }
+    ]
+   ],
+   "look": {
+    "roof": "flat",
+    "roofColour": "#4c4a48",
+    "storeyHeights": [
+     3.3,
+     2.9,
+     2.7
+    ],
+    "chimneys": 0,
+    "cornice": "plain",
+    "wall": "#e6e3da",
+    "trim": "#f1efe8",
+    "sash": "#f1efe8",
+    "shopColour": "#5a5750",
+    "windows": "1/1"
+   }
+  },
+  {
+   "id": "late-old-corner",
+   "outline": [
+    [
+     -66.3,
+     -247.3
+    ],
+    [
+     -55.5,
+     -251.0
+    ],
+    [
+     -59.8,
+     -264.2
+    ],
+    [
+     -52.0,
+     -263.9
+    ],
+    [
+     -49.9,
+     -275.5
+    ],
+    [
+     -63.4,
+     -276.8
+    ],
+    [
+     -74.0,
+     -273.3
+    ]
+   ],
+   "address": "New Gower Street",
+   "storeys": 3,
+   "walls": "wood",
+   "use": "S",
+   "cover": "felt",
+   "from": 1905,
+   "to": 2013,
+   "fromBasis": "guess",
+   "toBasis": "printed",
+   "toSrc": [
+    {
+     "id": "centre-forum"
+    }
+   ],
+   "basis": "guess",
+   "look": {
+    "roof": "flat",
+    "wall": "#d9d6cb",
+    "trim": "#e6e2d6",
+    "roofColour": "#4c4a48",
+    "windows": "2/2",
+    "storeyHeights": [
+     3.1,
+     2.7,
+     2.4
+    ],
+    "chimneys": 0,
+    "cornice": "plain"
+   }
+  },
+  {
+   "id": "late-old-house",
+   "outline": [
+    [
+     -59.4,
+     -229.4
+    ],
+    [
+     -55.2,
+     -219.1
+    ],
+    [
+     -43.1,
+     -225.8
+    ],
+    [
+     -48.6,
+     -235.6
+    ]
+   ],
+   "address": "New Gower Street",
+   "storeys": 2,
+   "walls": "wood",
+   "use": "S",
+   "cover": "felt",
+   "from": 1905,
+   "to": 2013,
+   "fromBasis": "guess",
+   "toBasis": "printed",
+   "toSrc": [
+    {
+     "id": "centre-forum"
+    }
+   ],
+   "basis": "guess",
+   "look": {
+    "roof": "flat",
+    "wall": "#8d3a33",
+    "trim": "#e6e2d6",
+    "roofColour": "#4c4a48",
+    "windows": "2/2",
+    "storeyHeights": [
+     3.3,
+     2.8
+    ],
+    "chimneys": 0,
+    "cornice": "plain"
+   }
+  },
+  {
+   "id": "late-old-flat",
+   "outline": [
+    [
+     -51.4,
+     -218.0
+    ],
+    [
+     -45.4,
+     -208.6
+    ],
+    [
+     -34.4,
+     -213.4
+    ],
+    [
+     -40.2,
+     -224.2
+    ]
+   ],
+   "address": "New Gower Street",
+   "storeys": 1,
+   "walls": "wood",
+   "use": "S",
+   "cover": "felt",
+   "from": 1905,
+   "to": 2013,
+   "fromBasis": "guess",
+   "toBasis": "printed",
+   "toSrc": [
+    {
+     "id": "centre-forum"
+    }
+   ],
+   "basis": "guess",
+   "look": {
+    "roof": "flat",
+    "wall": "#d6cfb4",
+    "trim": "#e6e2d6",
+    "roofColour": "#4c4a48",
+    "windows": "2/2",
+    "storeyHeights": [
+     4.9
+    ],
+    "chimneys": 0,
+    "cornice": "plain"
+   }
+  },
+  {
+   "id": "late-side-street",
+   "osm": [
+    "way/699267098"
+   ],
+   "address": "17 to 21 George Street",
+   "storeys": 3,
+   "walls": "wood",
+   "use": "S",
+   "cover": "felt",
+   "from": 1982,
+   "fromBasis": "printed",
+   "fromSrc": [
+    {
+     "id": "survey-8092"
+    }
+   ],
+   "basis": "likely",
+   "src": [
+    {
+     "id": "survey-8092"
+    },
+    {
+     "id": "plan-2000"
+    }
+   ],
+   "look": {
+    "roof": "flat",
+    "wall": "#c9b48c",
+    "trim": "#f0ece0",
+    "sash": "#f0ece0",
+    "shopColour": "#5a3d2c",
+    "roofColour": "#4c4a48",
+    "windows": "1/1",
+    "win": [
+     0.8,
+     1.25
+    ],
+    "storeyHeights": [
+     3.7,
+     3.2,
+     3.0
+    ],
+    "chimneys": 0,
+    "cornice": "plain"
+   }
+  },
+  {
+   "id": "now-326906726",
+   "osm": [
+    "way/326906726"
+   ],
+   "address": "238 Water Street",
+   "storeys": 4,
+   "walls": "brick",
+   "use": "other",
+   "from": 1961,
+   "fromBasis": "likely",
+   "fromSrc": [
+    {
+     "id": "city-drawings"
+    }
+   ],
+   "basis": "guess",
+   "look": {
+    "wall": "#a5805f",
+    "glass": "#3d474d",
+    "sash": "#d8d4c8",
+    "shopColour": "#4a2f2a"
+   },
+   "modern": {
+    "skin": "brick",
+    "tiers": [
+     {
+      "floors": 1,
+      "h": 3.4,
+      "kind": "glazed",
+      "bay": 2.3
+     },
+     {
+      "floors": 3,
+      "h": 3.4,
+      "kind": "punched",
+      "bay": 2.7,
+      "open": 0.5
+     }
+    ],
+    "parapet": 0.6,
+    "plant": [
+     2.4,
+     0.2
+    ]
+   }
+  },
+  {
+   "id": "now-326906727",
+   "osm": [
+    "way/326906727"
+   ],
+   "address": "236 Water Street",
+   "storeys": 3,
+   "walls": "concrete",
+   "use": "other",
+   "from": 1971,
+   "fromBasis": "likely",
+   "fromSrc": [
+    {
+     "id": "city-drawings"
+    }
+   ],
+   "basis": "guess",
+   "look": {
+    "wall": "#a8b0ac",
+    "glass": "#3d474d",
+    "sash": "#d8d4c8",
+    "shopColour": "#5b5348"
+   },
+   "modern": {
+    "skin": "render",
+    "tiers": [
+     {
+      "floors": 1,
+      "h": 3.4,
+      "kind": "glazed",
+      "bay": 2.3
+     },
+     {
+      "floors": 2,
+      "h": 3.4,
+      "kind": "punched",
+      "bay": 3.1,
+      "open": 0.5
+     }
+    ],
+    "parapet": 0.6,
+    "plant": [
+     3.6,
+     0.2
+    ]
+   }
+  },
+  {
+   "id": "now-1112199047",
+   "osm": [
+    "way/1112199047"
+   ],
+   "address": "240 Water Street",
+   "storeys": 4,
+   "walls": "brick",
+   "use": "other",
+   "from": 1972,
+   "fromBasis": "likely",
+   "fromSrc": [
+    {
+     "id": "city-drawings"
+    }
+   ],
+   "basis": "guess",
+   "look": {
+    "wall": "#7e4334",
+    "glass": "#3d474d",
+    "sash": "#d8d4c8",
+    "shopColour": "#2f4438"
+   },
+   "modern": {
+    "skin": "brick",
+    "tiers": [
+     {
+      "floors": 1,
+      "h": 3.4,
+      "kind": "glazed",
+      "bay": 2.3
+     },
+     {
+      "floors": 3,
+      "h": 3.4,
+      "kind": "punched",
+      "bay": 3.5,
+      "open": 0.5
+     }
+    ],
+    "parapet": 0.6,
+    "plant": [
+     3.8,
+     0.2
+    ]
+   }
+  },
+  {
+   "id": "now-1112199046a",
+   "place": "now-1112199046",
+   "outline": [
+    [
+     274.5,
+     209.1
+    ],
+    [
+     257,
+     186
+    ],
+    [
+     267.4,
+     178.1
+    ],
+    [
+     270.5,
+     180.2
+    ],
+    [
+     280.2,
+     191.7
+    ]
+   ],
+   "address": "341 to 349 Duckworth Street",
+   "storeys": 3,
+   "from": 1948,
+   "to": 1970,
+   "fromBasis": "likely",
+   "fromSrc": [
+    {
+     "id": "plan-1946"
+    },
+    {
+     "id": "skyscraper-345"
+    }
+   ],
+   "toBasis": "guess",
+   "toSrc": [
+    {
+     "id": "plan-1968"
+    }
+   ],
+   "walls": "concrete",
+   "use": "other",
+   "basis": "photo",
+   "src": [
+    {
+     "id": "survey-7817"
+    }
+   ],
+   "look": {
+    "wall": "#4f4d48",
+    "glass": "#3d474d",
+    "sash": "#35353a",
+    "shopColour": "#55524b",
+    "trim": "#b9b4a4"
+   },
+   "modern": {
+    "skin": "concrete",
+    "floor": 14.9,
+    "tiers": [
+     {
+      "floors": 3,
+      "h": 3.6,
+      "kind": "punched",
+      "bay": 3.1,
+      "open": 0.74,
+      "sill": 0.95,
+      "head": 2.75,
+      "strip": true
+     }
+    ],
+    "parapet": 0.7,
+    "plant": [
+     2.6,
+     0.12
+    ]
+   }
+  },
+  {
+   "id": "now-1112199046a2",
+   "place": "now-1112199046",
+   "outline": [
+    [
+     274.5,
+     209.1
+    ],
+    [
+     257,
+     186
+    ],
+    [
+     267.4,
+     178.1
+    ],
+    [
+     270.5,
+     180.2
+    ],
+    [
+     280.2,
+     191.7
+    ]
+   ],
+   "address": "343 Duckworth Street",
+   "storeys": 5,
+   "from": 1970,
+   "to": 2015,
+   "fromBasis": "guess",
+   "fromSrc": [
+    {
+     "id": "plan-1968"
+    },
+    {
+     "id": "survey-7817"
+    }
+   ],
+   "toBasis": "likely",
+   "toSrc": [
+    {
+     "id": "hardman-mix"
+    }
+   ],
+   "walls": "concrete",
+   "use": "other",
+   "basis": "photo",
+   "src": [
+    {
+     "id": "survey-7817"
+    }
+   ],
+   "look": {
+    "wall": "#4f4d48",
+    "glass": "#3d474d",
+    "sash": "#35353a",
+    "shopColour": "#55524b",
+    "trim": "#b9b4a4"
+   },
+   "modern": {
+    "skin": "concrete",
+    "floor": 14.9,
+    "tiers": [
+     {
+      "floors": 5,
+      "h": 3.6,
+      "kind": "punched",
+      "bay": 3.1,
+      "open": 0.74,
+      "sill": 0.95,
+      "head": 2.75,
+      "strip": true
+     }
+    ],
+    "parapet": 0.7,
+    "plant": [
+     3.6,
+     0.16
+    ]
+   }
+  },
+  {
+   "id": "late-liquor-board",
+   "outline": [
+    [
+     250.2,
+     176.8
+    ],
+    [
+     257.0,
+     186.0
+    ],
+    [
+     267.4,
+     178.1
+    ],
+    [
+     270.5,
+     180.2
+    ],
+    [
+     273.6,
+     174.4
+    ],
+    [
+     271.2,
+     171.6
+    ],
+    [
+     270.7,
+     170.7
+    ],
+    [
+     274.4,
+     167.9
+    ],
+    [
+     266.6,
+     157.4
+    ],
+    [
+     264.5,
+     158.5
+    ],
+    [
+     265.82,
+     160.25
+    ],
+    [
+     257.5,
+     166.5
+    ]
+   ],
+   "address": "351 Duckworth Street",
+   "storeys": 4,
+   "walls": "brick",
+   "use": "other",
+   "from": 1950,
+   "to": 1970,
+   "fromBasis": "guess",
+   "fromSrc": [
+    {
+     "id": "plan-1946"
+    }
+   ],
+   "toBasis": "guess",
+   "toSrc": [
+    {
+     "id": "plan-1968"
+    }
+   ],
+   "basis": "guess",
+   "look": {
+    "wall": "#8a5a48",
+    "glass": "#3d474d",
+    "sash": "#d8d4c8",
+    "shopColour": "#4a2f2a"
+   },
+   "modern": {
+    "skin": "brick",
+    "floor": 14.9,
+    "tiers": [
+     {
+      "floors": 1,
+      "h": 4.0,
+      "kind": "punched",
+      "bay": 3.0,
+      "open": 0.55
+     },
+     {
+      "floors": 3,
+      "h": 3.6,
+      "kind": "punched",
+      "bay": 3.0,
+      "open": 0.55
+     }
+    ],
+    "parapet": 0.7
+   }
+  },
+  {
+   "id": "now-1112199046b",
+   "place": "now-1112199046",
+   "outline": [
+    [
+     250.2,
+     176.8
+    ],
+    [
+     257.0,
+     186.0
+    ],
+    [
+     267.4,
+     178.1
+    ],
+    [
+     270.5,
+     180.2
+    ],
+    [
+     273.6,
+     174.4
+    ],
+    [
+     271.2,
+     171.6
+    ],
+    [
+     270.7,
+     170.7
+    ],
+    [
+     274.4,
+     167.9
+    ],
+    [
+     266.6,
+     157.4
+    ],
+    [
+     264.5,
+     158.5
+    ],
+    [
+     265.82,
+     160.25
+    ],
+    [
+     257.5,
+     166.5
+    ]
+   ],
+   "address": "345 Duckworth Street",
+   "storeys": 7,
+   "from": 1970,
+   "to": 2015,
+   "fromBasis": "guess",
+   "fromSrc": [
+    {
+     "id": "plan-1968"
+    },
+    {
+     "id": "survey-7817"
+    }
+   ],
+   "toBasis": "likely",
+   "toSrc": [
+    {
+     "id": "hardman-mix"
+    }
+   ],
+   "walls": "concrete",
+   "use": "other",
+   "basis": "photo",
+   "src": [
+    {
+     "id": "survey-7817"
+    }
+   ],
+   "look": {
+    "wall": "#4f4d48",
+    "glass": "#3d474d",
+    "sash": "#35353a",
+    "shopColour": "#55524b",
+    "trim": "#b9b4a4"
+   },
+   "modern": {
+    "skin": "concrete",
+    "floor": 14.9,
+    "tiers": [
+     {
+      "floors": 1,
+      "h": 4.0,
+      "kind": "glazed",
+      "bay": 2.4
+     },
+     {
+      "floors": 6,
+      "h": 3.65,
+      "kind": "punched",
+      "bay": 2.5,
+      "open": 0.74,
+      "sill": 0.95,
+      "head": 2.75,
+      "strip": true
+     }
+    ],
+    "parapet": 0.8,
+    "plant": [
+     3.4,
+     0.2
+    ]
+   }
+  },
+  {
+   "id": "now-1112199046c",
+   "place": "now-1112199046",
+   "osm": [
+    "way/1112199046"
+   ],
+   "address": "345 Duckworth Street",
+   "storeys": 8,
+   "walls": "concrete",
+   "use": "other",
+   "from": 2018,
+   "fromBasis": "printed",
+   "fromSrc": [
+    {
+     "id": "hardman-mix"
+    }
+   ],
+   "basis": "photo",
+   "look": {
+    "wall": "#dfe3e4",
+    "trim": "#2f2f31",
+    "glass": "#3b464f",
+    "sash": "#4d4d4f",
+    "shopColour": "#2e2e33",
+    "units": [
+     {},
+     {
+      "wall": "#3f342e",
+      "trim": "#372c27",
+      "glass": "#46545c",
+      "sash": "#d9dddd",
+      "shopColour": "#3f342e"
+     }
+    ]
+   },
+   "modern": {
+    "skin": "metal",
+    "floor": 14.9,
+    "tiers": [
+     {
+      "floors": 1,
+      "h": 3.9,
+      "kind": "glazed",
+      "bay": 2.4,
+      "clad": [
+       1
+      ]
+     },
+     {
+      "floors": 7,
+      "h": 3.6,
+      "kind": "ribbon",
+      "bay": 1.75,
+      "sill": 1.3,
+      "head": 2.9,
+      "clad": [
+       1
+      ]
+     }
+    ],
+    "parapet": 0.7,
+    "plant": [
+     1.6,
+     0.2
+    ]
+   },
+   "src": [
+    {
+     "id": "hardman-mix"
+    },
+    {
+     "id": "listing-3-queen-2026"
+    }
+   ],
+   "parts": [
+    {
+     "outline": [
+      [
+       268.52,
+       199.83
+      ],
+      [
+       267.64,
+       200.49
+      ],
+      [
+       256.82,
+       186.11
+      ],
+      [
+       257.69,
+       185.45
+      ]
+     ],
+     "storeys": 5,
+     "modern": {
+      "skin": "brick",
+      "floor": 18.8,
+      "over": true,
+      "unit": 1,
+      "tiers": [
+       {
+        "floors": 5,
+        "h": 3.6,
+        "kind": "punched",
+        "bay": 3.0,
+        "open": 0.6,
+        "sill": 0.6,
+        "head": 2.75
+       }
+      ],
+      "parapet": 0.3
+     }
+    }
+   ],
+   "signs": [
+    {
+     "from": 2018,
+     "to": 2028,
+     "text": "MIX",
+     "kind": "painted",
+     "stack": true,
+     "on": [
+      1,
+      0.42,
+      20.5,
+      2.7,
+      11.5
+     ],
+     "letters": "#f4f5f5",
+     "face": "sans",
+     "basis": "photo",
+     "src": {
+      "id": "hardman-mix"
+     }
+    }
+   ]
+  },
+  {
+   "id": "now-326995012",
+   "outline": [
+    [
+     241.05,
+     84.95
+    ],
+    [
+     264.78,
+     105.57
+    ],
+    [
+     307.9,
+     64.4
+    ],
+    [
+     284.62,
+     44.93
+    ],
+    [
+     288.67,
+     40.08
+    ],
+    [
+     281.22,
+     30.51
+    ],
+    [
+     278.43,
+     29.06
+    ],
+    [
+     275.61,
+     29.16
+    ],
+    [
+     272.8,
+     30.82
+    ],
+    [
+     271.54,
+     33.51
+    ],
+    [
+     264.89,
+     27.75
+    ],
+    [
+     243.02,
+     52.93
+    ],
+    [
+     244.35,
+     53.84
+    ],
+    [
+     235.75,
+     68.19
+    ],
+    [
+     228.74,
+     78.69
+    ]
+   ],
+   "address": "277 and 281 Water Street",
+   "storeys": 2,
+   "walls": "concrete",
+   "use": "S",
+   "from": 1967,
+   "fromBasis": "printed",
+   "fromSrc": [
+    {
+     "id": "survey-7415"
+    }
+   ],
+   "basis": "photo",
+   "src": [
+    {
+     "id": "survey-7415"
+    },
+    {
+     "id": "plan-2000"
+    }
+   ],
+   "look": {
+    "wall": "#c9c6bb",
+    "trim": "#e4e2d9",
+    "glass": "#3a454c",
+    "sash": "#cfd0cb",
+    "shopColour": "#4a4d50",
+    "units": [
+     {},
+     {
+      "wall": "#c22a26",
+      "trim": "#e5b920",
+      "doorColour": "#23429a",
+      "sash": "#f2f1ea",
+      "shopColour": "#17181a"
+     }
+    ]
+   },
+   "modern": {
+    "skin": "stone",
+    "floor": 4.0,
+    "tiers": [
+     {
+      "floors": 1,
+      "h": 3.6,
+      "kind": "glazed",
+      "bay": 2.6
+     },
+     {
+      "floors": 1,
+      "h": 4.1,
+      "kind": "blank",
+      "skin": "panel"
+     }
+    ],
+    "parapet": 1.3,
+    "plant": [
+     1.8,
+     0.06
+    ],
+    "flags": {
+     "word": "BOWRINGS",
+     "h": 8.5,
+     "size": 2.5,
+     "unit": 1,
+     "to": 1993
+    }
+   },
+   "parts": [
+    {
+     "outline": [
+      [
+       281,
+       90
+      ],
+      [
+       308,
+       65
+      ],
+      [
+       302.6,
+       59.3
+      ],
+      [
+       275.6,
+       84.3
+      ]
+     ],
+     "storeys": 4,
+     "modern": {
+      "skin": "concrete",
+      "floor": 11.6,
+      "over": true,
+      "tiers": [
+       {
+        "floors": 4,
+        "h": 3.05,
+        "kind": "punched",
+        "bay": 3.6,
+        "open": 0.4
+       }
+      ],
+      "parapet": 0.5
+     }
+    },
+    {
+     "outline": [
+      [
+       302.4,
+       59.1
+      ],
+      [
+       284.9,
+       45.6
+      ],
+      [
+       277.1,
+       54.7
+      ],
+      [
+       294.4,
+       67
+      ]
+     ],
+     "storeys": 3,
+     "modern": {
+      "skin": "concrete",
+      "floor": 11.6,
+      "over": true,
+      "tiers": [
+       {
+        "floors": 3,
+        "h": 3.05,
+        "kind": "punched",
+        "bay": 3.6,
+        "open": 0.4
+       }
+      ],
+      "parapet": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "id": "queen-hall",
+   "outline": [
+    [
+     9.2,
+     -225.0
+    ],
+    [
+     -9.8,
+     -214.7
+    ],
+    [
+     9.0,
+     -180.6
+    ],
+    [
+     23.14,
+     -189.58
+    ],
+    [
+     16.58,
+     -201.56
+    ],
+    [
+     21.27,
+     -204.19
+    ]
+   ],
+   "address": "George Street",
+   "storeys": 3,
+   "walls": "concrete",
+   "use": "public",
+   "from": 1926,
+   "to": 1985,
+   "fromBasis": "printed",
+   "fromSrc": [
+    {
+     "id": "telegram-1926-12-18"
+    },
+    {
+     "id": "plan-1925"
+    }
+   ],
+   "toBasis": "guess",
+   "toSrc": [
+    {
+     "id": "plan-1968"
+    }
+   ],
+   "basis": "likely",
+   "src": [
+    {
+     "id": "plan-1925"
+    },
+    {
+     "id": "plan-1946"
+    },
+    {
+     "id": "plan-1968"
+    }
+   ],
+   "look": {
+    "wall": "#b5afa0",
+    "glass": "#3d474d",
+    "sash": "#d8d4c8",
+    "shopColour": "#4d2f27"
+   },
+   "modern": {
+    "skin": "render",
+    "tiers": [
+     {
+      "floors": 3,
+      "h": 3.5,
+      "kind": "blank"
+     }
+    ],
+    "parapet": 0.7
+   }
+  },
+  {
+   "id": "late-sears",
+   "outline": [
+    [
+     66.4,
+     -196.9
+    ],
+    [
+     87.6,
+     -207.6
+    ],
+    [
+     74.5,
+     -229.2
+    ],
+    [
+     52.2,
+     -222.1
+    ]
+   ],
+   "address": "365 to 371 Water Street",
+   "storeys": 2,
+   "walls": "concrete",
+   "use": "S",
+   "from": 1959,
+   "fromBasis": "likely",
+   "fromSrc": [
+    {
+     "id": "dir-1960-61",
+     "page": 689
+    },
+    {
+     "id": "survey-7418"
+    }
+   ],
+   "basis": "photo",
+   "src": [
+    {
+     "id": "survey-7418"
+    },
+    {
+     "id": "listing-3-queen-2026"
+    },
+    {
+     "id": "look-air-1989"
+    }
+   ],
+   "look": {
+    "wall": "#d3d4cf",
+    "trim": "#eceae3",
+    "glass": "#39444c",
+    "sash": "#c9ccca",
+    "shopColour": "#2a2c2f",
+    "roofColour": "#343134",
+    "units": [
+     {},
+     {
+      "wall": "#a8875f",
+      "trim": "#a8875f",
+      "sash": "#6b6257",
+      "roofColour": "#9c8468",
+      "shopColour": "#6b5a45"
+     }
+    ]
+   },
+   "modern": {
+    "skin": "panel",
+    "tiers": [
+     {
+      "floors": 1,
+      "h": 3.9,
+      "kind": "glazed",
+      "bay": 2.6
+     },
+     {
+      "floors": 1,
+      "h": 4.1,
+      "kind": "ribbon",
+      "bay": 1.5,
+      "sill": 1.75,
+      "head": 3.55
+     }
+    ],
+    "parapet": 0.5
+   },
+   "parts": [
+    {
+     "outline": [
+      [
+       87.6,
+       -207.6
+      ],
+      [
+       90.5,
+       -209.1
+      ],
+      [
+       92.5,
+       -205.5
+      ],
+      [
+       131,
+       -231.4
+      ],
+      [
+       122.2,
+       -243.5
+      ],
+      [
+       82.7,
+       -231.9
+      ],
+      [
+       74.5,
+       -229.2
+      ]
+     ],
+     "storeys": 3,
+     "modern": {
+      "skin": "brick",
+      "floor": 2.4,
+      "tiers": [
+       {
+        "floors": 1,
+        "h": 4.9,
+        "kind": "punched",
+        "bay": 5.4,
+        "open": 0.4
+       },
+       {
+        "floors": 2,
+        "h": 4.4,
+        "kind": "punched",
+        "bay": 5.4,
+        "open": 0.4
+       }
+      ],
+      "parapet": 0.4,
+      "unit": 1
+     }
+    }
+   ],
+   "looks": [
+    [
+     2016,
+     {
+      "wall": "#b9babc",
+      "trim": "#c6c7c9",
+      "glass": "#3f8a88",
+      "sash": "#d0d3d4",
+      "shopColour": "#222734"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "late-parker-monroe",
+   "outline": [
+    [
+     73.7,
+     -183.9
+    ],
+    [
+     97,
+     -199
+    ],
+    [
+     90.5,
+     -209.1
+    ],
+    [
+     66.4,
+     -196.9
+    ]
+   ],
+   "address": "361 and 363 Water Street",
+   "storeys": 3,
+   "walls": "brick",
+   "use": "S",
+   "from": 1955,
+   "fromBasis": "guess",
+   "fromSrc": [
+    {
+     "id": "survey-7418"
+    }
+   ],
+   "basis": "photo",
+   "src": [
+    {
+     "id": "survey-7418"
+    },
+    {
+     "id": "listing-3-queen-2026"
+    }
+   ],
+   "look": {
+    "wall": "#5d3f36",
+    "trim": "#e6e3da",
+    "glass": "#333c42",
+    "sash": "#e2ded2",
+    "shopColour": "#26282b",
+    "roofColour": "#3f3e3d"
+   },
+   "modern": {
+    "skin": "brick",
+    "tiers": [
+     {
+      "floors": 1,
+      "h": 4.0,
+      "kind": "glazed",
+      "bay": 2.5
+     },
+     {
+      "floors": 2,
+      "h": 3.7,
+      "kind": "punched",
+      "bay": 3.7,
+      "open": 0.66,
+      "sill": 1.0,
+      "head": 2.5
+     }
+    ],
+    "parapet": 0.7
+   },
+   "looks": [
+    [
+     2005,
+     {
+      "wall": "#7a2c2e",
+      "trim": "#8a3a38",
+      "sash": "#d9d4c8",
+      "shopColour": "#1f2022"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "morris-building",
+   "outline": [
+    [
+     35.3,
+     -173
+    ],
+    [
+     27.2,
+     -187.2
+    ],
+    [
+     11.3,
+     -178.2
+    ],
+    [
+     19.4,
+     -163.9
+    ]
+   ],
+   "address": "3 Queen Street",
+   "storeys": 4,
+   "walls": "concrete",
+   "use": "other",
+   "from": 1925,
+   "fromBasis": "likely",
+   "fromSrc": [
+    {
+     "id": "plan-1925"
+    }
+   ],
+   "basis": "photo",
+   "look": {
+    "wall": "#98938a",
+    "trim": "#cbc7ba",
+    "glass": "#3f474c",
+    "sash": "#5a5750",
+    "shopColour": "#3d3a35"
+   },
+   "modern": {
+    "skin": "concrete",
+    "tiers": [
+     {
+      "floors": 1,
+      "h": 4.3,
+      "kind": "glazed",
+      "bay": 3.2
+     },
+     {
+      "floors": 3,
+      "h": 4.0,
+      "kind": "punched",
+      "bay": 4.0,
+      "open": 0.62,
+      "sill": 1.15,
+      "head": 2.75,
+      "strip": true
+     }
+    ],
+    "parapet": 0.7,
+    "plant": [
+     2.0,
+     0.08
+    ]
+   },
+   "src": [
+    {
+     "id": "survey-7913"
+    },
+    {
+     "id": "look-air-1989"
+    },
+    {
+     "id": "city-air"
+    },
+    {
+     "id": "listing-3-queen-2026"
+    }
+   ],
+   "looks": [
+    [
+     1987,
+     {
+      "wall": "#8e4a36",
+      "trim": "#8e4a36",
+      "sash": "#d8c9b4",
+      "shopColour": "#7a4030"
+     }
+    ],
+    [
+     2012,
+     {
+      "wall": "#03305c",
+      "trim": "#d3dae0",
+      "sash": "#e8ecef",
+      "shopColour": "#e3e7ea",
+      "glass": "#4a5560"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "now-1112199050",
+   "osm": [
+    "way/1112199050"
+   ],
+   "address": "Bates Hill and Henry Street",
+   "storeys": 4,
+   "walls": "brick",
+   "use": "other",
+   "from": 1985,
+   "fromBasis": "guess",
+   "fromSrc": [
+    {
+     "id": "plan-1968"
+    }
+   ],
+   "basis": "guess",
+   "look": {
+    "wall": "#8c5f4c",
+    "glass": "#3d474d",
+    "sash": "#d8d4c8",
+    "shopColour": "#4a2f2a"
+   },
+   "modern": {
+    "skin": "brick",
+    "tiers": [
+     {
+      "floors": 4,
+      "h": 3.0,
+      "kind": "punched",
+      "bay": 2.9,
+      "open": 0.5
+     }
+    ],
+    "parapet": 0.6
+   }
+  },
+  {
+   "id": "now-351115079",
+   "osm": [
+    "way/351115079"
+   ],
+   "address": "348 Duckworth Street",
+   "storeys": 2,
+   "walls": "concrete",
+   "use": "other",
+   "from": 1925,
+   "fromBasis": "likely",
+   "fromSrc": [
+    {
+     "id": "plan-1925"
+    }
+   ],
+   "basis": "guess",
+   "look": {
+    "wall": "#b0aa9b",
+    "glass": "#3d474d",
+    "sash": "#d8d4c8",
+    "shopColour": "#3d3a35"
+   },
+   "modern": {
+    "skin": "concrete",
+    "tiers": [
+     {
+      "floors": 2,
+      "h": 4.6,
+      "kind": "punched",
+      "bay": 3.4,
+      "open": 0.5,
+      "sill": 1.1,
+      "head": 3.5
+     }
+    ],
+    "parapet": 0.8
+   }
+  },
+  {
+   "id": "now-1112199049",
+   "osm": [
+    "way/1112199049"
+   ],
+   "address": "365 and 367 Duckworth Street",
+   "storeys": 2,
+   "walls": "concrete",
+   "use": "other",
+   "from": 1929,
+   "fromBasis": "printed",
+   "fromSrc": [
+    {
+     "id": "survey-7817"
+    }
+   ],
+   "basis": "photo",
+   "src": [
+    {
+     "id": "survey-7817"
+    }
+   ],
+   "look": {
+    "wall": "#e2e0d8",
+    "trim": "#8b8f92",
+    "glass": "#39424a",
+    "sash": "#8b8f92",
+    "shopColour": "#8b8f92"
+   },
+   "modern": {
+    "skin": "render",
+    "tiers": [
+     {
+      "floors": 2,
+      "h": 3.7,
+      "kind": "punched",
+      "bay": 3.4,
+      "open": 0.55,
+      "sill": 0.9,
+      "head": 2.7
+     }
+    ],
+    "parapet": 1.2
+   }
+  },
+  {
+   "id": "late-351-water",
+   "outline": [
+    [
+     77.3,
+     -177.7
+    ],
+    [
+     78.4,
+     -173.6
+    ],
+    [
+     105.6,
+     -133.3
+    ],
+    [
+     144.8,
+     -151.3
+    ],
+    [
+     164.8,
+     -164.3
+    ],
+    [
+     162.4,
+     -168.4
+    ],
+    [
+     164.6,
+     -172.4
+    ],
+    [
+     163.4,
+     -180.6
+    ],
+    [
+     158.4,
+     -187.6
+    ],
+    [
+     158.1,
+     -191.6
+    ],
+    [
+     143.8,
+     -209.4
+    ],
+    [
+     138.3,
+     -211.2
+    ],
+    [
+     135.6,
+     -214.7
+    ],
+    [
+     130.6,
+     -213.6
+    ]
+   ],
+   "address": "351 Water Street",
+   "storeys": 11,
+   "walls": "concrete",
+   "use": "S",
+   "from": 2013,
+   "fromBasis": "printed",
+   "fromSrc": [
+    {
+     "id": "wiki-351"
+    }
+   ],
+   "basis": "photo",
+   "src": [
+    {
+     "id": "wiki-351"
+    },
+    {
+     "id": "city-air"
+    },
+    {
+     "id": "plan-2000"
+    }
+   ],
+   "look": {
+    "wall": "#c9ac7f",
+    "trim": "#d8c39c",
+    "glass": "#39444d",
+    "sash": "#6a6f73",
+    "shopColour": "#2a2c31",
+    "units": [
+     {},
+     {
+      "wall": "#c3cad3",
+      "trim": "#dfe3e6",
+      "glass": "#3c5f8c",
+      "sash": "#aab0b5",
+      "shopColour": "#30465f",
+      "roofColour": "#b9bdc0"
+     }
+    ]
+   },
+   "modern": {
+    "skin": "concrete",
+    "floor": 5.0,
+    "tiers": [
+     {
+      "floors": 1,
+      "h": 4.3,
+      "kind": "glazed",
+      "bay": 5.2
+     },
+     {
+      "floors": 4,
+      "h": 3.05,
+      "kind": "decks",
+      "bay": 2.6,
+      "sill": 1.15,
+      "head": 2.45
+     }
+    ],
+    "parapet": 0.1
+   },
+   "parts": [
+    {
+     "outline": [
+      [
+       100.4,
+       -188.8
+      ],
+      [
+       96.6,
+       -180.4
+      ],
+      [
+       98.2,
+       -176.3
+      ],
+      [
+       96.2,
+       -171.4
+      ],
+      [
+       99.9,
+       -167.6
+      ],
+      [
+       97.2,
+       -162.4
+      ],
+      [
+       103.9,
+       -153.6
+      ],
+      [
+       107.4,
+       -155.6
+      ],
+      [
+       113.3,
+       -148.2
+      ],
+      [
+       115.9,
+       -149.9
+      ],
+      [
+       118.6,
+       -147.1
+      ],
+      [
+       122.7,
+       -148.2
+      ],
+      [
+       125.3,
+       -145.9
+      ],
+      [
+       155.8,
+       -165.9
+      ],
+      [
+       156.3,
+       -175.8
+      ],
+      [
+       158.9,
+       -180.4
+      ],
+      [
+       155.4,
+       -186.4
+      ],
+      [
+       157.6,
+       -189.6
+      ],
+      [
+       151.6,
+       -198.6
+      ],
+      [
+       146.4,
+       -199.3
+      ],
+      [
+       141.6,
+       -205.1
+      ],
+      [
+       138.4,
+       -202.9
+      ],
+      [
+       136.4,
+       -206.2
+      ],
+      [
+       132.4,
+       -204.6
+      ],
+      [
+       129.4,
+       -207.7
+      ]
+     ],
+     "storeys": 6,
+     "modern": {
+      "skin": "panel",
+      "floor": 21.45,
+      "over": true,
+      "unit": 1,
+      "tiers": [
+       {
+        "floors": 6,
+        "h": 3.98,
+        "kind": "curtain",
+        "bay": 1.55
+       }
+      ],
+      "parapet": 0.6,
+      "plant": [
+       3.0,
+       0.28
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "late-331-water",
+   "outline": [
+    [
+     134.7,
+     -53.3
+    ],
+    [
+     194.4,
+     -84
+    ],
+    [
+     203.4,
+     -66.8
+    ],
+    [
+     164.8,
+     -45.5
+    ],
+    [
+     166.9,
+     -41.8
+    ],
+    [
+     160.6,
+     -38
+    ],
+    [
+     161.9,
+     -35.4
+    ],
+    [
+     155.6,
+     -32.7
+    ],
+    [
+     152.8,
+     -39.1
+    ],
+    [
+     145.4,
+     -35
+    ]
+   ],
+   "address": "331 Water Street",
+   "storeys": 3,
+   "walls": "brick",
+   "use": "other",
+   "from": 2022,
+   "fromBasis": "printed",
+   "fromSrc": [
+    {
+     "id": "renx-331"
+    }
+   ],
+   "basis": "photo",
+   "src": [
+    {
+     "id": "renx-331"
+    },
+    {
+     "id": "city-air"
+    }
+   ],
+   "look": {
+    "wall": "#8e7367",
+    "trim": "#6d574d",
+    "glass": "#2b3a45",
+    "sash": "#23282c",
+    "shopColour": "#26323b"
+   },
+   "modern": {
+    "skin": "brick",
+    "tiers": [
+     {
+      "floors": 1,
+      "h": 5.0,
+      "kind": "glazed",
+      "bay": 3.6
+     },
+     {
+      "floors": 2,
+      "h": 4.2,
+      "kind": "curtain",
+      "bay": 1.5
+     }
+    ],
+    "parapet": 0.7,
+    "plant": [
+     1.7,
+     0.12
+    ]
+   },
+   "parts": [
+    {
+     "outline": [
+      [
+       146.7,
+       -35.2
+      ],
+      [
+       152.8,
+       -39.1
+      ],
+      [
+       155.6,
+       -32.7
+      ],
+      [
+       159.7,
+       -33.6
+      ],
+      [
+       163.4,
+       -26.4
+      ],
+      [
+       159.1,
+       -23.9
+      ],
+      [
+       157.7,
+       -27.4
+      ],
+      [
+       152.5,
+       -23.9
+      ]
+     ],
+     "storeys": 2,
+     "modern": {
+      "skin": "panel",
+      "tiers": [
+       {
+        "floors": 1,
+        "h": 4.6,
+        "kind": "glazed",
+        "bay": 2.6
+       },
+       {
+        "floors": 1,
+        "h": 4.0,
+        "kind": "curtain",
+        "bay": 1.5
+       }
+      ],
+      "parapet": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "id": "now-330339795",
+   "osm": [
+    "way/330339795"
+   ],
+   "address": "135 Harbour Drive",
+   "storeys": 2,
+   "walls": "brick",
+   "use": "S",
+   "from": 2005,
+   "fromBasis": "printed",
+   "fromSrc": [
+    {
+     "id": "vocm-135"
+    }
+   ],
+   "basis": "likely",
+   "look": {
+    "wall": "#705744",
+    "trim": "#2a2a2c",
+    "glass": "#282e33",
+    "sash": "#2a2a2c",
+    "shopColour": "#855a35"
+   },
+   "modern": {
+    "skin": "brick",
+    "tiers": [
+     {
+      "floors": 1,
+      "h": 4.1,
+      "kind": "punched",
+      "bay": 3.6,
+      "open": 0.62,
+      "sill": 0.6,
+      "head": 3.0
+     },
+     {
+      "floors": 1,
+      "h": 3.9,
+      "kind": "punched",
+      "bay": 3.6,
+      "open": 0.62,
+      "sill": 0.8,
+      "head": 2.9
+     }
+    ],
+    "parapet": 0.6,
+    "plant": [
+     2.0,
+     0.22
+    ]
+   }
+  },
+  {
+   "id": "now-1198432763",
+   "outline": [
+    [
+     229,
+     -59.5
+    ],
+    [
+     237.6,
+     -47.6
+    ],
+    [
+     236.6,
+     -44.3
+    ],
+    [
+     237.9,
+     -41.6
+    ],
+    [
+     251.7,
+     -29.7
+    ],
+    [
+     261.4,
+     -15.6
+    ],
+    [
+     271.3,
+     -7.4
+    ],
+    [
+     275.9,
+     -9.6
+    ],
+    [
+     286.4,
+     -19.4
+    ],
+    [
+     286.3,
+     -23.1
+    ],
+    [
+     269.1,
+     -46.8
+    ],
+    [
+     257.3,
+     -58.6
+    ],
+    [
+     246.4,
+     -74.2
+    ]
+   ],
+   "address": "125 and 127 Harbour Drive",
+   "storeys": 2,
+   "walls": "brick",
+   "use": "S",
+   "from": 2014,
+   "fromBasis": "likely",
+   "fromSrc": [
+    {
+     "id": "city-air"
+    }
+   ],
+   "basis": "likely",
+   "look": {
+    "wall": "#575047",
+    "trim": "#232523",
+    "glass": "#2a2f33",
+    "sash": "#232523",
+    "shopColour": "#2b2a29"
+   },
+   "modern": {
+    "skin": "brick",
+    "tiers": [
+     {
+      "floors": 1,
+      "h": 5.2,
+      "kind": "glazed",
+      "bay": 2.6
+     },
+     {
+      "floors": 1,
+      "h": 4.8,
+      "kind": "punched",
+      "bay": 3.4,
+      "open": 0.6,
+      "sill": 1.0,
+      "head": 3.2
+     }
+    ],
+    "parapet": 0.8,
+    "plant": [
+     2.6,
+     0.15
+    ]
+   }
+  },
+  {
+   "id": "late-becks-cove-quay",
+   "osm": [
+    "way/699267110"
+   ],
+   "address": null,
+   "storeys": 1,
+   "walls": "vinyl",
+   "use": "public",
+   "cover": "asphalt",
+   "from": 2012,
+   "fromBasis": "likely",
+   "fromSrc": [
+    {
+     "id": "city-air"
+    }
+   ],
+   "basis": "guess",
+   "look": {
+    "roof": "gable",
+    "wall": "#cfc8b8",
+    "trim": "#e6e2d6",
+    "roofColour": "#8d3f35",
+    "windows": "1/1",
+    "storeyHeights": [
+     4.2
+    ],
+    "pitch": 22,
+    "chimneys": 0,
+    "cornice": "plain",
+    "siding": "vinyl"
+   }
+  },
+  {
+   "id": "now-549156176",
+   "osm": [
+    "way/549156176"
+   ],
+   "address": null,
+   "storeys": 2,
+   "walls": "vinyl",
+   "use": "D",
+   "cover": "asphalt",
+   "from": 2005,
+   "fromBasis": "likely",
+   "fromSrc": [
+    {
+     "id": "city-air"
+    }
+   ],
+   "basis": "guess",
+   "look": {
+    "roof": "hip",
+    "wall": "#c6bda9",
+    "trim": "#e6e2d6",
+    "roofColour": "#5b4a40",
+    "windows": "1/1",
+    "win": [
+     1.1,
+     1.3
+    ],
+    "storeyHeights": [
+     3.0,
+     2.9
+    ],
+    "pitch": 24,
+    "chimneys": 0,
+    "cornice": "plain",
+    "siding": "vinyl"
+   },
+   "looks": [
+    [
+     2018,
+     {
+      "roofColour": "#4b4f52"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "now-1112199058",
+   "osm": [
+    "way/1112199058"
+   ],
+   "address": "40 Henry Street",
+   "storeys": 7,
+   "walls": "concrete",
+   "use": "D",
+   "from": 2018,
+   "fromBasis": "likely",
+   "fromSrc": [
+    {
+     "id": "city-air"
+    }
+   ],
+   "basis": "photo",
+   "look": {
+    "wall": "#a9aaa6",
+    "trim": "#d5d7d4",
+    "glass": "#5d6c73",
+    "sash": "#dfe3e4",
+    "shopColour": "#5a5a57",
+    "units": [
+     {},
+     {
+      "wall": "#6b2430",
+      "trim": "#e9ecec",
+      "sash": "#eef1f1",
+      "glass": "#6d7e85",
+      "shopColour": "#6b2430"
+     },
+     {
+      "wall": "#1f4a80",
+      "trim": "#e9ecec",
+      "sash": "#eef1f1",
+      "glass": "#6d7e85",
+      "shopColour": "#1f4a80"
+     },
+     {
+      "wall": "#d0ac0e",
+      "trim": "#e9ecec",
+      "sash": "#eef1f1",
+      "glass": "#6d7e85",
+      "shopColour": "#d0ac0e"
+     },
+     {
+      "wall": "#3f6a6d",
+      "trim": "#e9ecec",
+      "sash": "#eef1f1",
+      "glass": "#6d7e85",
+      "shopColour": "#3f6a6d"
+     },
+     {
+      "wall": "#b7b9b7",
+      "trim": "#c9cbc9",
+      "glass": "#4d5a60",
+      "sash": "#d5d9da",
+      "shopColour": "#b7b9b7"
+     }
+    ]
+   },
+   "modern": {
+    "skin": "stone",
+    "floor": 23.5,
+    "tiers": [
+     {
+      "floors": 7,
+      "h": 3.24,
+      "kind": "punched",
+      "bay": 3.1,
+      "open": 0.5,
+      "sill": 0.75,
+      "head": 2.45,
+      "skin": "panel"
+     }
+    ],
+    "parapet": 0.4,
+    "plant": [
+     2.6,
+     0.12
+    ]
+   },
+   "src": [
+    {
+     "id": "listing-3-queen-2026"
+    },
+    {
+     "id": "star-residences"
+    },
+    {
+     "id": "city-air"
+    }
+   ],
+   "parts": [
+    {
+     "outline": [
+      [
+       180.76,
+       170.78
+      ],
+      [
+       181.84,
+       169.97
+      ],
+      [
+       187.5,
+       177.61
+      ],
+      [
+       186.41,
+       178.41
+      ]
+     ],
+     "storeys": 8,
+     "modern": {
+      "skin": "panel",
+      "floor": 20.26,
+      "over": true,
+      "unit": 1,
+      "tiers": [
+       {
+        "floors": 8,
+        "h": 3.24,
+        "kind": "punched",
+        "bay": 3.0,
+        "open": 0.5,
+        "sill": 0.75,
+        "head": 2.45
+       }
+      ],
+      "parapet": 0.55
+     }
+    },
+    {
+     "outline": [
+      [
+       186.41,
+       178.41
+      ],
+      [
+       187.5,
+       177.61
+      ],
+      [
+       190.53,
+       181.7
+      ],
+      [
+       189.45,
+       182.51
+      ]
+     ],
+     "storeys": 7,
+     "modern": {
+      "skin": "concrete",
+      "floor": 23.5,
+      "over": true,
+      "unit": 5,
+      "tiers": [
+       {
+        "floors": 7,
+        "h": 3.24,
+        "kind": "ribbon",
+        "bay": 2.4,
+        "sill": 1.05,
+        "head": 2.75
+       }
+      ],
+      "parapet": 0.4
+     }
+    },
+    {
+     "outline": [
+      [
+       189.45,
+       182.51
+      ],
+      [
+       190.53,
+       181.7
+      ],
+      [
+       194.1,
+       186.53
+      ],
+      [
+       193.02,
+       187.33
+      ]
+     ],
+     "storeys": 7,
+     "modern": {
+      "skin": "panel",
+      "floor": 23.5,
+      "over": true,
+      "unit": 2,
+      "tiers": [
+       {
+        "floors": 7,
+        "h": 3.24,
+        "kind": "punched",
+        "bay": 3.0,
+        "open": 0.5,
+        "sill": 0.75,
+        "head": 2.45
+       }
+      ],
+      "parapet": 0.55
+     }
+    },
+    {
+     "outline": [
+      [
+       193.02,
+       187.33
+      ],
+      [
+       194.1,
+       186.53
+      ],
+      [
+       197.2,
+       190.7
+      ],
+      [
+       196.12,
+       191.51
+      ]
+     ],
+     "storeys": 7,
+     "modern": {
+      "skin": "concrete",
+      "floor": 23.5,
+      "over": true,
+      "unit": 5,
+      "tiers": [
+       {
+        "floors": 7,
+        "h": 3.24,
+        "kind": "ribbon",
+        "bay": 2.4,
+        "sill": 1.05,
+        "head": 2.75
+       }
+      ],
+      "parapet": 0.4
+     }
+    },
+    {
+     "outline": [
+      [
+       196.12,
+       191.51
+      ],
+      [
+       197.2,
+       190.7
+      ],
+      [
+       201.01,
+       195.85
+      ],
+      [
+       199.93,
+       196.65
+      ]
+     ],
+     "storeys": 7,
+     "modern": {
+      "skin": "panel",
+      "floor": 23.5,
+      "over": true,
+      "unit": 3,
+      "tiers": [
+       {
+        "floors": 7,
+        "h": 3.24,
+        "kind": "punched",
+        "bay": 3.0,
+        "open": 0.5,
+        "sill": 0.75,
+        "head": 2.45
+       }
+      ],
+      "parapet": 0.55
+     }
+    },
+    {
+     "outline": [
+      [
+       199.93,
+       196.65
+      ],
+      [
+       201.01,
+       195.85
+      ],
+      [
+       208.03,
+       205.33
+      ],
+      [
+       206.95,
+       206.13
+      ]
+     ],
+     "storeys": 7,
+     "modern": {
+      "skin": "concrete",
+      "floor": 23.5,
+      "over": true,
+      "unit": 5,
+      "tiers": [
+       {
+        "floors": 7,
+        "h": 3.24,
+        "kind": "ribbon",
+        "bay": 2.4,
+        "sill": 1.05,
+        "head": 2.75
+       }
+      ],
+      "parapet": 0.4
+     }
+    },
+    {
+     "outline": [
+      [
+       156.74,
+       189.43
+      ],
+      [
+       155.94,
+       188.34
+      ],
+      [
+       160.93,
+       184.67
+      ],
+      [
+       161.73,
+       185.75
+      ]
+     ],
+     "storeys": 7,
+     "modern": {
+      "skin": "panel",
+      "floor": 23.5,
+      "over": true,
+      "unit": 2,
+      "tiers": [
+       {
+        "floors": 7,
+        "h": 3.24,
+        "kind": "punched",
+        "bay": 3.0,
+        "open": 0.5,
+        "sill": 0.75,
+        "head": 2.45
+       }
+      ],
+      "parapet": 0.55
+     }
+    },
+    {
+     "outline": [
+      [
+       161.73,
+       185.75
+      ],
+      [
+       160.93,
+       184.67
+      ],
+      [
+       164.8,
+       181.82
+      ],
+      [
+       165.6,
+       182.91
+      ]
+     ],
+     "storeys": 7,
+     "modern": {
+      "skin": "concrete",
+      "floor": 23.5,
+      "over": true,
+      "unit": 5,
+      "tiers": [
+       {
+        "floors": 7,
+        "h": 3.24,
+        "kind": "ribbon",
+        "bay": 2.4,
+        "sill": 1.05,
+        "head": 2.75
+       }
+      ],
+      "parapet": 0.4
+     }
+    },
+    {
+     "outline": [
+      [
+       165.6,
+       182.91
+      ],
+      [
+       164.8,
+       181.82
+      ],
+      [
+       169.63,
+       178.27
+      ],
+      [
+       170.43,
+       179.36
+      ]
+     ],
+     "storeys": 7,
+     "modern": {
+      "skin": "panel",
+      "floor": 23.5,
+      "over": true,
+      "unit": 2,
+      "tiers": [
+       {
+        "floors": 7,
+        "h": 3.24,
+        "kind": "punched",
+        "bay": 3.0,
+        "open": 0.5,
+        "sill": 0.75,
+        "head": 2.45
+       }
+      ],
+      "parapet": 0.55
+     }
+    },
+    {
+     "outline": [
+      [
+       170.43,
+       179.36
+      ],
+      [
+       169.63,
+       178.27
+      ],
+      [
+       178.49,
+       171.75
+      ],
+      [
+       179.29,
+       172.84
+      ]
+     ],
+     "storeys": 7,
+     "modern": {
+      "skin": "panel",
+      "floor": 23.5,
+      "over": true,
+      "unit": 4,
+      "tiers": [
+       {
+        "floors": 7,
+        "h": 3.24,
+        "kind": "punched",
+        "bay": 3.0,
+        "open": 0.5,
+        "sill": 0.75,
+        "head": 2.45
+       }
+      ],
+      "parapet": 0.55
+     }
+    },
+    {
+     "outline": [
+      [
+       179.29,
+       172.84
+      ],
+      [
+       178.49,
+       171.75
+      ],
+      [
+       181.07,
+       169.86
+      ],
+      [
+       181.87,
+       170.95
+      ]
+     ],
+     "storeys": 8,
+     "modern": {
+      "skin": "panel",
+      "floor": 20.26,
+      "over": true,
+      "unit": 1,
+      "tiers": [
+       {
+        "floors": 8,
+        "h": 3.24,
+        "kind": "punched",
+        "bay": 3.0,
+        "open": 0.5,
+        "sill": 0.75,
+        "head": 2.45
+       }
+      ],
+      "parapet": 0.55
+     }
+    }
+   ]
+  },
+  {
+   "id": "now-330341477",
+   "osm": [
+    "way/330341477"
+   ],
+   "address": "New Gower Street, across from City Hall",
+   "storeys": 4,
+   "walls": "brick",
+   "use": "public",
+   "from": 1988,
+   "fromBasis": "printed",
+   "fromSrc": [
+    {
+     "id": "lat49-annex"
+    }
+   ],
+   "basis": "photo",
+   "src": [
+    {
+     "id": "listing-3-queen-2026"
+    },
+    {
+     "id": "look-air-1989"
+    },
+    {
+     "id": "city-air"
+    },
+    {
+     "id": "lat49-annex"
+    },
+    {
+     "id": "plan-2000"
+    }
+   ],
+   "look": {
+    "wall": "#8a4a34",
+    "trim": "#d9d3bd",
+    "glass": "#7f968e",
+    "sash": "#d9d3bd",
+    "shopColour": "#8a4a34",
+    "units": [
+     {},
+     {
+      "wall": "#d9d3bd",
+      "trim": "#e3decb",
+      "glass": "#9fb8ae",
+      "sash": "#d9d3bd",
+      "shopColour": "#b9c4b8"
+     }
+    ]
+   },
+   "looks": [
+    [
+     2016,
+     {
+      "wall": "#b59674",
+      "trim": "#a28666",
+      "glass": "#2f2822",
+      "sash": "#3a322b",
+      "shopColour": "#7c6a60",
+      "units": [
+       {},
+       {
+        "wall": "#5d4a3c",
+        "trim": "#6d5848",
+        "glass": "#3a2f28",
+        "sash": "#4a3c32",
+        "shopColour": "#4a3c32"
+       }
+      ]
+     }
+    ]
+   ],
+   "modern": {
+    "skin": "brick",
+    "floor": 9.2,
+    "tiers": [
+     {
+      "floors": 4,
+      "h": 3.75,
+      "kind": "punched",
+      "bay": 1.75,
+      "open": 0.5,
+      "sill": 1.0,
+      "head": 2.65
+     }
+    ],
+    "parapet": 0.7,
+    "plant": [
+     2.0,
+     0.15
+    ]
+   },
+   "parts": [
+    {
+     "outline": [
+      [
+       42.79,
+       -55.14
+      ],
+      [
+       42.09,
+       -56.58
+      ],
+      [
+       45.95,
+       -58.47
+      ],
+      [
+       46.65,
+       -57.03
+      ]
+     ],
+     "storeys": 3,
+     "modern": {
+      "skin": "panel",
+      "floor": 9.2,
+      "unit": 1,
+      "tiers": [
+       {
+        "floors": 3,
+        "h": 3.75,
+        "kind": "curtain",
+        "bay": 1.05
+       }
+      ],
+      "parapet": 0.2
+     }
+    },
+    {
+     "outline": [
+      [
+       49.08,
+       -58.21
+      ],
+      [
+       48.38,
+       -59.65
+      ],
+      [
+       52.24,
+       -61.54
+      ],
+      [
+       52.94,
+       -60.1
+      ]
+     ],
+     "storeys": 2,
+     "modern": {
+      "skin": "panel",
+      "floor": 9.2,
+      "unit": 1,
+      "tiers": [
+       {
+        "floors": 2,
+        "h": 3.75,
+        "kind": "curtain",
+        "bay": 1.05
+       }
+      ],
+      "parapet": 0.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "now-230879528",
+   "osm": [
+    "way/230879528"
+   ],
+   "address": "348 Water Street",
+   "storeys": 3,
+   "walls": "brick",
+   "use": "S",
+   "from": 2004,
+   "fromBasis": "likely",
+   "fromSrc": [
+    {
+     "id": "city-air"
+    },
+    {
+     "id": "survey-7435"
+    }
+   ],
+   "basis": "photo",
+   "src": [
+    {
+     "id": "photo-commons-351-2011"
+    }
+   ],
+   "look": {
+    "wall": "#8f5b46",
+    "trim": "#25282c",
+    "glass": "#3a4046",
+    "sash": "#c9c6bd",
+    "shopColour": "#1c2028",
+    "roofColour": "#3f455a"
+   },
+   "modern": {
+    "skin": "brick",
+    "tiers": [
+     {
+      "floors": 1,
+      "h": 3.9,
+      "kind": "glazed",
+      "bay": 2.4
+     },
+     {
+      "floors": 2,
+      "h": 3.5,
+      "kind": "punched",
+      "bay": 2.6,
+      "open": 0.46
+     }
+    ],
+    "parapet": 0.5
+   },
+   "parts": [
+    {
+     "outline": [
+      [
+       97.25,
+       -93.1
+      ],
+      [
+       96.47,
+       -91.23
+      ],
+      [
+       94.6,
+       -90.45
+      ],
+      [
+       92.73,
+       -91.23
+      ],
+      [
+       91.95,
+       -93.1
+      ],
+      [
+       92.73,
+       -94.97
+      ],
+      [
+       94.6,
+       -95.75
+      ],
+      [
+       96.47,
+       -94.97
+      ]
+     ],
+     "storeys": 3,
+     "modern": {
+      "skin": "brick",
+      "tiers": [
+       {
+        "floors": 1,
+        "h": 3.9,
+        "kind": "glazed",
+        "bay": 1.6
+       },
+       {
+        "floors": 2,
+        "h": 3.6,
+        "kind": "punched",
+        "bay": 1.7,
+        "open": 0.55
+       }
+      ],
+      "parapet": 0,
+      "cap": 1.6
+     }
+    }
+   ]
+  },
+  {
+   "id": "late-george-wing",
+   "outline": [
+    [
+     152.4,
+     62.5
+    ],
+    [
+     159.5,
+     55.4
+    ],
+    [
+     167.5,
+     67.1
+    ],
+    [
+     161.3,
+     72.5
+    ],
+    [
+     152.1,
+     65.3
+    ]
+   ],
+   "address": "George Street",
+   "storeys": 3,
+   "walls": "stucco",
+   "use": "S",
+   "from": 1990,
+   "fromBasis": "guess",
+   "basis": "likely",
+   "src": [
+    {
+     "id": "photo-commons-main-street-2005"
+    }
+   ],
+   "look": {
+    "wall": "#aeaba6",
+    "trim": "#e6e4de",
+    "glass": "#4a4f52",
+    "sash": "#e6e4de",
+    "shopColour": "#232325"
+   },
+   "modern": {
+    "skin": "render",
+    "tiers": [
+     {
+      "floors": 1,
+      "h": 3.8,
+      "kind": "glazed",
+      "bay": 2.4
+     },
+     {
+      "floors": 2,
+      "h": 3.5,
+      "kind": "punched",
+      "bay": 3.0,
+      "open": 0.6
+     }
+    ],
+    "parapet": 0.5
+   }
+  },
+  {
+   "id": "late-george-small",
+   "osm": [
+    "way/699267081"
+   ],
+   "address": "George Street",
+   "storeys": 2,
+   "walls": "stucco",
+   "use": "S",
+   "from": 1985,
+   "fromBasis": "guess",
+   "basis": "guess",
+   "look": {
+    "wall": "#a08a6d",
+    "glass": "#3d474d",
+    "sash": "#d8d4c8",
+    "shopColour": "#2f3b45"
+   },
+   "modern": {
+    "skin": "render",
+    "tiers": [
+     {
+      "floors": 1,
+      "h": 3.6,
+      "kind": "glazed",
+      "bay": 2.3
+     },
+     {
+      "floors": 1,
+      "h": 3.2,
+      "kind": "punched",
+      "bay": 2.6,
+      "open": 0.45
+     }
+    ],
+    "parapet": 0.4
+   }
+  },
+  {
+   "id": "late-gower-corner",
+   "osm": [
+    "way/833050414"
+   ],
+   "address": null,
+   "storeys": 2.5,
+   "walls": "vinyl",
+   "use": "D",
+   "cover": "asphalt",
+   "row": 2,
+   "from": 1985,
+   "fromBasis": "guess",
+   "basis": "guess",
+   "look": {
+    "roof": "gable",
+    "trim": "#e6e2d6",
+    "roofColour": "#8a4630",
+    "windows": "1/1",
+    "win": [
+     0.9,
+     1.4
+    ],
+    "storeyHeights": [
+     2.9,
+     2.7
+    ],
+    "chimneys": 0,
+    "siding": "vinyl"
+   },
+   "colours": [
+    {
+     "wall": "#8f979b"
+    },
+    {
+     "wall": "#c8b98f"
+    }
+   ],
+   "looks": [
+    [
+     2010,
+     {
+      "roofColour": "#4b4f52"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "city-hall-garage-a",
+   "place": "city-hall-garage",
+   "outline": [
+    [
+     -1.0,
+     11.8
+    ],
+    [
+     31.0,
+     88.0
+    ],
+    [
+     12.5,
+     96.5
+    ],
+    [
+     -24.0,
+     23.2
+    ]
+   ],
+   "address": "New Gower Street, beside City Hall",
+   "storeys": 1,
+   "walls": "concrete",
+   "use": "other",
+   "from": 1970,
+   "to": 1999,
+   "fromBasis": "printed",
+   "fromSrc": [
+    {
+     "id": "cca-parkin"
+    }
+   ],
+   "toBasis": "likely",
+   "toSrc": [
+    {
+     "id": "city-drawings"
+    }
+   ],
+   "basis": "photo",
+   "src": [
+    {
+     "id": "look-hf613"
+    }
+   ],
+   "look": {
+    "wall": "#a59b8b",
+    "trim": "#ada392",
+    "glass": "#2c2b29",
+    "sash": "#a59b8b",
+    "shopColour": "#a59b8b"
+   },
+   "modern": {
+    "skin": "concrete",
+    "floor": 16.0,
+    "deck": true,
+    "tiers": [
+     {
+      "floors": 1,
+      "h": 3.0,
+      "kind": "decks",
+      "bay": 2.75,
+      "sill": 0.95,
+      "head": 2.3
+     }
+    ],
+    "parapet": 0.75
+   }
+  },
+  {
+   "id": "city-hall-garage-b",
+   "place": "city-hall-garage",
+   "outline": [
+    [
+     -24.5,
+     49.5
+    ],
+    [
+     2.8,
+     104
+    ],
+    [
+     43,
+     86
+    ],
+    [
+     14.5,
+     30.5
+    ]
+   ],
+   "address": "New Gower Street, beside City Hall",
+   "storeys": 3,
+   "walls": "concrete",
+   "use": "other",
+   "from": 1999,
+   "fromBasis": "likely",
+   "fromSrc": [
+    {
+     "id": "city-drawings"
+    },
+    {
+     "id": "city-air"
+    }
+   ],
+   "basis": "photo",
+   "src": [
+    {
+     "id": "listing-3-queen-2026"
+    },
+    {
+     "id": "plan-2000"
+    },
+    {
+     "id": "city-air"
+    }
+   ],
+   "look": {
+    "wall": "#978c7e",
+    "trim": "#a1968a",
+    "glass": "#2c2b29",
+    "sash": "#978c7e",
+    "shopColour": "#978c7e"
+   },
+   "modern": {
+    "skin": "concrete",
+    "floor": 16.0,
+    "deck": true,
+    "tiers": [
+     {
+      "floors": 3,
+      "h": 2.87,
+      "kind": "decks",
+      "bay": 2.75,
+      "sill": 1.0,
+      "head": 2.4
+     }
+    ],
+    "parapet": 0.85
+   },
+   "parts": [
+    {
+     "outline": [
+      [
+       14.5,
+       30.5
+      ],
+      [
+       43,
+       86
+      ],
+      [
+       47.0,
+       83.9
+      ],
+      [
+       18.5,
+       28.4
+      ]
+     ],
+     "storeys": 2,
+     "modern": {
+      "skin": "concrete",
+      "floor": 16.0,
+      "deck": true,
+      "tiers": [
+       {
+        "floors": 2,
+        "h": 2.87,
+        "kind": "decks",
+        "bay": 2.75,
+        "sill": 1.0,
+        "head": 2.4
+       }
+      ],
+      "parapet": 0.85
+     }
+    },
+    {
+     "outline": [
+      [
+       -20.5,
+       21.7
+      ],
+      [
+       -9.6,
+       41.9
+      ],
+      [
+       -21.8,
+       47.9
+      ],
+      [
+       -32.5,
+       27.5
+      ]
+     ],
+     "storeys": 1,
+     "modern": {
+      "skin": "concrete",
+      "floor": 16.0,
+      "tiers": [
+       {
+        "floors": 1,
+        "h": 3.5,
+        "kind": "blank"
+       }
+      ],
+      "parapet": 0.3
+     }
+    }
+   ]
+  },
+  {
+   "id": "late-george-yellow",
+   "outline": [
+    [
+     23.2,
+     -84.8
+    ],
+    [
+     40.3,
+     -92.6
+    ],
+    [
+     34.3,
+     -107.6
+    ],
+    [
+     17.3,
+     -98.2
+    ]
+   ],
+   "address": "George Street",
+   "storeys": 2,
+   "walls": "wood",
+   "use": "S",
+   "cover": "asphalt",
+   "from": 1987,
+   "fromBasis": "guess",
+   "fromSrc": [
+    {
+     "id": "survey-8095"
+    },
+    {
+     "id": "look-air-1989"
+    }
+   ],
+   "basis": "photo",
+   "src": [
+    {
+     "id": "listing-3-queen-2026"
+    },
+    {
+     "id": "look-air-1989"
+    },
+    {
+     "id": "city-air"
+    }
+   ],
+   "look": {
+    "roof": "gablefront",
+    "pitch": 19,
+    "wall": "#d5e0d6",
+    "trim": "#f4f1e8",
+    "sash": "#f4f1e8",
+    "doorColour": "#5f6f4c",
+    "shopColour": "#5f6f4c",
+    "roofColour": "#eadfc4",
+    "windows": "1/1",
+    "storeyHeights": [
+     3.9,
+     3.5
+    ],
+    "chimneys": 0,
+    "cornice": "plain"
+   },
+   "looks": [
+    [
+     2000,
+     {
+      "roofColour": "#6f8f78"
+     }
+    ],
+    [
+     2016,
+     {
+      "roofColour": "#5f5d59"
+     }
+    ],
+    [
+     2020,
+     {
+      "wall": "#d79a42",
+      "trim": "#6f3424",
+      "sash": "#6f3424",
+      "doorColour": "#6f3424",
+      "shopColour": "#d79a42",
+      "roofColour": "#55575b"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "late-newgower-blue",
+   "outline": [
+    [
+     22.8,
+     -59.5
+    ],
+    [
+     33.8,
+     -65
+    ],
+    [
+     25.2,
+     -82
+    ],
+    [
+     14.6,
+     -76.4
+    ]
+   ],
+   "address": "New Gower Street and Holdsworth Street",
+   "storeys": 2,
+   "walls": "wood",
+   "use": "S",
+   "cover": "felt",
+   "from": 1996,
+   "fromBasis": "guess",
+   "fromSrc": [
+    {
+     "id": "look-air-1989"
+    },
+    {
+     "id": "city-air"
+    }
+   ],
+   "basis": "photo",
+   "src": [
+    {
+     "id": "listing-3-queen-2026"
+    },
+    {
+     "id": "city-air"
+    }
+   ],
+   "look": {
+    "roof": "flat",
+    "wall": "#10294a",
+    "trim": "#d9d2be",
+    "sash": "#d9d2be",
+    "doorColour": "#d9d2be",
+    "shopColour": "#0f2743",
+    "roofColour": "#3a3a3b",
+    "windows": "1/1",
+    "storeyHeights": [
+     3.3,
+     2.8
+    ],
+    "chimneys": 0,
+    "cornice": "plain"
+   }
+  }
+ ],
+ "paved": [
+  [
+   [
+    -17,
+    18
+   ],
+   [
+    -1.3,
+    11
+   ],
+   [
+    3,
+    14.5
+   ],
+   [
+    27,
+    23
+   ],
+   [
+    33,
+    33
+   ],
+   [
+    40.5,
+    47
+   ],
+   [
+    50,
+    61
+   ],
+   [
+    52.5,
+    72
+   ],
+   [
+    34.5,
+    71.9
+   ],
+   [
+    26.5,
+    53.3
+   ],
+   [
+    0.5,
+    42.1
+   ],
+   [
+    -6.9,
+    42.5
+   ]
+  ]
+ ],
+ "squares": [
+  [
+   [
+    1,
+    -53.5
+   ],
+   [
+    10,
+    -40
+   ],
+   [
+    20.5,
+    -20
+   ],
+   [
+    31,
+    1
+   ],
+   [
+    37.5,
+    16
+   ],
+   [
+    35,
+    23.5
+   ],
+   [
+    33.2,
+    22.8
+   ],
+   [
+    29.8,
+    18.6
+   ],
+   [
+    18.5,
+    13.2
+   ],
+   [
+    21,
+    11
+   ],
+   [
+    19.5,
+    6
+   ],
+   [
+    15.5,
+    0
+   ],
+   [
+    13,
+    -6
+   ],
+   [
+    13.5,
+    -12
+   ],
+   [
+    13.5,
+    -17
+   ],
+   [
+    10,
+    -21.5
+   ],
+   [
+    7.5,
+    -27
+   ],
+   [
+    4.5,
+    -33
+   ],
+   [
+    1.5,
+    -40
+   ],
+   [
+    0.5,
+    -42
+   ]
+  ]
+ ],
+ "lawns": [
+  [
+   [
+    -3,
+    10
+   ],
+   [
+    3.8,
+    11.2
+   ],
+   [
+    18.5,
+    13.2
+   ],
+   [
+    21,
+    11
+   ],
+   [
+    19.5,
+    6
+   ],
+   [
+    15.5,
+    0
+   ],
+   [
+    13,
+    -6
+   ],
+   [
+    13.5,
+    -12
+   ],
+   [
+    13.5,
+    -17
+   ],
+   [
+    10,
+    -21.5
+   ],
+   [
+    7.5,
+    -27
+   ],
+   [
+    4.5,
+    -33
+   ],
+   [
+    1.5,
+    -40
+   ],
+   [
+    0.5,
+    -42
+   ],
+   [
+    -6,
+    -50
+   ],
+   [
+    -16,
+    -46
+   ],
+   [
+    -16,
+    -34
+   ],
+   [
+    -12,
+    -24
+   ],
+   [
+    -6,
+    -4
+   ]
+  ]
+ ],
+ "seen": {
+  "year": 1984,
+  "places": [
+   "47-adelaide-11-13",
+   "48-adelaide-1",
+   "48-adelaide-7-9",
+   "48-water-342-346",
+   "53-water-345-347",
+   "53-water-349",
+   "53-water-353",
+   "53-water-359-b",
+   "54-water-321-323",
+   "54-water-325",
+   "54-water-327",
+   "54-water-331"
+  ]
+ },
+ "later": {
+  "roads": [
+   "way/112699030",
+   "way/1006617144"
+  ],
+  "squares": [
+   [
+    [
+     -90.18,
+     -171.4
+    ],
+    [
+     -90.94,
+     -173.85
+    ],
+    [
+     -91.59,
+     -176.0
+    ],
+    [
+     -83.33,
+     -179.72
+    ],
+    [
+     -74.97,
+     -183.24
+    ],
+    [
+     -71.54,
+     -184.15
+    ],
+    [
+     -69.33,
+     -184.63
+    ],
+    [
+     -68.32,
+     -184.85
+    ],
+    [
+     -65.9,
+     -184.05
+    ],
+    [
+     -63.69,
+     -182.44
+    ],
+    [
+     -62.18,
+     -179.92
+    ],
+    [
+     -55.53,
+     -166.84
+    ],
+    [
+     -46.66,
+     -148.83
+    ],
+    [
+     -45.65,
+     -145.71
+    ],
+    [
+     -45.85,
+     -143.3
+    ],
+    [
+     -47.06,
+     -140.98
+    ],
+    [
+     -47.67,
+     -137.46
+    ],
+    [
+     -47.57,
+     -133.74
+    ],
+    [
+     -46.56,
+     -129.21
+    ],
+    [
+     -19.46,
+     -75.18
+    ],
+    [
+     -34.47,
+     -80.82
+    ],
+    [
+     -34.07,
+     -84.73
+    ],
+    [
+     -34.37,
+     -90.37
+    ],
+    [
+     -34.47,
+     -93.59
+    ],
+    [
+     -34.67,
+     -97.12
+    ],
+    [
+     -40.21,
+     -109.59
+    ],
+    [
+     -51.4,
+     -131.11
+    ],
+    [
+     -54.82,
+     -138.36
+    ],
+    [
+     -55.53,
+     -140.58
+    ],
+    [
+     -55.12,
+     -142.39
+    ],
+    [
+     -54.62,
+     -144.5
+    ],
+    [
+     -55.02,
+     -146.11
+    ],
+    [
+     -62.98,
+     -159.29
+    ],
+    [
+     -61.27,
+     -161.2
+    ],
+    [
+     -63.89,
+     -163.72
+    ],
+    [
+     -66.61,
+     -165.84
+    ],
+    [
+     -69.53,
+     -167.75
+    ],
+    [
+     -71.34,
+     -168.65
+    ],
+    [
+     -70.44,
+     -170.06
+    ],
+    [
+     -74.16,
+     -171.87
+    ],
+    [
+     -75.37,
+     -169.46
+    ],
+    [
+     -77.29,
+     -170.46
+    ],
+    [
+     -80.01,
+     -171.26
+    ],
+    [
+     -84.84,
+     -172.07
+    ],
+    [
+     -86.86,
+     -172.57
+    ],
+    [
+     -88.37,
+     -172.37
+    ]
+   ],
+   [
+    [
+     -69.2,
+     -213.5
+    ],
+    [
+     -94.0,
+     -172.7
+    ],
+    [
+     -89.7,
+     -163.7
+    ],
+    [
+     -68.4,
+     -151.8
+    ],
+    [
+     -41.5,
+     -95.9
+    ],
+    [
+     -35.4,
+     -83.3
+    ],
+    [
+     -14.8,
+     -86.6
+    ],
+    [
+     -40.6,
+     -154.0
+    ]
+   ]
+  ],
+  "paved": [
+   [
+    [
+     -138.4,
+     -195.8
+    ],
+    [
+     -120.2,
+     -157.9
+    ],
+    [
+     -92.7,
+     -170.0
+    ],
+    [
+     -42.4,
+     -97.7
+    ],
+    [
+     -53.6,
+     -61.2
+    ],
+    [
+     -75.3,
+     -46.3
+    ],
+    [
+     -56.9,
+     -21.9
+    ],
+    [
+     11.6,
+     -54.9
+    ],
+    [
+     -76.9,
+     -238.7
+    ],
+    [
+     -94.9,
+     -230.0
+    ],
+    [
+     -93.3,
+     -217.5
+    ]
+   ],
+   [
+    [
+     246.98,
+     -7.9
+    ],
+    [
+     233.3,
+     2.1
+    ],
+    [
+     243.55,
+     16.42
+    ],
+    [
+     257.59,
+     6.18
+    ]
+   ],
+   [
+    [
+     178.82,
+     146.01
+    ],
+    [
+     182.93,
+     149.38
+    ],
+    [
+     187.67,
+     142.89
+    ],
+    [
+     179.94,
+     136.83
+    ],
+    [
+     176.47,
+     141.69
+    ]
+   ],
+   [
+    [
+     163.83,
+     158.37
+    ],
+    [
+     154.73,
+     168.0
+    ],
+    [
+     159.41,
+     172.86
+    ],
+    [
+     171.73,
+     159.38
+    ],
+    [
+     166.16,
+     150.56
+    ],
+    [
+     161.68,
+     155.09
+    ]
+   ],
+   [
+    [
+     132.9,
+     -52.36
+    ],
+    [
+     147.37,
+     -23.59
+    ],
+    [
+     150.66,
+     -16.81
+    ],
+    [
+     161.66,
+     -25.35
+    ],
+    [
+     151.44,
+     -45.01
+    ],
+    [
+     157.21,
+     -48.84
+    ],
+    [
+     149.62,
+     -62.53
+    ]
+   ],
+   [
+    [
+     146.48,
+     119.63
+    ],
+    [
+     124.28,
+     104.98
+    ],
+    [
+     118.93,
+     112.74
+    ],
+    [
+     134.78,
+     123.08
+    ],
+    [
+     134.17,
+     124.13
+    ],
+    [
+     140.27,
+     128.33
+    ]
+   ],
+   [
+    [
+     104.38,
+     -132.04
+    ],
+    [
+     113.14,
+     -109.35
+    ],
+    [
+     126.88,
+     -113.41
+    ],
+    [
+     122.04,
+     -129.49
+    ],
+    [
+     116.92,
+     -139.6
+    ]
+   ],
+   [
+    [
+     83.18,
+     -4.91
+    ],
+    [
+     57.18,
+     6.15
+    ],
+    [
+     58.8,
+     9.88
+    ],
+    [
+     66.06,
+     6.73
+    ],
+    [
+     67.73,
+     10.85
+    ],
+    [
+     72.58,
+     8.83
+    ],
+    [
+     74.04,
+     3.9
+    ],
+    [
+     77.35,
+     11.0
+    ],
+    [
+     69.86,
+     14.24
+    ],
+    [
+     75.39,
+     26.2
+    ],
+    [
+     93.59,
+     15.76
+    ]
+   ],
+   [
+    [
+     73.76,
+     -53.36
+    ],
+    [
+     76.5,
+     -46.56
+    ],
+    [
+     90.23,
+     -53.04
+    ],
+    [
+     87.2,
+     -59.47
+    ]
+   ],
+   [
+    [
+     0.87,
+     146.49
+    ],
+    [
+     -8.73,
+     152.48
+    ],
+    [
+     9.14,
+     181.89
+    ],
+    [
+     18.86,
+     175.38
+    ]
+   ],
+   [
+    [
+     -26.69,
+     -154.14
+    ],
+    [
+     -19.38,
+     -139.44
+    ],
+    [
+     -8.42,
+     -145.89
+    ],
+    [
+     -12.98,
+     -154.12
+    ],
+    [
+     -16.01,
+     -152.41
+    ],
+    [
+     -19.15,
+     -158.09
+    ]
+   ],
+   [
+    [
+     -102.22,
+     59.6
+    ],
+    [
+     -95.99,
+     73.36
+    ],
+    [
+     -87.9,
+     69.96
+    ],
+    [
+     -93.01,
+     60.68
+    ],
+    [
+     -94.37,
+     61.31
+    ],
+    [
+     -96.4,
+     56.88
+    ]
+   ],
+   [
+    [
+     -150.82,
+     -34.36
+    ],
+    [
+     -148.42,
+     -28.96
+    ],
+    [
+     -149.89,
+     -28.31
+    ],
+    [
+     -147.95,
+     -23.9
+    ],
+    [
+     -141.33,
+     -26.84
+    ],
+    [
+     -145.69,
+     -36.63
+    ]
+   ]
+  ]
+ },
+ "stands": [
+  "46-holdsworth-19",
+  "46-holdsworth-21-23",
+  "48-adelaide-1",
+  "48-holdsworth-10",
+  "48-holdsworth-a12",
+  "55-bateshill-a117",
+  "55-gower-261-265",
+  "55-gower-267-271",
+  "6-32b-12",
+  "6-32b-8",
+  "6-37-23",
+  "6-37-24",
+  "6-37-25",
+  "6-37-27",
+  "6-40-9",
+  "8-63-14",
+  "8-63-17",
+  "8-63-18",
+  "8-63-20",
+  "8-63-21",
+  "8-63-22",
+  "8-63-23",
+  "8-63-25",
+  "8-63-27",
+  "8-63-29",
+  "8-65-1",
+  "8-65-2"
+ ],
+ "ends": {
+  "55-duckworth-342-348": [
+   2015,
+   "likely",
+   [
+    {
+     "id": "city-air"
+    }
+   ]
+  ],
+  "8-57-2": [
+   2015,
+   "likely",
+   [
+    {
+     "id": "city-air"
+    }
+   ]
+  ],
+  "8-57-3": [
+   2015,
+   "likely",
+   [
+    {
+     "id": "city-air"
+    }
+   ]
+  ],
+  "8-57-4": [
+   2015,
+   "likely",
+   [
+    {
+     "id": "city-air"
+    }
+   ]
+  ],
+  "8-57-5": [
+   2015,
+   "likely",
+   [
+    {
+     "id": "city-air"
+    }
+   ]
+  ],
+  "8-57-6": [
+   2015,
+   "likely",
+   [
+    {
+     "id": "city-air"
+    }
+   ]
+  ],
+  "8-60-20": [
+   2017,
+   "likely",
+   [
+    {
+     "id": "city-air"
+    }
+   ]
+  ],
+  "8-60-21": [
+   2017,
+   "likely",
+   [
+    {
+     "id": "city-air"
+    }
+   ]
+  ],
+  "54-beckscove-pump": [
+   2009,
+   "likely",
+   [
+    {
+     "id": "city-air"
+    }
+   ]
+  ],
+  "46-newgower-47-53": [
+   2009,
+   "likely",
+   [
+    {
+     "id": "city-air"
+    }
+   ]
+  ],
+  "46-newgower-53-55": [
+   2009,
+   "likely",
+   [
+    {
+     "id": "city-air"
+    }
+   ]
+  ],
+  "53-water-345-347": [
+   2005,
+   "likely",
+   [
+    {
+     "id": "city-air"
+    }
+   ]
+  ],
+  "53-water-349": [
+   2005,
+   "likely",
+   [
+    {
+     "id": "city-air"
+    }
+   ]
+  ],
+  "53-water-353": [
+   2011,
+   "printed",
+   [
+    {
+     "id": "eastport-woolworth"
+    }
+   ]
+  ],
+  "53-water-359-b": [
+   2011,
+   "likely",
+   [
+    {
+     "id": "city-air"
+    }
+   ]
+  ],
+  "54-water-331": [
+   2012,
+   "likely",
+   [
+    {
+     "id": "city-air"
+    }
+   ]
+  ],
+  "54-water-321-323": [
+   1996,
+   "guess"
+  ],
+  "54-water-325": [
+   1996,
+   "guess"
+  ],
+  "54-water-327": [
+   1996,
+   "guess"
+  ],
+  "48-adelaide-7-9": [
+   1996,
+   "guess"
+  ],
+  "47-adelaide-11-13": [
+   1988,
+   "likely",
+   [
+    {
+     "id": "lat49-annex"
+    }
+   ]
+  ],
+  "47-adelaide-15-whse": [
+   1988,
+   "likely",
+   [
+    {
+     "id": "lat49-annex"
+    }
+   ]
+  ],
+  "47-newgower-27-29": [
+   1988,
+   "likely",
+   [
+    {
+     "id": "lat49-annex"
+    }
+   ]
+  ],
+  "47-newgower-33-35": [
+   1988,
+   "likely",
+   [
+    {
+     "id": "lat49-annex"
+    }
+   ]
+  ],
+  "47-blockpump": [
+   1988,
+   "likely",
+   [
+    {
+     "id": "lat49-annex"
+    }
+   ]
+  ],
+  "47-blacksmith": [
+   1988,
+   "likely",
+   [
+    {
+     "id": "lat49-annex"
+    }
+   ]
+  ],
+  "46-water-348": [
+   2004,
+   "likely",
+   [
+    {
+     "id": "city-air"
+    }
+   ]
+  ],
+  "46-water-350": [
+   2004,
+   "likely",
+   [
+    {
+     "id": "city-air"
+    }
+   ]
+  ],
+  "46-holdsworth-a31": [
+   2004,
+   "likely",
+   [
+    {
+     "id": "city-air"
+    }
+   ]
+  ],
+  "now-699267088": [
+   2022,
+   "likely",
+   [
+    {
+     "id": "kicker-sundance-2021"
+    },
+    {
+     "id": "city-air"
+    }
+   ]
+  ],
+  "now-699267090-1": [
+   2022,
+   "likely",
+   [
+    {
+     "id": "kicker-sundance-2021"
+    },
+    {
+     "id": "city-air"
+    }
+   ]
+  ],
+  "now-699267090-2": [
+   2022,
+   "likely",
+   [
+    {
+     "id": "kicker-sundance-2021"
+    },
+    {
+     "id": "city-air"
+    }
+   ]
+  ],
+  "now-699267090-3": [
+   2022,
+   "likely",
+   [
+    {
+     "id": "kicker-sundance-2021"
+    },
+    {
+     "id": "city-air"
+    }
+   ]
+  ],
+  "now-699267091": [
+   2022,
+   "likely",
+   [
+    {
+     "id": "kicker-sundance-2021"
+    },
+    {
+     "id": "city-air"
+    }
+   ]
+  ],
+  "LIVINGSTONE-livingstone-67-77": [
+   2026,
+   "printed",
+   [
+    {
+     "id": "gov-livingstone-2025"
+    }
+   ]
+  ],
+  "now-945633559": [
+   2024,
+   "likely",
+   [
+    {
+     "id": "cbc-livingstone-2024"
+    },
+    {
+     "id": "city-air"
+    }
+   ]
+  ],
+  "now-945631059": [
+   2017,
+   "likely",
+   [
+    {
+     "id": "city-air"
+    }
+   ]
+  ],
+  "46-george-40": [
+   1987,
+   "guess"
+  ],
+  "46-holdsworth-25": [
+   1988,
+   "guess"
+  ],
+  "46-newgower-37-41": [
+   1988,
+   "guess"
+  ],
+  "46-newgower-43-45": [
+   1996,
+   "guess"
+  ],
+  "6-32b-7": [
+   1986,
+   "guess"
+  ],
+  "8-63-13": [
+   1986,
+   "guess"
+  ],
+  "8-63-26": [
+   1986,
+   "guess"
+  ],
+  "8-63-28": [
+   1986,
+   "guess"
+  ],
+  "6-32b-17": [
+   1990,
+   "guess"
+  ],
+  "50-george-a5": [
+   1982,
+   "printed",
+   [
+    {
+     "id": "survey-8092"
+    }
+   ]
+  ],
+  "8-65-39": [
+   1965,
+   "likely",
+   [
+    {
+     "id": "survey-7415"
+    }
+   ]
+  ],
+  "8-65-40": [
+   1965,
+   "likely",
+   [
+    {
+     "id": "survey-7415"
+    }
+   ]
+  ],
+  "8-65-41": [
+   1965,
+   "likely",
+   [
+    {
+     "id": "survey-7415"
+    }
+   ]
+  ],
+  "8-65-42": [
+   1965,
+   "likely",
+   [
+    {
+     "id": "survey-7415"
+    }
+   ]
+  ],
+  "8-65-43": [
+   1965,
+   "likely",
+   [
+    {
+     "id": "survey-7415"
+    }
+   ]
+  ],
+  "8-65-44": [
+   1965,
+   "likely",
+   [
+    {
+     "id": "survey-7415"
+    }
+   ]
+  ],
+  "8-65-45": [
+   1965,
+   "likely",
+   [
+    {
+     "id": "survey-7415"
+    }
+   ]
+  ],
+  "8-65-46": [
+   1965,
+   "likely",
+   [
+    {
+     "id": "survey-7415"
+    }
+   ]
+  ],
+  "8-65-47": [
+   1965,
+   "likely",
+   [
+    {
+     "id": "survey-7415"
+    }
+   ]
+  ],
+  "8-65-48": [
+   1965,
+   "likely",
+   [
+    {
+     "id": "survey-7415"
+    }
+   ]
+  ],
+  "8-65-4": [
+   1965,
+   "likely",
+   [
+    {
+     "id": "survey-7415"
+    }
+   ]
+  ],
+  "8-65-5": [
+   1965,
+   "likely",
+   [
+    {
+     "id": "survey-7415"
+    }
+   ]
+  ],
+  "8-65-8": [
+   1965,
+   "likely",
+   [
+    {
+     "id": "survey-7415"
+    }
+   ]
+  ],
+  "6-37-33": [
+   1926,
+   "printed",
+   [
+    {
+     "id": "telegram-1926-12-18"
+    },
+    {
+     "id": "plan-1925"
+    }
+   ]
+  ],
+  "6-37-34": [
+   1926,
+   "printed",
+   [
+    {
+     "id": "telegram-1926-12-18"
+    },
+    {
+     "id": "plan-1925"
+    }
+   ]
+  ],
+  "6-37-35": [
+   1926,
+   "printed",
+   [
+    {
+     "id": "telegram-1926-12-18"
+    },
+    {
+     "id": "plan-1925"
+    }
+   ]
+  ],
+  "6-37-36": [
+   1926,
+   "printed",
+   [
+    {
+     "id": "telegram-1926-12-18"
+    },
+    {
+     "id": "plan-1925"
+    }
+   ]
+  ],
+  "6-37-37": [
+   1926,
+   "printed",
+   [
+    {
+     "id": "telegram-1926-12-18"
+    },
+    {
+     "id": "plan-1925"
+    }
+   ]
+  ],
+  "6-37-38": [
+   1926,
+   "printed",
+   [
+    {
+     "id": "telegram-1926-12-18"
+    },
+    {
+     "id": "plan-1925"
+    }
+   ]
+  ],
+  "6-37-39": [
+   1926,
+   "printed",
+   [
+    {
+     "id": "telegram-1926-12-18"
+    },
+    {
+     "id": "plan-1925"
+    }
+   ]
+  ],
+  "6-37-40": [
+   1926,
+   "printed",
+   [
+    {
+     "id": "telegram-1926-12-18"
+    },
+    {
+     "id": "plan-1925"
+    }
+   ]
+  ],
+  "6-37-28": [
+   1925,
+   "likely",
+   [
+    {
+     "id": "plan-1925"
+    }
+   ]
+  ],
+  "6-37-29": [
+   1925,
+   "likely",
+   [
+    {
+     "id": "plan-1925"
+    }
+   ]
+  ],
+  "6-37-30": [
+   1925,
+   "likely",
+   [
+    {
+     "id": "plan-1925"
+    }
+   ]
+  ],
+  "6-37-31": [
+   1925,
+   "likely",
+   [
+    {
+     "id": "plan-1925"
+    }
+   ]
+  ],
+  "6-37-32": [
+   1925,
+   "likely",
+   [
+    {
+     "id": "plan-1925"
+    }
+   ]
+  ],
+  "6-40-13": [
+   1955,
+   "guess",
+   [
+    {
+     "id": "survey-7418"
+    }
+   ]
+  ],
+  "6-40-14": [
+   1955,
+   "guess",
+   [
+    {
+     "id": "survey-7418"
+    }
+   ]
+  ],
+  "6-40-10": [
+   1955,
+   "guess",
+   [
+    {
+     "id": "survey-7418"
+    }
+   ]
+  ],
+  "6-40-11": [
+   1955,
+   "guess",
+   [
+    {
+     "id": "survey-7418"
+    }
+   ]
+  ],
+  "6-40-12": [
+   1955,
+   "guess",
+   [
+    {
+     "id": "survey-7418"
+    }
+   ]
+  ],
+  "6-40-1": [
+   1959,
+   "likely",
+   [
+    {
+     "id": "dir-1960-61",
+     "page": 689
+    },
+    {
+     "id": "survey-7418"
+    }
+   ]
+  ],
+  "6-40-2": [
+   1959,
+   "likely",
+   [
+    {
+     "id": "dir-1960-61",
+     "page": 689
+    },
+    {
+     "id": "survey-7418"
+    }
+   ]
+  ],
+  "6-40-3": [
+   1959,
+   "likely",
+   [
+    {
+     "id": "dir-1960-61",
+     "page": 689
+    },
+    {
+     "id": "survey-7418"
+    }
+   ]
+  ],
+  "6-40-4": [
+   1959,
+   "likely",
+   [
+    {
+     "id": "dir-1960-61",
+     "page": 689
+    },
+    {
+     "id": "survey-7418"
+    }
+   ]
+  ],
+  "6-40-5": [
+   1959,
+   "likely",
+   [
+    {
+     "id": "dir-1960-61",
+     "page": 689
+    },
+    {
+     "id": "survey-7418"
+    }
+   ]
+  ],
+  "6-40-6": [
+   1959,
+   "likely",
+   [
+    {
+     "id": "dir-1960-61",
+     "page": 689
+    },
+    {
+     "id": "survey-7418"
+    }
+   ]
+  ],
+  "6-40-7": [
+   1959,
+   "likely",
+   [
+    {
+     "id": "dir-1960-61",
+     "page": 689
+    },
+    {
+     "id": "survey-7418"
+    }
+   ]
+  ],
+  "6-40-8": [
+   1959,
+   "likely",
+   [
+    {
+     "id": "dir-1960-61",
+     "page": 689
+    },
+    {
+     "id": "survey-7418"
+    }
+   ]
+  ],
+  "6-40-15": [
+   1959,
+   "likely",
+   [
+    {
+     "id": "dir-1960-61",
+     "page": 689
+    },
+    {
+     "id": "survey-7418"
+    }
+   ]
+  ],
+  "6-40-16": [
+   1959,
+   "likely",
+   [
+    {
+     "id": "dir-1960-61",
+     "page": 689
+    },
+    {
+     "id": "survey-7418"
+    }
+   ]
+  ],
+  "6-40-17": [
+   1959,
+   "likely",
+   [
+    {
+     "id": "dir-1960-61",
+     "page": 689
+    },
+    {
+     "id": "survey-7418"
+    }
+   ]
+  ],
+  "6-40-18": [
+   1959,
+   "likely",
+   [
+    {
+     "id": "dir-1960-61",
+     "page": 689
+    },
+    {
+     "id": "survey-7418"
+    }
+   ]
+  ],
+  "6-40-19": [
+   1959,
+   "likely",
+   [
+    {
+     "id": "dir-1960-61",
+     "page": 689
+    },
+    {
+     "id": "survey-7418"
+    }
+   ]
+  ],
+  "8-65-3": [
+   1965,
+   "likely",
+   [
+    {
+     "id": "plan-1968"
+    }
+   ]
+  ],
+  "8-57-1": [
+   1985,
+   "guess",
+   [
+    {
+     "id": "plan-1968"
+    }
+   ]
+  ],
+  "8-64-1": [
+   1961,
+   "likely",
+   [
+    {
+     "id": "city-drawings"
+    }
+   ]
+  ],
+  "8-63-51": [
+   2015,
+   "likely",
+   [
+    {
+     "id": "hardman-mix"
+    }
+   ]
+  ],
+  "8-63-48": [
+   1946,
+   "likely",
+   [
+    {
+     "id": "plan-1946"
+    }
+   ]
+  ],
+  "8-63-49": [
+   1946,
+   "likely",
+   [
+    {
+     "id": "plan-1946"
+    }
+   ]
+  ],
+  "8-63-50": [
+   1946,
+   "likely",
+   [
+    {
+     "id": "plan-1946"
+    }
+   ]
+  ],
+  "8-63-45": [
+   1972,
+   "likely",
+   [
+    {
+     "id": "city-drawings"
+    }
+   ]
+  ],
+  "8-63-46": [
+   1972,
+   "likely",
+   [
+    {
+     "id": "city-drawings"
+    }
+   ]
+  ],
+  "8-63-47": [
+   1972,
+   "likely",
+   [
+    {
+     "id": "city-drawings"
+    }
+   ]
+  ],
+  "8-64-2": [
+   1971,
+   "likely",
+   [
+    {
+     "id": "city-drawings"
+    }
+   ]
+  ],
+  "8-64-3": [
+   1971,
+   "likely",
+   [
+    {
+     "id": "city-drawings"
+    }
+   ]
+  ],
+  "8-64-4": [
+   1971,
+   "likely",
+   [
+    {
+     "id": "city-drawings"
+    }
+   ]
+  ],
+  "8-64-5": [
+   1971,
+   "likely",
+   [
+    {
+     "id": "city-drawings"
+    }
+   ]
+  ],
+  "8-65-23": [
+   1986,
+   "likely",
+   [
+    {
+     "id": "survey-7415"
+    },
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-65-24": [
+   1986,
+   "likely",
+   [
+    {
+     "id": "survey-7415"
+    },
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-65-25": [
+   1986,
+   "likely",
+   [
+    {
+     "id": "survey-7415"
+    },
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-65-26": [
+   1986,
+   "likely",
+   [
+    {
+     "id": "survey-7415"
+    },
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-65-27": [
+   1986,
+   "likely",
+   [
+    {
+     "id": "survey-7415"
+    },
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-65-28": [
+   1986,
+   "likely",
+   [
+    {
+     "id": "survey-7415"
+    },
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-65-29": [
+   1986,
+   "likely",
+   [
+    {
+     "id": "survey-7415"
+    },
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-65-30": [
+   1986,
+   "likely",
+   [
+    {
+     "id": "survey-7415"
+    },
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-65-31": [
+   1986,
+   "likely",
+   [
+    {
+     "id": "survey-7415"
+    },
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-65-32": [
+   1986,
+   "likely",
+   [
+    {
+     "id": "survey-7415"
+    },
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-65-33": [
+   1986,
+   "likely",
+   [
+    {
+     "id": "survey-7415"
+    },
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-65-34": [
+   1986,
+   "likely",
+   [
+    {
+     "id": "survey-7415"
+    },
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-65-35": [
+   1986,
+   "likely",
+   [
+    {
+     "id": "survey-7415"
+    },
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-65-36": [
+   1986,
+   "likely",
+   [
+    {
+     "id": "survey-7415"
+    },
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-65-37": [
+   1986,
+   "likely",
+   [
+    {
+     "id": "survey-7415"
+    },
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-1": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-2": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-3": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-4": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-5": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-6": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-7": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-8": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-9": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-10": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-11": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-12": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-13": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-14": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-15": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-16": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-17": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-18": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-19": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-20": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-21": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-22": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-23": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-24": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-25": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-26": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-27": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-28": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-29": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-30": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-31": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-32": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-33": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-34": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-35": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-36": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-37": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-38": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-39": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-40": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-41": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-42": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-43": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-44": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-45": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-46": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-47": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-48": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-49": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-50": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-51": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-52": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-53": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-54": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-55": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-56": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-57": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-58": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "8-66-59": [
+   1973,
+   "likely",
+   [
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "51-george-a102-a104": [
+   1985,
+   "guess"
+  ],
+  "6-28-37": [
+   1966,
+   "likely",
+   [
+    {
+     "id": "look-phyne"
+    }
+   ]
+  ],
+  "6-28-38": [
+   1966,
+   "likely",
+   [
+    {
+     "id": "look-phyne"
+    }
+   ]
+  ],
+  "6-28-39": [
+   1966,
+   "likely",
+   [
+    {
+     "id": "look-phyne"
+    }
+   ]
+  ],
+  "6-28-40": [
+   1966,
+   "likely",
+   [
+    {
+     "id": "look-phyne"
+    }
+   ]
+  ],
+  "6-28-41": [
+   1966,
+   "likely",
+   [
+    {
+     "id": "look-phyne"
+    }
+   ]
+  ],
+  "6-28-42": [
+   1966,
+   "likely",
+   [
+    {
+     "id": "look-phyne"
+    }
+   ]
+  ],
+  "6-28-43": [
+   1966,
+   "likely",
+   [
+    {
+     "id": "look-phyne"
+    }
+   ]
+  ],
+  "6-28-44": [
+   1966,
+   "likely",
+   [
+    {
+     "id": "look-phyne"
+    }
+   ]
+  ],
+  "6-28-45": [
+   1966,
+   "likely",
+   [
+    {
+     "id": "look-phyne"
+    }
+   ]
+  ],
+  "6-28-46": [
+   1966,
+   "likely",
+   [
+    {
+     "id": "look-phyne"
+    }
+   ]
+  ],
+  "6-28-47": [
+   1966,
+   "likely",
+   [
+    {
+     "id": "look-phyne"
+    }
+   ]
+  ],
+  "6-28-48": [
+   1966,
+   "likely",
+   [
+    {
+     "id": "look-phyne"
+    }
+   ]
+  ],
+  "6-28-49": [
+   1966,
+   "likely",
+   [
+    {
+     "id": "look-phyne"
+    }
+   ]
+  ],
+  "6-28-50": [
+   1966,
+   "likely",
+   [
+    {
+     "id": "look-phyne"
+    }
+   ]
+  ],
+  "6-28-51": [
+   1966,
+   "likely",
+   [
+    {
+     "id": "look-phyne"
+    }
+   ]
+  ],
+  "8-65-38": [
+   1986,
+   "likely",
+   [
+    {
+     "id": "survey-7415"
+    },
+    {
+     "id": "tall-list"
+    }
+   ]
+  ],
+  "54-water-329-331": [
+   2012,
+   "likely",
+   [
+    {
+     "id": "city-air"
+    }
+   ]
+  ],
+  "6-32b-16": [
+   1990,
+   "guess"
+  ],
+  "6-32b-15": [
+   1990,
+   "guess"
+  ],
+  "6-32b-14": [
+   1990,
+   "guess"
+  ],
+  "6-32b-10": [
+   1970,
+   "guess"
+  ],
+  "6-32b-9": [
+   1970,
+   "guess"
+  ],
+  "6-32-31": [
+   1975,
+   "guess"
+  ],
+  "6-32a-3": [
+   1975,
+   "guess"
+  ],
+  "6-32a-4": [
+   1975,
+   "guess"
+  ],
+  "6-32a-5": [
+   1975,
+   "guess"
+  ],
+  "6-32a-6": [
+   1975,
+   "guess"
+  ],
+  "6-32a-7": [
+   1975,
+   "guess"
+  ],
+  "6-32a-8": [
+   1975,
+   "guess"
+  ],
+  "6-32b-2": [
+   1975,
+   "guess"
+  ],
+  "6-32b-3": [
+   1975,
+   "guess"
+  ],
+  "6-32b-4": [
+   1975,
+   "guess"
+  ],
+  "6-32b-5": [
+   1975,
+   "guess"
+  ],
+  "6-37-11": [
+   1975,
+   "guess"
+  ],
+  "6-37-12": [
+   1975,
+   "guess"
+  ],
+  "6-37-15": [
+   1975,
+   "guess"
+  ],
+  "6-37-18": [
+   1975,
+   "guess"
+  ],
+  "6-37-20": [
+   1975,
+   "guess"
+  ],
+  "6-37-41": [
+   1975,
+   "guess"
+  ],
+  "6-37-42": [
+   1975,
+   "guess"
+  ],
+  "6-37-43": [
+   1975,
+   "guess"
+  ],
+  "6-37-44": [
+   1975,
+   "guess"
+  ],
+  "6-37-5": [
+   1975,
+   "guess"
+  ],
+  "6-37-9": [
+   1975,
+   "guess"
+  ]
+ }
+}

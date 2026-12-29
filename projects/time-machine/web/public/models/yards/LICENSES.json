@@ -1,0 +1,103 @@
+{
+ "skin-color.webp, skin-relief.webp": {
+  "made_by": "scripts/build_yards.py --skins",
+  "layers": {
+   "stone": {
+    "from": "stone-rubble",
+    "sources": [
+     {
+      "id": "castle_wall_varriation",
+      "url": "https://polyhaven.com/a/castle_wall_varriation",
+      "author": "Rob Tuytel (Poly Haven)",
+      "licence": "CC0 1.0"
+     }
+    ],
+    "licence": "CC0 1.0"
+   },
+   "concrete": {
+    "from": "concrete-old",
+    "sources": [
+     {
+      "id": "concrete_layers_02",
+      "url": "https://polyhaven.com/a/concrete_layers_02",
+      "author": "Rob Tuytel (Poly Haven)",
+      "licence": "CC0 1.0"
+     }
+    ],
+    "licence": "CC0 1.0"
+   },
+   "earth": {
+    "from": "yard-earth",
+    "sources": [
+     {
+      "id": "brown_mud_dry",
+      "url": "https://polyhaven.com/a/brown_mud_dry",
+      "author": "Rob Tuytel (Poly Haven)",
+      "licence": "CC0 1.0"
+     },
+     {
+      "id": "rocks_ground_08",
+      "url": "https://polyhaven.com/a/rocks_ground_08",
+      "author": "Rob Tuytel (Poly Haven)",
+      "licence": "CC0 1.0"
+     },
+     {
+      "id": "brown_mud",
+      "url": "https://polyhaven.com/a/brown_mud",
+      "author": "Rob Tuytel (Poly Haven)",
+      "licence": "CC0 1.0"
+     }
+    ],
+    "licence": "CC0 1.0"
+   },
+   "gravel": {
+    "from": "macadam",
+    "sources": [
+     {
+      "id": "rocky_trail",
+      "url": "https://polyhaven.com/a/rocky_trail",
+      "author": "Amal Kumar (Poly Haven)",
+      "licence": "CC0 1.0"
+     },
+     {
+      "id": "pebble_ground_01",
+      "url": "https://polyhaven.com/a/pebble_ground_01",
+      "author": "Rob Tuytel (Poly Haven)",
+      "licence": "CC0 1.0"
+     }
+    ],
+    "licence": "CC0 1.0"
+   },
+   "asphalt": {
+    "from": "asphalt-old",
+    "sources": [
+     {
+      "id": "asphalt_02",
+      "url": "https://polyhaven.com/a/asphalt_02",
+      "author": "Rob Tuytel (Poly Haven)",
+      "licence": "CC0 1.0"
+     }
+    ],
+    "licence": "CC0 1.0"
+   },
+   "cinders": {
+    "from": "macadam",
+    "sources": [
+     {
+      "id": "rocky_trail",
+      "url": "https://polyhaven.com/a/rocky_trail",
+      "author": "Amal Kumar (Poly Haven)",
+      "licence": "CC0 1.0"
+     },
+     {
+      "id": "pebble_ground_01",
+      "url": "https://polyhaven.com/a/pebble_ground_01",
+      "author": "Rob Tuytel (Poly Haven)",
+      "licence": "CC0 1.0"
+     }
+    ],
+    "licence": "CC0 1.0"
+   }
+  }
+ }
+}

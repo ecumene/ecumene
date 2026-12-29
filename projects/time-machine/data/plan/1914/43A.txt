@@ -1,0 +1,17 @@
+# Sheet 7, 1914, block 43A (Adelaide St, Dammerill's Lane, Lime St "(LATE WILLIAMS' LANE)"). Format: see scripts/plan_tool.py
+# On the 1914 sheet a plain yellow house carries no letter: use D on those lines is inferred from that, not printed (label left empty).
+block | 43A | 1164.5,270 1346,248 1399,327 1450,400 1486,451 1521,501 1605,617 1608,661 1175,695.5
+43A-adelaide-36 | main | 36 | 3 | wood | P | Adelaide | D |  | double line between 36 and 34, about 3 px apart | 1168,405.5 1234,404 1234,457 1170,459
+43A-adelaide-34 | main | 34 | 2 | wood | P | Adelaide | D |  |  | 1170,462 1234,460.5 1234.5,508.5 1171,510.5
+43A-adelaide-32 | main | 32 | 2 | wood | P | Adelaide | D |  |  | 1171,510.5 1221,509.5 1220.5,556.5 1172,557.5
+43A-adelaide-32 | ext |  | 2 | wood | P | Adelaide | D |  |  | 1221,509.5 1259,508.5 1259,537 1221,538
+43A-yard-stable | out |  | 1.5 | shed | ? | yard | stable |  | stable (X); arbitrary 104 (blotted here, clear on the 1893 sheet) | 1295,398 1368,397 1369.5,431 1296,432.5
+43A-lime-37 | main | 37 | 2.5 | wood | ? | Lime | D |  | stands back from the street line | 1374,450 1420.5,420 1450,463 1403,492
+43A-lime-33-35 | main | 35;33 | 2.5 | wood | ? | Lime | D |  | no partition drawn between 35 and 33; stands back from the street line | 1403,492 1450,463 1483,509 1435,538.5
+43A-lime-31 | main | 31 | 2 | wood | ? | Lime | D |  | a plain 2 is printed here, but 2 1/2 on the 1893, 1925 and 1946 sheets, so the 1/2 was probably left off; stands back from the street line | 1435,538.5 1483,509 1511,550.5 1463.5,581
+43A-lime-31 | ext |  | 2 | wood | P | Lime | D |  | back part, open to the house in the middle | 1420,548 1435,538.5 1463.5,581 1445,583
+43A-dammerill-24 | main | 24 | 2.5 | wood | ? | Dammerill's Lane | D |  | corner of Adelaide St; arbitrary 20 (faded here, clear on the 1925 sheet) | 1181,632 1220,630 1221,690.5 1181,694.5
+43A-dammerill-24 | ext |  | 1 | wood | ? | Dammerill's Lane | D |  | back part, open to the house in the middle | 1181,608 1220,606 1220,630 1181,632
+hydrant | 3 way, Adelaide St | 1128,534
+# South edge of this block, on Dammerill's Lane: the numbers 22, 20, 18, 14, 10, 8, 6, 4 and 2 are struck out and no house is drawn, those houses were already gone.
+# Relative height of the ground printed in Lime St: (147) at 1370,165
