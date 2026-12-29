@@ -2,6 +2,8 @@ import { copyFile, cp, lstat, mkdir, rm, writeFile } from "node:fs/promises";
 import { basename, join, relative } from "node:path";
 import { fileURLToPath } from "node:url";
 
+import { writeHeaders } from "./asset-headers.mjs";
+
 const root = fileURLToPath(new URL("../../", import.meta.url));
 const retired = ["halo", "halo-preview", "combat-lab", "combat-lab-preview"];
 const worker = new URL("./retired-game-serviceworker.js", import.meta.url);
@@ -70,7 +72,7 @@ export async function buildSite(directory = root, sha = process.env.GITHUB_SHA |
     await copyFile(worker, join(output, prefix, "coi-serviceworker.js"));
   }
   await writeFile(join(output, "_redirects"), redirects.join("\n") + "\n");
-  await writeFile(join(output, "_headers"), headers.sort().join("\n") + "\n");
+  await writeHeaders(output, headers);
   await writeFile(join(output, "deployment.json"), JSON.stringify({ sha }) + "\n");
 }
 

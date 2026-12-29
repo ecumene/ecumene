@@ -66,7 +66,8 @@ test("assembles both builds, substitutes the optimized video and caches only has
     "/_astro/page.12345678.css\n" +
       policy +
       "/time-machine/assets/body.worker-x_YZ1-34.js\n" +
-      policy,
+      policy +
+      "/videos/reviewgpt.mp4\n  X-Video-Size: 9\n",
   );
 });
 

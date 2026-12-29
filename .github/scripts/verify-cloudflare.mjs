@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { readFile } from "node:fs/promises";
+import { readFile, stat } from "node:fs/promises";
 import { setTimeout as delay } from "node:timers/promises";
 
 const [site, jester] = process.argv.slice(2);
@@ -14,11 +14,17 @@ const deployment = JSON.parse(await read("site/deployment.json"));
 const rules = (await read("jester/_redirects")).trim().split(/\r?\n/);
 const checks = new Map();
 
-function check(origin, path, status, verify, method = "GET") {
+function check(origin, path, status, verify, method = "GET", headers) {
   const url = new URL(path, origin);
   assert.equal(url.origin, new URL(origin).origin);
-  checks.set(url.href, async (signal) => {
-    const response = await fetch(url, { method, signal, redirect: "manual", cache: "no-store" });
+  checks.set(`${method} ${url.href}`, async (signal) => {
+    const response = await fetch(url, {
+      method,
+      headers,
+      signal,
+      redirect: "manual",
+      cache: "no-store",
+    });
     try {
       assert.equal(response.status, status, `expected ${status}, got ${response.status}`);
       await verify?.(response);
@@ -44,6 +50,24 @@ for (const path of ["/rss.xml", "/sitemap-index.xml"]) {
   check(site, path, 200, contentType(/xml/i), "HEAD");
 }
 check(site, "/videos/reviewgpt.mp4", 200, contentType(/^video\/mp4\b/i), "HEAD");
+for (const [origin, directory, path] of [
+  [site, "site", "/videos/reviewgpt.mp4"],
+  [jester, "jester", "/skate/skate-log-1.mp4"],
+]) {
+  const { size } = await stat(new URL(directory + path, dist));
+  check(
+    origin,
+    path,
+    206,
+    async (response) => {
+      contentType(/^video\/mp4\b/i)(response);
+      assert.equal(response.headers.get("content-range"), `bytes 0-1/${size}`);
+      assert.equal((await response.arrayBuffer()).byteLength, 2);
+    },
+    "GET",
+    { Range: "bytes=0-1" },
+  );
+}
 check(site, "/nonexistent-cloudflare-smoke-test", 404);
 const cleanup = await read("site/halo/coi-serviceworker.js");
 for (const prefix of ["halo", "halo-preview", "combat-lab", "combat-lab-preview"]) {

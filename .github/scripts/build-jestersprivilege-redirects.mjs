@@ -2,6 +2,8 @@ import { cp, mkdir, readFile, readdir, rm, writeFile } from "node:fs/promises";
 import { join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
+import { writeHeaders } from "./asset-headers.mjs";
+
 const root = fileURLToPath(new URL("../../", import.meta.url));
 const posts = join(root, "apps/mitchellhynes.com/src/content/posts");
 const media = join(root, "apps/jestersprivilege.ca/public");
@@ -53,6 +55,7 @@ export async function buildRedirects(outputDirectory, mediaDirectory = media) {
     recursive: true,
     filter: (path) => !path.endsWith("_original"),
   });
+  await writeHeaders(outputDirectory);
   await writeFile(join(outputDirectory, "_redirects"), rules.join("\n") + "\n");
   return rules;
 }

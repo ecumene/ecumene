@@ -1,6 +1,6 @@
 # Website releases
 
-GitHub Actions builds two Cloudflare Workers Static Assets sites. Neither needs a running application server, database, or object storage. The Office project has an independent deployment.
+GitHub Actions builds two Cloudflare Workers Static Assets sites. Only MP4 paths run the video Worker before asset delivery, so browsers can seek using HTTP byte ranges. Ordinary static traffic, including Time Machine, goes straight to Static Assets. Neither site requires a database or object storage. The Office project has an independent deployment.
 
 | Site                                                                                                                                                              | Production Worker                                                        | Preview                                                                        |
 | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------ | ------------------------------------------------------------------------------ |
