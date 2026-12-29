@@ -1,0 +1,29 @@
+.github/scripts/combat-lab-deployment.md
+  s_0df164855ed7d6::t_f52d73e7110aa0 1,3
+.github/scripts/combat-lab-redirect.html
+  s_0df164855ed7d6::t_a3c74d20a8b5a1 7-9,11,16
+.github/scripts/publish-combat-lab.sh
+  s_0df164855ed7d6::t_c44b079fa73f1b 26-27,38
+.github/scripts/retired-game-serviceworker.js
+  s_0df164855ed7d6::t_da0640a335f5e2 3,27
+.github/scripts/verify-combat-lab.py
+  s_0df164855ed7d6::t_e3e19d1d095ddd 16,36,39
+apps/mitchellhynes.com/src/pages/halo.astro
+  s_0df164855ed7d6::t_d188129b231c5f 2,12-13,20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4f4c893a51d440309a70be0506e15c41210cee5b",
+  "prompts": {},
+  "sessions": {
+    "s_0df164855ed7d6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c040-0999-7e62-a570-dc4a944f52c5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Mitchell Hynes <mitch@spellbook.legal>"
+    }
+  }
+}
