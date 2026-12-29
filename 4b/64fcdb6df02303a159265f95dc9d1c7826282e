@@ -1,0 +1,23 @@
+.github/scripts/time-machine-deployment.md
+  s_0df164855ed7d6::t_f16af6427a03ca 4,11
+.github/workflows/halo-aws-bootstrap.yml
+  s_0df164855ed7d6::t_f777abc2eaddea 1,9,70
+.github/workflows/halo-aws-publish.yml
+  s_0df164855ed7d6::t_8946678ebb6049 1,40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4b64fcdb6df02303a159265f95dc9d1c7826282e",
+  "prompts": {},
+  "sessions": {
+    "s_0df164855ed7d6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c040-0999-7e62-a570-dc4a944f52c5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Mitchell Hynes <mitch@spellbook.legal>"
+    }
+  }
+}
