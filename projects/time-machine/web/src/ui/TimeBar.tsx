@@ -17,6 +17,7 @@ const clamp = (y: number) => Math.max(FIRST, Math.min(LAST, Math.round(y)));
 export function TimeBar() {
   const year = useStore((s) => s.year),
     bar = useRef<HTMLDivElement>(null),
+    pull = useRef(0),
     [line, setLine] = useState<Timeline>({ plans: [], moments: [], named: [] }),
     [playing, setPlaying] = useState(false),
     [near, setNear] = useState<Moment | null>(null);
@@ -34,10 +35,15 @@ export function TimeBar() {
     nearest = plans.length
       ? plans.reduce((a, b) => (Math.abs(b - year) < Math.abs(a - year) ? b : a))
       : null;
+  // The flag is pulled from where the hand takes hold of it; a press anywhere else goes there.
   const pointer = (e: React.PointerEvent) => {
     const r = bar.current!.getBoundingClientRect();
+    if (e.type === "pointerdown")
+      pull.current = (e.target as Element).matches(".grip b")
+        ? e.clientX - r.left - ((year - FIRST) / (LAST - FIRST)) * r.width
+        : 0;
     setPlaying(false);
-    set({ year: clamp(FIRST + ((e.clientX - r.left) / r.width) * (LAST - FIRST)) });
+    set({ year: clamp(FIRST + ((e.clientX - pull.current - r.left) / r.width) * (LAST - FIRST)) });
   };
   const key = (e: React.KeyboardEvent) => {
     const step = (
@@ -76,7 +82,7 @@ export function TimeBar() {
         ) : nearest === null ? null : nearest === year ? (
           line.plans.find((p) => p.year === year)!.label
         ) : (
-          `Nearest plan: ${nearest}, ${Math.abs(nearest - year)} ${Math.abs(nearest - year) === 1 ? "year" : "years"} ${nearest > year ? "later" : "earlier"}`
+          `Nearest ${nearest < 2000 ? "insurance plan" : "map"}: ${nearest}, ${Math.abs(nearest - year)} ${Math.abs(nearest - year) === 1 ? "year" : "years"} ${nearest > year ? "later" : "earlier"}`
         )}
       </div>
       <button

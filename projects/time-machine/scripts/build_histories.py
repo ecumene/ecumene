@@ -14,7 +14,8 @@ STREET = {"newgower": ("New Gower Street", r"^n(ew|\.)? gow"), "gower": ("Gower 
           "adelaide": ("Adelaide Street", r"^adela"), "queen": ("Queen Street", r"^queens?$"), "queensroad": ("Queen’s Road", r"^queens? r"), "holdsworth": ("Holdsworth Street", r"^holds"), "bartershill": ("Barter’s Hill", r"^barters?( h|$)"),
           "cartershill": ("Carter’s Hill", r"^carters?( h|$)"), "cuddihy": ("Cuddihy’s Lane", r"^cudd?[iyh]"), "finn": ("Finn’s Lane", r"^finn?(is|s|ie)?( lane)?$"), "simms": ("Simms Street", r"^sim(m|in|u)"), "lion": ("Lion Square", r"^l[iy]ons? ?(sq|lane|$)|^lyons?"),
           "notredame": ("Notre Dame Street", r"^notre"), "dammerill": ("Dammerill’s Lane", r"^dam+er"), "lime": ("Lime Street", r"^lime( (large|p|black))?$|^williams( lane)?$"), "moore": ("Moore Street", r"^moore"), "james": ("James Street", r"^james$"),
-          "wickford": ("Wickford Street", r"^wickf"), "livingstone": ("Livingstone Street", r"^livingst"), "codnerslane": ("Codner’s Lane", r"^codn"), "mahonslane": ("Mahon’s Lane", r"^mahon"), "beckscovehill": ("Beck’s Cove Hill", r"^becks (cove )?hill"), "beckscove": ("Beck’s Cove", r"^becks cove$")}
+          "wickford": ("Wickford Street", r"^wickf"), "livingstone": ("Livingstone Street", r"^livingst"), "codnerslane": ("Codner’s Lane", r"^codn"), "mahonslane": ("Mahon’s Lane", r"^mahon"), "beckscovehill": ("Beck’s Cove Hill", r"^becks (cove )?hill"), "beckscove": ("Beck’s Cove", r"^becks cove$"),
+          "codnerscove": ("Codner’s Cove", r"(?!)")}  # on the plans only: the directories mean the lane
 SLUG = {re.sub(r"[^a-z]", "", v[0].lower().replace("street", "")): k for k, v in STREET.items()}
 # Directory years read against each plan's numbers. The change points were tested by asking at which plan's numbers the same families stay in the same
 # houses from one directory to the next: New Gower, Adelaide, Queen, Duckworth and Barter's Hill moved from the 1914 to the 1925 numbers between the

@@ -53,13 +53,13 @@ void mainImage( const in vec4 i, const in vec2 uv, out vec4 o ) {
 		float y = pow( clamp( c.g, 0.0, 1.0 ), 0.95 );
 		c = mix( c, mix( vec3( 0.014, 0.011, 0.009 ), vec3( 0.93, 0.88, 0.79 ), y ), plate );
 	}
-	if ( marked > 0.5 ) {
+	if ( marked > 0.0 ) {
 		float in_ = texture2D( shape, uv ).r, r = 4.0 * thick; vec2 pad = r / resolution;
 		c = mix( c, mix( vec3( dot( c, vec3( 0.2126, 0.7152, 0.0722 ) ) ), c, 0.68 ) * 0.74, dim * ( 1.0 - in_ ) );
 		if ( in_ < 1.0 && all( greaterThan( uv, within.xy - pad ) ) && all( lessThan( uv, within.zw + pad ) ) ) {
 			float line = max( reach( uv, 1.3 * thick ), reach( uv, 2.6 * thick ) ), edge = max( line, reach( uv, r ) );
-			c = mix( c, vec3( 0.013, 0.010, 0.007 ), edge * ( 1.0 - in_ ) * 0.85 );
-			c = mix( c, vec3( 0.847, 0.578, 0.074 ), line * ( 1.0 - in_ ) );
+			c = mix( c, vec3( 0.013, 0.010, 0.007 ), edge * ( 1.0 - in_ ) * 0.85 * marked );
+			c = mix( c, vec3( 0.847, 0.578, 0.074 ), line * ( 1.0 - in_ ) * marked );
 		}
 	}
 	o = vec4( max( c, vec3( 0.0 ) ), 1.0 );
@@ -79,15 +79,20 @@ void mainImage( const in vec4 i, const in vec2 uv, out vec4 o ) {
       },
     );
   }
-  private marks: Mark | null = null;
   set mark(m: Mark) {
-    this.marks = m;
     this.u("shape").value = m.target.texture;
     this.u("within").value = m.box;
   }
   /** Pixels of the picture to one of the page, for the width of the line. */
   set thick(v: number) {
     this.u("thick").value = v;
+  }
+  /** How much of the line shows, and of the dimness of the rest, from 0 to 1. Without a line there is no dimness either. */
+  set line(v: number) {
+    this.u("marked").value = v;
+  }
+  get line() {
+    return this.u("marked").value;
   }
   set dim(v: number) {
     this.u("dim").value = v;
@@ -115,6 +120,5 @@ void mainImage( const in vec4 i, const in vec2 uv, out vec4 o ) {
   }
   override update() {
     this.u("seed").value = (this.u("seed").value + 17.13) % 911;
-    this.u("marked").value = this.marks?.on ? 1 : 0;
   }
 }

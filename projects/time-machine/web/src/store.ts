@@ -1,5 +1,6 @@
 import { useSyncExternalStore } from "react";
 
+import type { Blank } from "./data/today";
 import type { XY } from "./data/types";
 import type { Weather } from "./engine/weather";
 import type { About } from "./world/layer";
@@ -13,6 +14,9 @@ export interface State {
   /** Building id under the pointer, and the one whose history is open. */
   hover: string | null;
   selected: string | null;
+  /** The place whose card is open when only today's map shows it, and the house of that map under the pointer. */
+  blank: Blank | null;
+  over: number | null;
   /** Something other than a building that was clicked. */
   thing: About | null;
   /** Open ground that was clicked, where a house used to stand. */
@@ -32,6 +36,8 @@ export interface State {
   street: string;
   /** The visitor is walking against the edge of the area. */
   edge: boolean;
+  /** Something to be told that no card says. */
+  notice: string;
   loading: number;
 }
 
@@ -40,6 +46,8 @@ const start: State = {
   mode: "walk",
   hover: null,
   selected: null,
+  blank: null,
+  over: null,
   thing: null,
   spot: null,
   photo: null,
@@ -53,6 +61,7 @@ const start: State = {
   here: { x: 0, y: 0, bearing: 0 },
   street: "",
   edge: false,
+  notice: "",
   loading: 0,
 };
 

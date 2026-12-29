@@ -45,6 +45,14 @@ class Harbour implements Layer {
     // People and carts stand on the planks, not on the ground under them.
     const ground = ctx.ground;
     ctx.ground = (x, y) => wharves.floor(x, y) ?? ground(x, y);
+    ctx.far = {
+      lay: (l) => land.lay(l),
+      beyond: (s) => land.beyond(s),
+      outside: (on) => land.outside(on),
+      covers: (x, y, year) => town.covers(x, y, year),
+      outlines: (year) => town.outlines(year),
+      plain: (on) => town.plain(on),
+    };
   }
 
   setYear(year: number) {
@@ -75,19 +83,21 @@ class Harbour implements Layer {
     }
     this.mirror.draw();
   }
-  /** Ships in the stream and steeples on the skyline are farther off than the town asks about; where nothing stands before them they answer from just within its reach. */
+  /** Ships in the stream and steeples on the skyline are farther off than the town asks about; where nothing stands before them they answer from just within its reach. When it asks farther than that, there is a house at that distance. */
   pick(origin: THREE.Vector3, dir: THREE.Vector3, far: number) {
     const near = this.gear.pick(origin, dir, far),
       thing = this.ships.pick(origin, dir, near?.distance ?? far) ?? near;
     if (thing || far < REACH || this.lands(origin, dir)) return thing;
-    const ship = this.ships.pick(origin, dir, 4000),
-      beyond = ship ?? this.town.pick(origin, dir, 4000);
+    const most = far > REACH ? far : 4000,
+      ship = this.ships.pick(origin, dir, most),
+      beyond = ship ?? this.town.pick(origin, dir, most);
     return beyond && { ...beyond, distance: far - 0.01 };
   }
   /** Whether a ray meets the ground or the wharves first. */
   private lands(o: THREE.Vector3, d: THREE.Vector3) {
+    const ground = this.ctx.lie ?? this.ctx.ground;
     for (let t = 4; t < 340; t += 4)
-      if (o.y + d.y * t < this.ctx.ground(o.x + d.x * t, -o.z - d.z * t)) return true;
+      if (o.y + d.y * t < ground(o.x + d.x * t, -o.z - d.z * t)) return true;
     return false;
   }
   /** Walkers go round the goods and stay out of the water. */

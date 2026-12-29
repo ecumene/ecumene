@@ -244,6 +244,46 @@ class Yards implements Layer {
     this.things = props.things;
     this.sort();
     ctx.shadows();
+    // DEBUG
+    Object.assign(window, {
+      yards: {
+        bars,
+        things: props.things,
+        beds: props.beds,
+        far: [...squares.values()].reduce((n, s) => n + s.pen.bin.m / 3, 0),
+        fine: [...squares.values()].reduce((n, s) => n + s.pen.fine.m / 3, 0),
+        find: (k: string) => {
+          const an = this.animals.all
+            .filter((q) => q.home.beast === k)
+            .map((q) => ({
+              x: q.x,
+              y: q.y,
+              low: q.home.up ?? ground(q.x, q.y),
+              tall: { hen: 0.38, goat: 1, dog: 0.7, cat: 0.35 }[q.home.beast],
+            }));
+          if (an.length) return an;
+          const t = props.things.filter((q) => q.kind === k);
+          if (t.length) return t;
+          return bars
+            .filter((b) => b.style === k || (k === "gate" && b.gate >= 0))
+            .map((b) => {
+              const L = Math.hypot(b.b[0] - b.a[0], b.b[1] - b.a[1]),
+                s = b.gate >= 0 ? b.gate / L : 0.5,
+                x = b.a[0] + (b.b[0] - b.a[0]) * s,
+                y = b.a[1] + (b.b[1] - b.a[1]) * s;
+              return { x, y, low: ground(x, y), tall: b.tall };
+            });
+        },
+        crosses: (x0: number, y0: number, x1: number, y1: number) =>
+          bars.some((b) => {
+            const k = (p: number[], q: number[], r: number[]) =>
+                (q[0] - p[0]) * (r[1] - p[1]) - (q[1] - p[1]) * (r[0] - p[0]),
+              p = [x0 + (x1 - x0) * 0.15, y0 + (y1 - y0) * 0.15],
+              q = [x1, y1];
+            return k(p, q, b.a) * k(p, q, b.b) < 0 && k(b.a, b.b, p) * k(b.a, b.b, q) < 0;
+          }),
+      },
+    });
   }
 
   /** Put what one can walk into in squares of 4 m, to find it quickly. */

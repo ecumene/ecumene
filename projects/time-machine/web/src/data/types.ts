@@ -439,6 +439,8 @@ export interface Place {
   id: string;
   /** What people knew it as: "Ayre’s bakery". */
   name?: string;
+  /** What it was called, by years: [from, to, name]. Where this is given, `name` only heads the whole history; an empty list means that the place never had a name we know. */
+  names?: [number, number, string][];
   title: string;
   /** Addresses by year: [from, to, address]. */
   addresses: [number, number, string][];

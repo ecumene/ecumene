@@ -69,10 +69,11 @@ a:hover {
   background: var(--wood);
 }
 
-/* Nothing here is for copying but what there is to read, so a drag never marks the words of a button or the years of the slider. */
+/* Nothing here is for copying but what there is to read, so a drag never marks the words of a button or the years of the slider. On a phone the picture runs on beside the camera and under the bar at the bottom; what there is to press keeps clear of them. */
 .app {
   position: fixed;
-  inset: 0;
+  inset: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom)
+    env(safe-area-inset-left);
   user-select: none;
   -webkit-user-select: none;
 }
@@ -86,7 +87,7 @@ a:hover {
   -webkit-user-select: text;
 }
 #scene {
-  position: absolute;
+  position: fixed;
   inset: 0;
   width: 100%;
   height: 100%;
@@ -270,7 +271,7 @@ h3 {
   position: absolute;
   inset: 5px;
   border-radius: 50%;
-  overflow: hidden;
+  overflow: clip;
   transition: rotate 0.6s cubic-bezier(0.3, 1.3, 0.5, 1);
 }
 .spokes {
@@ -357,11 +358,13 @@ h3 {
 }
 
 /* Finder */
+/* Names found, and the card about somebody, lie over the switches when there is little room. */
 .finder {
   position: absolute;
   top: 80px;
   left: 22px;
   width: min(330px, calc(100vw - 44px));
+  z-index: 3;
 }
 .finder input {
   width: 100%;
@@ -404,6 +407,20 @@ h3 {
 .finder .none {
   cursor: default;
   color: var(--ink-2);
+}
+.finder .tag {
+  font-style: normal;
+  margin-left: 0;
+}
+.finder .tag:not(.made) {
+  background: var(--paper);
+}
+.finder .head {
+  cursor: default;
+  padding: 8px 11px 5px;
+  background: var(--ink) !important;
+  color: var(--paper);
+  font: 500 15.5px/1.2 var(--draft);
 }
 .app[data-photo] .finder {
   display: none;
@@ -502,6 +519,12 @@ h3 {
   font-size: 21px;
   line-height: 1.3;
 }
+.panel .also {
+  margin: 5px 0 0;
+  font-size: 17px;
+  line-height: 1.35;
+  color: var(--ink-2);
+}
 .quiet {
   color: var(--ink-2);
 }
@@ -524,6 +547,10 @@ h3 {
 .score {
   display: grid;
   justify-items: center;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: help;
 }
 .score b {
   font: 600 62px/0.8 var(--draft);
@@ -581,6 +608,50 @@ h3 {
 }
 .here > .quiet {
   margin: -4px 0 16px;
+}
+/* A place that is only on today's map, and the numbers of a road. Yellow are those that have been looked up. */
+.link {
+  all: unset;
+  cursor: pointer;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+.link:hover {
+  background: var(--wood);
+}
+.link:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+.numbers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.numbers button {
+  min-width: 44px;
+  padding: 7px 9px 4px;
+  background: var(--paper);
+  border: 1.5px solid var(--ink);
+  font: 500 16px/1.2 var(--draft);
+  font-variant-numeric: lining-nums;
+}
+.numbers button[data-own] {
+  background: var(--wood);
+}
+.numbers button:hover {
+  background: var(--paper-2);
+}
+.numbers + .link {
+  display: inline-block;
+  margin-top: 12px;
+}
+.panel > .scroll > .words {
+  margin-top: 30px;
 }
 .people {
   list-style: none;
@@ -877,6 +948,7 @@ header > .tag {
   right: 20px;
   top: 74px;
   width: min(340px, calc(100vw - 40px));
+  z-index: 3;
   animation: lay 0.28s cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 .thing h2 {
@@ -998,6 +1070,7 @@ header > .tag {
   pointer-events: none;
 }
 .grip b {
+  pointer-events: auto;
   position: absolute;
   bottom: 24px;
   left: 50%;
@@ -1074,6 +1147,20 @@ header > .tag {
   position: absolute;
   max-width: none;
   width: 100%;
+}
+.sheet canvas {
+  position: absolute;
+  translate: -50% -50%;
+  aspect-ratio: 1;
+}
+.sheet .pin {
+  position: absolute;
+  width: 13px;
+  height: 13px;
+  translate: -50% -50%;
+  border: 1.5px solid var(--ink);
+  border-radius: 50%;
+  background: var(--c);
 }
 .sheet .you {
   position: absolute;
@@ -1252,7 +1339,7 @@ header > .tag {
   align-self: end;
 }
 .compare {
-  position: absolute;
+  position: fixed;
   inset: 0;
   pointer-events: none;
 }
@@ -1310,9 +1397,9 @@ header > .tag {
 .card {
   position: absolute;
   left: 50%;
-  bottom: 10px;
+  bottom: calc(10px + env(safe-area-inset-bottom));
   translate: -50% 0;
-  width: min(1180px, calc(100vw - 24px));
+  width: min(1180px, calc(100vw - 24px - env(safe-area-inset-left) - env(safe-area-inset-right)));
   pointer-events: auto;
   line-height: 1.3;
   display: grid;
@@ -1412,15 +1499,13 @@ header > .tag {
   font-family: var(--draft);
   font-weight: 600;
 }
-.app[data-photo] .help {
-  display: none;
-}
 /* A visitor who follows a link to a house reads about it first. */
-.app[data-panel] .help[data-first] {
+.app[data-photo="one"] .help,
+.app:is([data-panel], [data-photo]) .help[data-first] {
   display: none;
 }
 .loading {
-  position: absolute;
+  position: fixed;
   inset: 0;
   display: grid;
   place-content: center;
@@ -1446,6 +1531,21 @@ header > .tag {
   transition: width 0.3s;
 }
 
+/* Beside the panel of a narrow window the first hint has room only under the search field; in a low one the key has no room to be tall. */
+@media (min-width: 861px) and (max-width: 1100px) and (min-height: 521px) {
+  .app[data-panel] .edge {
+    top: 132px;
+    bottom: auto;
+    left: 22px;
+    translate: 0;
+    max-width: calc(100vw - var(--panel) - 62px);
+  }
+}
+@media (max-height: 620px) {
+  .key {
+    width: max-content;
+  }
+}
 @media (max-width: 860px), (max-height: 520px) {
   :root {
     --dial: 98px;
@@ -1526,6 +1626,9 @@ header > .tag {
     width: auto;
     z-index: 3;
   }
+  .app:is([data-panel], [data-photo="list"]) :is(.time, .tools, .dial) {
+    visibility: hidden;
+  }
   @keyframes lay {
     from {
       translate: 0 40px;
@@ -1594,15 +1697,24 @@ header > .tag {
   :root {
     --panel: min(54vw, 480px);
   }
+  .tools {
+    bottom: 126px;
+  }
   .panel,
   .photos {
     top: 8px;
     left: auto;
     width: var(--panel);
   }
-  .app[data-panel] .time,
-  .app[data-photo="list"] .time {
+  .app:is([data-panel], [data-photo="list"]) :is(.time, .tools) {
+    visibility: visible;
+  }
+  .app[data-panel] .time {
     right: calc(var(--panel) + 16px);
+    grid-template-columns: auto 1fr auto;
+  }
+  .app[data-panel] :is(.play, .decade:not(:first-of-type, .last)) {
+    display: none;
   }
   .corner {
     left: 200px;

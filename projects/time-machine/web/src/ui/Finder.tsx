@@ -1,27 +1,30 @@
-import { useDeferredValue, useEffect, useMemo, useState } from "react";
+import { useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
 
 import { visit } from "../address";
+import { TODAY } from "../data/known";
 import { loadNames } from "../data/load";
+import type { City } from "../data/today";
+import { split } from "../data/words";
 import type { App } from "../start";
 import { get } from "../store";
 
-const plain = (s: string) =>
-  s
-    .toLowerCase()
-    .normalize("NFD")
-    .replace(/[’']s\b/g, "s")
-    .replace(/[^a-z0-9 ]/g, "");
-const split = (s: string) => plain(s).split(" ").filter(Boolean);
-
 interface Line {
   name: string;
-  /** The name is made up. */
-  made?: boolean;
+  /** The name is made up. */ made?: boolean;
   note: string;
   from: number;
   to: number;
   place: string;
   /** Words to match, best first: surname, whole name, trade, employer. An address has only the first. */ words: string[][];
+}
+/** A row of the list: what it says, the years of the record, or for a place of the map how far it is known, and the way there. */
+interface Row {
+  name: string;
+  made?: boolean;
+  note: string;
+  when?: string;
+  state?: string;
+  go: () => void;
 }
 
 /** How well a line answers the question: 0 is a surname, higher is worse. Null when a word is nowhere in it. */
@@ -36,14 +39,28 @@ function rank(l: Line, asked: string[]): number | null {
   }
   return sum;
 }
+/** Whether a line of the record is about a street: "12 to 16 Gower Street" is, for Gower Street, and "12 New Gower Street" is not. */
+const isOn = (l: Line, street: string) =>
+  [l.name, ...l.note.split(", ")].some(
+    (t) => t.replace(/^\d+[A-Za-z½]?(?: (?:to|and) \d+[A-Za-z½]?)? /, "") === street,
+  );
 
-/** Find a person, trade or address, then go and stand outside. */
+/** Find a person, trade or address, then go and stand outside. An address nobody has looked up yet is found on today's map, and its line says so. */
 export function Finder({ app }: { app: App }) {
   const [text, setText] = useState(""),
     [lines, setLines] = useState<Line[]>([]),
+    [city, setCity] = useState<City | null | undefined>(),
     [open, setOpen] = useState(false),
     [on, setOn] = useState(0),
-    q = useDeferredValue(text);
+    q = useDeferredValue(text),
+    field = useRef<HTMLInputElement>(null);
+  useEffect(() => {
+    if (open && !city)
+      app.town.today.open().then(setCity, (e) => {
+        console.warn("No map of today", e);
+        setCity(null);
+      });
+  }, [open, city, app]);
   useEffect(() => {
     if (!open || lines.length) return;
     void loadNames().then(({ rows, places }) => {
@@ -91,34 +108,101 @@ export function Finder({ app }: { app: App }) {
     });
   }, [open, lines.length, app]);
   const found = useMemo(() => {
-    const asked = split(q);
-    if (asked.join("").length < 2) return [];
-    return lines
-      .flatMap((l) => {
-        const r = rank(l, asked);
-        return r === null ? [] : [{ l, r }];
-      })
-      .sort((a, b) => a.r - b.r)
-      .slice(0, 40)
-      .map((h) => h.l);
+    const look = (text: string) => {
+      const asked = split(text);
+      return asked.join("").length < 2
+        ? []
+        : lines
+            .flatMap((l) => {
+              const r = rank(l, asked);
+              return r === null ? [] : [{ l, r }];
+            })
+            .sort((a, b) => a.r - b.r)
+            .slice(0, 40)
+            .map((h) => h.l);
+    };
+    // Of two numbers, as in 12-14, the records can have both or only the first.
+    const two = /^(\s*\d+)\s*[-–]\s*(?=\d)/,
+      all = look(q.replace(two, "$1 "));
+    return all.length || !two.test(q) ? all : look(q.replace(/^(\s*\d+)\s*[-–]\s*\d+/, "$1"));
   }, [q, lines]);
-  const pick = ({ from, to, place }: Line) => {
-    const b = visit(app.town.world, place, Math.max(from, Math.min(to, get().year)));
-    if (!b) return;
-    setOpen(false);
-    app.town.hover(b, true);
-  };
+  // Today's map comes after the record, and a number at a house of the record belongs to that, unless it is there already. Only when somebody typed the whole name of a street that the record does not have does the map come first.
+  const [lead, rest] = useMemo(() => {
+    const lead: Row[] = [],
+      rest: Row[] = [];
+    if (!city) return [lead, rest];
+    const all = city.find(q),
+      first = all.filter((f) => f.exact),
+      ahead = !found.some((l) => first.some((f) => isOn(l, city.streets[f.of].name)));
+    for (const f of all) {
+      const b = city.open(f),
+        own = app.town.own(b);
+      if (own && found.some((l) => l.place === own.place)) continue;
+      const at =
+        own && !own.around
+          ? { when: `${TODAY}` }
+          : {
+              state:
+                f.kind === "road"
+                  ? "Road"
+                  : f.kind === "missing"
+                    ? "Not on the map"
+                    : !own && app.town.today.known(b)
+                      ? "Landmark"
+                      : "Not looked up yet",
+            };
+      (f.exact && ahead ? lead : rest).push({
+        name: f.title,
+        note: f.note,
+        ...at,
+        go: () => void app.town.show(b),
+      });
+    }
+    return [lead, rest];
+  }, [q, city, found, app]);
+  const record = found.map(
+    (l): Row => ({
+      name: l.name,
+      made: l.made,
+      note: l.note,
+      when: l.from === l.to ? `${l.from}` : `${l.from} to ${l.to}`,
+      go: () => {
+        const b = visit(app.town.world, l.place, Math.max(l.from, Math.min(l.to, get().year)));
+        if (b) app.town.hover(b, true);
+      },
+    }),
+  );
+  const rows = [...lead, ...record, ...rest],
+    heads = new Map([
+      ...(lead.length ? [[0, "On today’s map"] as const] : []),
+      ...(lead.length && record.length ? [[lead.length, "In the records"] as const] : []),
+      ...(rest.length
+        ? [
+            [
+              lead.length + record.length,
+              lead.length && !record.length ? "" : "On today’s map",
+            ] as const,
+          ]
+        : []),
+    ]);
+  const pick = (i: number) => {
+      setOpen(false);
+      field.current?.blur();
+      rows[i].go();
+    },
+    bare = /^[\s#]*\d+[a-z]?\s*$/i.test(q);
   return (
     <search className="finder">
       <input
+        ref={field}
         type="search"
         value={text}
         placeholder="Find a family, trade or address"
         aria-label="Find a family, trade or address"
         role="combobox"
-        aria-expanded={open && found.length > 0}
+        aria-expanded={open && rows.length > 0}
         aria-controls="found"
-        aria-activedescendant={found[on] && `found-${on}`}
+        aria-activedescendant={rows[on] && `found-${on}`}
         autoComplete="off"
         onFocus={() => setOpen(true)}
         onBlur={() => setTimeout(() => setOpen(false), 180)}
@@ -128,44 +212,58 @@ export function Finder({ app }: { app: App }) {
           setOpen(true);
         }}
         onKeyDown={(e) => {
-          if (e.key === "ArrowDown") setOn(Math.min(found.length - 1, on + 1));
+          if (e.key === "ArrowDown") setOn(Math.min(rows.length - 1, on + 1));
           else if (e.key === "ArrowUp") setOn(Math.max(0, on - 1));
-          else if (e.key === "Enter" && found[on]) {
-            pick(found[on]);
-            e.currentTarget.blur();
-          } else if (e.key === "Escape") e.currentTarget.blur();
+          else if (e.key === "Enter" && rows[on]) pick(on);
+          else if (e.key === "Escape") e.currentTarget.blur();
           else return;
           e.preventDefault();
         }}
       />
-      {open && q.length > 1 && (
-        <ul id="found" role="listbox">
-          {found.map((l, i) => (
-            <li
-              key={i}
-              id={`found-${i}`}
-              role="option"
-              aria-selected={i === on}
-              ref={i === on ? (el) => el?.scrollIntoView({ block: "nearest" }) : undefined}
-              onPointerDown={(e) => {
-                e.preventDefault();
-                pick(l);
-              }}
-            >
-              <b>{l.name}</b>
-              {l.made && <i className="tag made">Redacted name</i>} {l.note}{" "}
-              <span>{l.from === l.to ? l.from : `${l.from} to ${l.to}`}</span>
-            </li>
-          ))}
-          {!found.length && (
-            <li className="none">
-              {lines.length
-                ? "Nobody by that name is tied to a house here yet."
-                : "Opening the directories…"}
-            </li>
-          )}
-        </ul>
-      )}
+      {open &&
+        q.length > 1 && (
+          // The field keeps the keyboard while the list is used. A finger can scroll the list, so a name is taken when it is let go.
+          <ul id="found" role="listbox" onMouseDown={(e) => e.preventDefault()}>
+            {rows.flatMap((l, i) => [
+              heads.get(i) && (
+                <li key={`head-${i}`} className="head" role="presentation">
+                  {heads.get(i)}
+                </li>
+              ),
+              <li
+                key={i}
+                id={`found-${i}`}
+                role="option"
+                aria-selected={i === on}
+                ref={i === on ? (el) => el?.scrollIntoView({ block: "nearest" }) : undefined}
+                onClick={() => pick(i)}
+              >
+                <b>{l.name}</b>
+                {l.made && <i className="tag made">Redacted name</i>} {l.note}{" "}
+                {l.state ? <i className="tag">{l.state}</i> : <span>{l.when}</span>}
+              </li>,
+            ])}
+            {!rows.length && bare ? (
+              <li className="none">Which street? Type its name after the number.</li>
+            ) : !lines.length || city === undefined ? (
+              <li className="none">
+                {lines.length ? "Opening today’s map…" : "Opening the directories…"}
+              </li>
+            ) : city === null ? (
+              <li className="none">
+                {rows.length ? "" : "Nobody by that name is tied to a house here yet. "}Today’s map
+                could not be loaded, so only the streets that have been looked up can be found.
+              </li>
+            ) : (
+              !rows.length && (
+                <li className="none">
+                  Nobody by that name is tied to a house here yet, and today’s map has no such
+                  address in St. John’s or Mount Pearl.
+                </li>
+              )
+            )}
+          </ul>
+        )}
     </search>
   );
 }

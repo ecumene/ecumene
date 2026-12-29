@@ -1,6 +1,7 @@
 import * as THREE from "three";
 
 import { G, share } from "../../../engine/globals";
+import { withHouse } from "../../../engine/materials";
 import { get } from "../../../store";
 import type { Built } from "../../buildings/house";
 import { rng, type V2 } from "../../buildings/mesher";
@@ -29,6 +30,7 @@ interface Ledge {
 export class Icicles {
   readonly mesh: THREE.Mesh;
   private where = new THREE.InstancedBufferAttribute(new Float32Array(MOST * 4), 4);
+  private house = new THREE.InstancedBufferAttribute(new Float32Array(MOST), 1);
   private at = new THREE.Vector2(1e9, 0);
   /** x, height, z and length of every icicle of a house, worked out when the viewer first comes near it. */
   private known = new Map<Built, number[]>();
@@ -60,6 +62,7 @@ export class Icicles {
     g.setAttribute("normal", new THREE.Float32BufferAttribute(nor, 3));
     g.setIndex(idx);
     g.setAttribute("aWhere", this.where.setUsage(THREE.DynamicDrawUsage));
+    g.setAttribute("aSid", this.house.setUsage(THREE.DynamicDrawUsage));
     g.instanceCount = 0;
     const m = new THREE.MeshStandardMaterial({
       color: new THREE.Color(0.74, 0.8, 0.84),
@@ -69,9 +72,13 @@ export class Icicles {
     });
     m.onBeforeCompile = (s) => {
       share(s);
+      withHouse(s, "int( aSid + 0.5 )");
       s.uniforms.uHaze = LIGHT.uHaze;
       s.vertexShader = s.vertexShader
-        .replace("#include <common>", "#include <common>\nattribute vec4 aWhere;")
+        .replace(
+          "#include <common>",
+          "#include <common>\nattribute vec4 aWhere; attribute float aSid;",
+        )
         .replace(
           "#include <begin_vertex>",
           /* glsl */ `
@@ -114,7 +121,7 @@ export class Icicles {
   }
 
   private hang(x: number, y: number, now: boolean) {
-    const found: [number, number, number, number, number][] = [],
+    const found: [number, number, number, number, number, number][] = [],
       t0 = performance.now();
     let more = false;
     for (const b of this.ctx.built()) {
@@ -132,16 +139,18 @@ export class Icicles {
       for (let i = 0; i < ice.length; i += 4) {
         const d = Math.hypot(ice[i] - x, ice[i + 2] + y);
         if (d < REACH)
-          found.push([ice[i], ice[i + 1], ice[i + 2], ice[i + 3], d / (0.2 + ice[i + 3])]);
+          found.push([ice[i], ice[i + 1], ice[i + 2], ice[i + 3], d / (0.2 + ice[i + 3]), b.sid]);
       }
     }
     if (!more) this.at.set(x, y);
     // What looks largest from here, if there are too many.
     found.sort((p, q) => p[4] - q[4]);
     const n = Math.min(MOST, found.length);
-    for (let i = 0; i < n; i++)
+    for (let i = 0; i < n; i++) {
       this.where.setXYZW(i, found[i][0], found[i][1], found[i][2], found[i][3]);
-    this.where.needsUpdate = true;
+      this.house.setX(i, found[i][5]);
+    }
+    this.where.needsUpdate = this.house.needsUpdate = true;
     (this.mesh.geometry as THREE.InstancedBufferGeometry).instanceCount = n;
   }
 

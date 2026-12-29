@@ -1,6 +1,7 @@
 import * as THREE from "three";
 
 import { G } from "../../../engine/globals";
+import { STATE } from "../../../engine/materials";
 import type { Weather } from "../../../engine/weather";
 import { get } from "../../../store";
 import { rng } from "../../buildings/mesher";
@@ -15,8 +16,8 @@ const PUFFS = 11,
 const VERT = /* glsl */ `
 #include <common>
 ${LIGHT_GLSL}${WIND_GLSL}
-attribute vec4 aFrom; attribute vec2 aOwn;
-uniform float uVeil, uSnow;
+attribute vec4 aFrom; attribute vec3 aOwn;
+uniform float uVeil, uSnow; uniform sampler2D uState;
 varying vec2 vAt; flat varying vec4 vInk, vPuff; flat varying vec3 vRun;
 // Where the smoke that left the pot \`age\` seconds ago is now. It keeps the wind it met on leaving, so bends and puffs travel with it.
 vec3 path( float age ) {
@@ -34,6 +35,8 @@ void main() {
 	vec2 reach = max( vec2( length( back - eye * dot( back, eye ) ), length( on - eye * dot( on, eye ) ) ), wide );
 	// The same smoke is thicker to the eye where it is seen drawn together.
 	float thick = aFrom.w * exp( - age / 7.5 ) / ( 1.0 + 1.35 * age ) * ( 1.0 - pow2( position.z / ${PUFFS}.0 ) ) * exp( - uVeil * uVeil * far * far ) * min( 2.5, ( length( back ) + length( on ) ) / ( reach.x + reach.y ) );
+	// It goes when its house is seen through.
+	thick *= clamp( 1.0 + texelFetch( uState, ivec2( 0, int( aOwn.z + 0.5 ) ), 0 ).g, 0.0, 1.0 );
 	vAt = vec2( position.x, position.y > 0.0 ? reach.y : - reach.x ); vPuff = vec4( reach, age, wide ); vRun = vec3( along( when.x ), along( age ), along( when.z ) );
 	// Smoke of house coal is dull and brownish, wood smoke bluer and paler. In the cold the water in it shows white.
 	vec3 tint = mix( vec3( 0.58, 0.55, 0.515 ), vec3( 0.76, 0.80, 0.85 ), smoothstep( 0.55, 0.95, fract( aOwn.x * 7.7 ) ) );
@@ -90,7 +93,8 @@ const share = (year: number) => {
 export class Smoke {
   readonly mesh: THREE.Mesh;
   private from = new THREE.InstancedBufferAttribute(new Float32Array(MOST * 4), 4);
-  private own = new THREE.InstancedBufferAttribute(new Float32Array(MOST * 2), 2);
+  /** A number of its own, how fast it rises, and the line of its house in the state texture. */
+  private own = new THREE.InstancedBufferAttribute(new Float32Array(MOST * 3), 3);
   private veil = { value: 0 };
   /** In the order in which their fires go out, so that those with smoke come first and the rest need not be drawn. */
   private flues: { luck: number; draw: number; now: number }[] = [];
@@ -114,7 +118,7 @@ export class Smoke {
       new THREE.ShaderMaterial({
         vertexShader: VERT,
         fragmentShader: FRAG,
-        uniforms: { ...LIGHT, ...WIND, uVeil: this.veil, uSnow: G.uSnow },
+        uniforms: { ...LIGHT, ...WIND, uVeil: this.veil, uSnow: G.uSnow, uState: STATE },
         ...VEIL,
         side: THREE.DoubleSide,
       }),
@@ -136,6 +140,7 @@ export class Smoke {
           const r = rng(`${b.b.id}smoke${k}`);
           return {
             p,
+            sid: b.sid,
             seed: r(),
             luck: r(),
             draw: 0.45 + 0.55 * r() * r() + 0.15 * r(),
@@ -145,9 +150,9 @@ export class Smoke {
       )
       .sort((a, b) => a.luck - b.luck)
       .slice(0, MOST);
-    this.flues = all.map(({ p, seed, luck, draw, rise }, i) => {
+    this.flues = all.map(({ p, sid, seed, luck, draw, rise }, i) => {
       this.from.setXYZW(i, p[0], p[1], p[2], 0);
-      this.own.setXY(i, seed, rise);
+      this.own.setXYZ(i, seed, rise, sid);
       return { luck, draw, now: was.get(`${Math.fround(p[0])},${Math.fround(p[2])}`) ?? 0 };
     });
     this.own.needsUpdate = true;

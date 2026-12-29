@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useEffect, useRef } from "react";
 
 const SEEN = "tm-help-seen";
 /** True until the visitor has read how to move, and closed it. */
@@ -12,7 +12,8 @@ export const unread = () => {
 
 /** How to move. It opens by itself once, and from then on by its button. */
 export function Help({ first, close }: { first: boolean; close: () => void }) {
-  const touch = matchMedia("(pointer: coarse)").matches,
+  const box = useRef<HTMLDivElement>(null),
+    touch = matchMedia("(pointer: coarse)").matches,
     done = () => {
       try {
         localStorage.setItem(SEEN, "1");
@@ -21,15 +22,23 @@ export function Help({ first, close }: { first: boolean; close: () => void }) {
       }
       close();
     };
+  // It hears the keys first, so that Esc closes this and not the house behind it. It takes none while it is hidden, or while someone types a name.
   useEffect(() => {
     const f = (e: KeyboardEvent) => {
-      if (/^(Key[WASD]|Arrow|Escape)/.test(e.code)) done();
+      if (
+        !/^(Key[WASD]|Arrow|Escape)/.test(e.code) ||
+        !box.current?.offsetParent ||
+        (e.target as HTMLElement).closest?.("input")
+      )
+        return;
+      done();
+      if (e.code === "Escape") e.stopPropagation();
     };
-    window.addEventListener("keydown", f);
-    return () => window.removeEventListener("keydown", f);
+    window.addEventListener("keydown", f, true);
+    return () => window.removeEventListener("keydown", f, true);
   });
   return (
-    <div className="help box" role="note" data-first={first || undefined}>
+    <div className="help box" ref={box} role="note" data-first={first || undefined}>
       {touch ? (
         <>
           <p>

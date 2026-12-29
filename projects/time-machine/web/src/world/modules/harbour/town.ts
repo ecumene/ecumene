@@ -6,7 +6,7 @@ import { share } from "../../../engine/globals";
 import { STATIC } from "../../../engine/sun";
 import { sendShape } from "../../../engine/upload";
 import { END } from "../../../years";
-import type { About } from "../../layer";
+import type { About, Great } from "../../layer";
 import { farFog, NOISE } from "./glsl";
 import { BASE } from "./land";
 import { MIRRORED } from "./mirror";
@@ -138,6 +138,7 @@ interface Landmark {
   count: number;
   span: [number, number];
   ring: [number, number][];
+  /** West, south, east and north end of the outline. */ box: [number, number, number, number];
   ground: number;
   top: number;
   title: string;
@@ -276,6 +277,31 @@ export class FarTown {
   setYear(year: number) {
     this.year.value = year - 1850;
   }
+  /** Show the plain houses, or only the landmarks, which are the first block. */
+  plain(on: boolean) {
+    for (let i = 1; i < this.mesh.instanceCount; i++) this.mesh.setVisibleAt(i, on);
+  }
+  /** The landmark that stands at a point in a year. */
+  covers(x: number, y: number, year: number): Great | null {
+    const l = this.landmarks.find(
+      ({ box: [w, s, e, n], span: [from, to], ring }) =>
+        x >= w && x <= e && y >= s && y <= n && year >= from && year < to && within(ring, x, y),
+    );
+    return l
+      ? {
+          title: l.title,
+          text: l.text,
+          cites: l.cites,
+          basis: l.basis,
+          how: l.how,
+          span: l.span,
+          distance: 0,
+        }
+      : null;
+  }
+  outlines(year: number) {
+    return this.landmarks.filter((l) => year >= l.span[0] && year < l.span[1]).map((l) => l.ring);
+  }
 
   /** The first landmark along a ray, taken as an upright block over its outline. */
   pick(origin: THREE.Vector3, dir: THREE.Vector3, far: number): About | null {
@@ -359,6 +385,9 @@ async function monuments(world: World): Promise<[Landmark[], THREE.BufferGeometr
     for (const b of world.buildings)
       if (b.from < l.span[1] && b.to > l.span[0] && b.parts.some((p) => within(p.poly, x, y)))
         l.span = b.from > l.span[0] ? [l.span[0], b.from] : [b.to, l.span[1]];
+    const xs = l.ring.map((p) => p[0]),
+      ys = l.ring.map((p) => p[1]);
+    l.box = [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)];
     return l.span[0] < Math.min(l.span[1], END);
   });
   const who = new Uint8Array(raw.slice(n * 20, n * 24));

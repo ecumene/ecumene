@@ -81,6 +81,19 @@ export class Sun {
     this.refresh();
   }
 
+  private home: THREE.Vector3 | null = null;
+  /** Lay the wide shadow map over another part of the city, or over the town again. */
+  over(at: THREE.Vector3 | null) {
+    if (!at && !this.home) return;
+    const to = at ?? this.home!;
+    if (to.distanceTo(this.centre) < 1) return;
+    this.home ??= this.centre;
+    this.centre = to.clone();
+    if (!at) this.home = null;
+    this.place(this.lights[0], this.centre);
+    this.lights[0].shadow.needsUpdate = true;
+  }
+
   /** Redraw the fixed shadows, after a change of year or sun. */
   refresh() {
     this.lights[0].shadow.needsUpdate = this.lights[1].shadow.needsUpdate = true;

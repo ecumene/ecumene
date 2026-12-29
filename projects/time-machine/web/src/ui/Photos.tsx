@@ -121,7 +121,8 @@ function Compare({ app, p, world }: { app: App; p: PhotoSpot; world: World }) {
   }, []);
   useEffect(() => void loadSources().then((s) => setSrc(s[p.src])), [p.src]);
   useLayoutEffect(() => {
-    const h = card.current?.offsetHeight;
+    const c = card.current,
+      h = c && win.h - c.offsetTop - 10;
     if (h && Math.abs(h - foot) > 1) setFoot(h);
   });
   const room = win.h - foot - 52,
@@ -142,6 +143,7 @@ function Compare({ app, p, world }: { app: App; p: PhotoSpot; world: World }) {
       winter: !!p.winter,
       weather: "fair",
       selected: null,
+      blank: null,
       mode,
       wipe: p.alone ? 1 : 0.5,
     });

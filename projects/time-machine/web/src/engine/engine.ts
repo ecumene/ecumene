@@ -75,15 +75,7 @@ export class Engine {
     r.getContext().getExtension("WEBGL_provoking_vertex")?.provokingVertexWEBGL(0x8e4d);
     // What was only on the graphics card is lost with it (see upload.ts), so start afresh; the address keeps the year and the house. Not over and over, if it goes wrong at once.
     canvas.addEventListener("webglcontextrestored", () => {
-      const now = Date.now();
-      let last = 0;
-      try {
-        last = Number(sessionStorage.getItem("restart"));
-        sessionStorage.setItem("restart", `${now}`);
-      } catch {
-        last = now - performance.now();
-      }
-      if (now - last > 20000) location.reload();
+      if (performance.now() > 20000) location.reload();
     });
     r.shadowMap.enabled = true;
     r.shadowMap.type = THREE.PCFShadowMap;
@@ -154,12 +146,16 @@ export class Engine {
   }
 
   render(dt = 0) {
+    const m = this.mark,
+      f = this.film,
+      near = (v: number, to: number, k: number) =>
+        v + (to - v) * (this.still ? 1 : 1 - Math.exp(-dt * k));
+    f.dim = near(f.dim, m.wanted ? this.dim : 0, 5);
+    f.line = near(f.line, m.wanted ? 1 : 0, 9);
+    f.thick = this.renderer.getPixelRatio();
+    if (m.on && !m.wanted && f.dim < 0.01 && f.line < 0.01) m.drop();
     this.renderer.info.reset();
-    if (this.mark.on) this.mark.draw(this.renderer, this.camera);
-    const to = this.mark.on ? this.dim : 0,
-      a = this.still ? 1 : 1 - Math.exp(-dt * 5);
-    this.film.dim += (to - this.film.dim) * a;
-    this.film.thick = this.renderer.getPixelRatio();
+    if (m.on) m.draw(this.renderer, this.camera);
     this.composer.render(dt);
     this.expose(dt);
   }

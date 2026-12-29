@@ -36,6 +36,15 @@ uniform vec4 uSkyBox;
 varying vec3 vAt;
 void main() { if ( vAt.y < texture2D( uGroundMap, ( vAt.xz - uSkyBox.xy ) * uSkyBox.zw ).r ) discard; gl_FragColor = vec4( 1.0 ); }`,
   });
+  /** For a shape that is a building by itself, with its foot on the ground. */
+  private plain = new THREE.MeshBasicMaterial({
+    color: 0xffffff,
+    side: THREE.DoubleSide,
+    depthTest: false,
+    depthWrite: false,
+    toneMapped: false,
+    fog: false,
+  });
   constructor(samples: number) {
     this.target = new THREE.WebGLRenderTarget(1, 1, {
       format: THREE.RedFormat,
@@ -45,8 +54,13 @@ void main() { if ( vAt.y < texture2D( uGroundMap, ( vAt.xz - uSkyBox.xy ) * uSky
   }
 
   private walls: THREE.BufferGeometry | null = null;
+  /** Whether a building is chosen. When it no longer is, its shape stays until the line and the dimness have faded (see Engine.render), and then this is called. */
+  wanted = false;
+  gone = () => {};
   /** Choose the meshes to look in, the space the building takes up, and its walls without openings, or the line would also run round the inside of every doorway. None to stop. */
   show(meshes: THREE.Mesh[] = [], around?: THREE.Box3, walls: THREE.BufferGeometry | null = null) {
+    this.wanted = meshes.length > 0;
+    if (!this.wanted) return;
     this.scene.clear();
     this.walls?.dispose();
     this.walls = walls;
@@ -57,8 +71,26 @@ void main() { if ( vAt.y < texture2D( uGroundMap, ( vAt.xz - uSkyBox.xy ) * uSky
       this.scene.add(m);
     }
   }
+  /** Draw the line round one shape that stands by itself. */
+  outline(g: THREE.BufferGeometry) {
+    this.wanted = true;
+    this.scene.clear();
+    this.walls?.dispose();
+    this.walls = g;
+    if (!g.boundingBox) g.computeBoundingBox();
+    this.around.copy(g.boundingBox!);
+    const m = new THREE.Mesh(g, this.plain);
+    m.frustumCulled = m.matrixAutoUpdate = false;
+    this.scene.add(m);
+  }
   get on() {
     return this.scene.children.length > 0;
+  }
+  drop() {
+    this.scene.clear();
+    this.walls?.dispose();
+    this.walls = null;
+    this.gone();
   }
 
   draw(r: THREE.WebGLRenderer, camera: THREE.PerspectiveCamera) {
@@ -99,6 +131,7 @@ void main() { if ( vAt.y < texture2D( uGroundMap, ( vAt.xz - uSkyBox.xy ) * uSky
   dispose() {
     this.target.dispose();
     this.material.dispose();
+    this.plain.dispose();
     this.walls?.dispose();
   }
 }

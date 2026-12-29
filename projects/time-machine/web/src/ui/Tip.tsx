@@ -21,7 +21,9 @@ export function Tips() {
   useEffect(() => {
     let on: HTMLElement | null = null,
       open = false,
-      timer = 0;
+      timer = 0,
+      x = 0,
+      y = 0;
     const put = (v: Shown | null) => {
       open = !!v;
       setTip(v);
@@ -36,12 +38,17 @@ export function Tips() {
         if (stay) timer = window.setTimeout(() => show(null), stay);
       }, wait);
     };
-    // The first one waits a moment; from one button to the next there is no wait.
+    // The first one waits a moment; from one button to the next there is no wait. When the record scrolls under a mouse that lies still, the tooltip of the keyboard stays.
     const over = (e: PointerEvent) => {
-      if (e.pointerType === "touch") return;
-      const el = find(e.target);
-      if (el !== on) show(el, open ? 0 : 140);
-    };
+        const el = find(e.target),
+          still = e.clientX === x && e.clientY === y;
+        if (e.pointerType !== "touch" && el !== on && !(still && on?.matches(":focus-visible")))
+          show(el, open ? 0 : 140);
+      },
+      move = (e: PointerEvent) => {
+        x = e.clientX;
+        y = e.clientY;
+      };
     // What a button says can change when it is pressed, so read it again. On the dial another state has come to the top.
     const click = (e: MouseEvent) => {
       const el = find(e.target);
@@ -50,7 +57,9 @@ export function Tips() {
         show(
           el.closest("[role=radiogroup]")?.querySelector<HTMLElement>("[aria-checked=true]") ?? el,
           0,
-          (e as PointerEvent).pointerType === "touch" ? 1600 : 0,
+          (e as PointerEvent).pointerType === "touch"
+            ? Math.max(1600, 70 * (el.dataset.tip?.length ?? 0))
+            : 0,
         ),
       );
     };
@@ -62,18 +71,24 @@ export function Tips() {
       key = (e: KeyboardEvent) => {
         if (e.key === "Escape") show(null);
       };
+    // When the record is scrolled it goes along with the thing that has the keyboard, and away from any other.
+    const scroll = () => {
+      if (on) show(on.matches(":focus-visible") ? on : null);
+    };
     const all = [
       ["pointerover", over],
+      ["pointermove", move],
       ["click", click],
       ["focusin", focus],
       ["focusout", away],
       ["keydown", key],
+      ["scroll", scroll],
     ] as [string, EventListener][];
-    for (const [k, f] of all) document.addEventListener(k, f);
+    for (const [k, f] of all) document.addEventListener(k, f, k === "scroll");
     document.documentElement.addEventListener("pointerleave", away);
     return () => {
       clearTimeout(timer);
-      for (const [k, f] of all) document.removeEventListener(k, f);
+      for (const [k, f] of all) document.removeEventListener(k, f, k === "scroll");
       document.documentElement.removeEventListener("pointerleave", away);
     };
   }, []);
@@ -82,9 +97,10 @@ export function Tips() {
     const el = box.current;
     if (!el || !tip) return;
     const { at } = tip,
+      page = el.parentElement!.getBoundingClientRect(),
       low = at.top + at.height / 2 > innerHeight / 2,
       w = el.offsetWidth;
-    el.style.left = `${Math.max(8, Math.min(innerWidth - w - 8, at.left + at.width / 2 - w / 2))}px`;
+    el.style.left = `${Math.max(page.left + 8, Math.min(page.right - w - 8, at.left + at.width / 2 - w / 2))}px`;
     el.style.top = `${low ? at.top - el.offsetHeight - 9 : at.bottom + 9}px`;
   }, [tip]);
   return (

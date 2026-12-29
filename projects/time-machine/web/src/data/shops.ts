@@ -1,32 +1,30 @@
+import { alike, isFirm, OPEN, same, tidy } from "./spell";
+
 /** From scripts/publish_histories.py: who kept shop at each place, [from, to, name, trade, printed on a source as a sign?]. From 1957 on the name of a person is left out: it is empty, and the trade stands alone. */
 export type Shop = [number, number, string, string, boolean?];
 export type Shops = Record<string, Shop[]>;
-
-/** From this year on the lists have people who can still be alive, or their children. The data gives them made-up names, and the names in older lists are not carried over into these years. */
-export const OPEN = 1957;
 /** What stands on the board of a shop. */
 export const called = (s: Shop) => s[2] || s[3];
-/** Words that make a name that of a shop, a firm or a hall and not of a person. */
-export const isFirm = (s: string) =>
-  /&|\d|^The |[’']s$|\b(Co|Coy|Company|Ltd|Limited|Inc|Bros|Brothers|Sons|Stores?|Shop|Shoppe|Mart|Market|Goods|Wholesale|Foods?|Products|Supplies|Snacks|Grocery|Bakery|Laundry|Pharmacy|Jewell(?:ery|ers)|Saddlery|Furniture|Clothing|Tailors?|Salon|Parlou?rs?|Service|Taxi|Cabs|Coach|Garage|Motors|Radio|Studio|Hotel|House|Home|Inn|Restaurant|Caf[eé]|Diner|Lunch|Bar|Pub|Tavern|Saloon|Lounge|Club|Hall|Theatre|Mission|Army|Church|School|Academy|Institute|Association|Society|Union|Federation|Syndicate|Council|Board|Agency|Agencies|Bank|Trust|Loans|Finance|Insurance|Estate|Building|Office|Depot|Station|Works|Factory|Warehouse|Press|Printing|Gazette|Chronicle|Advertising|Displays|Distributors|Games|Centre|Gardens|Rooms?)\b/i.test(
-    s,
-  );
 /** A second line that says whose shop it is: "G. Brownrigg, Prop.", "Miss Helen Furlong". */
 const WHOSE = /\b[Pp]rop\b|^(Mrs|Miss|Mr|[A-Z])\.? [A-Z]/;
 /** What an older list still tells from 1957 on: firms and trades, but no person. */
 const nameless = (s: Shop): Shop => [
   s[0],
   s[1],
-  isFirm(s[2]) ? s[2] : "",
+  isFirm(tidy(s[2])) ? s[2] : "",
   WHOSE.test(s[3]) ? "" : s[3],
   s[4],
 ];
-/** Whether two rows are one shop. Where a name is left out, it is one with a shop of the same trade. */
-const one = (a: Shop, b: Shop) => {
-  const k = a[2] && b[2] ? 2 : 3;
-  return !!a[k] && a[k].toLowerCase() === b[k].toLowerCase();
-};
 
+/** Whether two rows are one shop, printed in two ways: "Morey & Co" and "M. Morey & Co". Where a name is left out, it is one with a shop of the same trade. */
+const one = (a: Shop, b: Shop) => {
+  if (!a[2] || !b[2]) return !!a[3] && a[3].toLowerCase() === b[3].toLowerCase();
+  const p = tidy(a[2]),
+    q = tidy(b[2]);
+  return (
+    p.toLowerCase() === q.toLowerCase() || same(p, q) || (isFirm(p) && isFirm(q) && alike(p, q))
+  );
+};
 /** Who kept shop at a place in a year: whoever is recorded nearest it, if within a few years, and each of them once. Before 1957 a trade without a name comes last. */
 export function keepers(shops: Shops, place: string, year: number, n: number) {
   const gap = (s: Shop) => (year < s[0] ? s[0] - year : year > s[1] ? year - s[1] : 0),

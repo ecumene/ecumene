@@ -1,10 +1,11 @@
 import { Fragment, useEffect, useMemo, useRef, useState } from "react";
 
-import { certainty, type Certainty } from "../data/known";
+import { certainty, plansOf, TODAY, type Certainty } from "../data/known";
 import { loadPlace, loadShops, loadSources, sourceUrl } from "../data/load";
 import { addressOf, nameIn } from "../data/name";
 import type { Shops } from "../data/shops";
 import type { Building, Change, Place, World } from "../data/types";
+import { holds } from "../data/words";
 import type { App } from "../start";
 import { set, useStore } from "../store";
 import { END, LAST } from "../years";
@@ -64,7 +65,6 @@ export function PlacePanel({ app, world }: { app: App; world: World }) {
   }, []);
   useEffect(() => {
     if (!picked) return;
-    if (picked.standin) return setPlace(null);
     let live = true;
     setPlace(undefined);
     void loadPlace(picked.place, picked.block).then((p) => live && setPlace(p));
@@ -104,7 +104,7 @@ export function PlacePanel({ app, world }: { app: App; world: World }) {
     <aside
       className="panel"
       ref={box}
-      aria-label={`${name?.name ?? "Building"}${name?.made ? " (redacted name)" : ""}, ${address}`}
+      aria-label={`${name?.name ?? "Building"}${name?.made ? ` (redacted name${(name.who?.length ?? 0) > 1 ? "s" : ""})` : ""}, ${address}`}
     >
       <div className="scroll" ref={page} tabIndex={-1}>
         <button
@@ -117,16 +117,17 @@ export function PlacePanel({ app, world }: { app: App; world: World }) {
         </button>
         <header>
           <h2>{name?.name ?? "…"}</h2>
-          {name?.made && <Made />}
+          {name?.made && <Made many={(name.who?.length ?? 0) > 1} />}
           {name?.trade && (
             <p className="trade">{name.trade[0].toUpperCase() + name.trade.slice(1)}</p>
           )}
           <p className="where">{address}</p>
+          {year >= TODAY && standing && <Numbers app={app} b={b} address={address} />}
         </header>
         {!standing ? (
           <Gone all={forms.length ? forms : [b]} year={year} />
         ) : (
-          name && <Sure c={certainty(b, year, place, shops!, name)} year={year} />
+          name && <Sure c={certainty(b, year, place, name)} year={year} />
         )}
         {!ready ? (
           <p className="quiet">Opening the directories…</p>
@@ -137,7 +138,7 @@ export function PlacePanel({ app, world }: { app: App; world: World }) {
             ground burnt in that fire.
           </p>
         ) : place && entries.length ? (
-          <Here place={place} year={year} sources={sources} />
+          <Here b={b} place={place} year={year} sources={sources} />
         ) : b.around && !place?.summary ? (
           <p className="quiet">
             This building is just outside the area searched so far. The plan gives its outline,
@@ -174,17 +175,41 @@ export function PlacePanel({ app, world }: { app: App; world: World }) {
   );
 }
 
+/** The numbers that today's map has at this house, when the records have others or none: whoever looked for one of them sees that this is it. */
+function Numbers({ app, b, address }: { app: App; b: Building; address: string }) {
+  const [city, setCity] = useState(app.town.today.city);
+  useEffect(() => {
+    if (!city) void app.town.today.open().then(setCity, () => {});
+  }, [app, city]);
+  const said = useMemo(() => {
+    const roads = new Map<string, string[]>();
+    for (const n of city ? app.town.numbers(b) : [])
+      if (!holds(address, n)) {
+        const i = n.indexOf(" "),
+          road = n.slice(i + 1);
+        roads.set(road, [...(roads.get(road) ?? []), n.slice(0, i)]);
+      }
+    return [...roads]
+      .map(
+        ([road, all]) =>
+          `${all.length > 3 ? `${all[0]} to ${all.at(-1)}` : all.length > 1 ? `${all.slice(0, -1).join(", ")} and ${all.at(-1)}` : all[0]} ${road}`,
+      )
+      .join("; ");
+  }, [app, b, address, city]);
+  return said ? <p className="also">On today’s map: {said}</p> : null;
+}
+
+export const SHARES =
+  "A quarter of the score is for the building and three quarters are for the names";
 /** How sure we are who is in the building: the score, how the plans know the building, and what the names rest on. */
 function Sure({ c: { score, word, house, who }, year }: { c: Certainty; year: number }) {
   return (
     <section className="sure">
-      <p
-        className="score"
-        data-tip="A quarter of the score is for the building and three quarters are for the names"
-      >
+      {/* A button, so that a finger and the keyboard get the explanation too. */}
+      <button className="score" data-tip={SHARES} aria-description={SHARES}>
         <b>{score}</b>
         <small>of 100</small>
-      </p>
+      </button>
       <div>
         <h3>{word}</h3>
         <p>How sure we are who {year >= LAST - 1 ? "is here today" : `was here in ${year}`}</p>
@@ -211,20 +236,35 @@ function Sure({ c: { score, word, house, who }, year }: { c: Certainty; year: nu
   );
 }
 
-/** Nothing of it stands in this year: say when it did, with the way there. */
+/** Nothing stands here in this year: say when something did, with the way there. `all` are the forms of the building and of those before it, oldest first. */
 function Gone({ all, year }: { all: Building[]; year: number }) {
-  const from = Math.min(...all.map((v) => v.from)),
-    to = Math.max(...all.map((v) => v.to)) - 1,
-    go =
-      year < from
-        ? from
-        : year > to
-          ? to
-          : all.reduce((a, v) => (Math.abs(v.from - year) < Math.abs(a - year) ? v.from : a), from);
+  const i = all.findLastIndex((v) => v.to <= year),
+    was = all[i],
+    next = all[i + 1],
+    go = !was || (next && next.from - year <= year - was.to + 1) ? next.from : was.to - 1;
+  // From one form to the next it was the same building, unless there was a time with nothing between them.
+  const since = (k: number): number =>
+      k > 0 && all[k - 1].to >= all[k].from ? since(k - 1) : all[k].from,
+    until = (k: number): number =>
+      all[k + 1] && all[k].to >= all[k + 1].from ? until(k + 1) : all[k].to - 1;
   return (
     <section className="sure gone">
       <p>
-        <b>Not standing in {year}.</b> It stood from {from} to {to}.
+        {was && next ? (
+          <>
+            <b>Nothing stood here in {year}.</b>{" "}
+            {was.standin
+              ? "What was here burnt in the fire of 1892."
+              : `The building before stood until ${was.to - 1}.`}{" "}
+            The next one is from {next.fromBasis === "printed" ? "" : "about "}
+            {next.from}.
+          </>
+        ) : (
+          <>
+            <b>Not standing in {year}.</b> It stood from {was ? since(i) : next.from} to{" "}
+            {was ? was.to - 1 : until(i + 1)}.
+          </>
+        )}
       </p>
       <button onClick={() => set({ year: go })}>Go to {go}</button>
     </section>
@@ -292,7 +332,9 @@ function About({
   sources: Sources;
 }) {
   const p = main(b),
-    near = b.shown.reduce((a, y) => (Math.abs(y - year) < Math.abs(a - year) ? y : a)),
+    on = plansOf(b),
+    old = on.filter((y) => y !== TODAY),
+    near = old.reduce((a, y) => (Math.abs(y - year) < Math.abs(a - year) ? y : a), old[0] ?? 2000),
     src = sources[`plan-${near}`],
     [sheet, page] = b.sheets?.[near] ?? [0, src?.page];
   // A part built on, standing here before the house itself, is not in the list: then it is only about that.
@@ -316,6 +358,8 @@ function About({
     <>
       Built {first.fromBasis === "printed" ? "in" : "about"} {first.from} ({cite(first.fromSrc)}).
     </>
+  ) : !plansOf(first).length ? (
+    `Built about ${first.from}; the year is a guess.`
   ) : first.born[0] ? (
     `Built between the ${plan(first.born[0])} and the ${plan(first.born[1])}.`
   ) : (
@@ -341,7 +385,7 @@ function About({
           <dd>
             {WALLS[p.walls] ?? p.walls}, {p.drawn === false ? "height not recorded" : tall(b)},{" "}
             {p.mansard ? "mansard roof" : COVER[p.cover]}.{" "}
-            {src ? (
+            {!on.length ? null : src ? (
               <a href={sourceUrl(src, page)} target="_blank" rel="noreferrer">
                 {sheet ? src.title.replace(/sheet 7/i, `Sheet ${sheet}`) : src.title}
               </a>

@@ -1,6 +1,7 @@
 import * as THREE from "three";
 
 import { asked, keepAddress, visit } from "./address";
+import { TODAY } from "./data/known";
 import { Engine } from "./engine/engine";
 import { useLight } from "./engine/files";
 import { G } from "./engine/globals";
@@ -8,7 +9,7 @@ import { pending } from "./engine/materials";
 import { startLevel } from "./engine/quality";
 import type { View } from "./engine/viewer";
 import { get, set } from "./store";
-import { Town } from "./world/town";
+import { HOME, Town } from "./world/town";
 
 export type { View } from "./engine/viewer";
 
@@ -42,7 +43,7 @@ export function start(canvas: HTMLCanvasElement): App {
   };
   const resize = () => engine.resize(window.innerWidth, window.innerHeight, still ? 1 : undefined);
   window.addEventListener("resize", resize);
-  const { year, house } = asked();
+  const { year, house, address } = asked();
   if (year) set({ year });
   let forget = () => {};
   const ready = (async () => {
@@ -51,7 +52,7 @@ export function start(canvas: HTMLCanvasElement): App {
     resize();
     await Promise.all(pending);
     look({ x: 0, y: 0, bearing: 0 });
-    void town.viewer.go({ x: -8, y: -103, bearing: 29, pitch: 3 }, "walk", 0);
+    void town.viewer.go(HOME, "walk", 0);
     const b = house && visit(town.world, house, get().year);
     if (b) {
       if (still) {
@@ -59,9 +60,26 @@ export function start(canvas: HTMLCanvasElement): App {
         town.face(b);
       } else town.hover(b, true, true);
     }
+    // Without today's map there is no such place. Then the visit begins where every visit does, and the page says why. A link from an earlier year goes back to that year, with the card open.
+    else if (address) {
+      const city = await town.today.open().catch((e) => {
+          console.warn("No map of today", e);
+          return null;
+        }),
+        place = city?.from(address);
+      if (place) {
+        await town.show(place, true, true);
+        if (year && year < TODAY && get().blank) set({ year });
+      } else
+        set({
+          notice: city
+            ? `Today’s map has no “${address.slice(0, 80)}” in St. John’s or Mount Pearl.`
+            : `Today’s map could not be loaded, so “${address.slice(0, 80)}” cannot be shown. Load the page again to try once more.`,
+        });
+    }
     if (!still) {
       engine.start();
-      forget = keepAddress(town.world);
+      forget = keepAddress(town.world, () => town.today.city);
     }
   })();
   // Used by tools/shot.mjs to take pictures from exact places.

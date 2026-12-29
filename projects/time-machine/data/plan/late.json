@@ -510,6 +510,7 @@
   },
   "now-118768548": {
    "name": "Radisson Hotel, later the Delta",
+   "names": [],
    "address": "120 New Gower Street",
    "summary": "In October 1974 a Montreal company bought ground here for three towers that were never built, and sold it back to the city in 1979. In 1980 a local developer bought 130 houses to the west and north; all were gone by 1982. The hotel, built in 1987, was the first tower of the Cabot Place development that followed. A garage was dug into the hill beneath it.",
    "summary_src": [
@@ -673,6 +674,7 @@
   },
   "now-1112199047": {
    "name": "Offices of 1972",
+   "names": [],
    "summary": "Built as offices for the Canada Permanent company: the plans are dated 1972. An insurance company was here in 1990, and plans of 2006 turned the building over to the Newfoundland and Labrador Credit Union.",
    "summary_src": [
     {
@@ -702,6 +704,18 @@
   },
   "now-1112199046": {
    "name": "Telephone Building, now Mix",
+   "names": [
+    [
+     1948,
+     1999,
+     "Telephone Building"
+    ],
+    [
+     2018,
+     2026,
+     "Mix"
+    ]
+   ],
    "summary": "The Avalon Telephone Company put up its offices here between 1946 and 1948, only three floors high. After 1968 the company, now called Newfoundland Telephone, took over the house next door too and raised the two to five and seven floors; 1970 is a guess for the year. Later they stood empty. Between 2015 and 2018 they were made higher again and became the flats called Mix.",
    "summary_src": [
     {
@@ -748,6 +762,13 @@
   },
   "now-326995012": {
    "name": "Bowring Brothers",
+   "names": [
+    [
+     1967,
+     1993,
+     "Bowring Brothers"
+    ]
+   ],
    "summary": "Bowring’s, one of the two great shops of Water Street, built this store between 1965 and 1967 in place of its old one. Eight signal flags on the front spelled BOWRINGS, and cars parked on the roof. The shop closed in 1993. The building still stands.",
    "summary_src": [
     {
@@ -766,6 +787,18 @@
   },
   "queen-hall": {
    "name": "Queen Theatre, later the York",
+   "names": [
+    [
+     1926,
+     1941,
+     "Queen Theatre"
+    ],
+    [
+     1942,
+     1957,
+     "York Theatre"
+    ]
+   ],
    "summary": "The Queen Theatre opened this hall behind its shop on 20 December 1926. People still went in from Water Street. It was the York Theatre from about 1942 to 1957, and the plan of 1968 calls it a store. The plans give its concrete walls and its size. No picture of it has been found, so its look is a guess.",
    "summary_src": [
     {
@@ -816,6 +849,7 @@
   },
   "late-sears": {
    "name": "Department store, later Piper’s",
+   "names": [],
    "summary": "A department store with a long front of pale panels and glass, put up between 1955 and 1960. Simpsons-Sears was here by 1966, with offices upstairs. In 1984 it was Piper’s. The building still stands: pictures of April 2026 show a grey and turquoise front and a pizza restaurant. The year of that front, 2016, is a guess.",
    "summary_src": [
     {
@@ -853,6 +887,13 @@
   },
   "late-parker-monroe": {
    "name": "Parker & Monroe",
+   "names": [
+    [
+     1955,
+     1984,
+     "Parker & Monroe"
+    ]
+   ],
    "summary": "A shoe shop in dark brick. A photograph of 1984 shows its name in huge handwriting right across the front. The survey of that year dates the building between 1950 and 1960; 1955 is a guess. It still stands. In April 2026 it was painted dark red, with a restaurant on the street floor.",
    "summary_src": [
     {
@@ -932,6 +973,7 @@
   },
   "now-1112199050": {
    "name": "Building on Henry Street",
+   "names": [],
    "summary": "It stands where the Holloway Studio was. The laser survey of 2020 shows it twice as high as that house, so it is a later one. When it was built has not been found; 1985 is a guess.",
    "summary_src": [
     {
@@ -974,6 +1016,7 @@
   },
   "now-1112199049": {
    "name": "Offices of 1929",
+   "names": [],
    "summary": "The year 1929 is on the little gable at the top. In 1984 a law firm was here.",
    "summary_src": [
     {
@@ -1021,6 +1064,13 @@
   },
   "now-330339795": {
    "name": "Restaurant of 2005",
+   "names": [
+    [
+     2005,
+     2005,
+     "The Keg"
+    ]
+   ],
    "summary": "Built in 2005 as The Keg. After that it was the Bier Markt, the Mill Street Brew Pub and Gahan House. In September 2025 it stood empty and a law firm was about to move in.",
    "summary_src": [
     {
@@ -1030,6 +1080,7 @@
   },
   "now-1198432763": {
    "name": "Restaurants on the quay",
+   "names": [],
    "summary": "Put up in 2013 and 2014. Drawings of 2013 name Jack Astor’s at number 125. The Keg moved into the other end later.",
    "summary_src": [
     {
@@ -1089,6 +1140,7 @@
   },
   "late-corner-a": {
    "name": "Corner café",
+   "names": [],
    "summary": "Three old houses under one flat roof. An air photograph of about 1989 still shows them white and as they were; by 2003 they had been rebuilt, and 1990 is a guess. In 2017 the corner was brown over an orange street floor. In 2026 the back was pale blue.",
    "summary_src": [
     {
@@ -1107,6 +1159,7 @@
   },
   "late-corner-b": {
    "name": "Small shop",
+   "names": [],
    "summary": "A tall old house stood here until about 1989. By 2003 there was only this low shop; 1990 is a guess. Its colours are those of a street photograph of 2017.",
    "summary_src": [
     {
@@ -1122,6 +1175,7 @@
   },
   "late-corner-d": {
    "name": "Old houses, raised",
+   "names": [],
    "summary": "The plan of 1914 has two and a half floors here. The survey of 1984 shows three under a flat roof, so the houses were raised between; 1970 is a guess. In 1984 there was a diner in them. They were white about 1989. A picture of April 2026 shows them pink, with white trim; when they were painted has not been found.",
    "summary_src": [
     {
@@ -1189,6 +1243,7 @@
   },
   "late-george-yellow": {
    "name": "Large yellow building",
+   "names": [],
    "summary": "In 1984 a small white house with its gable to the street stood here, empty. An air photograph of about 1989 shows this broad building in its place, pale green under a cream roof; 1987 is a guess. In April 2026 it was golden yellow with red-brown trim. What it was built for has not been found.",
    "summary_src": [
     {
@@ -1207,6 +1262,7 @@
   },
   "late-newgower-blue": {
    "name": "Dark blue building",
+   "names": [],
    "summary": "Trees stood here on an air photograph of about 1989, and this flat roof on the one of 2003; 1996 is a guess. It leans on the old house at 23 Holdsworth Street, and dark blue boards cover both. What it was built for has not been found, and the side on New Gower Street is a guess.",
    "summary_src": [
     {
@@ -1245,6 +1301,7 @@
   },
   "late-becks-cove-quay": {
    "name": "Small building on the quay",
+   "names": [],
    "summary": "It went up between 2010 and 2013 where a pump house had been. What it is used for has not been found.",
    "summary_src": [
     {
@@ -1254,6 +1311,7 @@
   },
   "now-549156176": {
    "name": "House of about 2005",
+   "names": [],
    "summary": "It is on the air photograph of 2006 but not on the one of 2003. What it is used for has not been found.",
    "summary_src": [
     {
@@ -1280,6 +1338,13 @@
   },
   "now-1234760933": {
    "name": "Oceanex",
+   "names": [
+    [
+     2007,
+     2026,
+     "Oceanex"
+    ]
+   ],
    "address": "385 Water Street",
    "summary": "Offices of the shipping company Oceanex, on plans of 2007. The building is on an air photograph of 2003; when it was built has not been found.",
    "summary_src": [
@@ -1342,6 +1407,7 @@
   },
   "late-old-corner": {
    "name": "Old corner building",
+   "names": [],
    "summary": "One of the last wooden buildings on this side of New Gower Street. It was pulled down by January 2013 to enlarge the Convention Centre. Its place and roof are known from air photographs; its look and the year it was built are guesses.",
    "summary_src": [
     {
@@ -1354,6 +1420,7 @@
   },
   "late-old-house": {
    "name": "Old house",
+   "names": [],
    "summary": "One of the last wooden buildings on this side of New Gower Street. It was pulled down by January 2013 to enlarge the Convention Centre. Its place and roof are known from air photographs; its look and the year it was built are guesses.",
    "summary_src": [
     {
@@ -1366,6 +1433,7 @@
   },
   "late-old-flat": {
    "name": "Old flat-roofed building",
+   "names": [],
    "summary": "One of the last wooden buildings on this side of New Gower Street. It was pulled down by January 2013 to enlarge the Convention Centre. Its place and roof are known from air photographs; its look and the year it was built are guesses.",
    "summary_src": [
     {

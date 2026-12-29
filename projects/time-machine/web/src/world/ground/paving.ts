@@ -3,6 +3,7 @@ import * as THREE from "three";
 import { place } from "../../engine/files";
 import { G, share } from "../../engine/globals";
 import { sendPicture } from "../../engine/upload";
+import { MAP, MAP_PARS } from "../today/roads";
 
 /**
  * The ground material. One picture of the plan (see scripts/ground_plan.py) says how far each point is from the street line and from the
@@ -245,6 +246,7 @@ flat varying float vZone;
 float hash12( vec2 p ) { vec3 q = fract( vec3( p.xyx ) * 0.1031 ); q += dot( q, q.yzx + 33.33 ); return fract( ( q.x + q.y ) * q.z ); }
 float vnoise( vec2 p ) { vec2 i = floor( p ), f = fract( p ); f = f * f * ( 3.0 - 2.0 * f ); return mix( mix( hash12( i ), hash12( i + vec2( 1, 0 ) ), f.x ), mix( hash12( i + vec2( 0, 1 ) ), hash12( i + 1.0 ), f.x ), f.y ); }
 float cloud( vec2 p ) { return vnoise( p ) * 0.5 + vnoise( p * 2.17 + 9.1 ) * 0.3 + vnoise( p * 4.9 + 3.7 ) * 0.2; }
+${MAP_PARS}
 struct Lay { vec3 c; float rough; vec2 n; float h; float ao; };
 mat2 turn( float a ) { float c = cos( a ), s = sin( a ); return mat2( c, s, - s, c ); }
 Lay lay( float id, vec2 p, float angle ) {
@@ -300,6 +302,9 @@ const COLOUR = /* glsl */ `
 	float d = ( here.r * 255.0 - 128.0 ) / 8.0, wall = here.g * 255.0 / 32.0;
 	bool made = vZone > -0.5;
 	float zone = made ? mod( vZone, 1000.0 ) : zoneAt( p + ( vec2( n2, grit ) - 0.5 ) * 0.5 );
+	// Outside what the plans cover, today's map has the roads. Past the rim of the plan its picture repeats the last row, so there the ground counts as grass.
+	float open = 0.0, edge = - 16.0, wide = 1.0; vec2 rim = ( p - uPlanBox.xy ) * uPlanBox.zw;
+	if ( uToday > 0.5 && ! made ) { bool off = min( min( rim.x, rim.y ), min( 1.0 - rim.x, 1.0 - rim.y ) ) < 0.004; if ( off ) { zone = 253.0; d = - 16.0; wall = 8.0; } edge = roadEdge( p ); wide = max( fwidth( edge ), 0.03 ); open = off || ( zone > 252.5 && zone < 253.5 ) || zone > 254.5 ? smoothstep( - 2.0, - 3.5, d ) : 0.0; }
 	vec4 A = row( zone, 0 ), B = row( zone, 1 ), C = row( zone, 2 ), D = row( zone, 3 );
 	Lay s;
 	if ( made && vZone >= 1000.0 ) { s = lay( C.w, vAlong, 0.0 ); s.c *= 0.85 + 0.3 * hash12( vec2( floor( vAlong.x * 0.9 ), zone ) ); }
@@ -366,6 +371,9 @@ const COLOUR = /* glsl */ `
 			s = over( s, w, bank );
 		}
 	}
+	if ( open > 0.0 ) {
+		float way = open * smoothstep( - wide, wide, edge ); if ( way > 0.0 ) { Lay w = tar( p, 0.524, 7.0, n1 ); s = Lay( mix( s.c, w.c, way ), mix( s.rough, w.rough, way ), mix( s.n, w.n, way ), mix( s.h, w.h, way ), mix( s.ao, w.ao, way ) ); gPuddle *= 1.0 - way; }
+	}
 	// Grass and tar swallow the light that skims them towards the sun.
 	if ( ! made && ( zone > 250.5 || ( zone < 249.5 && abs( A.x - ${LAYERS.indexOf("asphalt-old")}.0 ) < 0.5 ) ) ) gDull = ( 1.0 - uWet ) * ( 1.0 - uSnow );
 	float damp = clamp( uWet + C.x * 0.6 * smoothstep( 0.35, 0.65, n1 ), 0.0, 1.0 );
@@ -384,6 +392,7 @@ const COLOUR = /* glsl */ `
 	gShade = mix( s.ao, 1.0, gPuddle );
 	gSlope += s.n * ( 1.0 - gPuddle ) * 1.05;
 	gSlope *= 1.0 - gPuddle;
+	if ( uSheet.w > 0.0 && open > 0.0 ) { vec4 plan = planSheet( p, edge, n2 ); plan.a *= open; s.c = mix( s.c, plan.rgb, plan.a ); gSlope *= 1.0 - plan.a; gShade = mix( gShade, 1.0, plan.a ); s.rough = mix( s.rough, 0.9, plan.a ); gPuddle *= 1.0 - plan.a; }
 	diffuseColor.rgb = s.c;
 	diffuseColor.a = mix( s.rough, 0.06, gPuddle );
 }
@@ -414,14 +423,11 @@ export function groundMaterial(u: GroundUniforms) {
   const m = new THREE.MeshStandardMaterial({ roughness: 1, metalness: 0 });
   m.onBeforeCompile = (s) => {
     share(s);
-    Object.assign(s.uniforms, {
-      uGA: u.A,
-      uGB: u.B,
-      uTile: u.tile,
-      uPlan: u.plan,
-      uPlanBox: u.box,
-      uTable: u.table,
-    });
+    Object.assign(
+      s.uniforms,
+      { uGA: u.A, uGB: u.B, uTile: u.tile, uPlan: u.plan, uPlanBox: u.box, uTable: u.table },
+      MAP,
+    );
     s.vertexShader = s.vertexShader
       .replace("#include <common>", `#include <common>\n${VERT}`)
       .replace("#include <begin_vertex>", `#include <begin_vertex>\n${VERT_RAISE}`)

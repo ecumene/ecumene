@@ -25,6 +25,7 @@ export function Dial() {
     if (p?.contains(document.activeElement))
       p.querySelector<HTMLElement>("[aria-checked=true]")?.focus({ preventScroll: true });
   }, [weather]);
+  // Someone who comes here with the Tab key goes on with the arrows. After a click of the mouse they are for walking again.
   const key = (e: React.KeyboardEvent) => {
     const n = (
       { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 } as Record<string, number>
@@ -53,7 +54,11 @@ export function Dial() {
             aria-label={KINDS[k].label}
             data-tip={i === at ? `${KINDS[k].label}. Next: ${next.toLowerCase()}` : KINDS[k].label}
             style={{ rotate: `${i * STEP}deg` }}
-            onClick={() => (i === at ? by(1) : set({ weather: k }))}
+            onClick={(e) => {
+              if (e.detail) e.currentTarget.blur();
+              if (i === at) by(1);
+              else set({ weather: k });
+            }}
           >
             <span style={{ rotate: `${(turn.current - i) * STEP}deg` }}>
               <Icon name={k} />

@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 
-import { EVIDENCE } from "../data/known";
+import { EVIDENCE, TODAY } from "../data/known";
 import type { App } from "../start";
 import { get, set, useStore, type Mode } from "../store";
 import { Icon, type IconName } from "./Icon";
@@ -62,6 +62,7 @@ export function Tools({ app, help }: { app: App; help: () => void }) {
 
 /** What the colours of "What is known" mean. */
 export function Key() {
+  const map = useStore((s) => s.year >= TODAY);
   if (!useStore((s) => s.evidence)) return null;
   return (
     <div className="key" role="note">
@@ -72,6 +73,12 @@ export function Key() {
           {t}
         </p>
       ))}
+      {map && (
+        <p>
+          <i className="chip" />
+          Only on today’s map, not looked up yet
+        </p>
+      )}
     </div>
   );
 }

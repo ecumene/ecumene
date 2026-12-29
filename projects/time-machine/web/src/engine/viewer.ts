@@ -16,16 +16,20 @@ export interface Solid {
   ground: (x: number, y: number) => number;
   /** Push a point of radius r out of walls. Returns the corrected point. */
   clear: (x: number, y: number, r: number) => [number, number];
+  /** The nearest place in the open to come down at. */
+  stand: (x: number, y: number) => [number, number];
   bounds: [number, number, number, number];
 }
 
-/** Something to go round: its middle (z above the sea), how far its farthest corner is from there, and half its height. */
+/** Something to go round: its middle (z above the sea), how far its farthest corner is from there, and half its height. `near` is that distance for the house alone when some of the street is to be seen with it. */
 export interface Hub {
   x: number;
   y: number;
   z: number;
   r: number;
   h: number;
+  near?: number;
+  /** How far down to look at it to begin with, in degrees below the horizon as a negative number. */ down?: number;
 }
 
 const EYE = 1.62,
@@ -33,6 +37,8 @@ const EYE = 1.62,
   FOV = 64;
 /** Going round a building: the lens, the least height over the ground, and how far down and up one can look at it. */
 const ROUND = { fov: 42, over: 1.3, low: 2, high: -80, from: -23 };
+/** From this many metres on a flight goes to another part of the city: high over the hills between, and longer. */
+const LONG = 700;
 const ease = (t: number) => (t < 0.5 ? 4 * t * t * t : 1 - (-2 * t + 2) ** 3 / 2);
 const turn = (a: number, b: number) => ((((b - a + 180) % 360) + 360) % 360) - 180;
 const between = (lo: number, v: number, hi: number) => Math.max(lo, Math.min(hi, v));
@@ -49,13 +55,15 @@ export class Viewer {
   /** Where the visitor wants to look at it from; `zoom` is 1 when it just fits in the free part of the window. */
   private aim = { bearing: 0, pitch: ROUND.from, zoom: 1 };
   private orb = { x: 0, y: 0, z: 0, bearing: 0, pitch: 0, far: 40 };
-  /** On the way there: how the camera stood, first from the middle of the building and then by itself. */
+  /** On the way there: how the camera stood, first from the middle of the building and then by itself, and how far it has to turn to look at the building. */
   private coming: {
     orb: Viewer["orb"];
     from: Required<Pose>;
+    way: number;
     t: number;
     s: number;
     high: number;
+    /** To another part of the city. */ long: boolean;
   } | null = null;
   /** Width and height of the part of the window that no panel covers. */
   room: () => [number, number] = () => [this.el.clientWidth, this.el.clientHeight];
@@ -81,6 +89,7 @@ export class Viewer {
     t: number;
     s: number;
     high: number;
+    long: boolean;
     done: () => void;
   } | null = null;
   private pinch = 0;
@@ -123,20 +132,23 @@ export class Viewer {
       { passive: false },
     );
     on(el, "contextmenu", (e) => e.preventDefault());
+    // The slider and the dial use the arrows for themselves; the letters always walk.
     on(window, "keydown", (e) => {
       if (
         e.metaKey ||
         e.ctrlKey ||
         e.altKey ||
         (e.target as HTMLElement).closest?.(
-          "input, textarea, [role=slider], [role=radio], [contenteditable]",
+          e.code.startsWith("Arrow")
+            ? "input, textarea, [role=slider], [role=radio], [contenteditable]"
+            : "input, textarea, [contenteditable]",
         )
       )
         return;
       if (WALK.has(e.code)) {
         this.keys.add(e.code);
         this.goal = null;
-        if (e.code.startsWith("Arrow") || e.code === "Space") e.preventDefault();
+        if (e.code.startsWith("Arrow")) e.preventDefault();
       }
     });
     on(window, "keyup", (e) => this.keys.delete(e.code));
@@ -152,7 +164,7 @@ export class Viewer {
     else if (this.hub) {
       const fit = this.fit(this.hub);
       this.aim.zoom = between(
-        (this.hub.r + 2.5) / fit,
+        ((this.hub.near ?? this.hub.r) + 2.5) / fit,
         this.aim.zoom * k,
         Math.max(1, Math.min(420, fit * 3.2) / fit),
       );
@@ -180,6 +192,9 @@ export class Viewer {
       moved: false,
       button: e.button,
     });
+    // Two fingers bring the building nearer or take it away. Neither of them is a tap, even when one keeps still.
+    const free = [...this.pointers].filter(([id]) => id !== this.stick?.id);
+    if (free.length > 1) for (const [, p] of free) p.moved = true;
   }
   private move(e: PointerEvent) {
     const p = this.pointers.get(e.pointerId);
@@ -248,6 +263,19 @@ export class Viewer {
   /** Still on the way to where `go` or `round` sent it. */
   get travelling() {
     return !!this.flight || !!this.coming;
+  }
+  /** Where the visitor is. On a flight to another part of the city: where it ends. */
+  get end(): { x: number; y: number } {
+    return this.flight?.long ? this.flight.to : this;
+  }
+  /** On such a flight, while the camera is still nearer to where it began. */
+  get leaving() {
+    const f = this.flight ?? this.coming,
+      to = this.flight?.to ?? this.hub,
+      { x, z } = this.camera.position;
+    return (
+      !!f?.long && !!to && Math.hypot(x - f.from.x, z + f.from.y) < Math.hypot(x - to.x, z + to.y)
+    );
   }
   /** Walk to a point on the ground, stopping at walls. */
   walkTo(x: number, y: number) {
@@ -329,17 +357,45 @@ export class Viewer {
         from,
         to,
         t: 0,
-        s: Math.min(3.4, seconds + gap / 160),
+        s: gap > LONG ? Math.min(6, 2.6 + gap / 2500) : Math.min(3.4, seconds + gap / 160),
         high:
-          gap > 40 && mode === "walk" && from.z - this.solid.ground(from.x, from.y) < 30
-            ? Math.min(45, gap * 0.22)
-            : 0,
+          gap > LONG
+            ? Math.min(700, gap * 0.16)
+            : mode !== "walk"
+              ? 0
+              : this.mode === "orbit"
+                ? this.over(from, to)
+                : gap > 40 && from.z - this.solid.ground(from.x, from.y) < 30
+                  ? Math.min(45, gap * 0.22)
+                  : 0,
+        long: gap > LONG,
         done: () => {
           land();
           done();
         },
       };
     });
+  }
+
+  /** How much a flight down from round a building has to rise on the way to pass over it. Nothing when it goes beside it. */
+  private over(from: Pose, to: Pose) {
+    const h = this.hub,
+      dx = to.x - from.x,
+      dy = to.y - from.y,
+      L = Math.hypot(dx, dy) || 1;
+    if (!h) return 0;
+    const k = ((h.x - from.x) * dx + (h.y - from.y) * dy) / (L * L);
+    if (k < 0 || k > 1 || Math.hypot(from.x + dx * k - h.x, from.y + dy * k - h.y) > h.r) return 0;
+    // High enough over its middle, and over the wall it comes down behind.
+    return Math.min(
+      45,
+      Math.max(
+        0,
+        ...[k, Math.min(0.92, k + (0.7 * h.r) / L)].map(
+          (q) => (h.z + h.h + 2.5 - from.z - (to.z - from.z) * q) / Math.sin(Math.PI * q),
+        ),
+      ),
+    );
   }
 
   /** Fly to a building and hover round it, looking from this side of it. */
@@ -356,7 +412,7 @@ export class Viewer {
     this.keys.clear();
     this.hub = hub;
     this.mode = "orbit";
-    this.aim = { bearing: side + turn(side, bearing), pitch: ROUND.from, zoom: 1 };
+    this.aim = { bearing: side + turn(side, bearing), pitch: hub.down ?? ROUND.from, zoom: 1 };
     this.orb = {
       x: hub.x,
       y: hub.y,
@@ -365,21 +421,25 @@ export class Viewer {
       pitch: Math.asin(between(-1, (hub.z - from.z) / d, 1)) / RAD,
       far: d,
     };
-    // From another street it goes over the roofs.
+    // The short way round is settled here. Worked out again on the way, it would change over when the building comes to lie behind the visitor. The camera goes a little higher on the way, to clear the houses behind the visitor, and over the roofs when it comes from another street.
+    const first = turn(from.bearing, side),
+      all = first + turn(side, bearing);
     this.coming = {
       orb: { ...this.orb },
       from,
+      way: first - (all > 180 ? 360 : all < -180 ? -360 : 0),
       t: jump || this.calm ? 1 : 0,
-      s: Math.min(2.8, 1.25 + d / 150),
-      high: d > 60 ? Math.min(45, (d - 60) * 0.3) : 0,
+      s: d > LONG ? Math.min(6, 2.6 + d / 2500) : Math.min(2.8, 1.25 + d / 150),
+      high: d > LONG ? Math.min(700, d * 0.16) : Math.max(6, Math.min(45, (d - 60) * 0.3)),
+      long: d > LONG,
     };
   }
 
   /** How far off a building just fits in the free part of the window. */
-  private fit({ r, h }: Hub) {
+  private fit({ r, h, down = ROUND.from }: Hub) {
     const [w, t] = this.room(),
       f = this.el.clientHeight / 2 / Math.tan((ROUND.fov * RAD) / 2),
-      e = -ROUND.from * RAD;
+      e = -down * RAD;
     return (
       Math.max(
         (2 * r * f) / (0.74 * Math.max(200, w)),
@@ -395,7 +455,7 @@ export class Viewer {
     aim.bearing -= spin * dt * 62;
     aim.pitch = between(ROUND.high, aim.pitch - rise * dt * 38, ROUND.low);
     if (near) this.nearer(Math.exp(-near * dt * 1.1));
-    const far = between(hub.r + 2.5, this.fit(hub) * aim.zoom, 420),
+    const far = between((hub.near ?? hub.r) + 2.5, this.fit(hub) * aim.zoom, 420),
       to = { x: hub.x, y: hub.y, z: hub.z, bearing: aim.bearing, pitch: aim.pitch, far };
     if (c) {
       c.t = Math.min(1, c.t + dt / c.s);
@@ -416,7 +476,7 @@ export class Viewer {
       y = orb.y - Math.cos(b) * flat;
     // On a slope the ground can be higher than the camera would be: keep over it, and look at the building from there.
     const z = Math.max(
-        orb.z - orb.far * Math.sin(orb.pitch * RAD) + (c ? Math.sin(Math.PI * k) * c.high : 0),
+        orb.z - orb.far * Math.sin(orb.pitch * RAD) + (c ? this.lifted(c, k, far) : 0),
         this.solid.ground(x, y) + ROUND.over,
       ),
       look = {
@@ -431,7 +491,7 @@ export class Viewer {
     // The eye finds the building first, and then keeps it in the middle.
     if (c && c.t < 1) {
       const w = ease(Math.min(1, c.t / 0.62));
-      look.bearing = c.from.bearing + turn(c.from.bearing, look.bearing) * w;
+      look.bearing = c.from.bearing + (c.way + orb.bearing - c.orb.bearing) * w;
       look.pitch = c.from.pitch + (look.pitch - c.from.pitch) * w;
       look.fov = c.from.fov + (ROUND.fov - c.from.fov) * k;
       look.roll = c.from.roll * (1 - w);
@@ -443,6 +503,13 @@ export class Viewer {
     this.fov = look.fov;
     this.roll = 0;
     this.apply(look);
+  }
+
+  /** How much higher the camera is on its way to a building than the straight line there. On a long way most of the ground is covered early on, so it is highest in the middle of the ground and not of the time. */
+  private lifted(c: NonNullable<Viewer["coming"]>, k: number, far: number) {
+    if (!c.long) return Math.sin(Math.PI * k) * c.high;
+    const s = between(0, (c.orb.far - this.orb.far) / Math.max(1, c.orb.far - far), 1);
+    return 4 * s * (1 - s) * c.high;
   }
 
   /** Rise above the street, or come back down to it. */
@@ -463,7 +530,7 @@ export class Viewer {
         "air",
       );
     }
-    const [x, y] = this.solid.clear(this.x, this.y, 0.6);
+    const [x, y] = this.solid.stand(this.x, this.y);
     return this.go({ x, y, bearing: this.bearing, pitch: 2 }, "walk");
   }
 

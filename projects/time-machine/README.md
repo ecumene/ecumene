@@ -1,6 +1,6 @@
 # St. John's Time Machine
 
-Walk New Gower Street, Barter's Hill, Carter's Hill and Water Street in St. John's, Newfoundland, in any year from 1850 to 2027. Click a house to see who lived or worked there, with a source for each line.
+Walk New Gower Street, Barter's Hill, Carter's Hill and Water Street in St. John's, Newfoundland, in any year from 1850 to 2027. Click a house to explore the evidence for who lived or worked there. In 2026 and 2027, you can also search the wider map of St. John's and Mount Pearl. A white building marks a place whose history has yet to be researched.
 
 **See it at https://mitchellhynes.com/time-machine/**
 
@@ -39,6 +39,7 @@ The real names of people from 1957 on are left out as well, because they or thei
 
 The code is under the [licence of this repository](../../LICENSE). Everything else keeps its own terms:
 
+- **The wider map** in `web/public/today/` uses [Overture Maps](https://overturemaps.org/). Addresses are adapted from Statistics Canada, National Address Register, 2024. This does not constitute an endorsement by Statistics Canada of this product. The [credits](web/public/credits.html) list the data providers and terms for the addresses, buildings and roads.
 - **Buildings and roads of today** are © OpenStreetMap contributors, under the [Open Database Licence](https://opendatacommons.org/licenses/odbl/). That covers `data/reference/terrain/osm-*.geojson`, `data/plan/modern.json` and what is made from them.
 - **Outlines of some large buildings** in `data/plan/around/landmarks.json`, and the corners used to place the old plans, are from the [City of St. John's map](https://map.stjohns.ca/), which states no licence. The newest coastline and a few outlines in that file are from OpenStreetMap.
 - **Small pictures of the plans of 1880 to 1925** in `web/public/plans/`, and the lines of the 1914 plan in `data/reference/terrain/hillshade.png`, are made from scans of the City of St. John's Archives, which offers them for research and education. The maps of 1946, 1968 and 2026 are our own drawings.

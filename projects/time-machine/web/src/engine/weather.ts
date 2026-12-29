@@ -102,6 +102,9 @@ export class Air {
   private pictures: Record<string, Picture> = {};
   private loaded = new Map<string, Promise<Loaded>>();
   private want = "";
+  /** How much a metre of air hides in this weather, and the share of that let through now: from far off, a house someone goes round would be lost in the fog. */
+  haze = 0;
+  thin = 1;
   constructor(
     private engine: Engine,
     private sun: Sun,
@@ -227,7 +230,8 @@ export class Air {
     G.uWet.value = winter ? k.wet * 0.3 : k.wet;
     G.uNight.value =
       weather === "evening" ? 0.55 : weather === "fog" || weather === "rain" ? 0.12 : 0;
-    scene.fog = new THREE.FogExp2(horizon, k.fog);
+    this.haze = k.fog;
+    scene.fog = new THREE.FogExp2(horizon, k.fog * this.thin);
     // A sky takes tens of megabytes, so the others go.
     for (const [file, sky] of this.loaded)
       if (file !== k.file) {

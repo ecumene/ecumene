@@ -1,3 +1,4 @@
+import type { City } from "./data/today";
 import type { Building, World } from "./data/types";
 import { get, set, subscribe } from "./store";
 import { FIRST, LAST } from "./years";
@@ -15,24 +16,26 @@ export function visit(world: World, place: string, year: number): Building | nul
   return b;
 }
 
-/** Year and house named in the address, as in ?year=1908&house=43B-newgower-18. */
+/** Year and house named in the address, as in ?year=1908&house=43B-newgower-18, or a place that only today's map has, as in ?year=2026&address=13+Smithville+Crescent. */
 export function asked() {
   const q = new URLSearchParams(location.search),
     year = Math.round(Number(q.get("year") ?? NaN));
   return {
     year: Number.isFinite(year) ? Math.max(FIRST, Math.min(LAST, year)) : null,
     house: q.get("house"),
+    address: q.get("address"),
   };
 }
 
 /** Keep the year and the open house in the address, so that a copied link shows the same thing. */
-export function keepAddress(world: World) {
+export function keepAddress(world: World, city: () => City | null) {
   let timer = 0,
-    last = `${get().year} `;
+    last = `${get().year}  `;
   return subscribe(() => {
-    const { year, selected } = get(),
+    const { year, selected, blank } = get(),
       house = (selected && world.buildings.find((b) => b.id === selected)?.place) || "",
-      now = `${year} ${house}`;
+      address = (blank && city()?.key(blank)) || "",
+      now = `${year} ${house} ${address}`;
     if (now === last) return;
     last = now;
     // The slider passes many years in a second, and browsers refuse too many changes.
@@ -40,8 +43,12 @@ export function keepAddress(world: World) {
     timer = window.setTimeout(() => {
       const u = new URL(location.href);
       u.searchParams.set("year", String(year));
-      if (house) u.searchParams.set("house", house);
-      else u.searchParams.delete("house");
+      for (const [k, v] of [
+        ["house", house],
+        ["address", address],
+      ])
+        if (v) u.searchParams.set(k, v);
+        else u.searchParams.delete(k);
       history.replaceState(history.state, "", u);
     }, 400);
   });

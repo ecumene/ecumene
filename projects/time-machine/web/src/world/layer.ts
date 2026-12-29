@@ -1,10 +1,11 @@
 import type * as THREE from "three";
 
-import type { Basis, Cite, World } from "../data/types";
+import type { Basis, Cite, World, XY } from "../data/types";
 import type { Engine } from "../engine/engine";
 import type { TextureSet } from "../engine/materials";
 import type { Built } from "./buildings/house";
 import type { Heights } from "./ground/heights";
+import type { FarLand } from "./modules/harbour/land";
 import type { Paths } from "./paths";
 
 /** What every part of the scene is given. Positions x, y are metres east and north; in three.js a point is (x, height, -y). */
@@ -14,6 +15,8 @@ export interface Ctx {
   /** Height of the ground, and of the ground or footway a foot would stand on this year. */
   ground: (x: number, y: number) => number;
   floor: (x: number, y: number) => number;
+  /** Height of the ground outside the detailed square as well, once today's map is there. */
+  lie?: (x: number, y: number) => number;
   heights: Heights;
   /** Street number (its place in world.streets, from 1; 0 for none) and metres in from the street line. */
   street: (x: number, y: number) => [number, number];
@@ -31,6 +34,17 @@ export interface Ctx {
   sounds: Set<Sound>;
   /** Call after changing anything on the STATIC shadow layer, to have its shadows drawn again. */
   shadows: () => void;
+  /** The land and the houses outside the detailed square, once the harbour is there. */
+  far?: Far;
+}
+
+export interface Far extends Pick<FarLand, "lay" | "beyond" | "outside"> {
+  /** The landmark that stands at a point in a year. */
+  covers: (x: number, y: number, year: number) => Great | null;
+  /** Outlines of the landmarks that stand in a year. */
+  outlines: (year: number) => XY[][];
+  /** Show the plain houses that stand in for the rest of the town, or leave them out. */
+  plain: (on: boolean) => void;
 }
 
 /** A disc on the ground: where it is, how wide, and how fast it goes, in metres and metres a second. */
@@ -103,4 +117,8 @@ export interface About {
   basis: Basis;
   /** In place of the usual words for the basis. */ how?: string;
   /** Metres along the ray. */ distance: number;
+}
+/** A landmark, with the first year it stood and the first it no longer did. */
+export interface Great extends About {
+  span: [number, number];
 }

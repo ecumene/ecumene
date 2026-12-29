@@ -3,15 +3,20 @@ import * as THREE from "three";
 import { bytes } from "../../../engine/files";
 import { share } from "../../../engine/globals";
 import { texture } from "../../../engine/materials";
+import type { Lattice } from "../../today/lattice";
+import { MAP, MAP_PARS } from "../../today/roads";
 import { farFog, NOISE } from "./glsl";
 import { MIRRORED } from "./mirror";
 
 export const BASE = "models/harbour/";
-interface State {
-  file: string;
+/** How a shape is packed: `cuts` is the first triangle of each block of about 900 m, so what is out of sight is not drawn. */
+export interface Shape {
   vertices: number;
   triangles: number;
-  /** First triangle of each block of about 900 m, so what is out of sight is not drawn. */ cuts: number[];
+  cuts: number[];
+}
+interface State extends Shape {
+  file: string;
 }
 interface Info {
   states: [number, State][];
@@ -26,6 +31,7 @@ uniform vec3 uPictures;
 uniform float uSnow, uWet, uTown, uUnder;
 varying vec3 vAt, vFar;
 ${NOISE}
+${MAP_PARS}
 vec3 gFar; float gSunk, gLie;
 `;
 /** Heath, turf and the bare sandstone of the hills; gardens and streets in the town. Slopes come from the lidar picture, so the crags keep their shape on a coarse mesh. */
@@ -38,7 +44,8 @@ const COLOUR = /* glsl */ `
 	vec2 slope = tan( clamp( r.rg * 2.0 - 1.0, - 0.93, 0.93 ) * 1.5708 );
 	gFar = normalize( vec3( - slope.x, 1.0, slope.y ) ); gFar = mix( normalize( vFar ), gFar, inside ); gSunk = mix( 0.5, r.b, inside );
 	float hill = smoothstep( - 40.0, 60.0, - p.y + p.x * 0.83 - 930.0 ); hill = max( hill, smoothstep( 1300.0, 1420.0, p.x ) * smoothstep( 560.0, 700.0, p.y ) );
-	float steep = smoothstep( 0.86, 0.6, gFar.y ), paved = smoothstep( 0.35, 0.7, c.g );
+	float steep = smoothstep( 0.86, 0.6, gFar.y ), paved = smoothstep( 0.35, 0.7, c.g ), edge = 0.0, wide = 1.0;
+	if ( uToday > 0.5 ) { edge = roadEdge( p ); wide = max( fwidth( edge ), 0.03 ); paved = smoothstep( - wide, wide, edge ); }
 	// Boulders, tufts and joints in the rock, down to a pixel or two at the far shore.
 	vec2 rough = vec2( cloud( p * 0.33 ), cloud( p * 0.33 + 60.0 ) ) - 0.5; gFar = normalize( gFar + vec3( rough.x, 0.0, rough.y ) * hill * 0.55 * ( 0.4 + 0.6 * max( c.r, steep ) ) );
 	// The beds of the sandstone run with the ridge, so bare rock and thin turf lie in streaks along it.
@@ -64,9 +71,61 @@ const COLOUR = /* glsl */ `
 	gLie = uSnow * smoothstep( 0.60, 0.88, gFar.y + 0.30 * ( n3 - 0.5 ) - 0.45 * ( gSunk - 0.5 ) - 0.10 * bare ) * ( 1.0 - 0.30 * paved ) * ( 1.0 - 0.5 * c.b * uTown );
 	col *= 1.0 - 0.35 * uWet * ( 1.0 - gLie );
 	diffuseColor.rgb = mix( col, vec3( 0.78, 0.81, 0.86 ), gLie );
+	if ( uSheet.w > 0.0 ) { vec4 plan = planSheet( p, edge, n3 ); diffuseColor.rgb = mix( diffuseColor.rgb, plan.rgb, plan.a ); gFar = normalize( mix( gFar, normalize( vFar ), plan.a ) ); }
 	if ( vAt.y < - 0.6 ) diffuseColor.rgb = vec3( 0.015, 0.018, 0.016 );
 }
 `;
+
+type V3 = [number, number, number];
+/** Unpack a shape into its blocks. */
+function blocks(
+  raw: ArrayBuffer,
+  { vertices: n, cuts }: Shape,
+  [sx, sy, sz]: V3,
+  [ox, oy, oz]: V3,
+): THREE.BufferGeometry[] {
+  const q = new Uint16Array(raw, 0, n * 3),
+    at = new Float32Array(n * 3),
+    idx = new Uint32Array(raw.slice(n * 6)),
+    whole = new THREE.BufferGeometry();
+  for (let i = 0; i < n * 3; i += 3) {
+    at[i] = ox + sx * q[i];
+    at[i + 1] = oz + sz * q[i + 2];
+    at[i + 2] = -(oy + sy * q[i + 1]);
+  }
+  whole.setAttribute("position", new THREE.BufferAttribute(at, 3));
+  whole.setIndex(new THREE.BufferAttribute(idx, 1));
+  whole.computeVertexNormals();
+  const nor = whole.attributes.normal.array,
+    seen = new Int32Array(n).fill(-1);
+  return cuts.slice(0, -1).map((a, b) => {
+    const own = idx.subarray(a * 3, cuts[b + 1] * 3),
+      used: number[] = [],
+      index = new Uint32Array(own.length);
+    own.forEach((v, i) => {
+      if (seen[v] < 0) {
+        seen[v] = used.length;
+        used.push(v);
+      }
+      index[i] = seen[v];
+    });
+    const pick = (src: ArrayLike<number>) => {
+      const out = new Float32Array(used.length * 3);
+      used.forEach((v, i) => {
+        for (let c = 0; c < 3; c++) out[i * 3 + c] = src[v * 3 + c];
+      });
+      return new THREE.BufferAttribute(out, 3);
+    };
+    const g = new THREE.BufferGeometry();
+    g.setAttribute("position", pick(at));
+    g.setAttribute("normal", pick(nor));
+    g.setIndex(new THREE.BufferAttribute(index, 1));
+    used.forEach((v) => {
+      seen[v] = -1;
+    });
+    return g;
+  });
+}
 
 /** Hills, shores and the ground under the rest of the town: everything outside the 700 m square that the streets stand on. */
 export class FarLand {
@@ -89,7 +148,7 @@ export class FarLand {
       };
     m.onBeforeCompile = (s) => {
       share(s);
-      Object.assign(s.uniforms, u);
+      Object.assign(s.uniforms, u, MAP);
       s.vertexShader = s.vertexShader
         .replace("#include <common>", "#include <common>\nvarying vec3 vAt, vFar;")
         .replace("#include <fog_vertex>", "#include <fog_vertex>\nvAt = position; vFar = normal;");
@@ -124,57 +183,52 @@ export class FarLand {
   }
 
   static async load(under: { value: number }) {
-    const info: Info = await (await fetch(`${BASE}far.json`)).json(),
-      [sx, sy, sz] = info.scale,
-      [ox, oy, oz] = info.offset;
+    const info: Info = await (await fetch(`${BASE}far.json`)).json();
     const parts = await Promise.all(
-      info.states.map(async ([from, s], k) => {
-        const raw = await bytes(BASE + s.file),
-          n = s.vertices,
-          q = new Uint16Array(raw, 0, n * 3),
-          at = new Float32Array(n * 3),
-          idx = new Uint32Array(raw.slice(n * 6)),
-          whole = new THREE.BufferGeometry();
-        for (let i = 0; i < n * 3; i += 3) {
-          at[i] = ox + sx * q[i];
-          at[i + 1] = oz + sz * q[i + 2];
-          at[i + 2] = -(oy + sy * q[i + 1]);
-        }
-        whole.setAttribute("position", new THREE.BufferAttribute(at, 3));
-        whole.setIndex(new THREE.BufferAttribute(idx, 1));
-        whole.computeVertexNormals();
-        const nor = whole.attributes.normal.array,
-          seen = new Int32Array(n).fill(-1);
-        return s.cuts.slice(0, -1).map((a, b) => {
-          const own = idx.subarray(a * 3, s.cuts[b + 1] * 3),
-            used: number[] = [],
-            index = new Uint32Array(own.length);
-          own.forEach((v, i) => {
-            if (seen[v] < 0) {
-              seen[v] = used.length;
-              used.push(v);
-            }
-            index[i] = seen[v];
-          });
-          const pick = (src: ArrayLike<number>) => {
-            const out = new Float32Array(used.length * 3);
-            used.forEach((v, i) => {
-              for (let c = 0; c < 3; c++) out[i * 3 + c] = src[v * 3 + c];
-            });
-            return new THREE.BufferAttribute(out, 3);
-          };
-          const g = new THREE.BufferGeometry();
-          g.setAttribute("position", pick(at));
-          g.setAttribute("normal", pick(nor));
-          g.setIndex(new THREE.BufferAttribute(index, 1));
-          used.forEach((v) => {
-            seen[v] = -1;
-          });
-          return { from, to: info.states[k + 1]?.[0] ?? Infinity, geometry: g };
-        });
-      }),
+      info.states.map(async ([from, s], k) =>
+        blocks(await bytes(BASE + s.file), s, info.scale, info.offset).map((geometry) => ({
+          from,
+          to: info.states[k + 1]?.[0] ?? Infinity,
+          geometry,
+        })),
+      ),
     );
     return new FarLand(info, parts.flat(), under);
+  }
+
+  private outer: THREE.BatchedMesh | null = null;
+  private open = false;
+  /** Fetch the land beyond the hills, out to the edge of the city, and lay it round them. */
+  async beyond(s: Shape & { scale: V3; offset: V3 }) {
+    if (this.outer) return;
+    const all = blocks(await bytes("today/land.bin"), s, s.scale, s.offset),
+      sum = (f: (g: THREE.BufferGeometry) => number) => all.reduce((n, g) => n + f(g), 0),
+      m = new THREE.BatchedMesh(
+        all.length,
+        sum((g) => g.attributes.position.count),
+        sum((g) => g.index!.count),
+        this.mesh.material,
+      );
+    for (const g of all) m.addInstance(m.addGeometry(g));
+    m.sortObjects = false;
+    m.receiveShadow = true;
+    m.visible = this.open;
+    this.outer = m;
+    this.mesh.parent?.add(m);
+  }
+  /** Show that land while the visitor may go there. In the years before today's map the hills are the horizon, as they always were. */
+  outside(on: boolean) {
+    this.open = on;
+    if (this.outer) this.outer.visible = on;
+  }
+  /** Put the heights of the land shown now into a lattice. */
+  lay(l: Lattice) {
+    const lie = (m: THREE.BatchedMesh, id: number) => {
+      const { start, count } = m.getGeometryRangeAt(id)!;
+      l.lay(m.geometry.attributes.position.array, m.geometry.index!.array, start, start + count);
+    };
+    for (const b of this.blocks) if (this.mesh.getVisibleAt(b.id)) lie(this.mesh, b.id);
+    if (this.outer) for (let i = 0; i < this.outer.instanceCount; i++) lie(this.outer, i);
   }
 
   /** Roads were tarred and the hills left to grow over in the middle of the twentieth century. */

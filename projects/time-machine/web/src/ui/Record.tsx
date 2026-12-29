@@ -1,9 +1,9 @@
 import { useMemo, type ReactNode } from "react";
 
-import { listings, NAMED, runs, type Listing, type Run } from "../data/known";
+import { lines, listings, NAMED, rooms, runs, TODAY, type Listing, type Run } from "../data/known";
 import { sourceUrl } from "../data/load";
-import { OPEN } from "../data/shops";
-import type { Basis, Cite, Entry, Place, Source } from "../data/types";
+import { OPEN } from "../data/spell";
+import type { Basis, Building, Cite, Entry, Place, Source } from "../data/types";
 import { set } from "../store";
 
 export type Sources = Record<string, Source>;
@@ -17,12 +17,12 @@ const Tag = ({ basis }: { basis: Basis }) =>
   basis === "printed" ? null : <span className={`tag ${basis}`}>{TAG[basis]}</span>;
 
 /** Stands beside every made-up name. */
-export const Made = () => (
+export const Made = ({ many }: { many?: boolean }) => (
   <span
     className="tag made"
-    data-tip={`The real name is left out, like all names of people from ${OPEN} on. The one shown is made up`}
+    data-tip={`The real ${many ? "names are" : "name is"} left out, like all names of people from ${OPEN} on. ${many ? "These are" : "This one is"} made up`}
   >
-    Redacted name
+    Redacted name{many && "s"}
   </span>
 );
 
@@ -140,7 +140,7 @@ const reasons = (all: Listing[]) =>
 
 /** What was printed, word for word, each with a link to its page, and what makes it only likely. */
 function Words({ lists, sources }: { lists: Run["lists"]; sources: Sources }) {
-  const all = lists.flatMap((q) => q.all.filter((l) => l.quote)),
+  const all = lists.flatMap((q) => q.all.flatMap(lines)).filter((l) => l.quote),
     why = reasons(lists.flatMap((q) => q.all));
   if (!all.length && !why) return null;
   return (
@@ -175,7 +175,10 @@ function Where({ lists, sources }: { lists: Run["lists"]; sources: Sources }) {
   if (lists.length === 1)
     return (
       <p className="cite">
-        <Cites cites={all.map((l) => ({ id: l.src, page: l.page }))} sources={sources} />
+        <Cites
+          cites={all.flatMap(lines).map((l) => ({ id: l.src, page: l.page }))}
+          sources={sources}
+        />
         {tag}
       </p>
     );
@@ -199,8 +202,19 @@ function Where({ lists, sources }: { lists: Run["lists"]; sources: Sources }) {
 }
 
 /** Who was here in the year on the slider, or in the nearest year with a list. */
-export function Here({ place, year, sources }: { place: Place; year: number; sources: Sources }) {
-  const all = useMemo(() => listings(place), [place]);
+export function Here({
+  b,
+  place,
+  year: slider,
+  sources,
+}: {
+  b: Building;
+  place: Place;
+  year: number;
+  sources: Sources;
+}) {
+  const all = useMemo(() => listings(place).filter((l) => !rooms(b, l.who)), [b, place]),
+    year = Math.min(slider, TODAY);
   if (!all.length)
     return <p className="quiet">No named person has been tied to this building yet.</p>;
   const near = all.reduce(
@@ -246,7 +260,16 @@ function marks(all: Entry[]) {
 
 const SAID = new Set<Entry["kind"]>(["news", "book", "photo", "vital"]);
 /** The whole record of a place: who had it, from first to last, with what newspapers and books tell; then what each plan marks. */
-export function Whole({ place, year, sources }: { place: Place; year: number; sources: Sources }) {
+export function Whole({
+  place,
+  year: slider,
+  sources,
+}: {
+  place: Place;
+  year: number;
+  sources: Sources;
+}) {
+  const year = Math.min(slider, TODAY);
   const { rows, plans, names } = useMemo(() => {
     const all = listings(place),
       group = runs(all),

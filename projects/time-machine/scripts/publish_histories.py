@@ -4,7 +4,8 @@ Joins three things for every building on the plans:
   data/histories/candidates/<block>.json   directory and telephone records matched by street, number and year
   data/plan/YEAR/<block>.txt               what each plan prints on the building
   data/histories/<block>.json              work checked by hand: corrections, stories, summaries. {place: {title, summary, summary_src, drop: [quote...],
-                                           fix: [{quote, who, last, work, tenure}], signs: [[from, to, name, trade]], entries: [{year, kind, text, quote, checked, src, page, basis, why, who}]}}
+                                           fix: [{quote, who, last, work, tenure, said}], signs: [[from, to, name, trade]], names: [[from, to, name]], entries: [{year, kind, text, quote, checked, src, page, basis, why, who}]}}
+                                           `title` heads the whole history. Where `names` is given, the place is only called by those names in those years, and by none when the list is empty.
   data/histories/names.json                the same, only fix and drop: names and trades the machine read wrongly, for all blocks
   data/histories/withheld/*.json           the same, for lines of 1957 and later that name a person. Git ignores this folder: see OPEN. An entry in it gives the surname as `last`.
 Output: web/public/data/history/<block>.json, names.json, signs.json (who kept shop where, for the boards over the doors), sources.json."""
@@ -137,6 +138,7 @@ DIAL = r"(?<![\w-])[$«°]?\d{3}[-–—·. ]{1,2}\d[\d-]{3,6}\b|(?<![\w-])[$«�
 WIFE = r"\s*\(\s*[A-Z][a-z]+(?: [A-Z])?\s*\)"  # her first name, as directories print it in brackets after her husband's
 def said(e, year):
     """The printed line as the site shows it. Telephone books, and directories from 1940 on, without telephone numbers, wives' names and the neighbours the scan ran into the line; … stands for what is left out."""
+    if e.get("said"): return e["said"]  # a firm called after somebody, without the first name
     q = " ".join(e["quote"].split()); tel = str(e["volume"]).startswith("telephone-")
     if not tel and year < 1940: return q
     if not tel: q = re.sub(WIFE, " …", q)
@@ -152,6 +154,19 @@ def owner(e):
     if e.get("last") or not (w := re.match(r"(?:proprie|manager|agent)\w*$", e.get("work") or "")): return e
     m = re.match(r"(.*\b(?:Co|Ltd|Stores?|Shop|Cafe|Restaurant|Hotel|House|Laundry|Works|Bookstore)\b\.?),?( The)?,? ((?:(?:Mrs|Miss|Capt|Hon|[A-Z][a-z]*)\.? ){1,3}[A-Z][A-Za-z'’]+)$", e["who"])
     return {**e, "who": ("The " if m[2] else "") + m[1], "work": f"{w[0]}, {m[3]}"} if m else e
+
+
+FULL = {"mkr": "maker", "drsmkr": "dressmaker", "blksmth": "blacksmith", "fcty": "factory", "frt": "freight", "chekr": "checker", "pckr": "packer", "engrr": "engineer", "rstrnt": "restaurant", "jwlrs": "jewellers", "wtchmkrs": "watchmakers", "warerm": "wareroom", "prov": "provision", "insur": "insurance", "manf": "manufacturers’", "bdg": "boarding", "shoewkr": "shoe worker", "freman": "fireman", "shoemiaker": "shoemaker", "skiffinaster": "skiff master",
+        "talores": "tailoress", "tfrs": "tailoress", "flrldy": "floorlady", "merch": "merchant", "ag": "agent", "moto": "motor", "mgrs": "managers", "bagg": "baggage", "milinery": "millinery", "wh": "wholesale", "app": "apprentice", "lidw": "hardware", "reld": "retired", "regis,rar": "registrar", "To bacco": "Tobacco", "Clo co": "Clothing Co", "hleat, Market": "meat market", "twid, Michl": "widow of Michael",
+        "Fcty": "Factory", "Clthg": "Clothing", "Clthng": "Clothing", "Clo Co": "Clothing Co", "Bkry": "Bakery", "Rly": "Railway", "'Rly": "Railway", "Gen Hosp": "General Hospital", "Gen Post": "General Post", "Pub Wks": "Public Works", "W Wrks": "Water Works", "Cdn": "Canadian", "Aval Tel": "Avalon Telephone", "Avalon Tel": "Avalon Telephone",
+        "Postal Tel": "Postal Telegraph", "Anglo Tel": "Anglo-American Telegraph", "Anglo Am Tel": "Anglo-American Telegraph", "Anglo Amer Tel": "Anglo-American Telegraph", "B & Shoe": "Boot & Shoe", "Bt & Shoe": "Boot & Shoe", "B. & S.": "Boot & Shoe", "Mary Sch": "Mary School"}  # short forms and misread words that are left
+def plain(e):
+    """The record with its trade as one would say it: without the next lines and the start of the address, which the scan ran into it, and without the comma in "of, Ayre & Sons"."""
+    if not e.get("work"): return e
+    w = re.sub(r"\s*•.*|,? (?:h|r|res|bds|boards),? (?=[A-Z\d]).*|^of See also.*|[|~]", "", e["work"]); w = re.sub(r"[, ]+\d+(?:-|(?: Water)? and)$|,? h?-$| and$|(?<=[a-z]) n$|^res & |^jrs, ", "", w)
+    w = re.sub(r"(?<![\w'’])(" + "|".join(map(re.escape, FULL)) + r")(?![\w'’])", lambda m: FULL[m[1]], w); w = re.sub(r"(?<=\w) employee of", ", employee of", w)
+    w = re.sub(r"^of O ?A ?S$|(?<=, )O ?A ?S$", "on active service", w)  # soldiers in the directories of 1915 and 1919
+    return {**e, "work": re.sub(r"\b(of|with|the), ", r"\1 ", w).replace("&, ", "& ").strip(" ,;")}
 
 
 def cite(e): v = str(e["volume"]); return "tel-" + v[10:] if v.startswith("telephone-") else "dir-" + v
@@ -193,7 +208,7 @@ RIGHT = set()  # names put right by hand, which stay as they are: 'Baird, Gordon
 def firm(name):
     """Business name as it would be spoken: 'Perlin I F & Co' -> 'I. F. Perlin & Co', 'BAKERY Anglo-American' -> 'Anglo-American Bakery', 'Stewart J & W' -> 'J. & W. Stewart'."""
     if name in RIGHT: return name
-    name = re.sub(r"\s*(?:&|and)$", "", name.strip(" .,'’-")); m = TRADE_FIRST.match(name)
+    name = re.sub(r"\s*(?:&|\band)$", "", name.strip(" .,'’-")); m = TRADE_FIRST.match(name)
     if m: return f"{m[2]} {m[1].capitalize()}"
     if m := re.match(r"^(.+?),? The$", name): return "The " + firm(m[1])
     if m := re.match(r"^((?:Mc|Mac|O['’])?[A-Z][a-z'’-]+),? ([A-Z])\.? (?:&|and) ([A-Z])\b\.?(.*)$", name): return f"{m[2]}. & {m[3]}. {m[1]}{m[4]}"
@@ -204,7 +219,7 @@ def firm(name):
     return name
 
 
-DOOR = re.compile(r"\b(Stores?|Shop|Cafe|Restaurant|Laundry|Hotel|Bakery|House|Market|Parlou?r|Pharmacy|Tavern|Bookstore)\b")  # names of places, not of firms
+DOOR = re.compile(r"\b(Stores?|Shop|Cafe|Restaurant|Laundry|Hotel|Bakery|House|Market|Parlou?r|Pharmacy|Tavern|Saloon|Lunch|Bookstore)\b")  # names of places, not of firms
 def sign(e):
     """Name and trade for the board over a shop, or None when the record is not of a business here."""
     w = (e.get("seen") or [[0, 0, 0, "", ""]])[0]; work = w[4] if len(w) > 4 else ""; who = re.sub(r"[^\w.&'’ -]+$", "", e["who"]).strip(" .-"); parts = [p.strip() for p in work.split(",")] if work else [""]
@@ -226,6 +241,7 @@ def timeline(blocks):
     (WEB / "timeline.json").write_text(json.dumps({"plans": sorted(sheets, key=lambda m: m["year"]), "moments": json.loads(f.read_text()) if f.exists() else [], "named": seen}, ensure_ascii=False, separators=(",", ":")))
 
 
+def called(k): return {"names": k["names"]} if "names" in k else {}  # an empty list says something too: the place has no name, only a heading
 def tidy(s): return re.sub(r"\s+", " ", re.sub(r"\s*;\s*", "; ", s)).strip(" ;")
 
 
@@ -258,18 +274,18 @@ def publish():
     for pid, years in plan.items():
         house = []; c, k = found.get(pid, {}), checked.get(pid, {}); block = next(iter(years.values()))[0]["block"]; entries, address = [], {}
         for y, rows in sorted(years.items()):
-            main = [r for r in rows if r["part"] == "main"] or rows; r = main[0]; st = SLUG.get(re.sub(r"[^a-z]", "", re.sub(r"\b(street|st)\b\.?", "", r["street"].lower().split("/")[0].split(";")[0]))) or slug(r["street"].split(";")[0]); now = []
+            main = [r for r in rows if r["part"] == "main"] or rows; r = main[0]; st = SLUG.get(re.sub(r"[^a-z]", "", re.sub(r"\b(street|st)\b\.?", "", r["street"].lower().split("/")[0].split(";")[0]))) or slug(r["street"].split(";")[0]); now = []; way = st and ("Williams’ Lane" if st == "lime" and block in ("50", "51") else STREET[st][0])  # the lane at Water Street; further up the plans give its name to Lime Street
             for v in r["number"].split(";"): now += [n for n in nums(v.split("/")[0]) if n not in now]
             if not PLANS[y][2]: pass
-            elif now and st: now.sort(key=lambda n: int(re.match(r"\d+", n)[0])); address[y] = f"{' and '.join(now) if len(now) < 3 else now[0] + ' to ' + now[-1]} {STREET[st][0]}"
-            elif st: address.setdefault(y, STREET[st][0])
+            elif now and st: now.sort(key=lambda n: int(re.match(r"\d+", n)[0])); address[y] = f"{' and '.join(now) if len(now) < 3 else now[0] + ' to ' + now[-1]} {way}"
+            elif st: address.setdefault(y, way)
             label = tidy("; ".join(dict.fromkeys(x["label"] for x in rows if x["label"] and x["label"] not in ("D", "S", "D.", "S.")))); use = USES.get(r["use"])
             fate = re.match(r"(burned|survived)\b", main[0]["note"] or "") if y == "1846" else None
             said = f"On the map of the great fire of 9 June 1846, this building is marked as {'burned' if fate[1] == 'burned' else 'outside the burned ground'}." if fate else f"The {y} plan marks it “{label}”." if label else f"The {y} plan shows a {use}." if use else None
             if said: entries.append(dict(year=int(y), kind="plan", text=said, src=f"plan-{y}", page=PLANS[y][1], basis="printed", **({"quote": label} if label else {})))
         drop = {letters(q) for q in k.get("drop", [])}
         fix = {letters(x["quote"]): {a: b for a, b in x.items() if a != "quote"} for x in k.get("fix", [])}
-        for run in runs([(int(y), withhold(pid, int(y), {**owner(e), **fix.get(letters(e["quote"]), {})}, house, taken)) for y, es in sorted(c.get("years", {}).items()) for e in es if letters(e["quote"]) not in drop]):
+        for run in runs([(int(y), withhold(pid, int(y), plain({**owner(e), **fix.get(letters(e["quote"]), {})}), house, taken)) for y, es in sorted(c.get("years", {}).items()) for e in es if letters(e["quote"]) not in drop]):
             e = person_entry(run); entries.append(e)
             if "signs" in k: pass
             elif not e.get("made"):
@@ -293,16 +309,16 @@ def publish():
         for r in ranges:
             if joined and joined[-1][2] == r[2]: joined[-1][1] = r[1]
             else: joined.append(r)
-        blocks[block][pid] = {k_: v for k_, v in dict(id=pid, name=k.get("title"), title=joined[-1][2] if joined else "", addresses=joined, summary=k.get("summary"), summarySrc=[{"id": s["id"]} if re.match(r"dir-(19[6-9]|20)", s["id"]) else s for s in k.get("summary_src", [])], entries=entries).items() if v}  # no page of a list whose names are left out
+        blocks[block][pid] = {k_: v for k_, v in dict(id=pid, name=k.get("title"), title=joined[-1][2] if joined else "", addresses=joined, summary=k.get("summary"), summarySrc=[{"id": s["id"]} if re.match(r"dir-(19[6-9]|20)", s["id"]) else s for s in k.get("summary_src", [])], entries=entries).items() if v} | called(k)  # no page of a list whose names are left out
     for b in world:  # landmarks on the neighbouring sheets
         pid, block = b["place"], b["block"]; k = checked.get(pid)
         if not b.get("around") or b.get("standin") or not k or pid in blocks[block]: continue
-        blocks[block][pid] = {k_: v for k_, v in dict(id=pid, name=k.get("title"), title=b.get("address") or "", summary=k.get("summary"), summarySrc=k.get("summary_src"), entries=k.get("entries")).items() if v}
+        blocks[block][pid] = {k_: v for k_, v in dict(id=pid, name=k.get("title"), title=b.get("address") or "", summary=k.get("summary"), summarySrc=k.get("summary_src"), entries=k.get("entries")).items() if v} | called(k)
         signs[pid] = [[*s, ""][:4] for s in k.get("signs", []) + k.get("signs_more", [])]; landmark(pid, k.get("title")); names.extend([e["who"], e.get("work", ""), e["year"], e.get("to", e["year"]), pid] for e in k.get("entries", []) if e.get("who"))
     for b in world:  # what went up after the last plan
         if b["block"] != "now" or b["place"] in blocks["now"]: continue
         k = late["places"].get(b["place"]) or late["places"].get(re.sub(r"-\d+$", "", b["place"])) or {}; entries = [*k.get("entries", [])]; shown(b["place"], entries); signs[b["place"]] += k.get("signs", []); landmark(b["place"], k.get("name")); a = k.get("address") or b.get("address")
-        if k or a: blocks["now"][b["place"]] = {k_: v for k_, v in dict(id=b["place"], name=k.get("name"), title=a or "", addresses=[[b["from"], b["to"] - 1, a]] if a else [], summary=k.get("summary"), summarySrc=k.get("summary_src"), entries=entries).items() if v}
+        if k or a: blocks["now"][b["place"]] = {k_: v for k_, v in dict(id=b["place"], name=k.get("name"), title=a or "", addresses=[[b["from"], b["to"] - 1, a]] if a else [], summary=k.get("summary"), summarySrc=k.get("summary_src"), entries=entries).items() if v} | called(k)
     used = {e.get("src") for v in blocks.values() for p in v.values() for e in p.get("entries", [])} | {s[1] for v in blocks.values() for p in v.values() for e in p.get("entries", []) for s in e.get("seen", [])}
     used |= {c["id"] for v in blocks.values() for p in v.values() for c in p.get("summarySrc", []) if isinstance(c, dict)}
     for u in used: src.get(u)  # so that the list holds every issue that is cited
@@ -310,6 +326,6 @@ def publish():
     for f in (WEB / "history").glob("*.json"):
         if f.stem not in blocks: f.unlink()
     for b, v in blocks.items(): (WEB / "history" / f"{b}.json").write_text(json.dumps(v, ensure_ascii=False, separators=(",", ":")))
-    names.sort(key=lambda n: (letters(n[0].split()[-1] if n[0].split() else ""), n[0], n[2])); (WEB / "signs.json").write_text(json.dumps(signs, ensure_ascii=False, separators=(",", ":"))); (WEB / "names.json").write_text(json.dumps({"rows": names, "places": {p["id"]: p["addresses"] for v in blocks.values() for p in v.values() if any(re.match(r"\d", a[2]) for a in p.get("addresses", []))}}, ensure_ascii=False, separators=(",", ":"))); (WEB / "sources.json").write_text(json.dumps(src, ensure_ascii=False, separators=(",", ":")))
+    names.sort(key=lambda n: (letters(n[0].split()[-1] if n[0].split() else ""), n[0], n[2])); (WEB / "signs.json").write_text(json.dumps(signs, ensure_ascii=False, separators=(",", ":"))); (WEB / "names.json").write_text(json.dumps({"rows": names, "places": {p["id"]: p["addresses"] for v in blocks.values() for p in v.values() if any(re.match(r"\d", a[2]) for a in p.get("addresses", []))}}, ensure_ascii=False, separators=(",", ":"))); (WEB / "sources.json").write_text(json.dumps(dict(sorted(src.items())), ensure_ascii=False, separators=(",", ":")))
     timeline(blocks)
     print(f"{sum(len(v) for v in blocks.values())} places, {len(names)} people or firms, {sum(len(p.get('entries', [])) for v in blocks.values() for p in v.values())} entries; sources cited but not listed: {sorted(u for u in used if u not in src) or 'none'}")
