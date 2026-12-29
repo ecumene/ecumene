@@ -23,21 +23,8 @@ for source in combat-lab-redirect.html retired-game-serviceworker.js verify-comb
   fi
 done
 
-# Never retire the previous URLs before the replacement has been uploaded.
-for runtime_file in index.html engine.js engine.wasm coi-serviceworker.js; do
-  runtime_size="$(aws s3api head-object \
-    --bucket "${MH_BUCKET_ID}" \
-    --key "combat-lab/${runtime_file}" \
-    --query ContentLength --output text --no-cli-pager)"
-  if [[ ! "${runtime_size}" =~ ^[0-9]+$ ]] || [[ "${runtime_size}" -eq 0 ]]; then
-    echo "Combat Lab's ${runtime_file} is missing or empty; nothing was removed." >&2
-    exit 1
-  fi
-done
-
-# These are the only prefixes this script removes. The replacement and the
-# rest of the personal website are outside both prefixes.
-for prefix in halo halo-preview; do
+# Only remove the four retired game prefixes. Reinstall legacy entry points.
+for prefix in halo halo-preview combat-lab combat-lab-preview; do
   aws s3 rm "s3://${MH_BUCKET_ID}/${prefix}/" \
     --recursive --only-show-errors --no-cli-pager
 
@@ -48,7 +35,7 @@ for prefix in halo halo-preview; do
       --body "${script_directory}/combat-lab-redirect.html" \
       --content-type "text/html; charset=utf-8" \
       --cache-control "public, max-age=0, must-revalidate" \
-      --website-redirect-location "https://mitchellhynes.com/combat-lab/" \
+      --website-redirect-location "https://opencommunityedition.com/" \
       --no-cli-pager >/dev/null
   done
 

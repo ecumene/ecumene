@@ -13,7 +13,7 @@ import urllib.request
 
 
 ORIGIN = "https://mitchellhynes.com"
-DESTINATION = ORIGIN + "/combat-lab/"
+DESTINATION = "https://opencommunityedition.com/"
 TIME_LIMIT_SECONDS = 180
 JAVASCRIPT_TYPES = ("application/javascript", "text/javascript")
 
@@ -33,17 +33,12 @@ class NoRedirect(urllib.request.HTTPRedirectHandler):
 
 def public_checks():
     checks = []
-    for prefix in ("/halo", "/halo-preview"):
+    for prefix in ("/halo", "/halo-preview", "/combat-lab", "/combat-lab-preview"):
         for suffix in ("", "/", "/index.html", "/halo.html"):
             checks.append(Check(prefix + suffix, 301))
-        for suffix in ("/halo.js", "/halo.wasm", "/assets/ui/shell/halo-ce-ring-menu.jpg"):
+        for suffix in ("/engine.js", "/engine.wasm", "/halo.js", "/halo.wasm", "/assets/ui/shell/halo-ce-ring-menu.jpg"):
             checks.append(Check(prefix + suffix, 404))
         checks.append(Check(prefix + "/coi-serviceworker.js", 200, JAVASCRIPT_TYPES, "retired"))
-    for path in ("/combat-lab/", "/combat-lab/index.html"):
-        checks.append(Check(path, 200, ("text/html",), "html"))
-    checks.append(Check("/combat-lab/engine.js", 200, JAVASCRIPT_TYPES, "javascript"))
-    checks.append(Check("/combat-lab/engine.wasm", 200, ("application/wasm",), "wasm"))
-    checks.append(Check("/combat-lab/coi-serviceworker.js", 200, JAVASCRIPT_TYPES, "javascript"))
     return [(check, method) for check in checks for method in ("GET", "HEAD")]
 
 

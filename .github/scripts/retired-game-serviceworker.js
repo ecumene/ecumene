@@ -1,6 +1,6 @@
 /* Retire only the old game scopes. Saved data stays in origin-private storage. */
 if (typeof ServiceWorkerGlobalScope !== "undefined" && self instanceof ServiceWorkerGlobalScope) {
-  const retiredPaths = ["/halo", "/halo-preview"];
+  const retiredPaths = ["/halo", "/halo-preview", "/combat-lab", "/combat-lab-preview"];
   const scope = new URL(self.registration.scope);
 
   if (retiredPaths.some((path) => scope.pathname === `${path}/`)) {
@@ -24,10 +24,7 @@ if (typeof ServiceWorkerGlobalScope !== "undefined" && self instanceof ServiceWo
               ) {
                 return undefined;
               }
-              const destination = new URL("/combat-lab/", scope.origin);
-              destination.search = current.search;
-              destination.hash = current.hash;
-              return client.navigate(destination.href);
+              return client.navigate(scope.href);
             }),
           );
         })(),
