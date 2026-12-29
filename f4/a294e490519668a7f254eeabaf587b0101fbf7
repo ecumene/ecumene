@@ -1,0 +1,41 @@
+wrangler.site.jsonc
+  s_0df164855ed7d6::t_b7a13eb91a0efa 5,9-10
+.github/scripts/build-site.test.mjs
+  s_0df164855ed7d6::t_ae396bb7ddc16c 69-70
+.github/scripts/build-jestersprivilege-redirects.mjs
+  s_0df164855ed7d6::t_ae396bb7ddc16c 5
+  s_0df164855ed7d6::t_018fe9e5612ec8 58
+  s_0df164855ed7d6::t_4c0309bb689acc 6
+docs/cloudflare.md
+  s_0df164855ed7d6::t_ae396bb7ddc16c 3
+wrangler.jester.jsonc
+  s_0df164855ed7d6::t_b7a13eb91a0efa 5,9-10
+.github/scripts/build-site.mjs
+  s_0df164855ed7d6::t_018fe9e5612ec8 75
+  s_0df164855ed7d6::t_ae396bb7ddc16c 5
+  s_0df164855ed7d6::t_a5f44d023d6b01 6
+.github/scripts/asset-headers.mjs
+  s_0df164855ed7d6::t_018fe9e5612ec8 1-16
+.github/scripts/verify-cloudflare.mjs
+  s_0df164855ed7d6::t_7a295a1e073db3 2,17,20-27,53-70
+.github/scripts/video-worker.mjs
+  s_0df164855ed7d6::t_12325e8613737b 1-78
+.github/scripts/video-worker.test.mjs
+  s_0df164855ed7d6::t_835b3633ab7132 1-129
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f4a294e490519668a7f254eeabaf587b0101fbf7",
+  "prompts": {},
+  "sessions": {
+    "s_0df164855ed7d6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c040-0999-7e62-a570-dc4a944f52c5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Mitchell Hynes <mitch@spellbook.legal>"
+    }
+  }
+}
